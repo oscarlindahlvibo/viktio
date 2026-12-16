@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calculateFoodPoints, calculatePointsFromNutrition } from '../points';
+import { calculateFoodPoints, calculatePointsFromNutrition, calculatePointsPer100g, getPointEngineConfig } from '../points';
 
 const base = { calories: 0, protein: 0, carbohydrates: 0, sugar: 0, fat: 0, saturatedFat: 0, fiber: 0, sodium: 0 };
 const nutrition = {
@@ -32,4 +32,19 @@ describe('calculatePointsFromNutrition', () => {
     expect(per100).toBeGreaterThan(9);
     expect(per100).toBeLessThan(13);
   });
+});
+
+
+it('respects zero coefficients instead of applying defaults', () => {
+  const config = getPointEngineConfig();
+  const rules = { ...config.rules, calorie_weight: 0, protein_weight: 0, sugar_weight: 0,
+    saturated_fat_weight: 0, fat_weight: 0, fiber_weight: 0, sodium_weight: 0 };
+  expect(calculateFoodPoints({ ...base, calories: 300, protein: 10, sugar: 20, fat: 10,
+    saturatedFat: 5, fiber: 3, sodium: 100, config: { ...config, rules } })).toBe(0);
+});
+it('normalizes per_amount when calculating points per 100 g', () => {
+  const n = { ...nutrition, kcal: 100, protein_g: 0, carbohydrate_g: 0, sugar_g: 0, fat_g: 0,
+    saturated_fat_g: 0, fiber_g: 0, sodium_mg: 0, per_amount: 50 };
+  expect(calculatePointsPer100g(n)).toBe(6);
+  expect(calculatePointsFromNutrition(n, 50)).toBe(3);
 });

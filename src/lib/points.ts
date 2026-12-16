@@ -71,15 +71,15 @@ export function calculateFoodPoints(params: {
       };
 
   const raw =
-    per100g.calories * (r.calorie_weight || 0.03) +
-    per100g.protein * (r.protein_weight || -0.012) +
-    per100g.sugar * (r.sugar_weight || 0.04) +
-    per100g.saturatedFat * (r.saturated_fat_weight || 0.035) +
-    per100g.fat * (r.fat_weight || 0.018) +
-    per100g.fiber * (r.fiber_weight || -0.02) +
-    per100g.sodium * (r.sodium_weight || 0.0008);
+    per100g.calories * (r.calorie_weight ?? 0.03) +
+    per100g.protein * (r.protein_weight ?? -0.012) +
+    per100g.sugar * (r.sugar_weight ?? 0.04) +
+    per100g.saturatedFat * (r.saturated_fat_weight ?? 0.035) +
+    per100g.fat * (r.fat_weight ?? 0.018) +
+    per100g.fiber * (r.fiber_weight ?? -0.02) +
+    per100g.sodium * (r.sodium_weight ?? 0.0008);
 
-  const pts = Math.max(raw, r.min_points || 0);
+  const pts = Math.max(raw, r.min_points ?? 0);
 
   const actualServing = params.servingSize || 100;
   const factor = actualServing / 100;
@@ -125,19 +125,7 @@ export function calculatePointsPer100g(
   if (zeroPoint) return 0;
   if (manualPoints != null && manualPoints >= 0) return manualPoints;
 
-  return calculateFoodPoints({
-    calories: nutrition.kcal,
-    protein: nutrition.protein_g,
-    carbohydrates: nutrition.carbohydrate_g,
-    sugar: nutrition.sugar_g,
-    fat: nutrition.fat_g,
-    saturatedFat: nutrition.saturated_fat_g,
-    fiber: nutrition.fiber_g,
-    sodium: nutrition.sodium_mg,
-    zeroPoint,
-    manualPoints,
-    config,
-  });
+  return calculatePointsFromNutrition(nutrition, 100, zeroPoint, manualPoints, config);
 }
 
 export function formatPoints(points: number): string {

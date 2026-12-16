@@ -5,6 +5,7 @@
 //
 // The SQL is meant to be piped into the database, e.g.
 //   node scripts/livsmedelsverket.mjs sql lmv.json | ssh vibo-server 'docker exec -i supabase-viktio-db psql -U postgres -d postgres -v ON_ERROR_STOP=1 --single-transaction'
+import { pathToFileURL } from 'node:url';
 import { readFile, writeFile } from 'node:fs/promises';
 
 const BASE = 'https://dataportal.livsmedelsverket.se/livsmedel/api/v1';
@@ -53,7 +54,7 @@ async function loadDetails(food) {
   const nutrition = {};
   for (const n of nutrients) {
     const key = NUTRIENTS[n.namn];
-    if (key) nutrition[key] = Number(n.varde) || 0;
+    if (key) nutrition[key] = nutrientNumber(n.varde);
   }
   const group = classes.find((c) => c.fasett?.startsWith('A '))?.namn ?? null;
   return { nummer: food.nummer, name: food.namn, version: food.version, group, nutrition };
@@ -165,9 +166,14 @@ function categorize(food) {
 }
 
 const sqlText = (v) => (v == null ? 'NULL' : `'${String(v).trim().replace(/'/g, "''")}'`);
-const sqlNum = (v) => (Number.isFinite(v) ? String(v) : '0');
+export function nutrientNumber(value) {
+  if (value == null || (typeof value !== 'number' && typeof value !== 'string') || String(value).trim() === '') return null;
+  const number = Number(typeof value === 'string' ? value.replace(',', '.') : value);
+  return Number.isFinite(number) && number >= 0 ? number : null;
+}
+const sqlNum = (v) => { const n = nutrientNumber(v); return n == null ? 'NULL' : String(n); };
 
-function toSql(foods) {
+export function toSql(foods) {
   const rows = foods.map((f) => {
     const { slug, zero } = categorize(f);
     const n = f.nutrition;
@@ -195,18 +201,26 @@ ON CONFLICT (source_id, external_id) WHERE external_id IS NOT NULL DO UPDATE SET
   zero_point = EXCLUDED.zero_point,
   updated_at = now();
 
-DELETE FROM food_nutrition n
-USING foods f, food_sources s
-WHERE n.food_id = f.id AND f.source_id = s.id AND s.slug = 'livsmedelsverket';
+-- Update only the selected source records. Preserve IDs and unrelated rows.
+UPDATE food_nutrition n SET
+  kcal = l.kcal, protein_g = l.protein_g, carbohydrate_g = l.carbohydrate_g,
+  sugar_g = l.sugar_g, fat_g = l.fat_g, saturated_fat_g = l.saturated_fat_g,
+  fiber_g = l.fiber_g, sodium_mg = l.sodium_mg, salt_g = l.salt_g
+FROM lmv l
+JOIN food_sources s ON s.slug = 'livsmedelsverket'
+JOIN foods f ON f.source_id = s.id AND f.external_id = l.external_id
+WHERE n.food_id = f.id AND n.per_amount = 100 AND n.unit = 'g';
 
 INSERT INTO food_nutrition (food_id, kcal, protein_g, carbohydrate_g, sugar_g, fat_g, saturated_fat_g, fiber_g, sodium_mg, salt_g, per_amount, unit)
 SELECT f.id, l.kcal, l.protein_g, l.carbohydrate_g, l.sugar_g, l.fat_g, l.saturated_fat_g, l.fiber_g, l.sodium_mg, l.salt_g, 100, 'g'
 FROM lmv l
 JOIN food_sources s ON s.slug = 'livsmedelsverket'
-JOIN foods f ON f.source_id = s.id AND f.external_id = l.external_id;
+JOIN foods f ON f.source_id = s.id AND f.external_id = l.external_id
+WHERE NOT EXISTS (SELECT 1 FROM food_nutrition n WHERE n.food_id = f.id AND n.per_amount = 100 AND n.unit = 'g');
 `;
 }
 
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
 const [command, file] = process.argv.slice(2);
 if (command === 'fetch' && file) {
   const foods = await listFoods();
@@ -229,4 +243,6 @@ if (command === 'fetch' && file) {
 } else {
   console.error('Usage: node scripts/livsmedelsverket.mjs fetch|sql <cache.json>');
   process.exit(1);
+}
+
 }

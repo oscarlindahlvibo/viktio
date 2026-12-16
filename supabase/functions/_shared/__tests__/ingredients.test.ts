@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { isHeading, parseIngredient } from '../ingredients';
+import { applySynonyms, isHeading, parseIngredient } from '../ingredients';
 
 describe('parseIngredient', () => {
   it.each([
@@ -37,4 +37,22 @@ describe('isHeading', () => {
   ])('%s', (line, expected) => {
     expect(isHeading(line)).toBe(expected);
   });
+});
+
+
+describe('quantity and cooking state regressions', () => {
+  it.each([
+    ['1 1/2 kg potatis', 1500], ['1½ dl grädde', 150], ['1,5 dl grädde', 150],
+    ['½ tsk olja', 2.3], ['2 burkar kikärtor à 400 g', 800], ['2 förp à 250 g', 500],
+    ['1 dl kokosmjölk', 100], ['1 dl vetemjöl', 60], ['1 dl socker', 85],
+    ['1 dl ris okokt', 85], ['1 dl vatten', 100], ['1 burk tonfisk', 120],
+    ['1 burk krossade tomater', 400], ['1 burk kokosmjölk', 400],
+  ])('%s weighs %s g', (raw, grams) => expect(parseIngredient(raw).grams).toBeCloseTo(grams, 1));
+  it.each(['kokt ris', 'kokt pasta', 'kokta bönor', 'okokt ris', 'torr pasta'])(
+    'preserves %s in search', name => {
+      const parsed = parseIngredient(`200 g ${name}`);
+      expect(parsed.name).toBe(name);
+      expect(applySynonyms(parsed.name)).toBe(name);
+    },
+  );
 });

@@ -23,6 +23,7 @@ const PIECE_UNITS = new Set([
 
 // Grams per millilitre; anything not listed is treated like water.
 const DENSITIES: [RegExp, number][] = [
+  [/mjölk|grädde|yoghurt|fil\b|juice|vatten|buljong/, 1],
   [/havregryn|müsli|flingor|cornflakes/, 0.35],
   [/mjöl|maizena|majsstärkelse|kakao|bakpulver|potatismjöl/, 0.6],
   [/strösocker|^socker|farinsocker|råsocker/, 0.85],
@@ -49,7 +50,9 @@ const PIECE_WEIGHTS: [RegExp, number][] = [
   // A pot or bunch of fresh herbs gives roughly a handful of leaves.
   [/^(kruka|krukor|knippe|knippen) /, 25],
   [/^(kvist|kvistar|blad) /, 1],
-  [/^(burk|burkar|förp|förpackning|paket|pkt)\b|krossade tomater|kokosmjölk|bönor|kikärtor|majs/, 400],
+  [/^(burk|burkar|förp|förpackning|paket|pkt) .*tonfisk/, 120],
+  [/^(burk|burkar|förp|förpackning|paket|pkt) .*(bönor|kikärtor|majs)/, 230],
+  [/^(burk|burkar|förp|förpackning|paket|pkt)\b|krossade tomater|kokosmjölk/, 400],
   [/vitlök|klyft/, 5],
   [/schalottenlök/, 30],
   [/rödlök|gul lök|^lök|purjolök/, 100],
@@ -126,7 +129,7 @@ const REFERENCE = /\b(se nedan|se ovan|se recept|enligt recept|se under)\b/;
 // Seasonings that contribute no meaningful points.
 const NEGLIGIBLE = /^(salt( och peppar)?|peppar|svartpeppar|vitpeppar|kryddpeppar|cayennepeppar|oregano|basilika|timjan|rosmarin|spiskummin|paprikapulver|chiliflakes|chilipulver|curry(pulver)?|gurkmeja|lagerblad|kanel|muskot|kardemumma|vatten|is|dill|koriander|persilja|gräslök|mynta|dragon|torkad dragon|körvel|salvia|mejram|citronmeliss|[a-zåäö]*pepparkorn|rosépeppar|enbär|kryddnejlik[a-zåäö]*|nejlikor|stjärnanis|saffran|fänkålsfrö|senapsfrö|[a-zåäö]*buljong[a-zåäö]*|[a-zåäö]*fond|ättika|vinäger|bakpulver|bikarbonat|jäst|vaniljsocker|citronskal|limeskal)$/;
 
-const PREP_WORDS = /\b(finhackad|finhackade|hackad|hackade|grovhackad|riven|rivet|rivna|skivad|skivade|tärnad|tärnade|strimlad|strimlade|pressad|pressade|färsk|färska|fryst|frysta|kokt|kokta|smält|smälta|mjukt|rumsvarmt|rumstempererat|kallt|kall|ca|cirka|ungefär|gärna|valfri|valfritt|till servering|till stekning|till garnering|efter smak|för servering|eller mer|ev\.?)\b/g;
+const PREP_WORDS = /\b(finhackad|finhackade|hackad|hackade|grovhackad|riven|rivet|rivna|skivad|skivade|tärnad|tärnade|strimlad|strimlade|pressad|pressade|färsk|färska|fryst|frysta|smält|smälta|mjukt|rumsvarmt|rumstempererat|kallt|kall|ca|cirka|ungefär|gärna|valfri|valfritt|till servering|till stekning|till garnering|efter smak|för servering|eller mer|ev\.?)\b/g;
 
 function toNumber(text: string): number | null {
   const fractions: Record<string, number> = { '½': 0.5, '¼': 0.25, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3 };
@@ -152,7 +155,7 @@ function lookup(table: [RegExp, number][], name: string): number | null {
 export function parseIngredient(raw: string): ParsedIngredient {
   let text = raw.toLowerCase().replace(/\s+/g, ' ').trim();
 
-  // An explicit weight anywhere wins, e.g. "1 paket kycklingfilé (ca 500 g)".
+  // Package weights override piece estimates; leading weight units use the parsed amount, e.g. "1 paket kycklingfilé (ca 500 g)".
   const explicit = text.match(/(\d+(?:[.,]\d+)?)\s*(kg|hg|g|gram)\b/);
 
   const amountRe = /^((?:\d+\s+)?\d+(?:[.,]\d+)?(?:\s*\/\s*\d+)?(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?\s*[½¼¾⅓⅔]?|[½¼¾⅓⅔])\s*/;
@@ -172,6 +175,7 @@ export function parseIngredient(raw: string): ParsedIngredient {
 
   let name = text
     .replace(/\(.*?\)/g, ' ')
+    .replace(/(?:^|\s)à\s.*$/, '')
     .split(/,| till | att | eller | à /)[0]
     .replace(PREP_WORDS, ' ')
     .replace(/\bbaby(?=[a-zåäö]{3})/g, '')
@@ -181,10 +185,11 @@ export function parseIngredient(raw: string): ParsedIngredient {
 
   let grams: number | null = null;
   let estimated = false;
-  if (explicit) {
-    grams = parseFloat(explicit[1].replace(',', '.')) * (WEIGHT_UNITS[explicit[2]] ?? 1);
-  } else if (unit && unit in WEIGHT_UNITS) {
+  if (unit && unit in WEIGHT_UNITS) {
     grams = (amount ?? 1) * WEIGHT_UNITS[unit];
+  } else if (explicit) {
+    grams = parseFloat(explicit[1].replace(',', '.')) * (WEIGHT_UNITS[explicit[2]] ?? 1)
+      * (/à\s*\d/.test(text) ? (amount ?? 1) : 1);
   } else if (unit && unit in VOLUME_UNITS) {
     grams = (amount ?? 1) * VOLUME_UNITS[unit] * (lookup(DENSITIES, name) ?? 1);
   } else if (amount != null) {
@@ -209,7 +214,8 @@ function singularVariants(name: string): string[] {
 
 const CONFIDENCE_THRESHOLDS: [number, 'high' | 'medium' | 'low'][] = [[1.0, 'high'], [0.75, 'medium'], [0.5, 'low']];
 
-function applySynonyms(name: string): string {
+export function applySynonyms(name: string): string {
+  if (/\b(kokt|kokta|okokt|okokta|torr|torra)\b/.test(name)) return name;
   for (const [re, replacement] of SYNONYMS) {
     if (re.test(name)) return replacement;
   }
@@ -217,7 +223,8 @@ function applySynonyms(name: string): string {
 }
 
 async function topHit(db: SupabaseClient, query: string) {
-  const { data } = await db.rpc('match_food', { p_query: query, p_limit: 1 });
+  const { data, error } = await db.rpc('match_food', { p_query: query, p_limit: 1 });
+  if (error) throw error;
   return (data?.[0] as { food_id: string; name: string; score: number } | undefined) ?? null;
 }
 
@@ -232,7 +239,7 @@ async function bestMatch(db: SupabaseClient, name: string) {
 
   // Swedish compounds: fall back to the tail of the word ("pecorinoost" → "ost",
   // "kycklinglårfilé" → "lårfilé"), scored a little lower than a direct hit.
-  if (!best || best.score < 0.75) {
+  if ((!best || best.score < 0.75) && !/\b(kokt|kokta|okokt|okokta|torr|torra)\b/.test(name)) {
     const words = name.split(' ');
     const last = words[words.length - 1];
     for (let i = 3; i <= last.length - 3; i++) {
@@ -264,10 +271,11 @@ export async function matchIngredient(db: SupabaseClient, ingredient: { id: stri
   const skipped = NOT_FOOD.test(parsed.name) || REFERENCE.test(raw.toLowerCase());
 
   if (!parsed.name || heading || isSpice || skipped || NEGLIGIBLE.test(parsed.name)) {
-    await db.rpc('apply_ingredient_match', {
+    const { error } = await db.rpc('apply_ingredient_match', {
       p_ingredient_id: ingredient.id, p_food_id: null, p_amount: parsed.amount, p_unit: parsed.unit,
       p_weight_g: 0, p_confidence: 'high',
     });
+    if (error) throw error;
     return;
   }
 
@@ -279,14 +287,15 @@ export async function matchIngredient(db: SupabaseClient, ingredient: { id: stri
   if (parsed.grams == null && confidence !== 'unmatched') confidence = 'low';
   if (parsed.estimated && confidence === 'high') confidence = 'medium';
 
-  await db.rpc('apply_ingredient_match', {
+  const { error } = await db.rpc('apply_ingredient_match', {
     p_ingredient_id: ingredient.id,
     p_food_id: confidence === 'unmatched' ? null : match!.food_id,
     p_amount: parsed.amount,
     p_unit: parsed.unit,
-    p_weight_g: parsed.grams ?? 0,
+    p_weight_g: parsed.grams,
     p_confidence: confidence,
   });
+  if (error) throw error;
 }
 
 // Matches the given ingredients (all unmatched ones by default) and refreshes the recipe totals.
@@ -296,6 +305,7 @@ export async function matchRecipe(db: SupabaseClient, recipeId: string, onlyUnma
   const { data: ingredients, error } = await q;
   if (error) throw error;
   for (const ingredient of ingredients ?? []) await matchIngredient(db, ingredient);
-  await db.rpc('recalculate_recipe', { p_recipe_id: recipeId });
+  const { error: recalculateError } = await db.rpc('recalculate_recipe', { p_recipe_id: recipeId });
+  if (recalculateError) throw recalculateError;
   return ingredients?.length ?? 0;
 }

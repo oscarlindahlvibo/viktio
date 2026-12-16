@@ -1,3 +1,4 @@
+import { mapOFFProduct } from '../_shared/off-product.ts';
 import { corsHeaders, json, readParams } from '../_shared/http.ts';
 
 Deno.serve(async (req) => {
@@ -75,57 +76,4 @@ async function searchByName(query: string) {
     .filter(Boolean);
 
   return json({ results });
-}
-
-function mapOFFProduct(
-  p: Record<string, unknown>,
-  barcode: string,
-): {
-  name: string;
-  brand: string | null;
-  image_url: string | null;
-  package_size: string | null;
-  barcode: string;
-  kcal: number;
-  protein_g: number;
-  carbohydrate_g: number;
-  fat_g: number;
-  saturated_fat_g: number;
-  fiber_g: number;
-  sugar_g: number;
-  sodium_mg: number;
-  per_amount: number;
-  serving_description: string | null;
-  source: string;
-} | null {
-  const name = String(p.product_name || '').trim();
-  if (!name) return null;
-
-  const n = (p.nutriments || {}) as Record<string, number>;
-  const kj = n['energy-kj_100g'] ?? (n['energy_100g'] != null ? n['energy_100g'] : undefined);
-  const kcal = n['energy-kcal_100g'] ?? (kj != null ? kj / 4.184 : undefined);
-  // Without an energy value the points would be a silent 0, so skip the product.
-  if (kcal == null) return null;
-  const img = (p.image_front_small_url as string) || (p.image_url as string) || null;
-  const imageUrl = img ? (img.startsWith('http') ? img : `https://images.openfoodfacts.org/images/products${img}`) : null;
-
-  return {
-    name,
-    brand: (Array.isArray(p.brands) ? p.brands.map((b) => String(b).trim()).join(', ') : (p.brands as string)) || null,
-    image_url: imageUrl,
-    package_size: (p.quantity as string) || null,
-    barcode,
-    kcal: Math.round(kcal),
-    protein_g: Math.round((n['proteins_100g'] || 0) * 10) / 10,
-    carbohydrate_g: Math.round((n['carbohydrates_100g'] || 0) * 10) / 10,
-    fat_g: Math.round((n['fat_100g'] || 0) * 10) / 10,
-    saturated_fat_g: Math.round((n['saturated-fat_100g'] || 0) * 10) / 10,
-    fiber_g: Math.round((n['fiber_100g'] || 0) * 10) / 10,
-    sugar_g: Math.round((n['sugars_100g'] || 0) * 10) / 10,
-    // Open Food Facts reports sodium in grams.
-    sodium_mg: Math.round((n['sodium_100g'] || 0) * 1000),
-    per_amount: 100,
-    serving_description: (p.serving_size as string) || null,
-    source: 'openfoodfacts',
-  };
 }

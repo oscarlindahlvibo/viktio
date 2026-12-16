@@ -47,7 +47,7 @@ Databasschema och seed-data finns i `supabase/migrations`. API:t ligger som Edge
 | Funktion        | Vad den gör                                                          |
 | --------------- | -------------------------------------------------------------------- |
 | `food-search`   | Söker livsmedel i Open Food Facts på namn (`q`) eller streckkod (`barcode`) |
-| `import-recipe` | Söker recept på Köket.se (`query`) eller importerar ett recept från en URL (`url`) och matchar ingredienserna |
+| `import-recipe` | Importerar privata recept från HTTPS-URL (`url`) och matchar ingredienserna. Köket-import och namnsökning (`query`) är pausade (403) |
 | `match-recipes` | Matchar om ingredienser mot livsmedel (`recipe_id` eller `all`, valfritt `rematch`). Kräver service role-nyckeln |
 
 ### Egen server (vibo-server)
@@ -75,7 +75,7 @@ tar cf - -C supabase/functions _shared food-search import-recipe | ssh vibo-serv
 
 ### Livsmedel och receptpoäng
 
-Livsmedelsverkets livsmedelsdatabas (~2 600 livsmedel) importeras med `scripts/livsmedelsverket.mjs`. Importen är en upsert och kan köras om när Livsmedelsverket uppdaterar sina data:
+Livsmedelsverkets livsmedelsdatabas (~2 600 livsmedel) importeras med `scripts/livsmedelsverket.mjs`. Importen uppdaterar näringsrader per importerad post och bevarar deras ID; andra poster raderas inte. Saknade, negativa och ogiltiga värden blir `NULL` (kräver migration 0009), medan verkliga nollor bevaras. Kör SQL-utskriften i en transaktion. Importen kan köras om när Livsmedelsverket uppdaterar sina data:
 
 ```bash
 node scripts/livsmedelsverket.mjs fetch lmv.json
@@ -84,7 +84,26 @@ node scripts/livsmedelsverket.mjs sql lmv.json | ssh vibo-server 'docker exec -i
 
 Nollpoängsvaror sätts konservativt i skriptet (`categorize`): ren frukt, grönsaker, baljväxter, fisk, ägg, mager fågel och mager naturell yoghurt.
 
-Importerade recept får sina ingredienser tolkade ("2 dl havregryn" → 70 g) och matchade mot livsmedel i `supabase/functions/_shared/ingredients.ts`, med fuzzy-sökning i databasfunktionen `match_food`. Poängen räknas av `food_points_100g`, som följer samma formel som `src/lib/points.ts`.
+Importerade recept får sina ingredienser tolkade ("2 dl havregryn" → 70 g) och matchade mot livsmedel i `supabase/functions/_shared/ingredients.ts`, med fuzzy-sökning i databasfunktionen `match_food`. Poängen räknas av `food_points_100g`, som följer samma formel som `src/lib/points.ts`. Nollställda koefficienter respekteras och näringsvärden normaliseras med `per_amount`; 100 kcal per 50 g ger 6 poäng per 100 g med v1:s kalorivikt. Koefficienterna och nollpoängsreglerna är oförändrade.
+
+Ingrediensvikterna är uppskattningar: vätskor cirka 100 g/dl, mjöl 60 g/dl, socker och okokt ris 85 g/dl, havregryn 35 g/dl. Okända volymmått använder vattendensitet (1 g/ml); okända styckmått använder 100 g och flaggas som uppskattade. Burk tonfisk uppskattas till 120 g avrunnen vikt, tomater/kokosmjölk till 400 g och bönor/kikärtor/majs till 230 g avrunnet. Angiven vikt och `à`-mängder går före dessa schabloner. Tillstånd som kokt, okokt och torr bevaras i sökningen.
+
+Import via `import-recipe` kräver inloggning och sparar `created_by` samt `visibility = 'private'`. Köket.se (inklusive underdomäner) och den tidigare Köket-namnsökningen svarar 403 med `Import från Köket är pausad.`. Andra källor kan importeras om sidan innehåller ett Schema.org-recept i JSON-LD. Hämtningen tillåter enbart HTTPS/443, kontrollerar alla DNS-adresser och varje omdirigering (högst tre), låser anslutningen till en kontrollerad IP-adress med vanlig TLS-certifikatkontroll och begränsar tiden till 10 sekunder och kroppen till 2 MiB. Komprimerade svar nekas om servern inte respekterar `Accept-Encoding: identity`. Vid ingrediens- eller RPC-fel tas det nyskapade receptet bort; även fel vid borttagningen rapporteras.
+
+Migration 0009 döljer befintliga Köket-recept och gör ägda importer privata. Anonyma ser offentliga recept, inloggade även sina egna och administratörer alla. Ingredienser och sparade receptlänkar följer synligheten; andra användares privata dagboks-/planrader förblir skyddade av sina ägarpolicyer. `unmatched_count` räknar ingredienser som saknar livsmedelsmatch eller användbar vikt, utom avsiktligt ignorerade rader med vikt 0 och säkerhet `high`. Befintliga recept får initialt 0 i den nya kolumnen; kör om matchning/omräkning efter granskning för att fylla befintliga värden.
+
+`food-search` bevarar saknade näringsfält som `null`, stoppar nollenergi när protein/fett/kolhydrater är positiva och härleder saknat natrium från salt med 400 mg per gram salt. Klientens typer och visning måste hantera okända värden; befintliga historiska nollor kan inte rekonstrueras. SQL-poängfunktionen returnerar `NULL` vid saknat poängunderlag; ingrediensmatchning mot ofullständig näringsdata ger då fel och importen städas bort, i stället för att spara ett skenbart nollvärde. Detta jobb ändrar inte klientens näringstyper eller gränssnitt.
+
+För driftsättning: kör `supabase/migrations/20261216100000_0009_fas1_recipes_points.sql` efter 0008 och kopiera `supabase/functions/_shared/`, `import-recipe/` och `food-search/` till Edge Functions-katalogen innan tjänsten startas om. `match-recipes` använder den uppdaterade delade matchningskoden. Bygg också om webbappen för poängrättningen. SLV-skriptet ska köras separat först efter datagranskning.
+
+PGlite-testerna kör alla åtta tidigare migrationer i ordning med `pg_trgm`, stubbar bara Supabase-roller och `auth.uid()`, kör 0009 två gånger och kontrollerar RLS, `unmatched_count`, SLV-upsert samt tio TS/SQL-poängfall (även nollkoefficienter, tolerans ±0,05). Installera testberoendet utanför worktree:
+
+```bash
+npm install --prefix /tmp/pglite-viktio-k1 --cache /tmp/pglite-viktio-k1/npm-cache @electric-sql/pglite
+PGLITE_MODULE=/tmp/pglite-viktio-k1/node_modules/@electric-sql/pglite/dist/index.js npm test
+```
+
+Utan `PGLITE_MODULE` hoppas endast databastesterna över. De rena parser-, import-, OFF- och poängtesterna körs alltid. Om Vite inte kan skriva temporär konfiguration/cache i en skrivskyddad `node_modules`-symlänk behöver test- och byggkommandot en tillfällig motsvarande Vite-konfiguration och `cacheDir` i `/tmp`; ändra inte symlänken.
 
 ### Admin
 
