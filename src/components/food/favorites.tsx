@@ -64,7 +64,7 @@ export function FavoriteButton({ favorites, target, name, className = '' }: {
   return (
     <button type="button" aria-label={`Favoritmarkera ${name}`} aria-pressed={selected}
       disabled={favorites.busy.includes(target.id)} onClick={() => void favorites.toggle(target, name)}
-      className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl text-primary hover:bg-muted ${className}`}>
+      className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl text-brand hover:bg-muted ${className}`}>
       <Star className={`h-5 w-5 ${selected ? 'fill-current' : ''}`} />
     </button>
   );

@@ -10,7 +10,7 @@ import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
 import type { Recipe, RecipeIngredient } from '@/lib/types';
 import { formatPoints } from '@/lib/points';
-import { ChevronLeft, Clock, Users, Flame, AlertTriangle, ExternalLink, Plus, Minus } from 'lucide-react';
+import { ChevronLeft, Clock, Users, Flame, AlertTriangle, ExternalLink, Plus, Minus, Utensils } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
 import { MEALS, formatLogContext, readLogContext, recipeLogAmounts, withLogContext } from '@/lib/log-context';
@@ -136,27 +136,24 @@ export default function RecipeDetailPage() {
           {recipe.image_url ? (
             <img src={recipe.image_url} alt={recipe.name} className="h-full w-full object-cover" />
           ) : (
-            <div className="h-full w-full flex items-center justify-center text-6xl">🍽️</div>
+            <div className="grid h-full place-items-center"><Utensils className="h-12 w-12 stroke-[1.25] text-muted-foreground" aria-hidden="true" /></div>
           )}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
           <button
             onClick={() => router.back()}
             aria-label="Tillbaka"
-            className="absolute left-4 top-[max(1rem,env(safe-area-inset-top))] grid h-11 w-11 place-items-center rounded-xl bg-black/50 backdrop-blur text-white"
+            className="absolute left-4 top-[max(1rem,env(safe-area-inset-top))] grid h-11 w-11 place-items-center rounded-xl bg-surface text-foreground shadow-card"
           >
             <ChevronLeft className="h-5 w-5" />
           </button>
           {recipe.source_name && recipe.source_name !== 'Viktio' && (
-            <div className="absolute right-4 top-[max(1rem,env(safe-area-inset-top))] px-3 py-1.5 rounded-full bg-black/50 backdrop-blur text-white text-xs font-medium">
+            <div className="absolute right-4 top-[max(1rem,env(safe-area-inset-top))] px-3 py-1.5 rounded-full bg-surface text-foreground shadow-card text-xs font-medium">
               {recipe.source_name}
             </div>
           )}
-          <div className="absolute bottom-4 left-4 right-4">
-            <h1 className="text-xl font-bold text-white">{recipe.name}</h1>
-          </div>
         </div>
 
-        <div className="px-4 pt-4">
+        <div className="px-4 pt-6 md:px-6">
+          <h1 className="mb-3 text-title font-semibold tracking-tight">{recipe.name}</h1>
           {/* Meta info */}
           <div className="mb-4 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
             <FavoriteButton favorites={favorites} target={{ column: 'recipe_id', id: recipe.id }} name={recipe.name} />
@@ -186,7 +183,7 @@ export default function RecipeDetailPage() {
           )}
 
           {/* Servings adjuster */}
-          <div className="rounded-2xl bg-card border border-border p-4 mb-4">
+          <div className="rounded-3xl bg-card shadow-card p-4 mb-4">
             <div className="flex items-center justify-between mb-3">
               <span className="font-semibold">Portioner i receptet</span>
               <div className="flex items-center gap-3">
@@ -212,7 +209,7 @@ export default function RecipeDetailPage() {
             <div className={`grid ${pointsPaused ? 'grid-cols-3' : 'grid-cols-4'} gap-2 text-center`}>
               {!pointsPaused && <div className="rounded-xl bg-muted p-2">
                 <p className="text-xs text-muted-foreground">Poäng</p>
-                <p className="font-bold text-primary">{formatPoints(pointsUnknown ? null : perPortion.points)}</p>
+                <p className="font-bold text-brand">{formatPoints(pointsUnknown ? null : perPortion.points)}</p>
               </div>}
               <div className="rounded-xl bg-muted p-2">
                 <p className="text-xs text-muted-foreground">kcal</p>
@@ -290,7 +287,7 @@ export default function RecipeDetailPage() {
               href={recipe.source_url}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 p-3 rounded-xl bg-primary-lighter text-primary text-sm font-medium mb-4"
+              className="flex items-center gap-2 p-3 rounded-xl bg-brand-soft text-foreground text-sm font-medium mb-4"
             >
               <ExternalLink className="h-4 w-4" />
               Visa tillagning hos {recipe.source_name}

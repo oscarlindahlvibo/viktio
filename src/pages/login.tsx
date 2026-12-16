@@ -5,7 +5,6 @@ import { supabase } from '@/lib/supabase/client';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Leaf, Loader2, ChevronRight } from 'lucide-react';
 import { toast } from 'sonner';
 import { Link } from '@/lib/navigation';
@@ -29,17 +28,17 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-gradient-to-b from-primary-lighter to-background px-6 py-12">
-      <div className="flex flex-1 flex-col justify-center max-w-sm mx-auto w-full">
-        <div className="flex items-center gap-2 mb-12">
-          <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-primary">
-            <Leaf className="h-6 w-6 text-white" />
+    <div className="flex min-h-dvh flex-col bg-background px-6 py-8 md:py-12">
+      <div className="flex flex-1 flex-col justify-center mx-auto w-full max-w-[28rem]">
+        <div className="flex items-center gap-3 mb-8">
+          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-soft">
+            <Leaf className="h-5 w-5 stroke-[1.75] text-brand" />
           </div>
-          <span className="text-2xl font-bold text-foreground">Viktio</span>
+          <span className="text-section font-semibold tracking-tight">Viktio</span>
         </div>
 
-        <h1 className="text-3xl font-bold tracking-tight mb-2">Välkommen tillbaka</h1>
-        <p className="text-muted-foreground mb-8">Logga in för att fortsätta din resa.</p>
+        <h1 className="text-title font-semibold tracking-tight mb-2">Välkommen tillbaka</h1>
+        <p className="text-sm text-muted-foreground mb-6">Logga in på ditt Viktio-konto.</p>
 
         <form onSubmit={handleLogin} className="space-y-4">
           <div className="space-y-2">
@@ -79,7 +78,7 @@ export default function LoginPage() {
 
         <div className="mt-8 flex items-center justify-center">
           <Link href="/register" className="text-sm text-muted-foreground">
-            Inget konto? <span className="text-primary font-semibold">Skapa ett</span>
+            Inget konto? <span className="text-brand font-semibold">Skapa ett</span>
           </Link>
         </div>
       </div>

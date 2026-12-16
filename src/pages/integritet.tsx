@@ -11,7 +11,7 @@ export default function PrivacyPolicyPage() {
         <button onClick={() => router.back()} className="flex items-center gap-1 text-sm text-muted-foreground mb-4">
           <ChevronLeft className="h-4 w-4" /> Tillbaka
         </button>
-        <h1 className="text-2xl font-bold mb-1">Integritetspolicy</h1>
+        <h1 className="text-title font-semibold tracking-tight mb-1">Integritetspolicy</h1>
         <p className="text-xs text-muted-foreground mb-6">Version {PRIVACY_POLICY_VERSION}</p>
 
         <div className="space-y-5 text-sm leading-relaxed">

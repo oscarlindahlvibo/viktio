@@ -16,7 +16,7 @@ export function PortionPresets({ selected, onSelect, disabled }: {
       {portions.map(([amount, label]) => (
         <button key={amount} type="button" aria-pressed={selected === amount} disabled={disabled}
           aria-label={`${label} portion${amount > 1 ? 'er' : ''}`}
-          className="min-h-[44px] rounded-xl border bg-card text-sm font-medium aria-pressed:border-primary aria-pressed:bg-primary-lighter disabled:opacity-50"
+          className="min-h-[44px] rounded-xl border bg-card text-sm font-medium aria-pressed:border-primary aria-pressed:bg-brand-soft disabled:opacity-50"
           onClick={() => onSelect(amount)}>
           {label}
         </button>

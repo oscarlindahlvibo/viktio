@@ -3,13 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#f7f6f1" data-light="#f7f6f1" data-dark="#171915" />
     <meta name="description" content="Din personliga hälsokompis för viktnedgång, nutrition och träning." />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Viktio" />
     <meta property="og:title" content="Viktio" />
     <meta property="og:description" content="Din personliga hälsokompis för viktnedgång, nutrition och träning." />
+    <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="manifest" href="/manifest.json" />
     <script>
       (() => {
@@ -18,7 +19,8 @@
         const dark = theme === 'dark' ||
           (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
         document.documentElement.classList.toggle('dark', dark);
-        document.querySelector('meta[name="theme-color"]').content = dark ? '#0b111e' : '#ffffff';
+        const meta = document.querySelector('meta[name="theme-color"]');
+        meta.content = meta.dataset[dark ? 'dark' : 'light'];
       })();
     </script>
     <title>Viktio – Viktnedgång och nutrition</title>

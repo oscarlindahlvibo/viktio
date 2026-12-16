@@ -187,14 +187,14 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
         }}>
         <div className="px-5 pb-3 pr-16">
           <div className="flex items-center justify-between gap-2">
-            <SheetTitle>{food.name}</SheetTitle>
+            <SheetTitle className="break-words pr-0">{food.name}</SheetTitle>
             {favorites && catalogId && (
               <FavoriteButton favorites={favorites} target={{ column: 'food_id', id: catalogId }} name={food.name} />
             )}
             {favorites?.rows && !catalogId && food.barcode && calculatedPoints != null && (
               <button type="button" aria-label={`Favoritmarkera ${food.name}`} aria-pressed={false}
                 disabled={saving || savingFavorite} onClick={() => void handleExternalFavorite()}
-                className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-primary hover:bg-muted">
+                className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-brand hover:bg-muted">
                 <Star className="h-5 w-5" />
               </button>
             )}
@@ -204,9 +204,9 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
         </div>
 
         {!pointsPaused && food.zero_point && calculatedPoints === 0 && (
-          <div className="mx-5 mb-3 rounded-xl bg-primary-lighter p-3 flex items-center gap-2">
-            <Check className="h-4 w-4 text-primary" />
-            <span className="text-sm font-medium text-primary">Mat med nollpoäng</span>
+          <div className="mx-5 mb-3 rounded-xl bg-brand-soft p-3 flex items-center gap-2">
+            <Check className="h-4 w-4 text-brand" />
+            <span className="text-sm font-medium text-brand">Mat med nollpoäng</span>
           </div>
         )}
 
@@ -229,7 +229,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
                 className={cn(
                   'min-h-[44px] py-2 rounded-xl text-sm font-medium border-2 transition-all',
                   unit === u.key
-                    ? 'border-primary bg-primary text-primary-foreground'
+                    ? 'border-brand bg-brand-soft text-foreground'
                     : 'border-border bg-card',
                 )}
               >
@@ -258,7 +258,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
                 min="0"
                 value={amount || ''}
                 onChange={(e) => setAmount(parseFloat(e.target.value) || 0)}
-                className="min-h-[44px] w-full text-center text-2xl font-bold bg-transparent outline-none"
+                className="min-h-[44px] w-full text-center text-2xl font-medium bg-transparent rounded-lg"
               />
               <p className="text-xs text-muted-foreground">
                 {weightG.toLocaleString('sv-SE')} g{unit === 'piece' && ' uppskattat'}
@@ -291,7 +291,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
                 className={cn(
                   'min-h-[44px] py-2 rounded-xl text-sm font-medium border-2 transition-all',
                   selectedMeal === value
-                    ? 'border-primary bg-primary text-primary-foreground'
+                    ? 'border-brand bg-brand-soft text-foreground'
                     : 'border-border bg-card',
                 )}
               >
@@ -331,7 +331,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
         <div className="px-5">
           {!pointsPaused && <div className="flex items-center justify-between mb-3" aria-live="polite">
             <span className="text-base font-semibold">Poäng</span>
-            <span className="text-3xl font-bold text-primary">{calculatedPoints == null ? 'Okänt' : formatPoints(calculatedPoints)}</span>
+            <span className="text-3xl font-light text-brand">{calculatedPoints == null ? 'Okänt' : formatPoints(calculatedPoints)}</span>
           </div>}
           <p className="mb-3 text-sm font-medium">{formatLogContext(destination)}</p>
           {nutrition && calculatedNutrition.kcal == null && (
@@ -349,7 +349,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
             className="w-full h-14 rounded-2xl bg-primary text-primary-foreground font-semibold text-base flex items-center justify-center gap-2 tap-scale disabled:opacity-50"
           >
             {saving ? (
-              <div className="h-5 w-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
+              <div className="h-5 w-5 border-2 border-current border-t-transparent rounded-full animate-spin" />
             ) : (
               <>
                 <Plus className="h-5 w-5" />

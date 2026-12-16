@@ -36,7 +36,7 @@ export function ReminderSettings({ userId, pointsPaused }: { userId: string; poi
   return (
     <Card className="p-5 rounded-2xl mb-4">
       <div className="flex items-center gap-2 mb-1">
-        <Bell className="h-4 w-4 text-primary" />
+        <Bell className="h-4 w-4 text-brand" />
         <h2 className="font-semibold">Påminnelser</h2>
       </div>
       {!remindersSupported() && (

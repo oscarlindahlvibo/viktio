@@ -5,7 +5,6 @@ import { supabase } from '@/lib/supabase/client';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Leaf, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
 import { PRIVACY_POLICY_VERSION } from '@/lib/privacy';
@@ -39,7 +38,7 @@ export default function RegisterPage() {
         health_data_consent_at: new Date().toISOString(),
         privacy_policy_version: PRIVACY_POLICY_VERSION,
       });
-      toast.success('Konto skapat! Välkommen till Viktio.');
+      toast.success('Ditt konto har skapats.');
       router.replace('/onboarding');
     } else {
       toast.success('Kolla din e-post för att bekräfta kontot.');
@@ -48,20 +47,20 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-gradient-to-b from-primary-lighter to-background px-6 py-12">
-      <div className="flex flex-1 flex-col justify-center max-w-sm mx-auto w-full">
-        <div className="flex items-center gap-2 mb-12">
-          <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-primary">
-            <Leaf className="h-6 w-6 text-white" />
+    <div className="flex min-h-dvh flex-col bg-background px-6 py-8 md:py-12">
+      <div className="flex flex-1 flex-col justify-center mx-auto w-full max-w-[28rem]">
+        <div className="flex items-center gap-3 mb-8">
+          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-soft">
+            <Leaf className="h-5 w-5 stroke-[1.75] text-brand" />
           </div>
-          <span className="text-2xl font-bold text-foreground">Viktio</span>
+          <span className="text-section font-semibold tracking-tight">Viktio</span>
         </div>
 
-        <h1 className="text-3xl font-bold tracking-tight mb-2">Kom igång</h1>
-        <p className="text-muted-foreground mb-8">Skapa ditt konto på under en minut.</p>
+        <h1 className="text-title font-semibold tracking-tight mb-2">Kom igång</h1>
+        <p className="text-sm text-muted-foreground mb-6">Skapa ditt konto för att använda Viktio.</p>
 
         {isDemo && (
-          <div className="mb-6 rounded-xl bg-primary-lighter p-4 text-sm text-primary">
+          <div className="mb-6 rounded-xl bg-brand-soft p-4 text-sm text-brand">
             <p className="font-semibold">Demo-konto</p>
             <p className="mt-1">Fälten är ifyllda. Tryck på &quot;Skapa konto&quot; för att börja.</p>
           </div>
@@ -105,7 +104,7 @@ export default function RegisterPage() {
             />
             <span>
               Jag samtycker till att Viktio behandlar mina hälsouppgifter (t.ex. vikt, mat och träning) enligt{' '}
-              <Link href="/integritet" className="text-primary font-medium">integritetspolicyn</Link>.
+              <Link href="/integritet" className="text-brand font-medium">integritetspolicyn</Link>.
             </span>
           </label>
           <Button
@@ -119,7 +118,7 @@ export default function RegisterPage() {
 
         <div className="mt-8 flex items-center justify-center">
           <Link href="/login" className="text-sm text-muted-foreground">
-            Har du redan ett konto? <span className="text-primary font-semibold">Logga in</span>
+            Har du redan ett konto? <span className="text-brand font-semibold">Logga in</span>
           </Link>
         </div>
       </div>

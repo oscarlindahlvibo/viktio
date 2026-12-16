@@ -140,7 +140,7 @@ export default function SavedMealDetailPage() {
     <div className="px-4 pt-6 pb-4 min-h-screen">
       <div className="flex items-center justify-between mb-6">
         <div>
-          <h1 className="text-2xl font-bold">{mealName}</h1>
+          <h1 className="text-title font-semibold tracking-tight">{mealName}</h1>
           {!pointsPaused && <p className="text-sm text-muted-foreground">{formatPoints(totalPoints)} poäng totalt</p>}
         </div>
         <div className="flex items-center">
@@ -172,13 +172,13 @@ export default function SavedMealDetailPage() {
           <div className="space-y-2">
             {searchResults.map((food) => (
               <button key={food.id} disabled={savingItem} onClick={() => handleAddItem(food)}
-                className="flex min-h-[44px] w-full items-center justify-between rounded-2xl border border-border bg-card p-3 text-left hover:border-primary/30 tap-scale">
+                className="flex min-h-[44px] w-full items-center justify-between rounded-3xl bg-card shadow-card p-3 text-left hover:bg-surface tap-scale">
                 <div>
                   <p className="text-sm font-medium">{food.name}</p>
                   {food.nutrition[0]?.kcal == null && <p className="text-xs text-muted-foreground">Okänd energi</p>}
                   {food.brand && <p className="text-xs text-muted-foreground">{food.brand}</p>}
                 </div>
-                <Plus className="h-5 w-5 text-primary" />
+                <Plus className="h-5 w-5 text-brand" />
               </button>
             ))}
           </div>
@@ -190,7 +190,7 @@ export default function SavedMealDetailPage() {
       ) : (
         <div className="space-y-2">
           {items.map((item) => (
-            <div key={item.id} className="flex items-center justify-between p-3 rounded-2xl bg-card border border-border">
+            <div key={item.id} className="flex items-center justify-between p-3 rounded-3xl bg-card shadow-card">
               <div>
                 <p className="font-medium text-sm">{item.name}</p>
                 <p className="text-xs text-muted-foreground">

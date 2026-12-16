@@ -3,8 +3,6 @@ import { Capacitor } from '@capacitor/core';
 import { StatusBar, Style } from '@capacitor/status-bar';
 import { loadTheme, parseTheme, resolveTheme, saveTheme, SYSTEM_THEME_QUERY, THEME_KEY } from '@/lib/theme';
 
-const colors = { dark: '#0b111e', light: '#ffffff' };
-
 const THEME_CHANGED = 'viktio:theme-changed';
 
 export function useAppTheme() {
@@ -18,11 +16,13 @@ export function useAppTheme() {
       const resolved = resolveTheme(preference, media.matches);
       setTheme(resolved);
       document.documentElement.classList.toggle('dark', resolved === 'dark');
-      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', colors[resolved]);
+      const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+      const color = meta?.dataset[resolved];
+      if (meta && color) meta.content = color;
       if (Capacitor.isNativePlatform()) {
         void StatusBar.setStyle({ style: resolved === 'dark' ? Style.Dark : Style.Light }).catch(() => undefined);
-        if (Capacitor.getPlatform() === 'android') {
-          void StatusBar.setBackgroundColor({ color: colors[resolved] }).catch(() => undefined);
+        if (Capacitor.getPlatform() === 'android' && color) {
+          void StatusBar.setBackgroundColor({ color }).catch(() => undefined);
         }
       }
     };
@@ -62,7 +62,7 @@ export function ThemeSettings() {
   return (
     <label className="flex items-center justify-between gap-4 text-sm">
       <span>Tema</span>
-      <select value={theme} className="min-h-11 rounded-lg border bg-background px-3 text-foreground"
+      <select value={theme} className="min-h-11 rounded-lg border border-input bg-background px-3 text-foreground"
         onChange={(event) => {
           const value = parseTheme(event.currentTarget.value);
           saveTheme(value);

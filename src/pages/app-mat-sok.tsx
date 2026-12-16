@@ -120,7 +120,7 @@ export default function FoodSearchPage() {
   const searchFailed = localResponse?.error || externalResponse?.error;
 
   return (
-    <div className="px-4 pt-6 pb-4 min-h-screen">
+    <div className="min-h-screen px-4 py-6 md:px-6">
       {/* Search header */}
       <div className="flex items-center gap-2 mb-4">
         <button
@@ -151,13 +151,13 @@ export default function FoodSearchPage() {
       {searchTerm.length < 2 ? (
         <div className="space-y-6 animate-fade-in">
           <QuickFoodLists context={context} favorites={favorites} />
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid gap-3 sm:grid-cols-2">
             <Link
               href={withLogContext('/app/mat/skanna', context)}
-              className="flex items-center gap-3 p-4 rounded-2xl bg-card border border-border tap-scale"
+              className="flex items-center gap-3 p-4 rounded-3xl bg-card shadow-card tap-scale"
             >
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-chart-2">
-                <ScanLine className="h-5 w-5 text-slate-950" />
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-muted">
+                <ScanLine className="h-5 w-5 stroke-[1.75] text-muted-foreground" />
               </div>
               <div>
                 <p className="font-semibold text-sm">Skanna streckkod</p>
@@ -166,10 +166,10 @@ export default function FoodSearchPage() {
             </Link>
             <Link
               href={withLogContext('/app/recept', context)}
-              className="flex items-center gap-3 p-4 rounded-2xl bg-card border border-border tap-scale"
+              className="flex items-center gap-3 p-4 rounded-3xl bg-card shadow-card tap-scale"
             >
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-chart-3">
-                <BookOpen className="h-5 w-5 text-slate-950" />
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-muted">
+                <BookOpen className="h-5 w-5 stroke-[1.75] text-muted-foreground" />
               </div>
               <div>
                 <p className="font-semibold text-sm">Sök recept</p>
@@ -181,14 +181,14 @@ export default function FoodSearchPage() {
           {/* Zero-point categories */}
           {!pointsPaused && categories.some((category) => category.zero_point) && <div>
             <div className="flex items-center gap-2 mb-3">
-              <Star className="h-4 w-4 text-primary" />
+              <Star className="h-4 w-4 text-brand" />
               <h3 className="text-sm font-semibold text-muted-foreground">Mat med nollpoäng</h3>
             </div>
             <div className="flex flex-wrap gap-2">
               {categories.filter((c) => c.zero_point).map((cat) => (
                 <div
                   key={cat.id}
-                  className="px-3 py-1.5 rounded-full bg-primary-lighter text-primary text-sm font-medium"
+                  className="px-3 py-1.5 rounded-full bg-brand-soft text-foreground text-sm font-medium"
                 >
                   {cat.name}
                 </div>
@@ -199,7 +199,7 @@ export default function FoodSearchPage() {
       ) : (
         <div className="space-y-2 animate-fade-in">
           {results.map((food) => (
-            <div key={food.id} className="flex items-center rounded-2xl border bg-card pr-1">
+            <div key={food.id} className="flex items-center rounded-3xl bg-card shadow-card pr-1">
               <FoodResultRow food={food} pointsPaused={pointsPaused} onClick={() => setSelectedFood(food)} />
               {!food.id.startsWith('off_') && <FavoriteButton favorites={favorites}
                 target={{ column: 'food_id', id: food.id }} name={food.name} />}
@@ -207,7 +207,7 @@ export default function FoodSearchPage() {
           ))}
           {pending && (
             <p className="flex items-center justify-center gap-2 py-4 text-sm text-muted-foreground" role="status">
-              <Loader2 className="h-5 w-5 animate-spin text-primary" />
+              <Loader2 className="h-5 w-5 animate-spin text-brand" />
               Söker efter fler livsmedel…
             </p>
           )}

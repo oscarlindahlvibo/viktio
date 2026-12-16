@@ -126,9 +126,9 @@ export default function PlanPage() {
   }
 
   return (
-    <div className="space-y-5 px-4 py-6 md:px-6">
+    <div className="space-y-6 px-4 py-6 md:px-6">
       <header className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-2xl font-bold">Veckoplan</h1>
+        <h1 className="text-title font-semibold tracking-tight">Veckoplan</h1>
         <Button type="button" variant="outline" disabled={busy || !plan} onClick={() => {
           if (!userId) return;
           void mutate(async () => {
@@ -141,7 +141,7 @@ export default function PlanPage() {
         </Button>
       </header>
 
-      <div className="flex items-center justify-between rounded-xl border bg-card">
+      <div className="flex items-center justify-between rounded-2xl bg-surface shadow-card">
         <Button type="button" variant="ghost" size="icon" aria-label="Visa föregående vecka"
           disabled={busy} onClick={() => changeWeek(-7)}><ChevronLeft className="h-5 w-5" /></Button>
         <p className="px-2 text-center text-sm font-medium" aria-live="polite">{formatLogDate(week)} – {formatLogDate(dates[6])}</p>
@@ -156,11 +156,11 @@ export default function PlanPage() {
         </div>
       ) : (
         <>
-          <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-7">
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
             {dates.map((date, day) => (
-              <section key={date} aria-label={formatLogDate(date)} className="min-w-0 overflow-hidden rounded-2xl border bg-card">
-                <header className="border-b bg-muted px-3 py-2">
-                  <h2 className="font-semibold">{formatLogDate(date)}</h2>
+              <section key={date} aria-label={formatLogDate(date)} className="min-w-0 overflow-hidden rounded-3xl bg-card shadow-card">
+                <header className="border-b px-4 pb-3 pt-4">
+                  <h2 className="text-base font-semibold">{formatLogDate(date)}</h2>
                   {!pointsPaused && <p className="text-xs text-muted-foreground">
                     {formatPoints(totals[day])}{dailyBudget != null ? ` av ${formatPoints(dailyBudget)}` : ''} poäng
                   </p>}
@@ -169,10 +169,10 @@ export default function PlanPage() {
                   {meals.map(([meal, label]) => {
                     const rows = plan.items.filter((item) => item.day_of_week === day && item.meal_type === meal);
                     return (
-                      <div key={meal} className="px-2 pb-2">
+                      <div key={meal} className="px-3">
                         <div className="flex items-center justify-between">
                           <h3 className="px-1 text-sm font-medium">{label}</h3>
-                          <Button type="button" variant="ghost" size="icon" className="shrink-0 text-primary"
+                          <Button type="button" variant="ghost" size="icon" className="shrink-0 text-brand"
                             disabled={busy} aria-label={`Lägg till ${label.toLocaleLowerCase('sv-SE')} ${formatLogDate(date)}`}
                             onClick={(event) => {
                               addButton.current = event.currentTarget;
@@ -180,9 +180,9 @@ export default function PlanPage() {
                               setSlot({ context: { date, meal }, day });
                             }}><Plus className="h-4 w-4" /></Button>
                         </div>
-                        {rows.length > 0 && <ul className="space-y-2">
+                        {rows.length > 0 && <ul className="space-y-2 pb-3">
                           {rows.map((item) => (
-                            <li key={item.id} className="rounded-xl border bg-background px-2 pt-2">
+                            <li key={item.id} className="rounded-xl bg-muted px-3 pt-2">
                               <p className="break-words text-sm font-medium">{item.name}</p>
                               {item.diary_rows?.length === 1 && !item.saved_meal_id && (
                                 <p className="text-xs text-muted-foreground">
@@ -193,7 +193,7 @@ export default function PlanPage() {
                               )}
                               <div className="flex flex-wrap items-center justify-between">
                                 {date <= today && <Button type="button" variant="ghost" disabled={busy}
-                                  className="px-1 text-primary" aria-label={`Logga ${item.name}`} onClick={() => log(item)}>Logga</Button>}
+                                  className="px-1 text-brand" aria-label={`Logga ${item.name}`} onClick={() => log(item)}>Logga</Button>}
                                 <Button type="button" variant="ghost" size="icon" disabled={busy}
                                   className="ml-auto text-muted-foreground" aria-label={`Ta bort ${item.name} från planen`}
                                   onClick={() => remove(item)}><Trash2 className="h-4 w-4" /></Button>

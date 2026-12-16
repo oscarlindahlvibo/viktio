@@ -87,7 +87,7 @@ export function QuickFoodLists({ context, favorites, onSelect }: {
       {([['Senaste', recentRows], ['Favoriter', favoriteRows]] as const).map(([title, rows]) => rows.length > 0 && (
         <section key={title}>
           <h2 className="mb-2 text-sm font-semibold">{title}</h2>
-          <ul className="divide-y rounded-2xl border bg-card px-2">
+          <ul className="divide-y rounded-3xl bg-card shadow-card px-2">
             {rows.map((row) => (
               <li key={row.target.id} className="flex items-center gap-1">
                 <button type="button" onClick={() => onSelect ? onSelect(row) : void add(row)} disabled={adding}
@@ -97,7 +97,7 @@ export function QuickFoodLists({ context, favorites, onSelect }: {
                     <span className="block truncate text-sm font-medium">{row.name}</span>
                     {row.recent && <span className="text-xs text-muted-foreground">{recentAmountLabel(row.recent)}</span>}
                   </span>
-                  <Plus className="h-4 w-4 shrink-0 text-primary" />
+                  <Plus className="h-4 w-4 shrink-0 text-brand" />
                 </button>
                 <FavoriteButton favorites={favorites} target={row.target} name={row.name} />
               </li>
