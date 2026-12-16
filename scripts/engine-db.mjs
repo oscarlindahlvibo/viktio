@@ -10,9 +10,9 @@ export async function createEngineDb({ includePhase3 = true } = {}) {
     CREATE SCHEMA auth; CREATE SCHEMA extensions; CREATE TABLE auth.users(id uuid PRIMARY KEY,email text);
     CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS $$SELECT NULLIF(current_setting('request.jwt.claim.sub',true),'')::uuid$$;
     GRANT USAGE ON SCHEMA public,auth,extensions TO anon,authenticated,service_role;`);
-  for (const f of (await readdir('supabase/migrations')).filter(f=>f.endsWith('.sql') && (includePhase3 || !f.includes('_0013_'))).sort())
+  for (const f of (await readdir('supabase/migrations')).filter(f=>f.endsWith('.sql') && (includePhase3 || Number(f.match(/_(\d{4})_/)?.[1]) < 13)).sort())
     await db.exec(await readFile(`supabase/migrations/${f}`, 'utf8'));
-  if (includePhase3) await db.exec(await readFile('supabase/migrations/20261218100000_0013_fas3_data.sql', 'utf8'));
+  if (includePhase3) await db.exec(await readFile('supabase/migrations/20261219100000_0016_kalibrering.sql', 'utf8'));
   await db.exec('GRANT ALL ON ALL TABLES IN SCHEMA public TO authenticated,service_role; GRANT SELECT ON ALL TABLES IN SCHEMA public TO anon;');
   return db;
 }

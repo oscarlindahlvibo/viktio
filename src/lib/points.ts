@@ -19,17 +19,39 @@ export const DEFAULT_CONFIG: PointEngineConfig = {
   },
 };
 
-/** Inactive proposal. Unknown added sugar stays unknown in source data and contributes 0 here. */
+/** Calibrated v2. Category adjustments are product rules, not nutrition facts. */
 export const V2_CONFIG: PointEngineConfig = { version: 'v2', rules: {
-  ...DEFAULT_CONFIG.rules, protein_weight: -0.06, fiber_weight: -0.08,
+  ...DEFAULT_CONFIG.rules, protein_weight: -0.10, fiber_weight: -0.12,
   added_sugar_weight: 0.08, saturated_fat_weight: 0.07, min_points: 0.1,
   vegetables_only_zero: 1,
 } };
 export function isZeroPointForVersion(zeroPoint: boolean, config: PointEngineConfig,
   category?: string, name = ''): boolean {
   if (config.version === 'v1') return zeroPoint;
-  return zeroPoint && config.rules.vegetables_only_zero === 1 && ['gronsaker', 'svamp'].includes(category ?? '')
+  return ['gronsaker', 'svamp'].includes(category ?? '')
     && !/(potatis|avokado|avocado|oliv)/i.test(name);
+}
+
+/** Approved categories only; names exclude energy-dense exceptions, never grant a category. */
+export function calibrateV2(raw: number, kcal: number, protein: number, fat: number,
+  category = '', name = ''): number {
+  if (kcal < 5 - 1e-8) return 0;
+  let bounds: [number, number] | undefined;
+  if (['gronsaker', 'svamp'].includes(category) && !/(potatis|avokado|avocado|oliv)/i.test(name)) return 0;
+  if (category === 'frukt') bounds = [0.3, 1.5];
+  else if (['kycklingbrost', 'kalkonbrost', 'agg', 'baljvaxter', 'mejeri_latt'].includes(category)) bounds = [0.5, 2.5];
+  else if (category === 'fisk') bounds = fat >= 8 - 1e-8 ? [2.5, 4.5] : [0.5, 2.5];
+  else if (category === 'potatis' || (['pasta_ris', 'spannmal'].includes(category) && kcal < 180 - 1e-8)) bounds = [2, 4];
+  else if (['kott', 'flask'].includes(category)) bounds = [4, 8];
+  else if (['brod', 'spannmal'].includes(category)) bounds = [6, 10];
+  else if (category === 'mejeri') bounds = fat >= 60 - 1e-8 ? [22, 30] : fat >= 8 - 1e-8 ? [8, 12] : [0.5, 2.5];
+  else if (['sotsaker', 'snacks'].includes(category)) bounds = [14, 20];
+  else if (category === 'fett_olja' || (category === 'sas_dressing' && fat >= 60 - 1e-8)) bounds = [22, 30];
+  else if (category === 'drycker') bounds = [2, 3];
+  // Protein bars and nuts must not become cheap through protein/fibre deductions.
+  const floor = kcal >= 350 - 1e-8 ? Math.max(kcal * 0.025, protein >= 20 - 1e-8 ? 14 : 0) : 0.1;
+  const adjusted = Math.max(raw, floor, category === 'snabbmat' ? kcal * 0.036 : 0);
+  return bounds ? Math.min(bounds[1], Math.max(bounds[0], adjusted)) : adjusted;
 }
 
 let cachedConfig: PointEngineConfig | null = null;
@@ -96,7 +118,9 @@ export function calculateFoodPoints(params: {
     per100g.fiber * (r.fiber_weight ?? -0.02) +
     per100g.sodium * (r.sodium_weight ?? 0.0008);
 
-  const pts = Math.max(raw, r.min_points ?? 0);
+  const pts = config.version === 'v2'
+    ? calibrateV2(raw, per100g.calories, per100g.protein, per100g.fat, params.category, params.name)
+    : Math.max(raw, r.min_points ?? 0);
 
   const actualServing = params.servingSize || 100;
   const factor = actualServing / 100;
@@ -121,6 +145,7 @@ export function calculatePointsFromNutrition(
 
   if (nutrition.kcal == null || nutrition.per_amount == null || nutrition.per_amount <= 0) return null;
 
+  if (weightG <= 0) return weightG === 0 ? 0 : null;
   const factor = weightG / nutrition.per_amount;
   return calculateFoodPoints({
     calories: nutrition.kcal * factor,
@@ -134,11 +159,8 @@ export function calculatePointsFromNutrition(
     addedSugar: (nutrition.added_sugar_g ?? 0) * factor,
     category: food?.category ?? nutrition.food_category,
     name: food?.name ?? nutrition.food_name,
-    zeroPoint,
-    manualPoints,
-    config: config.version === 'v1' ? config : { ...config, rules: {
-      ...config.rules, min_points: (config.rules.min_points ?? 0) * weightG / 100,
-    } },
+    servingSize: config.version === 'v2' ? weightG : undefined,
+    zeroPoint, manualPoints, config,
   });
 }
 

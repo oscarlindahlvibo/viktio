@@ -1,3 +1,4 @@
+import { setPointEngineConfig } from './points';
 import type { FoodLogEntry, FoodSourceInfo, LocalFoodSearchResult, MealType } from './types';
 import { FunctionsHttpError } from '@supabase/supabase-js';
 import { supabase } from '@/lib/supabase/client';
@@ -55,4 +56,21 @@ export async function saveIngredientCorrection(ingredientId: string, foodId: str
     p_ingredient_id: ingredientId, p_food_id: foodId, p_weight_g: weightG,
   });
   if (error) throw error;
+}
+
+let activeEngineId: string | null = null;
+export const POINT_ENGINE_CHANGED = 'viktio:point-engine-changed';
+
+/** Fetch before writes; failed engine reads must not silently create v1 snapshots. */
+export async function loadActivePointEngine() {
+  const { data, error } = await supabase.rpc('active_engine_config');
+  if (error) throw error;
+  if (!data?.id || !data?.rules || !['v1', 'v2'].includes(data.version)) throw new Error('Poängmotorn kunde inte läsas');
+  const config = { version: data.version, rules: data.rules } as import('./types').PointEngineConfig;
+  setPointEngineConfig(config);
+  if (activeEngineId !== data.id) {
+    activeEngineId = data.id;
+    if (typeof window !== 'undefined') window.dispatchEvent(new Event(POINT_ENGINE_CHANGED));
+  }
+  return { config, engineVersionId: data.id as string };
 }

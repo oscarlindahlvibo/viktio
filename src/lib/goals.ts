@@ -1,3 +1,4 @@
+import { loadActivePointEngine } from './api';
 import { supabase } from '@/lib/supabase/client';
 import {
   calculateBMI,
@@ -41,6 +42,9 @@ export function computeGoals(input: GoalInput, today = new Date()) {
 }
 
 export async function saveGoals(userId: string, goals: NonNullable<ReturnType<typeof computeGoals>>) {
+  const engine = await loadActivePointEngine();
+  const daily = calculateDailyPoints(goals.calorie_target, engine.config.version);
+  goals = { ...goals, daily_points_budget: daily, weekly_points_pool: calculateWeeklyPoints(daily) };
   const { data: existing, error: readError } = await supabase.from('user_goals').select('id').eq('user_id', userId).maybeSingle();
   if (readError) throw readError;
   const { error } = existing

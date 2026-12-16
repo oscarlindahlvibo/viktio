@@ -3,7 +3,7 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
 import type { FoodLogEntry, UserGoal, ActivityLogEntry } from '@/lib/types';
-import { setPointEngineConfig } from '@/lib/points';
+import { loadActivePointEngine, POINT_ENGINE_CHANGED } from '@/lib/api';
 import type { PointEngineConfig } from '@/lib/types';
 
 const EMPTY_FOOD_LOG: FoodLogEntry[] = [];
@@ -43,6 +43,7 @@ export function useDailyData(date: string) {
         .select('*')
         .eq('user_id', userId)
         .maybeSingle(),
+      loadActivePointEngine().catch(() => null),
     ]);
 
     if (version !== request.current) return;
@@ -59,7 +60,10 @@ export function useDailyData(date: string) {
 
   useEffect(() => {
     void loadData();
-    return () => { request.current++; };
+    const refresh = () => { void loadData(); };
+    window.addEventListener(POINT_ENGINE_CHANGED, refresh);
+    window.addEventListener('focus', refresh);
+    return () => { request.current++; window.removeEventListener(POINT_ENGINE_CHANGED, refresh); window.removeEventListener('focus', refresh); };
   }, [loadData, profile]);
 
   const current = snapshot?.date === date && snapshot.userId === userId ? snapshot : null;
@@ -78,20 +82,23 @@ export function usePointEngineConfig() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    (async () => {
+    let active = true;
+    const refresh = async () => {
       try {
-        const { data: engine, error } = await supabase.rpc('active_engine_config');
-        if (error || !engine?.id || !engine?.rules) throw error ?? new Error('Poängmotor saknas');
-        const cfg: PointEngineConfig = { version: engine.version, rules: engine.rules };
-        setConfig(cfg);
-        setEngineVersionId(engine.id);
-        setPointEngineConfig(cfg);
+        const engine = await loadActivePointEngine();
+        if (!active) return;
+        setConfig(engine.config);
+        setEngineVersionId(engine.engineVersionId);
       } catch {
-        // Use default config
+        // Missing configuration remains explicit; database writes revalidate the active engine.
       } finally {
-        setLoading(false);
+        if (active) setLoading(false);
       }
-    })();
+    };
+    void refresh();
+    const timer = setInterval(() => { void refresh(); }, 30_000);
+    window.addEventListener('focus', refresh);
+    return () => { active = false; clearInterval(timer); window.removeEventListener('focus', refresh); };
   }, []);
 
   return { config, engineVersionId, loading };
@@ -103,16 +110,20 @@ export function useGoals() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    if (!user) return;
-    supabase
-      .from('user_goals')
-      .select('*')
-      .eq('user_id', user.id)
-      .maybeSingle()
-      .then(({ data }) => {
-        setGoal(data as UserGoal);
-        setLoading(false);
-      });
+    if (!user) { setGoal(null); setLoading(false); return; }
+    let active = true;
+    const refresh = () => {
+      void supabase.from('user_goals').select('*').eq('user_id', user.id).maybeSingle()
+        .then(({ data, error }) => {
+          if (!active) return;
+          if (!error) setGoal(data as UserGoal);
+          setLoading(false);
+        });
+    };
+    refresh();
+    window.addEventListener(POINT_ENGINE_CHANGED, refresh);
+    window.addEventListener('focus', refresh);
+    return () => { active = false; window.removeEventListener(POINT_ENGINE_CHANGED, refresh); window.removeEventListener('focus', refresh); };
   }, [user]);
 
   return { goal, loading };

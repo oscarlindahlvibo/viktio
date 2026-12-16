@@ -1,5 +1,6 @@
 import { supabase } from './supabase/client';
-import { calculatePointsFromNutrition } from './points';
+import { calculatePointsFromNutrition, getPointEngineConfig } from './points';
+import { getRecipePointsForUser } from './api';
 import { recipeLogAmounts, type LogContext } from './log-context';
 import type { Food, FoodLogEntry, FoodNutrition, FoodSearchResult, MealType, PointEngineConfig, Recipe } from './types';
 
@@ -8,7 +9,7 @@ const nutrientKeys = [
   'saturated_fat_g', 'fiber_g', 'sodium_mg',
 ] as const;
 
-export type LogNutrition = Pick<FoodNutrition, 'per_amount' | 'unit'> & {
+export type LogNutrition = Pick<FoodNutrition, 'per_amount' | 'unit' | 'food_category' | 'food_name' | 'added_sugar_g'> & Partial<Pick<FoodNutrition, 'salt_g'>> & {
   [Key in typeof nutrientKeys[number]]: number | null;
 };
 
@@ -23,11 +24,13 @@ export type LogFood = Omit<FoodSearchResult, 'nutrition' | 'kcal' | 'protein_g' 
 };
 
 type FoodMetadata = Pick<LogFood, 'id' | 'name' | 'brand' | 'image_url' | 'package_size' |
-  'barcode' | 'zero_point' | 'status' | 'serving_size_g' | 'serving_description' | 'manual_points'>;
+  'barcode' | 'zero_point' | 'status' | 'serving_size_g' | 'serving_description' | 'manual_points' |
+  'source' | 'source_version' | 'source_fetched_at' | 'category_slug'>;
 
 export function mapLocalFood(food: FoodMetadata & { nutrition?: LogNutrition[] | LogNutrition | null }, config?: PointEngineConfig): LogFood {
   const { nutrition: embedded, ...metadata } = food;
-  const nutrition = Array.isArray(embedded) ? embedded[0] : embedded ?? undefined;
+  const selected = Array.isArray(embedded) ? embedded.find(n => n.per_amount === 100 && n.unit === 'g') ?? embedded[0] : embedded;
+  const nutrition = selected ? { ...selected, food_name: selected.food_name ?? food.name, food_category: selected.food_category ?? food.category_slug } : undefined;
   const amounts = foodLogAmounts(nutrition ?? null, 100);
   return {
     ...metadata,
@@ -39,17 +42,21 @@ export function mapLocalFood(food: FoodMetadata & { nutrition?: LogNutrition[] |
 }
 
 export function mapExternalFood(food: LogNutrition & Pick<LogFood,
-  'name' | 'brand' | 'image_url' | 'package_size' | 'barcode' | 'serving_description'
->, config?: PointEngineConfig): LogFood {
+  'name' | 'brand' | 'image_url' | 'package_size' | 'barcode' | 'serving_description' |
+  'source' | 'source_version' | 'source_fetched_at' | 'serving_size_g'
+> & Partial<LogFood>, config?: PointEngineConfig): LogFood {
+  if (food.id && !food.id.startsWith('off_')) return mapLocalFood(food as FoodMetadata & { nutrition?: LogNutrition }, config);
   const { name, brand, image_url, package_size, barcode, serving_description } = food;
   const nutrition = {
     kcal: food.kcal, protein_g: food.protein_g, carbohydrate_g: food.carbohydrate_g,
     sugar_g: food.sugar_g, fat_g: food.fat_g, saturated_fat_g: food.saturated_fat_g,
-    fiber_g: food.fiber_g, sodium_mg: food.sodium_mg, per_amount: 100, unit: 'g',
+    fiber_g: food.fiber_g, sodium_mg: food.sodium_mg, per_amount: food.per_amount ?? 100, unit: food.unit ?? 'g',
+    added_sugar_g: food.added_sugar_g, food_name: name, salt_g: food.salt_g,
   };
   return mapLocalFood({
     id: `off_${barcode || name}`, name, brand, image_url, package_size, barcode, serving_description,
-    zero_point: false, status: 'estimated', nutrition,
+    zero_point: false, status: 'imported', nutrition, serving_size_g: food.serving_size_g,
+    source: food.source ?? 'openfoodfacts', source_version: food.source_version, source_fetched_at: food.source_fetched_at,
   }, config);
 }
 
@@ -80,10 +87,10 @@ export function foodLogPoints(
   config?: PointEngineConfig,
 ) {
   if (nutrition?.kcal == null || !Number.isFinite(nutrition.kcal) || !(nutrition.per_amount > 0)) return null;
-  if (manualPoints != null && manualPoints >= 0 && !zeroPoint) return manualPoints * weight / 100;
+  if ((config ?? getPointEngineConfig()).version === 'v1' && manualPoints != null && manualPoints >= 0 && !zeroPoint) return manualPoints * weight / 100;
   const values = Object.fromEntries(nutrientKeys.map((key) => [key, nutrition[key] ?? 0])) as Pick<FoodNutrition, typeof nutrientKeys[number]>;
   return calculatePointsFromNutrition(
-    { ...values, id: '', food_id: '', salt_g: 0, per_amount: nutrition.per_amount, unit: nutrition.unit },
+    { ...nutrition, ...values, id: '', food_id: '', salt_g: nutrition.salt_g ?? null, per_amount: nutrition.per_amount, unit: nutrition.unit },
     weight, zeroPoint, null, config,
   );
 }
@@ -190,7 +197,9 @@ export async function addQuickFood(
     } else if (target.column === 'recipe_id') {
       const { data, error } = await supabase.from('recipes').select('*').eq('id', target.id).single();
       if (error || !data) throw new Error('Kunde inte läsa receptet');
-      const recipe = data as Recipe;
+      const personal = await getRecipePointsForUser(target.id);
+      if (personal.total_points == null || personal.kcal_per_serving == null) throw new Error('Ofullständigt recept');
+      const recipe = { ...data, ...personal } as Recipe;
       values = [{ recipe_id: recipe.id, food_id: null, saved_meal_id: null, name: recipe.name,
         unit: 'portioner', weight_g: null, engine_version_id: recipe.engine_version_id ?? engineVersionId,
         ...recipeLogAmounts(recipe, 1) }];
