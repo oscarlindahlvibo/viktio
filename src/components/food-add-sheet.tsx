@@ -7,6 +7,7 @@ import { formatPoints } from '@/lib/points';
 import type { MealType } from '@/lib/types';
 import { Minus, Plus, Check, Star, AlertTriangle } from 'lucide-react';
 import { toast } from 'sonner';
+import { FOOD_LOG_CHANGED } from '@/components/food/undo';
 import { cn } from '@/lib/utils';
 import { MEALS, createLogWriteId, formatLogContext, type LogContext } from '@/lib/log-context';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
@@ -160,6 +161,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
         logged_at: destination.date,
       }, { ignoreDuplicates: true });
       if (error) throw new Error('Kunde inte lägga till varan i dagboken');
+      window.dispatchEvent(new Event(FOOD_LOG_CHANGED));
       onAdded(destination);
     } catch (error) {
       toast.error(error instanceof Error ? error.message : 'Kunde inte lägga till varan i dagboken');
@@ -227,7 +229,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
                 className={cn(
                   'min-h-[44px] py-2 rounded-xl text-sm font-medium border-2 transition-all',
                   unit === u.key
-                    ? 'border-primary bg-primary text-white'
+                    ? 'border-primary bg-primary text-primary-foreground'
                     : 'border-border bg-card',
                 )}
               >
@@ -289,7 +291,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
                 className={cn(
                   'min-h-[44px] py-2 rounded-xl text-sm font-medium border-2 transition-all',
                   selectedMeal === value
-                    ? 'border-primary bg-primary text-white'
+                    ? 'border-primary bg-primary text-primary-foreground'
                     : 'border-border bg-card',
                 )}
               >
@@ -344,7 +346,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
             onClick={handleAdd}
             disabled={saving || savingFavorite || !canAdd}
             aria-label="Lägg till i dagboken"
-            className="w-full h-14 rounded-2xl bg-primary text-white font-semibold text-base flex items-center justify-center gap-2 tap-scale disabled:opacity-50"
+            className="w-full h-14 rounded-2xl bg-primary text-primary-foreground font-semibold text-base flex items-center justify-center gap-2 tap-scale disabled:opacity-50"
           >
             {saving ? (
               <div className="h-5 w-5 border-2 border-white border-t-transparent rounded-full animate-spin" />

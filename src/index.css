@@ -4,6 +4,7 @@
 
 @layer base {
   :root {
+    color-scheme: light;
     --background: 0 0% 100%;
     --foreground: 222 47% 11%;
     --card: 0 0% 100%;
@@ -17,12 +18,12 @@
     --secondary: 210 40% 96%;
     --secondary-foreground: 222 47% 11%;
     --muted: 210 40% 96%;
-    --muted-foreground: 215 16% 47%;
+    --muted-foreground: 215 20% 39%;
     --accent: 162 48% 92%;
     --accent-foreground: 162 84% 22%;
-    --destructive: 0 84% 60%;
+    --destructive: 0 72% 42%;
     --destructive-foreground: 0 0% 98%;
-    --success: 142 71% 45%;
+    --success: 142 65% 28%;
     --success-foreground: 0 0% 100%;
     --warning: 33 90% 30%;
     --warning-foreground: 0 0% 100%;
@@ -30,22 +31,23 @@
     --input: 214 32% 91%;
     --ring: 162 84% 22%;
     --chart-1: 162 84% 22%;
-    --chart-2: 173 58% 39%;
+    --chart-2: 173 55% 48%;
     --chart-3: 197 37% 50%;
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
     --radius: 1rem;
   }
   .dark {
+    color-scheme: dark;
     --background: 222 47% 8%;
     --foreground: 210 40% 98%;
     --card: 222 47% 11%;
     --card-foreground: 210 40% 98%;
     --popover: 222 47% 11%;
     --popover-foreground: 210 40% 98%;
-    --primary: 162 70% 36%;
-    --primary-foreground: 0 0% 100%;
-    --primary-light: 162 60% 42%;
+    --primary: 162 63% 65%;
+    --primary-foreground: 162 65% 9%;
+    --primary-light: 162 60% 58%;
     --primary-lighter: 162 30% 20%;
     --secondary: 217 33% 17%;
     --secondary-foreground: 210 40% 98%;
@@ -53,15 +55,15 @@
     --muted-foreground: 215 20% 65%;
     --accent: 162 30% 20%;
     --accent-foreground: 162 70% 60%;
-    --destructive: 0 63% 31%;
-    --destructive-foreground: 0 0% 98%;
-    --success: 142 60% 40%;
-    --success-foreground: 0 0% 100%;
-    --warning: 38 80% 45%;
-    --warning-foreground: 0 0% 100%;
+    --destructive: 0 78% 73%;
+    --destructive-foreground: 0 59% 12%;
+    --success: 142 52% 64%;
+    --success-foreground: 142 55% 10%;
+    --warning: 38 85% 70%;
+    --warning-foreground: 35 65% 10%;
     --border: 217 33% 20%;
     --input: 217 33% 20%;
-    --ring: 162 70% 36%;
+    --ring: 162 63% 65%;
   }
 }
 
@@ -106,6 +108,21 @@
 }
 
 @layer utilities {
+  @media (min-width: 768px) {
+    .responsive-bottom-sheet[data-state] {
+      inset: 50% auto auto 50%;
+      margin: 0;
+      width: min(36rem, calc(100% - 2rem));
+      max-width: none;
+      max-height: calc(100dvh - 2rem);
+      transform: translate(-50%, -50%);
+      overflow-y: auto;
+      border-radius: 1.5rem;
+      border: 1px solid hsl(var(--border));
+      animation: none;
+    }
+  }
+
   .safe-bottom {
     padding-bottom: env(safe-area-inset-bottom);
   }

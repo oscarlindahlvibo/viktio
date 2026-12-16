@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Dumbbell, Loader2, Settings } from 'lucide-react';
+import { Dumbbell, HeartHandshake, Loader2 } from 'lucide-react';
+import { useSearchParams } from 'react-router-dom';
 import { toast } from 'sonner';
 import { usePointsPause } from '@/components/safety/use-points-pause';
 import { PointsPauseControl } from '@/components/safety/points-pause-control';
@@ -12,24 +13,21 @@ import { CopyYesterdayButton, DiaryCopy } from '@/components/food/diary-copy';
 import { FOOD_LOG_CHANGED, showFoodLogUndo } from '@/components/food/undo';
 import { supabase } from '@/lib/supabase/client';
 import { formatPoints } from '@/lib/points';
+import { AppSettings } from '@/components/theme/app-settings';
 import { LifestyleCard } from '@/components/lifestyle-card';
-import { Link, useSearchParams } from '@/lib/navigation';
+import { Link } from '@/lib/navigation';
 import { shiftLocalDate, toLocalDate } from '@/lib/dates';
 import { MEALS, readLogDate } from '@/lib/log-context';
+import { mondayOf } from '@/lib/meal-plan';
 import { canCopyFoodLog, copyFoodLog, deleteFoodLogRows, getLoggedMeals } from '@/lib/food-log';
 import type { MealType } from '@/lib/types';
-
-function mondayOf(date: string): string {
-  const day = new Date(`${date}T12:00:00`).getDay();
-  return shiftLocalDate(date, -((day + 6) % 7));
-}
 
 export default function DashboardPage() {
   const { profile, user } = useAuth();
   const pause = usePointsPause();
   const { pointsPaused } = pause;
-  const params = useSearchParams();
-  const [date, setDate] = useState(() => readLogDate(params) ?? toLocalDate());
+  const [params, setParams] = useSearchParams();
+  const date = readLogDate(params) ?? toLocalDate();
   const { logEntries, activityEntries, goal, loading, reload } = useDailyData(date);
   const { config, engineVersionId } = usePointEngineConfig();
 
@@ -114,8 +112,10 @@ export default function DashboardPage() {
       } else {
         const message = `${result.count} ${result.count === 1 ? 'rad' : 'rader'} kopierades`;
         if (result.ids.length) showFoodLogUndo(message, userId, result.ids);
-        else toast.success(message, { description: 'Kopieringen går inte att ångra här.' });
-        window.dispatchEvent(new Event(FOOD_LOG_CHANGED));
+        else {
+          toast.success(message, { description: 'Kopieringen går inte att ångra här.' });
+          window.dispatchEvent(new Event(FOOD_LOG_CHANGED));
+        }
       }
       return true;
     } catch {
@@ -132,50 +132,58 @@ export default function DashboardPage() {
     try {
       await deleteFoodLogRows(userId, [id]);
       toast.success('Borttagen');
-      void reload();
+      notifyDiaryChanged();
     } catch {
       toast.error('Kunde inte ta bort');
     }
   };
 
+  const notifyDiaryChanged = () => window.dispatchEvent(new Event(FOOD_LOG_CHANGED));
   const copyYesterday = (meal: MealType) => void handleCopy(shiftLocalDate(date, -1), date, meal);
   const yesterdayMeals = copyAvailable && previous?.date === date && previous.userId === userId
     ? previous.meals : [];
 
   return (
     <div className="space-y-4 px-4 pb-4 pt-4">
-      <DateSelector date={date} onChange={setDate} />
+      <DateSelector date={date} onChange={(selected) => {
+        setParams((current) => {
+          const next = new URLSearchParams(current);
+          next.set('date', selected);
+          return next;
+        }, { replace: true });
+      }} />
 
       {loading ? (
         <div className="flex items-center justify-center py-16" role="status" aria-label="Laddar dagboken">
           <Loader2 className="h-8 w-8 animate-spin text-primary" />
         </div>
       ) : (
-        <>
-          {!pointsPaused && (
-            <section aria-label="Poängöversikt" className="rounded-2xl border bg-card px-4 py-3">
-              <dl className="grid grid-cols-3 gap-2 text-sm">
-                <div>
-                  <dt className="text-xs text-muted-foreground">Använda poäng</dt>
-                  <dd className="font-bold">{formatPoints(usedPoints)}</dd>
+        <div className="space-y-4 xl:grid xl:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] xl:grid-rows-[auto_1fr] xl:gap-5 xl:space-y-0">
+          <div className={pointsPaused ? 'hidden' : 'xl:col-start-2 xl:row-start-1'}>
+            {!pointsPaused && (
+              <section aria-label="Poängöversikt" className="rounded-2xl border bg-card px-4 py-3">
+                <dl className="grid grid-cols-3 gap-2 text-sm">
+                  <div>
+                    <dt className="text-xs text-muted-foreground">Använda poäng</dt>
+                    <dd className="font-bold">{formatPoints(usedPoints)}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs text-muted-foreground">Kvar av {formatPoints(dailyBudget)}</dt>
+                    <dd className="font-bold text-primary">{formatPoints(remainingPoints)}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs text-muted-foreground">Veckopool kvar</dt>
+                    <dd className="font-bold">{poolLeft == null ? '–' : formatPoints(poolLeft)}</dd>
+                  </div>
+                </dl>
+                <div aria-hidden="true" className="mt-2 h-1.5 overflow-hidden rounded-full bg-muted">
+                  <div className="h-full rounded-full bg-primary"
+                    style={{ width: `${Math.min(usedPoints / (dailyBudget || 1), 1) * 100}%` }} />
                 </div>
-                <div>
-                  <dt className="text-xs text-muted-foreground">Kvar av {formatPoints(dailyBudget)}</dt>
-                  <dd className="font-bold text-primary">{formatPoints(remainingPoints)}</dd>
-                </div>
-                <div>
-                  <dt className="text-xs text-muted-foreground">Veckopool kvar</dt>
-                  <dd className="font-bold">{poolLeft == null ? '–' : formatPoints(poolLeft)}</dd>
-                </div>
-              </dl>
-              <div aria-hidden="true" className="mt-2 h-1.5 overflow-hidden rounded-full bg-muted">
-                <div className="h-full rounded-full bg-primary"
-                  style={{ width: `${Math.min(usedPoints / (dailyBudget || 1), 1) * 100}%` }} />
-              </div>
-            </section>
-          )}
-
-          <section aria-labelledby="diary-heading">
+              </section>
+            )}
+          </div>
+          <section aria-labelledby="diary-heading" className="min-w-0 xl:col-start-1 xl:row-start-1 xl:row-span-2">
             <div className="mb-1 flex min-h-[44px] items-center justify-between">
               <h2 id="diary-heading" className="text-lg font-bold">Dagbok</h2>
               {copyAvailable && logEntries.length > 0 && (
@@ -187,7 +195,7 @@ export default function DashboardPage() {
                 {(Object.keys(MEALS) as MealType[]).map((meal) => (
                   <div key={meal} className="[&_section>button]:min-h-[44px]">
                     <PausedFoodDiary meals={{ [meal]: meals[meal] }} date={date} config={config} engineVersionId={engineVersionId}
-                      onDelete={handleDeleteEntry} onAdded={reload} />
+                      onDelete={handleDeleteEntry} onAdded={notifyDiaryChanged} />
                     {yesterdayMeals.includes(meal) && (
                       <CopyYesterdayButton meal={meal} disabled={copying} onCopy={copyYesterday} />
                     )}
@@ -195,54 +203,57 @@ export default function DashboardPage() {
                 ))}
               </div>
             ) : (
-              <MealTimeline key={date} meals={meals} onDelete={handleDeleteEntry} date={date} onUpdated={reload}
+              <MealTimeline key={date} meals={meals} onDelete={handleDeleteEntry} date={date} onUpdated={notifyDiaryChanged}
                 yesterdayMeals={yesterdayMeals} copying={copying}
                 onCopyYesterday={copyYesterday} />
             )}
           </section>
 
-          {!pointsPaused && (
-            <div className="rounded-2xl border bg-card p-4">
-              <div className="mb-2 flex items-center justify-between text-sm">
-                <span className="font-medium">Protein</span>
-                <span className="font-bold">{Math.round(totals.protein)} / {Math.round(proteinTarget)} g</span>
+          <div className="min-w-0 space-y-4 xl:col-start-2 xl:row-start-2">
+            {!pointsPaused && (
+              <div className="rounded-2xl border bg-card p-4">
+                <div className="mb-2 flex items-center justify-between text-sm">
+                  <span className="font-medium">Protein</span>
+                  <span className="font-bold">{Math.round(totals.protein)} / {Math.round(proteinTarget)} g</span>
+                </div>
+                <div className="h-2 overflow-hidden rounded-full bg-muted">
+                  <div className="h-full rounded-full bg-primary transition-all duration-500"
+                    style={{ width: `${Math.min(totals.protein / (proteinTarget || 1), 1) * 100}%` }} />
+                </div>
               </div>
-              <div className="h-2 overflow-hidden rounded-full bg-muted">
-                <div className="h-full rounded-full bg-primary transition-all duration-500"
-                  style={{ width: `${Math.min(totals.protein / (proteinTarget || 1), 1) * 100}%` }} />
-              </div>
-            </div>
-          )}
+            )}
 
-          {activityEntries.length > 0 && (
-            <div className="flex items-center gap-3 rounded-2xl bg-primary-lighter p-4">
-              <div className="grid h-10 w-10 place-items-center rounded-xl bg-primary">
-                <Dumbbell className="h-5 w-5 text-white" />
+            {activityEntries.length > 0 && (
+              <div className="flex items-center gap-3 rounded-2xl bg-primary-lighter p-4">
+                <div className="grid h-10 w-10 place-items-center rounded-xl bg-primary">
+                  <Dumbbell className="h-5 w-5 text-primary-foreground" />
+                </div>
+                <div>
+                  <p className="text-sm font-semibold text-primary">Träning</p>
+                  <p className="text-xs text-primary">{Math.round(activeMinutes)} min · {Math.round(activityKcal)} kcal</p>
+                </div>
               </div>
-              <div>
-                <p className="text-sm font-semibold text-primary">Träning</p>
-                <p className="text-xs text-primary">{Math.round(activeMinutes)} min · {Math.round(activityKcal)} kcal</p>
-              </div>
-            </div>
-          )}
+            )}
 
-          {!pointsPaused && <LifestyleCard
-            date={date}
-            pointsUsed={usedPoints}
-            pointsBudget={dailyBudget}
-            foodLogged={logEntries.length > 0}
-            activeMinutes={activeMinutes}
-          />}
-        </>
+            {!pointsPaused && <LifestyleCard
+              date={date}
+              pointsUsed={usedPoints}
+              pointsBudget={dailyBudget}
+              foodLogged={logEntries.length > 0}
+              activeMinutes={activeMinutes}
+            />}
+          </div>
+        </div>
       )}
 
+      <Link href="/app/coach" className="inline-flex min-h-11 items-center gap-2 rounded-xl px-2 text-sm font-medium text-primary hover:bg-muted">
+        <HeartHandshake className="h-4 w-4" aria-hidden="true" /> Stöd just nu
+      </Link>
       <PointsPauseControl pause={pause} />
       {profile && pause.ageReason === 'birth_date' && (
         <Link href="/app/profil" className="text-sm font-medium text-primary underline">Ange födelsedatum i profilen</Link>
       )}
-      <Link href="/app/profil" className="inline-flex min-h-[44px] items-center gap-2 rounded-xl px-2 text-sm text-muted-foreground">
-        <Settings className="h-4 w-4" /> Profil
-      </Link>
+      {userId && <AppSettings userId={userId} pointsPaused={pointsPaused} />}
     </div>
   );
 }

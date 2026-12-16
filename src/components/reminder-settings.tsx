@@ -11,6 +11,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
 export function ReminderSettings({ userId, pointsPaused }: { userId: string; pointsPaused: boolean }) {
   const [reminders, setReminders] = useState<Reminder[]>(loadReminders);
   const [dirty, setDirty] = useState(false);
+  const [saving, setSaving] = useState(false);
 
   const update = (id: number, patch: Partial<Reminder>) => {
     setReminders((list) => list.map((r) => (r.id === id ? { ...r, ...patch } : r)));
@@ -18,10 +19,18 @@ export function ReminderSettings({ userId, pointsPaused }: { userId: string; poi
   };
 
   const handleSave = async () => {
-    const scheduled = await saveReminders(reminders, userId, pointsPaused);
-    setDirty(false);
-    if (scheduled) toast.success('Påminnelser sparade');
-    else if (remindersSupported()) toast.error('Tillåt notiser för Viktio i telefonens inställningar');
+    if (saving) return;
+    setSaving(true);
+    try {
+      const scheduled = await saveReminders(reminders, userId, pointsPaused);
+      setDirty(false);
+      if (scheduled || !remindersSupported()) toast.success('Påminnelser sparade');
+      else toast.error('Tillåt notiser för Viktio i telefonens inställningar');
+    } catch {
+      toast.error('Kunde inte uppdatera påminnelserna');
+    } finally {
+      setSaving(false);
+    }
   };
 
   return (
@@ -33,8 +42,11 @@ export function ReminderSettings({ userId, pointsPaused }: { userId: string; poi
       {!remindersSupported() && (
         <p className="text-xs text-muted-foreground mb-3">Påminnelser fungerar i Viktio-appen för iPhone och Android.</p>
       )}
+      {remindersSupported() && (
+        <p className="text-xs text-muted-foreground">Måltidspåminnelser planeras för sju dagar i taget och förnyas när du använder appen.</p>
+      )}
       <div className="divide-y divide-border">
-        {reminders.map((r) => (
+        {reminders.filter((r) => !pointsPaused || !r.weekday).map((r) => (
           <div key={r.id} className="flex items-center gap-3 py-3">
             <div className="flex-1">
               <p className="text-sm font-medium">{r.label}</p>
@@ -42,19 +54,22 @@ export function ReminderSettings({ userId, pointsPaused }: { userId: string; poi
             </div>
             <input
               type="time"
+              disabled={saving}
+              aria-label={`Tid för ${r.label.toLocaleLowerCase('sv-SE')}`}
               value={`${pad(r.hour)}:${pad(r.minute)}`}
               onChange={(e) => {
-                const [h, m] = e.target.value.split(':').map(Number);
-                if (Number.isFinite(h) && Number.isFinite(m)) update(r.id, { hour: h, minute: m });
+                if (!e.currentTarget.value) return;
+                const [hour, minute] = e.currentTarget.value.split(':').map(Number);
+                update(r.id, { hour, minute });
               }}
               className="rounded-lg border border-border bg-background px-2 py-1 text-sm"
             />
-            <Switch checked={r.enabled} onCheckedChange={(v) => update(r.id, { enabled: v })} />
+            <Switch disabled={saving} aria-label={r.label} checked={r.enabled} onCheckedChange={(v) => update(r.id, { enabled: v })} />
           </div>
         ))}
       </div>
       {dirty && (
-        <Button onClick={() => void handleSave().catch(() => toast.error('Kunde inte spara påminnelserna.'))} className="w-full h-11 rounded-xl mt-3">
+        <Button disabled={saving} onClick={() => void handleSave()} className="w-full h-11 rounded-xl mt-3">
           Spara påminnelser
         </Button>
       )}

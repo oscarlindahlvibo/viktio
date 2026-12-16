@@ -15,11 +15,10 @@ export function PointsRing({ used, budget, remaining }: PointsRingProps) {
   const radius = 120;
   const circumference = 2 * Math.PI * radius;
   const strokeDashoffset = circumference - (percentage / 100) * circumference;
-  const overBudget = used > budget;
 
   return (
     <div className="relative flex items-center justify-center" style={{ width: 280, height: 280 }}>
-      <svg width="280" height="280" className="-rotate-90">
+      <svg aria-hidden="true" width="280" height="280" className="-rotate-90">
         {/* Background circle */}
         <circle
           cx="140"
@@ -35,7 +34,7 @@ export function PointsRing({ used, budget, remaining }: PointsRingProps) {
           cy="140"
           r={radius}
           fill="none"
-          stroke={overBudget ? 'hsl(var(--destructive))' : 'hsl(var(--primary))'}
+          stroke="hsl(var(--primary))"
           strokeWidth="16"
           strokeLinecap="round"
           strokeDasharray={circumference}

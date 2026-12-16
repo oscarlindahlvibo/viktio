@@ -139,7 +139,7 @@ export default function SavedMealsPage() {
                   onClick={() => setNewMealType(value)}
                   className={`min-h-[44px] py-2 rounded-xl text-sm font-medium border-2 ${
                     newMealType === value
-                      ? 'border-primary bg-primary text-white'
+                      ? 'border-primary bg-primary text-primary-foreground'
                       : 'border-border'
                   }`}
                 >
@@ -192,7 +192,7 @@ export default function SavedMealsPage() {
                   <button
                     onClick={() => handleQuickAdd(meal)}
                     disabled={addingMealId !== null}
-                    className="inline-flex min-h-[44px] items-center px-3 py-2 rounded-xl text-sm font-medium bg-primary text-white tap-scale"
+                    className="inline-flex min-h-[44px] items-center px-3 py-2 rounded-xl text-sm font-medium bg-primary text-primary-foreground tap-scale"
                   >
                     {addingMealId === meal.id ? 'Sparar…' : 'Lägg till'}
                   </button>

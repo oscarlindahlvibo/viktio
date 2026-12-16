@@ -15,7 +15,7 @@ interface QuickFood {
   recent?: RecentFood;
 }
 
-function amountLabel(recent?: RecentFood) {
+export function recentAmountLabel(recent?: RecentFood) {
   if (!recent) return '';
   const isPortion = ['portion', 'portioner', 'serving'].includes(recent.unit);
   const unit = isPortion ? (recent.quantity > 1 ? 'portioner' : 'portion')
@@ -23,9 +23,10 @@ function amountLabel(recent?: RecentFood) {
   return `${recent.quantity.toLocaleString('sv-SE')} ${unit}`;
 }
 
-export function QuickFoodLists({ context, favorites }: {
+export function QuickFoodLists({ context, favorites, onSelect }: {
   context: LogContext;
   favorites: ReturnType<typeof useFoodFavorites>;
+  onSelect?: (row: QuickFood) => void;
 }) {
   const { user } = useAuth();
   const router = useRouter();
@@ -82,19 +83,19 @@ export function QuickFoodLists({ context, favorites }: {
   if (!recentRows.length && !favoriteRows.length) return null;
   return (
     <div className="mb-5 space-y-4">
-      <p className="text-sm font-medium">{formatLogContext(context)}</p>
+      {!onSelect && <p className="text-sm font-medium">{formatLogContext(context)}</p>}
       {([['Senaste', recentRows], ['Favoriter', favoriteRows]] as const).map(([title, rows]) => rows.length > 0 && (
         <section key={title}>
           <h2 className="mb-2 text-sm font-semibold">{title}</h2>
           <ul className="divide-y rounded-2xl border bg-card px-2">
             {rows.map((row) => (
               <li key={row.target.id} className="flex items-center gap-1">
-                <button type="button" onClick={() => void add(row)} disabled={adding}
+                <button type="button" onClick={() => onSelect ? onSelect(row) : void add(row)} disabled={adding}
                   aria-label={`Lägg till ${row.name}`}
                   className="flex min-h-[44px] min-w-0 flex-1 items-center justify-between gap-2 rounded-xl px-2 py-2 text-left hover:bg-muted">
                   <span className="min-w-0">
                     <span className="block truncate text-sm font-medium">{row.name}</span>
-                    {row.recent && <span className="text-xs text-muted-foreground">{amountLabel(row.recent)}</span>}
+                    {row.recent && <span className="text-xs text-muted-foreground">{recentAmountLabel(row.recent)}</span>}
                   </span>
                   <Plus className="h-4 w-4 shrink-0 text-primary" />
                 </button>

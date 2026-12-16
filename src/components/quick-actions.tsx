@@ -27,7 +27,7 @@ export function QuickActions() {
             <div
               className={`flex h-14 w-full max-w-14 items-center justify-center rounded-2xl ${action.color} shadow-sm`}
             >
-              <Icon className={`h-6 w-6 ${action.href === '/app/mat/sok' ? 'text-white' : 'text-slate-950'}`} />
+              <Icon className={`h-6 w-6 ${action.href === '/app/mat/sok' ? 'text-primary-foreground' : 'text-slate-950'}`} />
             </div>
             <span className="text-[11px] font-medium text-center leading-tight">
               {action.label}
