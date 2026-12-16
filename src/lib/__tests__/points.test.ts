@@ -66,7 +66,7 @@ it('v2 does not reuse legacy manual/zero exemptions for fruit, eggs, fish or pou
 it('v2 preserves missing energy and uses the per-100g floor before scaling', () => {
   const n = { ...nutrition, kcal: 0, protein_g: 0, sugar_g: 0, fat_g: 0, saturated_fat_g: 0, fiber_g: 0, sodium_mg: 0 };
   expect(calculatePointsPer100g({ ...n, kcal: null }, false, null, V2_CONFIG)).toBeNull();
-  expect(calculatePointsFromNutrition(n, 200, false, null, V2_CONFIG)).toBe(.2);
+  expect(calculatePointsFromNutrition(n, 200, false, null, V2_CONFIG)).toBe(0);
 });
 it('v1 keeps rounding only after scaling a portion', () => {
   const n = { ...nutrition, kcal: 101, protein_g: 0, sugar_g: 0, fat_g: 0, saturated_fat_g: 0, fiber_g: 0, sodium_mg: 0 };

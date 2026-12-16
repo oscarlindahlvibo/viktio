@@ -27,6 +27,7 @@ async function asUser(user:string,sql:string,params:unknown[]=[]) {
     expect(versions).toEqual([{version:'v1',is_active:true},{version:'v2',is_active:false}]);
     const r=(await db.query("SELECT rule_key,rule_value FROM point_engine_rules WHERE engine_version_id=(SELECT id FROM point_engine_versions WHERE version='v1') ORDER BY rule_key")).rows;
     await db.exec(await readFile('supabase/migrations/20261218100000_0013_fas3_data.sql','utf8'));
+    await db.exec(await readFile('supabase/migrations/20261219100000_0016_kalibrering.sql','utf8'));
     expect((await db.query("SELECT rule_key,rule_value FROM point_engine_rules WHERE engine_version_id=(SELECT id FROM point_engine_versions WHERE version='v1') ORDER BY rule_key")).rows).toEqual(r);
     expect((await db.query('SELECT version,is_active FROM point_engine_versions ORDER BY version')).rows).toEqual(versions);
   });
@@ -77,9 +78,9 @@ async function asUser(user:string,sql:string,params:unknown[]=[]) {
       for(const c of cases) {
         const rules={...config.rules,...('rules' in c ? c.rules : {})};
         for(const [key,value] of Object.entries(rules)) await db.query('UPDATE point_engine_rules SET rule_value=$1 WHERE rule_key=$2 AND engine_version_id=(SELECT id FROM point_engine_versions WHERE version=$3)',[value,key,version]);
-        const p=(await db.query('SELECT round(food_points_100g_v(jsonb_populate_record(NULL::food_nutrition,$1::jsonb),$2),1)::float8 p',[JSON.stringify(c.nutrition),version])).rows[0].p;
+        const p=(await db.query("SELECT round(CASE WHEN $2='v2' THEN food_v2_points(jsonb_populate_record(NULL::food_nutrition,$1::jsonb),$3,$4) ELSE food_points_100g_v(jsonb_populate_record(NULL::food_nutrition,$1::jsonb),$2) END,1)::float8 p",[JSON.stringify(c.nutrition),version,'category' in c ? c.category : '',c.name])).rows[0].p;
         expect(Math.abs(p-c.expected),`${version} ${c.name}`).toBeLessThanOrEqual(.05);
-        expect(Math.abs(p-calculatePointsPer100g(c.nutrition as any,false,null,{...config,rules})!),`${version} ${c.name} TS`).toBeLessThanOrEqual(.05);
+        expect(Math.abs(p-calculatePointsPer100g(c.nutrition as any,false,null,{...config,rules}, { category: 'category' in c ? String(c.category) : '', name: c.name })!),`${version} ${c.name} TS`).toBeLessThanOrEqual(.05);
       }
       for(const [key,value] of Object.entries(config.rules)) await db.query('UPDATE point_engine_rules SET rule_value=$1 WHERE rule_key=$2 AND engine_version_id=(SELECT id FROM point_engine_versions WHERE version=$3)',[value,key,version]);
     }
@@ -87,8 +88,8 @@ async function asUser(user:string,sql:string,params:unknown[]=[]) {
   it('portion scaling agrees between SQL and TypeScript for both versions, including decimal ties',async()=>{
     for (const [version, config] of [['v1',DEFAULT_CONFIG],['v2',V2_CONFIG]] as const) {
       for (const c of v2.cases) for(const weight of [25,75,150,230]) {
-        const p=(await db.query('SELECT round(food_points_100g_v(jsonb_populate_record(NULL::food_nutrition,$1::jsonb),$2)*$3/100,1)::float8 p',[JSON.stringify(c.nutrition),version,weight])).rows[0].p;
-        expect(Math.abs(p-calculatePointsFromNutrition(c.nutrition as any,weight,false,null,config)!),`${version} ${c.name} ${weight}g`).toBeLessThanOrEqual(.05);
+        const p=(await db.query("SELECT round((CASE WHEN $2='v2' THEN food_v2_points(jsonb_populate_record(NULL::food_nutrition,$1::jsonb),$4,$5) ELSE food_points_100g_v(jsonb_populate_record(NULL::food_nutrition,$1::jsonb),$2) END)*$3/100,1)::float8 p",[JSON.stringify(c.nutrition),version,weight,c.category,c.name])).rows[0].p;
+        expect(Math.abs(p-calculatePointsFromNutrition(c.nutrition as any,weight,false,null,config,{category:c.category,name:c.name})!),`${version} ${c.name} ${weight}g`).toBeLessThanOrEqual(.05);
       }
     }
   });
@@ -121,12 +122,14 @@ async function asUser(user:string,sql:string,params:unknown[]=[]) {
     expect((await asUser(A,"UPDATE ingredient_mappings SET weight_g=999 WHERE user_id=$1 RETURNING id",[B])).rows).toHaveLength(0);
     expect((await asUser(A,"DELETE FROM ingredient_mappings WHERE user_id=$1 RETURNING id",[B])).rows).toHaveLength(0);
     await db.exec(await readFile('supabase/migrations/20261218100000_0013_fas3_data.sql','utf8'));
+    await db.exec(await readFile('supabase/migrations/20261219100000_0016_kalibrering.sql','utf8'));
     expect((await score(A)).total_points).toBe(a.total_points);
     expect((await db.query('SELECT total_points FROM recipes WHERE id=$1',[recipe])).rows[0].total_points).toBe('0');
     // Same raw text in a second recipe can have a different personal answer.
     const ing2=(await db.query("INSERT INTO recipe_ingredients(recipe_id,food_id,raw_text,weight_g,confidence) VALUES ($1,$2,'test-rad',80,'high') RETURNING id",[recipe,food])).rows[0].id;
     await asUser(A,'SELECT save_ingredient_correction($1,$2,80)',[ing2,food]);
     await db.exec(await readFile('supabase/migrations/20261218100000_0013_fas3_data.sql','utf8'));
+    await db.exec(await readFile('supabase/migrations/20261219100000_0016_kalibrering.sql','utf8'));
     expect((await asUser(A,'SELECT * FROM ingredient_mappings WHERE user_id=$1',[A])).rows).toHaveLength(2);
     const privateId=(await db.query("INSERT INTO recipes(name,created_by,visibility) VALUES('B private',$1,'private') RETURNING id",[B])).rows[0].id;
     const privateIng=(await db.query("INSERT INTO recipe_ingredients(recipe_id) VALUES($1) RETURNING id",[privateId])).rows[0].id;
@@ -139,6 +142,7 @@ async function asUser(user:string,sql:string,params:unknown[]=[]) {
     await expect(asUser(ADMIN,"SELECT activate_engine_version('missing')")).rejects.toThrow();
     await asUser(ADMIN,"SELECT activate_engine_version('v2')");
     await db.exec(await readFile('supabase/migrations/20261218100000_0013_fas3_data.sql','utf8'));
+    await db.exec(await readFile('supabase/migrations/20261219100000_0016_kalibrering.sql','utf8'));
     expect((await db.query('SELECT version FROM point_engine_versions WHERE is_active')).rows).toEqual([{version:'v2'}]);
     expect((await asUser(A,'SELECT * FROM food_log WHERE id=$1',[log.id])).rows[0]).toEqual(log);
     expect((await asUser(A,'SELECT active_engine_config() p')).rows[0].p.version).toBe('v2');
@@ -218,7 +222,7 @@ describe('Fineli documented schema',()=>{
       const report=markdown(result);
       expect(report).toContain('Typisk'); expect(report).toContain('Proteinrik'); expect(report).toContain('Snabbmat');
       expect(report).not.toContain('Ofullständigt underlag.');
-      expect(report).toContain('| 23 |'); expect(report).toContain('| 60 |');
+      expect(report).toContain('| Balanserad | 1500 |'); expect(report).toContain('| Sötsaker | 2200 |');
       const dump=await simulate(db,{foods:[{name:'Dump test',category:'test',zero_point:false,nutrition:{kcal:100,per_amount:100}}],recipes:[{name:'Dump recept',servings:2,ingredients:[{food_index:0,weight_g:200}]}]});
       expect(dump.foods).toHaveLength(1); expect(dump.recipes[0].v1).toBe(3);
     } finally {await db.close();}

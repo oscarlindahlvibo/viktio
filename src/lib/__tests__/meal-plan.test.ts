@@ -56,3 +56,17 @@ describe('veckoplan', () => {
     expect(shoppingCheckKey(rows[0])).not.toBe(shoppingCheckKey({ ...rows[0], grams: 130 }));
   });
 });
+
+import { vi } from 'vitest';
+const { rpc } = vi.hoisted(() => ({ rpc: vi.fn() }));
+vi.mock('../supabase/client', () => ({ supabase: { rpc } }));
+import { refreshPlanItem } from '../meal-plan';
+it('refreshes plan values through the current user/version calculation', async () => {
+  rpc.mockResolvedValueOnce({ data: item });
+  expect(await refreshPlanItem(item.id)).toEqual(item);
+  expect(rpc).toHaveBeenLastCalledWith('refresh_meal_plan_item', { p_item: item.id });
+  rpc.mockResolvedValueOnce({ data: null });
+  await expect(refreshPlanItem(item.id)).rejects.toThrow('Planraden kunde inte läsas');
+  rpc.mockResolvedValueOnce({ error: new Error('offline') });
+  await expect(refreshPlanItem(item.id)).rejects.toThrow('offline');
+});

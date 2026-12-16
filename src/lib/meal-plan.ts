@@ -1,3 +1,4 @@
+import { supabase } from './supabase/client';
 import { shiftLocalDate } from './dates';
 import type { FoodLogEntry, MealType } from './types';
 
@@ -96,4 +97,12 @@ export function shoppingItems(
 
 export function shoppingCheckKey(item: ShoppingItem) {
   return JSON.stringify([item.key, item.grams == null ? null : Math.round(item.grams * 10), item.incomplete]);
+}
+
+/** Refresh mutable plan snapshots through the same SQL calculation used at activation/logging. */
+export async function refreshPlanItem(itemId: string): Promise<PlanItem> {
+  const { data, error } = await supabase.rpc('refresh_meal_plan_item', { p_item: itemId });
+  if (error) throw error;
+  if (!data) throw new Error('Planraden kunde inte läsas');
+  return data as PlanItem;
 }

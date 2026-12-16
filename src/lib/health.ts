@@ -1,3 +1,4 @@
+import { getPointEngineConfig } from './points';
 import { ageOnLocalDate } from './safety';
 import type { Sex, ActivityLevel, WeightLossPace } from './types';
 
@@ -47,7 +48,8 @@ const SHARE_FROM_POINT_FOODS = 0.75;
 export const MIN_DAILY_POINTS = 23;
 export const MAX_DAILY_POINTS = 60;
 
-export function calculateDailyPoints(calorieTarget: number): number {
+export function calculateDailyPoints(calorieTarget: number, version = getPointEngineConfig().version): number {
+  if (version === 'v2') return Math.round(Math.max(1500, calorieTarget) * 0.027);
   const points = Math.round(calorieTarget * SHARE_FROM_POINT_FOODS * POINTS_PER_KCAL);
   return Math.min(Math.max(points, MIN_DAILY_POINTS), MAX_DAILY_POINTS);
 }

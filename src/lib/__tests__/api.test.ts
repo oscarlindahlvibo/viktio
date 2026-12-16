@@ -42,3 +42,14 @@ it('rejects invalid weights before RPC and propagates personal-recipe failures',
   await expect(saveIngredientCorrection('i', 'f', 100)).rejects.toBe(error);
   await expect(getRecipePointsForUser('recipe')).rejects.toBe(error);
 });
+
+import { loadActivePointEngine } from '../api';
+it('loads the selected engine atomically and refuses missing configuration', async () => {
+  const engine = { id: 'v2-id', version: 'v2', rules: { calorie_weight: .03 } };
+  rpc.mockResolvedValueOnce({ data: engine });
+  expect(await loadActivePointEngine()).toEqual({ config: { version: 'v2', rules: engine.rules }, engineVersionId: engine.id });
+  rpc.mockResolvedValueOnce({ data: null });
+  await expect(loadActivePointEngine()).rejects.toThrow('Poängmotorn kunde inte läsas');
+  rpc.mockResolvedValueOnce({ error: new Error('offline') });
+  await expect(loadActivePointEngine()).rejects.toThrow('offline');
+});

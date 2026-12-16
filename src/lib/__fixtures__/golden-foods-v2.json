@@ -1,5 +1,5 @@
 {
-  "description": "Syntetiska näringsfall från v1; separat Decimal-facit för v2-koefficienterna, utan kategoribaserade undantag eller fallspecifika v1-regeländringar. Saknat tillsatt socker bidrar med 0.",
+  "description": "Syntetiska regressionsfall, inte källverifierad export. Separat Decimal-facit för 0016 inklusive godkända kategorier och produktintervall. Saknat tillsatt socker bidrar med 0.",
   "cases": [
     {
       "name": "Havregryn",
@@ -16,7 +16,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 9.8
+      "expected": 9.3,
+      "category": "spannmal",
+      "range": [
+        6,
+        10
+      ]
     },
     {
       "name": "Äpple",
@@ -33,7 +38,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.8
+      "expected": 1.5,
+      "category": "frukt",
+      "range": [
+        0.3,
+        1.5
+      ]
     },
     {
       "name": "Banan",
@@ -50,7 +60,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.9
+      "expected": 1.5,
+      "category": "frukt",
+      "range": [
+        0.3,
+        1.5
+      ]
     },
     {
       "name": "Apelsin",
@@ -67,7 +82,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.5
+      "expected": 1.4,
+      "category": "frukt",
+      "range": [
+        0.3,
+        1.5
+      ]
     },
     {
       "name": "Päron",
@@ -84,7 +104,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.8
+      "expected": 1.5,
+      "category": "frukt",
+      "range": [
+        0.3,
+        1.5
+      ]
     },
     {
       "name": "Jordgubbar",
@@ -101,7 +126,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.0
+      "expected": 0.9,
+      "category": "frukt",
+      "range": [
+        0.3,
+        1.5
+      ]
     },
     {
       "name": "Blåbär",
@@ -118,7 +148,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.9
+      "expected": 1.5,
+      "category": "frukt",
+      "range": [
+        0.3,
+        1.5
+      ]
     },
     {
       "name": "Morot",
@@ -135,7 +170,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.2
+      "expected": 0.0,
+      "category": "gronsaker",
+      "range": [
+        0,
+        0
+      ]
     },
     {
       "name": "Broccoli",
@@ -152,7 +192,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 0.8
+      "expected": 0.0,
+      "category": "gronsaker",
+      "range": [
+        0,
+        0
+      ]
     },
     {
       "name": "Tomat",
@@ -169,7 +214,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 0.5
+      "expected": 0.0,
+      "category": "gronsaker",
+      "range": [
+        0,
+        0
+      ]
     },
     {
       "name": "Gurka",
@@ -186,7 +236,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 0.4
+      "expected": 0.0,
+      "category": "gronsaker",
+      "range": [
+        0,
+        0
+      ]
     },
     {
       "name": "Potatis kokt",
@@ -203,7 +258,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.1
+      "expected": 2.0,
+      "category": "potatis",
+      "range": [
+        2,
+        4
+      ]
     },
     {
       "name": "Ris kokt",
@@ -220,7 +280,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 3.7
+      "expected": 3.6,
+      "category": "pasta_ris",
+      "range": [
+        2,
+        4
+      ]
     },
     {
       "name": "Pasta kokt",
@@ -237,7 +302,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 3.5
+      "expected": 3.3,
+      "category": "pasta_ris",
+      "range": [
+        2,
+        4
+      ]
     },
     {
       "name": "Fullkornsbröd",
@@ -254,7 +324,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 7.0
+      "expected": 6.3,
+      "category": "brod",
+      "range": [
+        6,
+        10
+      ]
     },
     {
       "name": "Knäckebröd",
@@ -271,7 +346,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 9.2
+      "expected": 8.8,
+      "category": "brod",
+      "range": [
+        6,
+        10
+      ]
     },
     {
       "name": "Vetemjöl",
@@ -288,7 +368,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 9.7
+      "expected": 9.2,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
     },
     {
       "name": "Mjölk 1,5 %",
@@ -305,7 +390,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.5
+      "expected": 1.4,
+      "category": "mejeri_latt",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Filmjölk",
@@ -322,7 +412,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.0
+      "expected": 1.8,
+      "category": "mejeri_latt",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Yoghurt naturell",
@@ -339,7 +434,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.0
+      "expected": 1.8,
+      "category": "mejeri_latt",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Kvarg",
@@ -356,7 +456,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.5
+      "expected": 1.1,
+      "category": "mejeri_latt",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Hårdost",
@@ -373,7 +478,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 11.2
+      "expected": 12.0,
+      "category": "mejeri",
+      "range": [
+        8,
+        12
+      ]
     },
     {
       "name": "Ägg",
@@ -390,7 +500,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 4.0
+      "expected": 2.5,
+      "category": "agg",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Kycklingbröst",
@@ -407,7 +522,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.0
+      "expected": 1.1,
+      "category": "kycklingbrost",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Lax",
@@ -424,7 +544,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 5.5
+      "expected": 4.5,
+      "category": "fisk",
+      "range": [
+        2.5,
+        4.5
+      ]
     },
     {
       "name": "Torsk",
@@ -441,7 +566,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.4
+      "expected": 0.7,
+      "category": "fisk",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Nötfärs",
@@ -458,7 +588,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 4.6
+      "expected": 4.0,
+      "category": "kott",
+      "range": [
+        4,
+        8
+      ]
     },
     {
       "name": "Kikärtor kokta",
@@ -475,7 +610,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 3.5
+      "expected": 2.5,
+      "category": "baljvaxter",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Linser kokta",
@@ -492,7 +632,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.4
+      "expected": 1.7,
+      "category": "baljvaxter",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Vita bönor",
@@ -509,7 +654,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.6
+      "expected": 2.1,
+      "category": "baljvaxter",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Rapsolja",
@@ -526,7 +676,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 28.8
+      "expected": 28.8,
+      "category": "fett_olja",
+      "range": [
+        22,
+        30
+      ]
     },
     {
       "name": "Olivolja",
@@ -543,7 +698,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 29.3
+      "expected": 29.3,
+      "category": "fett_olja",
+      "range": [
+        22,
+        30
+      ]
     },
     {
       "name": "Smör",
@@ -560,7 +720,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 27.0
+      "expected": 26.9,
+      "category": "fett_olja",
+      "range": [
+        22,
+        30
+      ]
     },
     {
       "name": "Mandlar",
@@ -577,7 +742,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 16.4
+      "expected": 15.1,
+      "category": "notter_fron",
+      "range": [
+        14,
+        20
+      ]
     },
     {
       "name": "Jordnötter",
@@ -594,7 +764,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 16.3
+      "expected": 14.9,
+      "category": "notter_fron",
+      "range": [
+        14,
+        20
+      ]
     },
     {
       "name": "Socker",
@@ -611,7 +786,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 16.0
+      "expected": 16.0,
+      "category": "sotsaker",
+      "range": [
+        14,
+        20
+      ]
     },
     {
       "name": "Vatten",
@@ -628,7 +808,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 0.1
+      "expected": 0.0,
+      "category": "drycker",
+      "range": [
+        0,
+        0
+      ]
     },
     {
       "name": "Läsk light",
@@ -645,7 +830,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 0.1
+      "expected": 0.0,
+      "category": "drycker",
+      "range": [
+        0,
+        0
+      ]
     },
     {
       "name": "Läsk",
@@ -662,7 +852,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.7
+      "expected": 2.0,
+      "category": "drycker",
+      "range": [
+        2,
+        3
+      ]
     },
     {
       "name": "Sojasås mycket salt",
@@ -679,7 +874,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 6.0
+      "expected": 5.6,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
     },
     {
       "name": "Kaffe saknad fiber",
@@ -696,7 +896,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 0.1
+      "expected": 0.0,
+      "category": "drycker",
+      "range": [
+        0,
+        0
+      ]
     },
     {
       "name": "Havregryn per 50 g",
@@ -713,7 +918,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 9.8
+      "expected": 9.3,
+      "category": "spannmal",
+      "range": [
+        6,
+        10
+      ]
     },
     {
       "name": "Mjölk med noll kalorikoefficient",
@@ -730,7 +940,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.5
+      "expected": 1.4,
+      "category": "mejeri_latt",
+      "range": [
+        0.5,
+        2.5
+      ]
     },
     {
       "name": "Gröt",
@@ -747,7 +962,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.0
+      "expected": 2.0,
+      "category": "spannmal",
+      "range": [
+        2,
+        4
+      ]
     },
     {
       "name": "Fruktsallad",
@@ -764,7 +984,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.0
+      "expected": 1.9,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
     },
     {
       "name": "Lax med ris",
@@ -781,7 +1006,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 3.7
+      "expected": 3.3,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
     },
     {
       "name": "Kyckling med pasta",
@@ -798,7 +1028,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.2
+      "expected": 1.7,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
     },
     {
       "name": "Linssoppa",
@@ -815,7 +1050,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.1
+      "expected": 0.8,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
     },
     {
       "name": "Omelett",
@@ -832,7 +1072,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 2.7
+      "expected": 2.4,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
     },
     {
       "name": "Bönsallad",
@@ -849,7 +1094,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.4
+      "expected": 1.1,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
     },
     {
       "name": "Yoghurt med bär",
@@ -866,7 +1116,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.6
+      "expected": 1.5,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
     },
     {
       "name": "Potatis med torsk",
@@ -883,7 +1138,12 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 1.7
+      "expected": 1.3,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
     },
     {
       "name": "Smörgås med ost",
@@ -900,7 +1160,452 @@
         "salt_g": 0,
         "unit": "g"
       },
-      "expected": 6.5
+      "expected": 5.9,
+      "category": "",
+      "range": [
+        0.1,
+        30
+      ]
+    },
+    {
+      "name": "Champinjon",
+      "category": "svamp",
+      "nutrition": {
+        "kcal": 22,
+        "protein_g": 3,
+        "carbohydrate_g": 2,
+        "fat_g": 0.3,
+        "sugar_g": 0,
+        "saturated_fat_g": 0,
+        "fiber_g": 1,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 0.0,
+      "range": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Räkor",
+      "category": "fisk",
+      "nutrition": {
+        "kcal": 85,
+        "protein_g": 18,
+        "carbohydrate_g": 0,
+        "fat_g": 1,
+        "sugar_g": 0,
+        "saturated_fat_g": 0,
+        "fiber_g": 0,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 0.8,
+      "range": [
+        0.5,
+        2.5
+      ]
+    },
+    {
+      "name": "Makrill",
+      "category": "fisk",
+      "nutrition": {
+        "kcal": 205,
+        "protein_g": 19,
+        "carbohydrate_g": 0,
+        "fat_g": 14,
+        "sugar_g": 0,
+        "saturated_fat_g": 3,
+        "fiber_g": 0,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 4.5,
+      "range": [
+        2.5,
+        4.5
+      ]
+    },
+    {
+      "name": "Keso 1,5 %",
+      "category": "mejeri_latt",
+      "nutrition": {
+        "kcal": 75,
+        "protein_g": 12,
+        "carbohydrate_g": 3,
+        "fat_g": 1.5,
+        "sugar_g": 0,
+        "saturated_fat_g": 0,
+        "fiber_g": 0,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 1.1,
+      "range": [
+        0.5,
+        2.5
+      ]
+    },
+    {
+      "name": "Kvarg 0,2 %",
+      "category": "mejeri_latt",
+      "nutrition": {
+        "kcal": 60,
+        "protein_g": 11,
+        "carbohydrate_g": 4,
+        "fat_g": 0.2,
+        "sugar_g": 0,
+        "saturated_fat_g": 0,
+        "fiber_g": 0,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 0.7,
+      "range": [
+        0.5,
+        2.5
+      ]
+    },
+    {
+      "name": "Yoghurt 0,5 %",
+      "category": "mejeri_latt",
+      "nutrition": {
+        "kcal": 40,
+        "protein_g": 4,
+        "carbohydrate_g": 5,
+        "fat_g": 0.5,
+        "sugar_g": 5,
+        "saturated_fat_g": 0,
+        "fiber_g": 0,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 1.0,
+      "range": [
+        0.5,
+        2.5
+      ]
+    },
+    {
+      "name": "Fläskkotlett",
+      "category": "flask",
+      "nutrition": {
+        "kcal": 190,
+        "protein_g": 21,
+        "carbohydrate_g": 0,
+        "fat_g": 12,
+        "sugar_g": 0,
+        "saturated_fat_g": 4,
+        "fiber_g": 0,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 4.1,
+      "range": [
+        4,
+        8
+      ]
+    },
+    {
+      "name": "Falukorv",
+      "category": "flask",
+      "nutrition": {
+        "kcal": 260,
+        "protein_g": 11,
+        "carbohydrate_g": 5,
+        "fat_g": 22,
+        "sugar_g": 0,
+        "saturated_fat_g": 8,
+        "fiber_g": 0,
+        "sodium_mg": 800,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 2.0
+      },
+      "expected": 8.0,
+      "range": [
+        4,
+        8
+      ]
+    },
+    {
+      "name": "Müsli",
+      "category": "spannmal",
+      "nutrition": {
+        "kcal": 360,
+        "protein_g": 10,
+        "carbohydrate_g": 60,
+        "fat_g": 8,
+        "sugar_g": 12,
+        "saturated_fat_g": 0,
+        "fiber_g": 9,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 9.3,
+      "range": [
+        6,
+        10
+      ]
+    },
+    {
+      "name": "Grädde",
+      "category": "mejeri",
+      "nutrition": {
+        "kcal": 370,
+        "protein_g": 2,
+        "carbohydrate_g": 3,
+        "fat_g": 40,
+        "sugar_g": 0,
+        "saturated_fat_g": 25,
+        "fiber_g": 0,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 12.0,
+      "range": [
+        8,
+        12
+      ]
+    },
+    {
+      "name": "Fet yoghurt",
+      "category": "mejeri",
+      "nutrition": {
+        "kcal": 120,
+        "protein_g": 4,
+        "carbohydrate_g": 4,
+        "fat_g": 10,
+        "sugar_g": 0,
+        "saturated_fat_g": 6,
+        "fiber_g": 0,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 8.0,
+      "range": [
+        8,
+        12
+      ]
+    },
+    {
+      "name": "Godis",
+      "category": "sotsaker",
+      "nutrition": {
+        "kcal": 350,
+        "protein_g": 3,
+        "carbohydrate_g": 82,
+        "fat_g": 0,
+        "sugar_g": 60,
+        "saturated_fat_g": 0,
+        "fiber_g": 0,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 14.0,
+      "range": [
+        14,
+        20
+      ]
+    },
+    {
+      "name": "Choklad",
+      "category": "sotsaker",
+      "nutrition": {
+        "kcal": 540,
+        "protein_g": 7,
+        "carbohydrate_g": 55,
+        "fat_g": 32,
+        "sugar_g": 50,
+        "saturated_fat_g": 19,
+        "fiber_g": 3,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 19.0,
+      "range": [
+        14,
+        20
+      ]
+    },
+    {
+      "name": "Chips",
+      "category": "snacks",
+      "nutrition": {
+        "kcal": 530,
+        "protein_g": 6,
+        "carbohydrate_g": 50,
+        "fat_g": 33,
+        "sugar_g": 0,
+        "saturated_fat_g": 3,
+        "fiber_g": 4,
+        "sodium_mg": 600,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 1.5
+      },
+      "expected": 16.1,
+      "range": [
+        14,
+        20
+      ]
+    },
+    {
+      "name": "Kanelbulle",
+      "category": "sotsaker",
+      "nutrition": {
+        "kcal": 350,
+        "protein_g": 6,
+        "carbohydrate_g": 50,
+        "fat_g": 14,
+        "sugar_g": 22,
+        "saturated_fat_g": 6,
+        "fiber_g": 2,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 14.0,
+      "range": [
+        14,
+        20
+      ]
+    },
+    {
+      "name": "Majonnäs",
+      "category": "sas_dressing",
+      "nutrition": {
+        "kcal": 700,
+        "protein_g": 1,
+        "carbohydrate_g": 1,
+        "fat_g": 77,
+        "sugar_g": 0,
+        "saturated_fat_g": 6,
+        "fiber_g": 0,
+        "sodium_mg": 500,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 1.25
+      },
+      "expected": 23.1,
+      "range": [
+        22,
+        30
+      ]
+    },
+    {
+      "name": "Proteinbar",
+      "category": "snacks",
+      "nutrition": {
+        "kcal": 380,
+        "protein_g": 35,
+        "carbohydrate_g": 25,
+        "fat_g": 15,
+        "sugar_g": 3,
+        "saturated_fat_g": 5,
+        "fiber_g": 15,
+        "sodium_mg": 0,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.0
+      },
+      "expected": 14.0,
+      "range": [
+        14,
+        20
+      ]
+    },
+    {
+      "name": "Pizza",
+      "category": "snabbmat",
+      "nutrition": {
+        "kcal": 250,
+        "protein_g": 11,
+        "carbohydrate_g": 28,
+        "fat_g": 10,
+        "sugar_g": 3,
+        "saturated_fat_g": 4,
+        "fiber_g": 2,
+        "sodium_mg": 600,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 1.5
+      },
+      "expected": 9.0,
+      "range": [
+        0.1,
+        30
+      ]
+    },
+    {
+      "name": "Hamburgare",
+      "category": "snabbmat",
+      "nutrition": {
+        "kcal": 240,
+        "protein_g": 13,
+        "carbohydrate_g": 25,
+        "fat_g": 10,
+        "sugar_g": 5,
+        "saturated_fat_g": 4,
+        "fiber_g": 2,
+        "sodium_mg": 500,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 1.25
+      },
+      "expected": 8.6,
+      "range": [
+        0.1,
+        30
+      ]
+    },
+    {
+      "name": "Pommes frites",
+      "category": "snabbmat",
+      "nutrition": {
+        "kcal": 310,
+        "protein_g": 3,
+        "carbohydrate_g": 41,
+        "fat_g": 15,
+        "sugar_g": 1,
+        "saturated_fat_g": 2,
+        "fiber_g": 4,
+        "sodium_mg": 250,
+        "per_amount": 100,
+        "unit": "g",
+        "salt_g": 0.625
+      },
+      "expected": 11.2,
+      "range": [
+        0.1,
+        30
+      ]
     }
   ]
 }

@@ -4,6 +4,7 @@ import { useRouter, useSearchParams } from '@/lib/navigation';
 import { supabase } from '@/lib/supabase/client';
 import { usePointsPause } from '@/components/safety/use-points-pause';
 import { usePointEngineConfig } from '@/hooks/use-daily-data';
+import { searchLocalFoods } from '@/lib/api';
 import { formatPoints } from '@/lib/points';
 import type { FoodCategory } from '@/lib/types';
 import { Search, ScanLine, X, Loader2, Star, BookOpen } from 'lucide-react';
@@ -16,7 +17,7 @@ import { FoodAddSheet } from '@/components/food-add-sheet';
 
 import { FavoriteButton, useFoodFavorites } from '@/components/food/favorites';
 import { QuickFoodLists } from '@/components/food/quick-food-lists';
-import { mapExternalFood, mapLocalFood, nutrientLabel, searchFoodMatches, type LogFood } from '@/lib/food-log';
+import { mapExternalFood, mapLocalFood, nutrientLabel, type LogFood } from '@/lib/food-log';
 
 type SearchResponse = {
   term: string;
@@ -52,32 +53,8 @@ export default function FoodSearchPage() {
     let active = true;
     const searchLocal = async () => {
       try {
-        const matches = await searchFoodMatches(searchTerm, 20);
-        const ids = matches?.map(({ id }) => id);
-        if (!active) return;
-        if (ids?.length === 0) {
-          setLocal({ term: searchTerm, results: [] });
-          return;
-        }
-        const query = supabase.from('foods').select(`
-          id, name, brand, image_url, package_size, barcode, zero_point, status, serving_size_g,
-          serving_description, manual_points, nutrition:food_nutrition(*)
-        `).order('created_at', { referencedTable: 'nutrition', ascending: false });
-        const { data, error } = ids ? await query.in('id', ids)
-          : await query.ilike('name', `%${searchTerm}%`).order('name').limit(20);
-        if (error) throw error;
-        if (active) {
-          const foods = data ?? [];
-          const results = matches ? matches.flatMap((match) => {
-            const food = foods.find(({ id }) => id === match.id);
-            return food ? [mapLocalFood({
-              ...food,
-              serving_size_g: match.serving_size_g ?? food.serving_size_g,
-              serving_description: match.serving_description ?? food.serving_description,
-            }, config ?? undefined)] : [];
-          }) : foods.map((food) => mapLocalFood(food, config ?? undefined));
-          setLocal({ term: searchTerm, results });
-        }
+        const foods = await searchLocalFoods(searchTerm, 20);
+        if (active) setLocal({ term: searchTerm, results: foods.map((food) => mapLocalFood(food, config ?? undefined)) });
       } catch {
         if (active) setLocal({ term: searchTerm, error: true, results: [] });
       }
