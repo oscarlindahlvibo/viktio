@@ -5,14 +5,14 @@ import { Capacitor } from '@capacitor/core';
 import { CapacitorBarcodeScanner, CapacitorBarcodeScannerTypeHint } from '@capacitor/barcode-scanner';
 import { supabase } from '@/lib/supabase/client';
 import { usePointEngineConfig } from '@/hooks/use-daily-data';
-import { calculatePointsFromNutrition, calculatePointsPer100g } from '@/lib/points';
-import type { FoodSearchResult } from '@/lib/types';
+import { foodLogAmounts, foodLogPoints, mapExternalFood, mapLocalFood, type LogFood } from '@/lib/food-log';
 import { X, Loader2, AlertCircle, Keyboard } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
 import { createLogWriteId, formatLogContext, readLogContext, withLogContext } from '@/lib/log-context';
 import { useAuth } from '@/components/providers/auth-provider';
+import { useFoodFavorites } from '@/components/food/favorites';
 import { FoodAddSheet } from '@/components/food-add-sheet';
 
 const MANUAL_NUTRIENTS = [
@@ -26,13 +26,14 @@ const MANUAL_NUTRIENTS = [
   { key: 'sodium_mg', required: false, label: 'Natrium (mg)' },
 ] as const satisfies readonly { key: string; label: string; required?: boolean }[];
 
-const parseAmount = (value: string) => value.trim() ? Number(value.replace(',', '.')) : 0;
+const parseAmount = (value: string) => value.trim() ? Number(value.replace(',', '.')) : null;
 
 export default function ScannerPage() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const context = readLogContext(searchParams);
   const { user } = useAuth();
+  const favorites = useFoodFavorites();
   const manualName = searchParams.get('name') || '';
   const openManualFood = searchParams.get('manual') === '1' || manualName !== '';
   const { config } = usePointEngineConfig();
@@ -47,7 +48,7 @@ export default function ScannerPage() {
   const [manualMode, setManualMode] = useState(openManualFood);
   const [barcode, setBarcode] = useState('');
   const [searching, setSearching] = useState(false);
-  const [foundFood, setFoundFood] = useState<FoodSearchResult | null>(null);
+  const [foundFood, setFoundFood] = useState<LogFood | null>(null);
   const [error, setError] = useState('');
   const [notFound, setNotFound] = useState(false);
   const [showManualFood, setShowManualFood] = useState(openManualFood);
@@ -158,51 +159,14 @@ export default function ScannerPage() {
         nutrition:food_nutrition(*)
       `)
       .eq('barcode', code)
+      .order('created_at', { referencedTable: 'nutrition', ascending: false })
       .limit(1)
       .maybeSingle();
 
     if (data) {
-      const nutrition = (data.nutrition as Record<string, number>[])?.[0];
-      if (nutrition) {
-        const pointsPer100g = calculatePointsPer100g(
-          {
-            id: '',
-            food_id: data.id,
-            kcal: nutrition.kcal || 0,
-            protein_g: nutrition.protein_g || 0,
-            carbohydrate_g: nutrition.carbohydrate_g || 0,
-            sugar_g: nutrition.sugar_g || 0,
-            fat_g: nutrition.fat_g || 0,
-            saturated_fat_g: nutrition.saturated_fat_g || 0,
-            fiber_g: nutrition.fiber_g || 0,
-            sodium_mg: nutrition.sodium_mg || 0,
-            salt_g: nutrition.salt_g || 0,
-            per_amount: nutrition.per_amount || 100,
-            unit: String(nutrition.unit || 'g'),
-          },
-          data.zero_point,
-          data.manual_points,
-          config || undefined,
-        );
-        const servingG = data.serving_size_g;
-        setFoundFood({
-          id: data.id,
-          name: data.name,
-          brand: data.brand,
-          image_url: data.image_url,
-          package_size: data.package_size,
-          barcode: data.barcode,
-          zero_point: data.zero_point,
-          status: data.status,
-          kcal: nutrition.kcal || 0,
-          protein_g: nutrition.protein_g || 0,
-          points_per_100g: pointsPer100g,
-          points_per_serving: servingG ? pointsPer100g * (servingG / 100) : pointsPer100g,
-          serving_description: data.serving_description,
-        });
-        setSearching(false);
-        return;
-      }
+      setFoundFood(mapLocalFood(data, config ?? undefined));
+      setSearching(false);
+      return;
     }
 
     // Not found locally — try Open Food Facts
@@ -210,38 +174,7 @@ export default function ScannerPage() {
       const { data, error: fnError } = await supabase.functions.invoke('food-search', { body: { barcode: code } });
       if (fnError || !Array.isArray(data?.results)) throw new Error();
       if (data.results.length > 0) {
-        const r = data.results[0];
-        const pointsPer100g = calculatePointsPer100g(
-          {
-            id: '', food_id: '',
-            kcal: r.kcal, protein_g: r.protein_g,
-            carbohydrate_g: r.carbohydrate_g, sugar_g: r.sugar_g,
-            fat_g: r.fat_g, saturated_fat_g: r.saturated_fat_g,
-            fiber_g: r.fiber_g, sodium_mg: r.sodium_mg,
-            salt_g: 0, per_amount: 100, unit: 'g',
-          },
-          false, null, config || undefined,
-        );
-        setFoundFood({
-          id: `off_${r.barcode || r.name}`,
-          name: r.name,
-          brand: r.brand,
-          image_url: r.image_url,
-          package_size: r.package_size,
-          barcode: r.barcode,
-          zero_point: false,
-          status: 'estimated',
-          kcal: r.kcal,
-          protein_g: r.protein_g,
-          points_per_100g: pointsPer100g,
-          points_per_serving: pointsPer100g,
-          serving_description: r.serving_description,
-          nutrition: {
-            kcal: r.kcal, protein_g: r.protein_g, carbohydrate_g: r.carbohydrate_g, sugar_g: r.sugar_g,
-            fat_g: r.fat_g, saturated_fat_g: r.saturated_fat_g, fiber_g: r.fiber_g, sodium_mg: r.sodium_mg,
-            per_amount: 100, unit: 'g',
-          },
-        });
+        setFoundFood(mapExternalFood(data.results[0], config ?? undefined));
         setSearching(false);
         return;
       }
@@ -274,12 +207,11 @@ export default function ScannerPage() {
     event.preventDefault();
     if (!user || savingManual) return;
     const weight = parseAmount(manualWeight);
-    const values = MANUAL_NUTRIENTS.map(({ key, required, label }) => {
-      const input = nutrients[key] ?? '';
-      return { key, label, value: required && !input.trim() ? NaN : parseAmount(input) };
-    });
-    if (!manualFoodName.trim() || !Number.isFinite(weight) || weight <= 0 ||
-      values.some(({ value }) => !Number.isFinite(value) || value < 0)) {
+    const values = MANUAL_NUTRIENTS.map(({ key, required }) => ({
+      required, value: parseAmount(nutrients[key] ?? ''),
+    }));
+    if (!manualFoodName.trim() || weight == null || !Number.isFinite(weight) || weight <= 0 ||
+      values.some(({ required, value }) => value == null ? required : !Number.isFinite(value) || value < 0)) {
       setSaveError('Ange namn, energi, socker och en mängd över 0 g. Använd giltiga näringsvärden.');
       return;
     }
@@ -296,7 +228,7 @@ export default function ScannerPage() {
       saturated_fat_g: parseAmount(nutrients.saturated_fat_g ?? ''),
       fiber_g: parseAmount(nutrients.fiber_g ?? ''),
       sodium_mg: parseAmount(nutrients.sodium_mg ?? ''),
-      salt_g: 0,
+      salt_g: null,
       per_amount: 100,
       unit: 'g',
     };
@@ -324,7 +256,7 @@ export default function ScannerPage() {
         .select('id')
         .eq('is_active', true)
         .maybeSingle();
-      const factor = weight / nutrition.per_amount;
+      const amounts = foodLogAmounts(nutrition, weight);
       const { error: logError } = await supabase.from('food_log').upsert({
         id: ids.log,
         user_id: user.id,
@@ -334,12 +266,12 @@ export default function ScannerPage() {
         quantity: weight,
         unit: 'g',
         weight_g: weight,
-        kcal: nutrition.kcal * factor,
-        protein_g: nutrition.protein_g * factor,
-        carbohydrate_g: nutrition.carbohydrate_g * factor,
-        fat_g: nutrition.fat_g * factor,
-        fiber_g: nutrition.fiber_g * factor,
-        points: calculatePointsFromNutrition(nutrition, weight, false, null, config ?? undefined),
+        kcal: amounts.kcal,
+        protein_g: amounts.protein_g ?? 0,
+        carbohydrate_g: amounts.carbohydrate_g ?? 0,
+        fat_g: amounts.fat_g ?? 0,
+        fiber_g: amounts.fiber_g ?? 0,
+        points: foodLogPoints(nutrition, weight, false, null, config ?? undefined),
         nutrition_snapshot: nutrition,
         engine_version_id: engineVersion?.id ?? null,
         logged_at: context.date,
@@ -512,6 +444,7 @@ export default function ScannerPage() {
         {foundFood && !searching && (
           <FoodAddSheet
             food={foundFood}
+            favorites={favorites}
             context={context}
             onClose={() => {
               setFoundFood(null);

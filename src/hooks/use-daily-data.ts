@@ -6,54 +6,70 @@ import type { FoodLogEntry, UserGoal, ActivityLogEntry } from '@/lib/types';
 import { setPointEngineConfig } from '@/lib/points';
 import type { PointEngineConfig } from '@/lib/types';
 
-const METRIC_KEYS = ['calorie_weight','protein_weight','sugar_weight','saturated_fat_weight','fat_weight','fiber_weight','sodium_weight','min_points','round_precision','points_per_100g_divisor'] as const;
+const EMPTY_FOOD_LOG: FoodLogEntry[] = [];
+const EMPTY_ACTIVITY_LOG: ActivityLogEntry[] = [];
 
 export function useDailyData(date: string) {
   const { user, profile } = useAuth();
   const request = useRef(0);
-  const [logEntries, setLogEntries] = useState<FoodLogEntry[]>([]);
-  const [activityEntries, setActivityEntries] = useState<ActivityLogEntry[]>([]);
-  const [goal, setGoal] = useState<UserGoal | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [snapshot, setSnapshot] = useState<{
+    date: string;
+    userId: string;
+    logEntries: FoodLogEntry[];
+    activityEntries: ActivityLogEntry[];
+    goal: UserGoal | null;
+  }>();
+  const userId = user?.id;
 
   const loadData = useCallback(async () => {
-    if (!user) return;
+    if (!userId) return;
     const version = ++request.current;
-    setLoading(true);
 
     const [logRes, activityRes, goalRes] = await Promise.all([
       supabase
         .from('food_log')
         .select('*')
-        .eq('user_id', user.id)
+        .eq('user_id', userId)
         .eq('logged_at', date)
         .order('created_at', { ascending: true }),
       supabase
         .from('activity_log')
         .select('*')
-        .eq('user_id', user.id)
+        .eq('user_id', userId)
         .eq('logged_at', date)
         .order('created_at', { ascending: true }),
       supabase
         .from('user_goals')
         .select('*')
-        .eq('user_id', user.id)
+        .eq('user_id', userId)
         .maybeSingle(),
     ]);
 
     if (version !== request.current) return;
-    setLogEntries((logRes.data as FoodLogEntry[]) || []);
-    setActivityEntries((activityRes.data as ActivityLogEntry[]) || []);
-    setGoal((goalRes.data as UserGoal) || null);
-    setLoading(false);
-  }, [user, date]);
+    setSnapshot((previous) => {
+      const current = previous?.date === date && previous.userId === userId ? previous : null;
+      return {
+        date, userId,
+        logEntries: logRes.error ? current?.logEntries ?? [] : (logRes.data as FoodLogEntry[]) ?? [],
+        activityEntries: activityRes.error ? current?.activityEntries ?? [] : (activityRes.data as ActivityLogEntry[]) ?? [],
+        goal: goalRes.error ? current?.goal ?? null : (goalRes.data as UserGoal) ?? null,
+      };
+    });
+  }, [userId, date]);
 
   useEffect(() => {
-    loadData();
+    void loadData();
     return () => { request.current++; };
   }, [loadData, profile]);
 
-  return { logEntries, activityEntries, goal, loading, reload: loadData };
+  const current = snapshot?.date === date && snapshot.userId === userId ? snapshot : null;
+  return {
+    logEntries: current?.logEntries ?? EMPTY_FOOD_LOG,
+    activityEntries: current?.activityEntries ?? EMPTY_ACTIVITY_LOG,
+    goal: current?.goal ?? null,
+    loading: current === null,
+    reload: loadData,
+  };
 }
 
 export function usePointEngineConfig() {

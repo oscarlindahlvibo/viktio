@@ -1,3 +1,5 @@
+import { usePointsPause } from '@/components/safety/use-points-pause';
+import { FavoriteButton, useFoodFavorites } from '@/components/food/favorites';
 
 import { useState, useEffect, useMemo } from 'react';
 import { supabase } from '@/lib/supabase/client';
@@ -34,6 +36,8 @@ const SORTS = [
 ];
 
 export default function RecipesPage() {
+  const { pointsPaused } = usePointsPause();
+  const favorites = useFoodFavorites();
   const { push: navigate } = useRouter();
   const context = readLogContext(useSearchParams());
   const [recipes, setRecipes] = useState<Recipe[]>([]);
@@ -67,7 +71,7 @@ export default function RecipesPage() {
       result = result.filter((r) => r.name.toLowerCase().includes(q));
     }
 
-    if (activeFilter !== 'all') {
+    if (activeFilter !== 'all' && (!pointsPaused || activeFilter !== 'laggpoints')) {
       result = result.filter((r) => {
         if (['breakfast', 'lunch', 'dinner', 'snack'].includes(activeFilter)) {
           return r.meal_type === activeFilter;
@@ -76,7 +80,7 @@ export default function RecipesPage() {
       });
     }
 
-    switch (activeSort) {
+    switch (pointsPaused && activeSort === 'points_asc' ? 'name_asc' : activeSort) {
       case 'points_asc':
         result.sort((a, b) => (a.total_points / a.servings) - (b.total_points / b.servings));
         break;
@@ -92,7 +96,7 @@ export default function RecipesPage() {
     }
 
     return result;
-  }, [recipes, query, activeFilter, activeSort]);
+  }, [recipes, query, activeFilter, activeSort, pointsPaused]);
 
   const handleImport = async (url: string) => {
     setImporting(true);
@@ -159,7 +163,7 @@ export default function RecipesPage() {
 
         {/* Filters */}
         <div className="flex gap-2 overflow-x-auto no-scrollbar pb-3 mb-3">
-          {FILTERS.map((f) => (
+          {FILTERS.filter((filter) => !pointsPaused || filter.key !== 'laggpoints').map((f) => (
             <button
               key={f.key}
               onClick={() => setActiveFilter(f.key)}
@@ -177,13 +181,13 @@ export default function RecipesPage() {
 
         {/* Sort */}
         <div className="flex gap-2 overflow-x-auto no-scrollbar pb-3">
-          {SORTS.map((s) => (
+          {SORTS.filter((sort) => !pointsPaused || sort.key !== 'points_asc').map((s) => (
             <button
               key={s.key}
               onClick={() => setActiveSort(s.key)}
-              aria-pressed={activeSort === s.key}
+              aria-pressed={(pointsPaused && activeSort === 'points_asc' ? 'name_asc' : activeSort) === s.key}
               className={`min-h-11 px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap ${
-                activeSort === s.key
+                (pointsPaused && activeSort === 'points_asc' ? 'name_asc' : activeSort) === s.key
                   ? 'bg-primary-lighter text-primary'
                   : 'text-muted-foreground'
               }`}
@@ -206,8 +210,8 @@ export default function RecipesPage() {
               const pointsPerServing = recipeLogAmounts(recipe, 1).points;
               const totalTime = (recipe.prep_time_min || 0) + (recipe.cook_time_min || 0);
               return (
+                <div key={recipe.id} className="relative">
                 <Link
-                  key={recipe.id}
                   href={withLogContext(`/app/recept/${recipe.id}`, context)}
                   className="block rounded-2xl bg-card border border-border overflow-hidden tap-scale hover:border-primary/30 transition-all"
                 >
@@ -219,9 +223,9 @@ export default function RecipesPage() {
                         <span className="text-4xl">🍽️</span>
                       )}
                     </div>
-                    <div className="flex-1 p-3 min-w-0">
+                    <div className="min-w-0 flex-1 p-3 pr-12">
                       <h3 className="font-semibold text-sm truncate">{recipe.name}</h3>
-                      <div className="flex items-center gap-3 mt-1 text-xs text-muted-foreground">
+                      <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
                         <span className="flex items-center gap-1">
                           <Clock className="h-3 w-3" />
                           {totalTime} min
@@ -236,9 +240,9 @@ export default function RecipesPage() {
                         </span>
                       </div>
                       <div className="flex items-center gap-2 mt-2">
-                        <span className="px-2 py-0.5 rounded-full bg-primary-lighter text-primary text-xs font-bold">
+                        {!pointsPaused && <span className="px-2 py-0.5 rounded-full bg-primary-lighter text-primary text-xs font-bold">
                           {formatPoints(pointsPerServing)} poäng/portion
-                        </span>
+                        </span>}
                         {recipe.source_name && recipe.source_name !== 'Viktio' && (
                           <span className="text-xs text-muted-foreground">{recipe.source_name}</span>
                         )}
@@ -246,6 +250,9 @@ export default function RecipesPage() {
                     </div>
                   </div>
                 </Link>
+                  <FavoriteButton favorites={favorites} target={{ column: 'recipe_id', id: recipe.id }}
+                    name={recipe.name} className="absolute right-1 top-1" />
+                </div>
               );
             })}
           </div>

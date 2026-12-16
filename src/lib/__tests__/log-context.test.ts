@@ -1,5 +1,7 @@
+import { formatPoints } from '../points';
+import { shiftLocalDate } from '../dates';
 import { describe, expect, it } from 'vitest';
-import { createLogWriteId, formatLogContext, readLogContext, readLogDate, recipeLogAmounts, withLogContext } from '../log-context';
+import { createLogWriteId, formatDiaryDate, formatLogContext, readLogContext, readLogDate, recipeLogAmounts, withLogContext } from '../log-context';
 
 describe('loggkontext', () => {
   const localMorning = new Date(2026, 11, 16, 0, 15);
@@ -28,6 +30,14 @@ describe('loggkontext', () => {
     },
   );
 
+  it('visar relativa rubriker och hanterar datum över årsskiftet', () => {
+    expect(formatDiaryDate('2026-12-16', '2026-12-16')).toBe('Idag');
+    expect(formatDiaryDate('2026-12-31', '2027-01-01')).toBe('Igår');
+    expect(formatDiaryDate('2026-12-14', '2026-12-16')).toBe('Mån 14 dec');
+    expect(shiftLocalDate('2024-03-01', -1)).toBe('2024-02-29');
+    expect(shiftLocalDate('2026-03-29', 1)).toBe('2026-03-30');
+  });
+
   it('godtar skottdagen och väljer måltid efter lokal tid när den saknas', () => {
     const query = new URLSearchParams('date=2024-02-29');
     expect(readLogContext(query, new Date(2026, 11, 16, 13))).toEqual({ date: '2024-02-29', meal: 'lunch' });
@@ -49,14 +59,15 @@ describe('receptportioner i dagboken', () => {
 
   it('beräknar en portion av ett fyrportionsrecept', () => {
     expect(recipeLogAmounts(recipe, 1)).toEqual({
-      quantity: 1, kcal: 200, protein_g: 12.5, carbohydrate_g: 21, fat_g: 6, fiber_g: 3, points: 7.3,
+      quantity: 1, kcal: 200, protein_g: 12.5, carbohydrate_g: 21, fat_g: 6, fiber_g: 3, points: 7.25,
     });
   });
 
-  it('skalar till 2,5 portioner och avrundar poäng först efter skalning', () => {
+  it('skalar till 2,5 portioner och avrundar först vid visning', () => {
     expect(recipeLogAmounts(recipe, 2.5)).toEqual({
-      quantity: 2.5, kcal: 500, protein_g: 31.25, carbohydrate_g: 52.5, fat_g: 15, fiber_g: 7.5, points: 18.1,
+      quantity: 2.5, kcal: 500, protein_g: 31.25, carbohydrate_g: 52.5, fat_g: 15, fiber_g: 7.5, points: 18.125,
     });
+    expect(formatPoints(recipeLogAmounts(recipe, 2.5).points)).toBe('18.1');
   });
 });
 

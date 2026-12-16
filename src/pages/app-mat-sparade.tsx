@@ -1,3 +1,7 @@
+import { usePointsPause } from '@/components/safety/use-points-pause';
+import { FavoriteButton, useFoodFavorites } from '@/components/food/favorites';
+import { showFoodLogUndo } from '@/components/food/undo';
+import { addQuickFood } from '@/lib/food-log';
 
 import { useState, useEffect } from 'react';
 import { useRouter, useSearchParams } from '@/lib/navigation';
@@ -14,6 +18,8 @@ import { MEALS, formatLogContext, readLogContext, withLogContext } from '@/lib/l
 
 export default function SavedMealsPage() {
   const router = useRouter();
+  const { pointsPaused } = usePointsPause();
+  const favorites = useFoodFavorites();
   const searchParams = useSearchParams();
   const context = readLogContext(searchParams);
   const { user } = useAuth();
@@ -77,35 +83,8 @@ export default function SavedMealsPage() {
     if (!user || addingMealId) return;
     setAddingMealId(meal.id);
     try {
-      const { data: items, error: itemsError } = await supabase
-        .from('saved_meal_items')
-        .select('*')
-        .eq('saved_meal_id', meal.id);
-      if (itemsError) throw new Error('Kunde inte läsa den sparade måltiden');
-      if (!items?.length) throw new Error('Måltiden har inga matvaror än');
-
-      const inserts = items.map((item) => ({
-        user_id: user.id,
-        saved_meal_id: meal.id,
-        food_id: item.food_id,
-        recipe_id: item.recipe_id,
-        name: item.name,
-        meal_type: context.meal,
-        quantity: item.quantity,
-        unit: item.unit,
-        weight_g: item.weight_g,
-        kcal: item.kcal,
-        protein_g: item.protein_g,
-        carbohydrate_g: 0,
-        fat_g: 0,
-        fiber_g: 0,
-        points: item.points,
-        logged_at: context.date,
-      }));
-
-      const { error } = await supabase.from('food_log').insert(inserts);
-      if (error) throw new Error('Kunde inte lägga till måltiden i dagboken');
-      toast.success(`${meal.name} har lagts till`);
+      const ids = await addQuickFood(user.id, { column: 'saved_meal_id', id: meal.id }, context);
+      showFoodLogUndo(`${meal.name} har lagts till`, user.id, ids);
       router.push(withLogContext('/app', context));
     } catch (error) {
       toast.error(error instanceof Error ? error.message : 'Kunde inte lägga till måltiden i dagboken');
@@ -158,7 +137,7 @@ export default function SavedMealsPage() {
                   key={value}
                   aria-pressed={newMealType === value}
                   onClick={() => setNewMealType(value)}
-                  className={`min-h-11 py-2 rounded-xl text-sm font-medium border-2 ${
+                  className={`min-h-[44px] py-2 rounded-xl text-sm font-medium border-2 ${
                     newMealType === value
                       ? 'border-primary bg-primary text-white'
                       : 'border-border'
@@ -199,21 +178,21 @@ export default function SavedMealsPage() {
                   <p className="font-semibold">{meal.name}</p>
                   <p className="text-xs text-muted-foreground">
                     {meal.meal_type ? MEALS[meal.meal_type] : 'Mellanmål'}
-                    {' • '}
-                    {formatPoints(meal.total_points)} poäng
+                    {!pointsPaused && ` • ${formatPoints(meal.total_points)} poäng`}
                   </p>
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
+                  <FavoriteButton favorites={favorites} target={{ column: 'saved_meal_id', id: meal.id }} name={meal.name} />
                   <Link
                     href={withLogContext(`/app/mat/sparade/${meal.id}`, context)}
-                    className="inline-flex min-h-11 items-center px-3 py-2 rounded-xl text-sm font-medium text-primary bg-primary-lighter tap-scale"
+                    className="inline-flex min-h-[44px] items-center px-3 py-2 rounded-xl text-sm font-medium text-primary bg-primary-lighter tap-scale"
                   >
                     Redigera
                   </Link>
                   <button
                     onClick={() => handleQuickAdd(meal)}
                     disabled={addingMealId !== null}
-                    className="inline-flex min-h-11 items-center px-3 py-2 rounded-xl text-sm font-medium bg-primary text-white tap-scale"
+                    className="inline-flex min-h-[44px] items-center px-3 py-2 rounded-xl text-sm font-medium bg-primary text-white tap-scale"
                   >
                     {addingMealId === meal.id ? 'Sparar…' : 'Lägg till'}
                   </button>

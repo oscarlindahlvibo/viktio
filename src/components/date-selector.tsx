@@ -1,10 +1,10 @@
 
 import { useLayoutEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { readLogDate } from '@/lib/log-context';
+import { formatDiaryDate, readLogDate } from '@/lib/log-context';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { toLocalDate } from '@/lib/dates';
+import { shiftLocalDate, toLocalDate } from '@/lib/dates';
 
 interface DateSelectorProps {
   date: string;
@@ -27,44 +27,18 @@ export function DateSelector({ date, onChange }: DateSelectorProps) {
     onChange(nextDate);
   };
 
-  const selectedDate = new Date(date + 'T00:00:00');
-
-  const goPrev = () => {
-    const d = new Date(date + 'T00:00:00');
-    d.setDate(d.getDate() - 1);
-    changeDate(toLocalDate(d));
-  };
-
-  const goNext = () => {
-    if (date >= today) return;
-    const d = new Date(date + 'T00:00:00');
-    d.setDate(d.getDate() + 1);
-    changeDate(toLocalDate(d));
-  };
-
-  const formatted = selectedDate.toLocaleDateString('sv-SE', {
-    weekday: 'long',
-    day: 'numeric',
-    month: 'long',
-  });
-
   return (
     <div className="flex items-center justify-between mb-2">
       <button
-        onClick={goPrev}
+        onClick={() => changeDate(shiftLocalDate(date, -1))}
         aria-label="Föregående dag"
         className="grid h-11 w-11 place-items-center rounded-xl hover:bg-muted transition-colors"
       >
         <ChevronLeft className="h-5 w-5" />
       </button>
-      <div className="text-center">
-        <p className="text-sm font-semibold">{formatted.charAt(0).toUpperCase()}{formatted.slice(1)}</p>
-        {date === today && (
-          <p className="text-xs text-primary">Idag</p>
-        )}
-      </div>
+      <h1 className="text-xl font-bold" aria-live="polite">{formatDiaryDate(date)}</h1>
       <button
-        onClick={goNext}
+        onClick={() => changeDate(shiftLocalDate(date, 1))}
         aria-label="Nästa dag"
         disabled={date >= today}
         className={cn(
