@@ -1,5 +1,6 @@
 import { ageBlockReason, goalPolicy, GOAL_BLOCK_TEXT, positiveNumber } from '@/lib/safety';
 import { toLocalDate } from '@/lib/dates';
+import { STARTER_KEY } from '@/lib/starter-program';
 
 import { useState } from 'react';
 import { useRouter } from '@/lib/navigation';
@@ -86,6 +87,7 @@ export default function OnboardingPage() {
   const [dietPrefs, setDietPrefs] = useState<string[]>([]);
   const [allergies, setAllergies] = useState<string[]>([]);
   const [dislikedFoods, setDislikedFoods] = useState('');
+  const [startMovement, setStartMovement] = useState(false);
 
   const progress = ((step + 1) / STEPS.length) * 100;
 
@@ -116,6 +118,14 @@ export default function OnboardingPage() {
 
     try {
       const goals = computeGoals({ ...goalInput, targetWeightKg }, today);
+
+      if (startMovement) {
+        const { error } = await supabase.from('training_programs').upsert(
+          { user_id: user.id, program_key: STARTER_KEY, next_day: 0 },
+          { onConflict: 'user_id', ignoreDuplicates: true },
+        );
+        if (error) throw error;
+      }
 
       const { error: profileError } = await supabase.from('profiles').upsert({
         id: user.id,
@@ -336,6 +346,14 @@ export default function OnboardingPage() {
                   ))}
                 </div>
               </div>}
+              <label className="flex items-start gap-3 rounded-xl border bg-card p-4">
+                <input type="checkbox" className="mt-1 size-5 shrink-0 accent-primary" checked={startMovement}
+                  onChange={(event) => setStartMovement(event.target.checked)} />
+                <span>
+                  <span className="block font-medium">Vill du ha hjälp att komma igång med rörelse?</span>
+                  <span className="text-sm text-muted-foreground">Välj det frivilliga programmet Kom igång. Du kan också starta det senare under Träning.</span>
+                </span>
+              </label>
             </div>
           )}
 

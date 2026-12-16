@@ -11,7 +11,6 @@ import {
   isHealthAvailable,
   isHealthConnected,
   lastHealthSync,
-  STEP_BASELINE,
   syncHealth,
 } from '@/lib/health-sync';
 
@@ -54,7 +53,7 @@ export function HealthSettings() {
         <h2 className="font-semibold">{name}</h2>
       </div>
       <p className="text-xs text-muted-foreground mb-3">
-        Hämtar steg och vikt automatiskt. Steg över {STEP_BASELINE.toLocaleString('sv-SE')} per dag ger extra poäng.
+        Hämtar steg och vikt automatiskt när du har anslutit tjänsten.
       </p>
       {available === false ? (
         <p className="text-sm text-muted-foreground">Finns i Viktio-appen för iPhone och Android.</p>

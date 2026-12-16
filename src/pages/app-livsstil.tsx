@@ -9,10 +9,11 @@ import { Input } from '@/components/ui/input';
 import { useRouter, useSearchParams } from '@/lib/navigation';
 import { cn } from '@/lib/utils';
 import { useLifestyle } from '@/hooks/use-lifestyle';
-import { useDailyData, calculateMealTotals } from '@/hooks/use-daily-data';
-import { earnedActivityPoints } from '@/lib/activity';
-import { GLASS_ML, HABIT_SUGGESTIONS, lifeScore, MOOD_EMOJI, STRESS_LABELS, waterGoalMl } from '@/lib/lifestyle';
-import { ScoreRing } from '@/components/lifestyle-card';
+import { useDailyData } from '@/hooks/use-daily-data';
+import { GLASS_ML, HABIT_SUGGESTIONS, MOOD_EMOJI, STRESS_LABELS } from '@/lib/lifestyle';
+import { RoutineList } from '@/components/routines/routine-list';
+import { RoutineSettings } from '@/components/routines/routine-settings';
+import { MovementWeekCard } from '@/components/training/movement-week-card';
 import { toLocalDate } from '@/lib/dates';
 
 const today = () => toLocalDate();
@@ -21,30 +22,16 @@ export default function LifestylePage() {
   const router = useRouter();
   const params = useSearchParams();
   const date = params.get('date') || today();
-  const { profile } = useAuth();
   const life = useLifestyle(date);
   const daily = useDailyData(date);
   const [newHabit, setNewHabit] = useState('');
+  const [editing, setEditing] = useState(false);
   const [stepsInput, setStepsInput] = useState('');
+  const [sleepInput, setSleepInput] = useState('');
 
   const { checkin } = life;
-  const goal = waterGoalMl(profile?.current_weight_kg);
   const water = checkin.water_ml ?? 0;
-  const totals = calculateMealTotals(daily.logEntries);
-  const budget = (daily.goal?.daily_points_budget || 30) + earnedActivityPoints(daily.activityEntries);
-
-  const score = lifeScore({
-    pointsUsed: totals.points,
-    pointsBudget: budget,
-    foodLogged: daily.logEntries.length > 0,
-    waterMl: water,
-    waterGoalMl: goal,
-    sleepHours: checkin.sleep_hours ?? null,
-    steps: checkin.steps ?? null,
-    activeMinutes: daily.activityEntries.reduce((s, a) => s + a.duration_min, 0),
-    habitsDone: life.habitsDoneToday,
-    habitsTotal: life.habits.length,
-  });
+  const hasWaterRoutine = life.preferences.routine_keys.includes('water');
 
   useEffect(() => {
     setStepsInput(checkin.steps != null ? String(checkin.steps) : '');
@@ -66,44 +53,33 @@ export default function LifestylePage() {
         </div>
       </div>
 
-      {/* Score */}
-      <Card className="p-5 rounded-2xl mb-4">
-        <div className="flex items-center gap-4 mb-4">
-          <ScoreRing score={score.score} size={80} />
-          <div>
-            <p className="font-semibold">Livsstilspoäng</p>
-            <p className="text-xs text-muted-foreground">Hur balanserad dagen är – mat, vatten, sömn, rörelse och vanor.</p>
-          </div>
+      <Card className="p-5 rounded-2xl mb-4 space-y-2">
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="font-semibold">Mina rutiner</h2>
+          {!editing && <Button variant="outline" className="min-h-11" disabled={life.loading} onClick={() => setEditing(true)}>Välj rutiner</Button>}
         </div>
-        <div className="space-y-2">
-          {score.parts.map((p) => (
-            <div key={p.key} className="flex items-center gap-3 text-sm">
-              <span className="w-16 text-muted-foreground">{p.label}</span>
-              <div className="flex-1 h-2 rounded-full bg-muted overflow-hidden">
-                <div className="h-full bg-primary rounded-full" style={{ width: `${(p.value / p.max) * 100}%` }} />
-              </div>
-              <span className="w-12 text-right text-xs">{p.value}/{p.max}</span>
-            </div>
-          ))}
-        </div>
+        {editing && !life.loading ? <RoutineSettings life={life} onClose={() => setEditing(false)} /> :
+          <RoutineList life={life} foodLogged={daily.logEntries.length > 0} editable />}
       </Card>
+
+      <MovementWeekCard date={date} />
 
       {/* Water */}
       <Card className="p-5 rounded-2xl mb-4">
         <div className="flex items-center gap-2 mb-3">
           <Droplets className="h-4 w-4 text-chart-2" />
           <h2 className="font-semibold flex-1">Vatten</h2>
-          <span className="text-sm text-muted-foreground">mål {(goal / 1000).toFixed(2).replace('.', ',')} l</span>
+          {hasWaterRoutine && <span className="text-sm text-muted-foreground">Mål {life.preferences.routine_water_glasses} glas</span>}
         </div>
         <div className="flex items-center justify-between">
-          <Button variant="outline" size="icon" className="rounded-xl h-12 w-12" onClick={() => life.updateCheckin({ water_ml: Math.max(water - GLASS_ML, 0) })}>
+          <Button variant="outline" size="icon" aria-label="Ta bort ett glas vatten" disabled={life.loading || life.saving || water === 0} className="rounded-xl h-12 w-12" onClick={() => life.updateCheckin({ water_ml: Math.max(water - GLASS_ML, 0) })}>
             <Minus className="h-5 w-5" />
           </Button>
           <div className="text-center">
             <p className="text-3xl font-bold">{water / GLASS_ML}</p>
             <p className="text-xs text-muted-foreground">glas à 2,5 dl</p>
           </div>
-          <Button size="icon" className="rounded-xl h-12 w-12" onClick={() => life.updateCheckin({ water_ml: water + GLASS_ML })}>
+          <Button size="icon" aria-label="Lägg till ett glas vatten" disabled={life.loading || life.saving} className="rounded-xl h-12 w-12" onClick={() => life.updateCheckin({ water_ml: water + GLASS_ML })}>
             <Plus className="h-5 w-5" />
           </Button>
         </div>
@@ -116,15 +92,16 @@ export default function LifestylePage() {
           <h2 className="font-semibold flex-1">Sömn i natt</h2>
           <span className="text-lg font-bold">{checkin.sleep_hours != null ? `${String(checkin.sleep_hours).replace('.', ',')} h` : '–'}</span>
         </div>
-        <input
-          type="range"
-          min={3}
-          max={12}
-          step={0.5}
-          value={checkin.sleep_hours ?? 7.5}
-          onChange={(e) => life.updateCheckin({ sleep_hours: parseFloat(e.target.value) })}
-          className="w-full accent-[hsl(var(--primary))]"
-        />
+        <form className="flex items-end gap-2" onSubmit={async (event) => {
+          event.preventDefault();
+          if (sleepInput && await life.updateCheckin({ sleep_hours: Number(sleepInput) })) setSleepInput('');
+        }}>
+          <label className="flex-1 text-sm">Sömntid i timmar
+            <Input required type="number" inputMode="decimal" min={0} max={24} step={0.5}
+              value={sleepInput} placeholder={checkin.sleep_hours?.toString()} onChange={(event) => setSleepInput(event.target.value)} />
+          </label>
+          <Button className="min-h-11" variant="outline" disabled={life.loading || life.saving || !sleepInput}>Spara</Button>
+        </form>
         <p className="text-xs text-muted-foreground mt-3 mb-2">Hur sov du?</p>
         <ScaleButtons value={checkin.sleep_quality ?? null} labels={['Dåligt', '', 'Okej', '', 'Mycket bra']} onChange={(v) => life.updateCheckin({ sleep_quality: v })} />
       </Card>
@@ -161,7 +138,7 @@ export default function LifestylePage() {
             className="h-11 rounded-xl"
             onClick={() => {
               const n = parseInt(stepsInput.replace(/\s/g, ''));
-              if (Number.isFinite(n)) life.updateCheckin({ steps: n }).then(() => toast.success('Steg sparade'));
+              if (Number.isFinite(n) && n >= 0) life.updateCheckin({ steps: n }).then((saved) => { if (saved) toast.success('Steg sparade'); });
             }}
           >
             Spara
@@ -171,28 +148,19 @@ export default function LifestylePage() {
 
       {/* Habits */}
       <Card className="p-5 rounded-2xl mb-4">
-        <h2 className="font-semibold mb-3">Vanor</h2>
-        {life.habits.length === 0 && <p className="text-sm text-muted-foreground mb-3">Små vanor gör stor skillnad. Välj en eller två att börja med.</p>}
+        <h2 className="font-semibold mb-3">Egna vanor</h2>
+        {life.habits.length === 0 && <p className="text-sm text-muted-foreground mb-3">Lägg till en egen vana för att kunna välja den som rutin.</p>}
         <div className="space-y-2 mb-3">
-          {life.habits.map((h) => {
-            const done = life.habitDates[h.id]?.includes(date);
-            const s = life.streakFor(h.id);
-            return (
-              <div key={h.id} className="flex items-center gap-3">
-                <button
-                  onClick={() => life.toggleHabit(h.id)}
-                  className={cn('flex-1 flex items-center gap-3 p-3 rounded-xl border-2 text-left text-sm', done ? 'border-primary bg-primary-lighter' : 'border-border')}
-                >
-                  <span className="text-lg">{h.icon ?? '✅'}</span>
-                  <span className="flex-1">{h.name}</span>
-                  {s > 0 && <span className="text-xs font-semibold text-primary">🔥 {s}</span>}
-                </button>
-                <button onClick={() => life.removeHabit(h.id)} className="p-2 text-muted-foreground" aria-label="Ta bort vana">
-                  <Trash2 className="h-4 w-4" />
-                </button>
-              </div>
-            );
-          })}
+          {life.habits.map((habit) => (
+            <div key={habit.id} className="flex min-h-11 items-center gap-3 text-sm">
+              <span aria-hidden>{habit.icon ?? '✅'}</span>
+              <span className="flex-1">{habit.name}</span>
+              <button onClick={() => life.removeHabit(habit.id)} disabled={life.saving}
+                className="grid size-11 place-items-center text-muted-foreground" aria-label={`Ta bort vanan ${habit.name}`}>
+                <Trash2 className="h-4 w-4" />
+              </button>
+            </div>
+          ))}
         </div>
         {unusedSuggestions.length > 0 && (
           <div className="flex flex-wrap gap-2 mb-3">
@@ -208,9 +176,9 @@ export default function LifestylePage() {
           <Button
             variant="outline"
             className="h-11 rounded-xl"
-            onClick={() => {
-              life.addHabit(newHabit);
-              setNewHabit('');
+            disabled={life.loading || life.saving || !newHabit.trim()}
+            onClick={async () => {
+              if (await life.addHabit(newHabit)) setNewHabit('');
             }}
           >
             Lägg till

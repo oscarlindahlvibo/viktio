@@ -1,8 +1,10 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useAuth } from '@/components/providers/auth-provider';
 import { supabase } from '@/lib/supabase/client';
 import { ageBlockReason, goalPolicy, type PauseReason } from '@/lib/safety';
 import { computeGoals, saveGoals } from '@/lib/goals';
+import { syncWeightReminderPause } from '@/lib/reminders';
+import { toast } from 'sonner';
 
 export function usePointsPause() {
   const { profile, user, refreshProfile } = useAuth();
@@ -22,6 +24,17 @@ export function usePointsPause() {
     today,
   });
   const pointsPaused = !policy.allowed || !saved || saved.points_paused !== false;
+
+  const ready = !!saved && saved.points_paused !== undefined;
+  const userId = user?.id;
+  useEffect(() => {
+    if (!ready || !userId) return;
+    let active = true;
+    void syncWeightReminderPause(userId, pointsPaused).catch(() => {
+      if (active) toast.error('Kunde inte uppdatera vägningspåminnelsen.', { id: 'weight-reminder-pause' });
+    });
+    return () => { active = false; };
+  }, [ready, userId, pointsPaused]);
 
   async function setPaused(paused: boolean) {
     if (!saved || saving || (!paused && !policy.allowed)) return;
@@ -52,5 +65,5 @@ export function usePointsPause() {
     }
   }
 
-  return { pointsPaused, pauseReason: saved?.pause_reason, policy, ageReason, saving, setPaused, ready: !!saved && saved.points_paused !== undefined };
+  return { pointsPaused, pauseReason: saved?.pause_reason, policy, ageReason, saving, setPaused, ready };
 }

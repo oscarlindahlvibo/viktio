@@ -1,10 +1,13 @@
 import { supabase } from '@/lib/supabase/client';
 import { callFunction } from '@/lib/api';
 import { toLocalDate } from '@/lib/dates';
+import { starterWeek, STARTER_KEY, type StarterEnrollment } from '@/lib/starter-program';
 
 export const PRIVACY_POLICY_VERSION = '2026-10-29';
 
 // Child rows are included through their owner table's foreign-key relationship.
+// All profile, check-in and program columns are exported, including routine choices,
+// daily completion, and the current Kom igång week and postponed date.
 export const PERSONAL_TABLES = [
   { table: 'profiles', owner: 'id' },
   { table: 'user_goals', owner: 'user_id' },
@@ -45,6 +48,15 @@ export async function collectMyData(userId: string, email?: string) {
     }
     data[exportKey] = rows;
   }
+  const programs = data.training_programs as (StarterEnrollment & { program_key: string })[];
+  const starter = programs.find((program) => program.program_key === STARTER_KEY);
+  const status = starter && starterWeek(starter, toLocalDate());
+  data.kom_igang = status ? {
+    week: status.week + 1,
+    completed_sessions_this_week: status.slot,
+    completed_program: status.week === 3 && status.requiredDone,
+    deferred_until: status.deferredUntil,
+  } : null;
   return data;
 }
 

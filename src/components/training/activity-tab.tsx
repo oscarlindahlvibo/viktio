@@ -6,8 +6,8 @@ import { useAuth } from '@/components/providers/auth-provider';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { cn } from '@/lib/utils';
-import { ACTIVITIES, activityPoints, estimateKcal, metFor, type Intensity } from '@/lib/activity';
-import { formatPoints } from '@/lib/points';
+import { ACTIVITIES, estimateKcal, metFor, NO_ACTIVITY_BONUS, summarizeMovement, type Intensity } from '@/lib/activity';
+import { MovementWeekCard } from './movement-week-card';
 import type { ActivityLogEntry } from '@/lib/types';
 import { toLocalDate } from '@/lib/dates';
 
@@ -17,10 +17,12 @@ const INTENSITY_OPTIONS = [
   { value: 'high', label: 'Hög' },
 ] as const;
 
-export function ActivityTab({ pointsPaused }: { pointsPaused: boolean }) {
+export function ActivityTab() {
   const { user, profile } = useAuth();
   const [activities, setActivities] = useState<ActivityLogEntry[]>([]);
   const [loading, setLoading] = useState(true);
+  const [revision, setRevision] = useState(0);
+  const [saving, setSaving] = useState(false);
   const [showAdd, setShowAdd] = useState(false);
   const [activityName, setActivityName] = useState('Promenad');
   const [duration, setDuration] = useState('30');
@@ -46,8 +48,9 @@ export function ActivityTab({ pointsPaused }: { pointsPaused: boolean }) {
   }, [user]);
 
   const handleAddActivity = async () => {
-    if (!user || !duration) return;
-    const dur = parseInt(duration);
+    const dur = Number(duration);
+    if (!user || saving || !Number.isInteger(dur) || dur <= 0) return;
+    setSaving(true);
     const kcal = estimateKcal(metFor(activityName), profile?.current_weight_kg ?? 75, dur, intensity);
 
     const { error } = await supabase.from('activity_log').insert({
@@ -57,16 +60,17 @@ export function ActivityTab({ pointsPaused }: { pointsPaused: boolean }) {
       distance_km: distance ? parseFloat(distance) : null,
       intensity,
       estimated_kcal: kcal,
-      bonus_points: activityPoints(kcal),
+      bonus_points: NO_ACTIVITY_BONUS,
       source: 'manual',
       logged_at: today,
     });
 
+    setSaving(false);
     if (error) {
       toast.error('Kunde inte lägga till');
     } else {
-      const bonus = pointsPaused ? '' : ` +${formatPoints(activityPoints(kcal))} poäng`;
-      toast.success(`${activityName} tillagd.${bonus}`);
+      toast.success(`${activityName} sparad`);
+      setRevision((value) => value + 1);
       setShowAdd(false);
       setDuration('30');
       setDistance('');
@@ -75,18 +79,23 @@ export function ActivityTab({ pointsPaused }: { pointsPaused: boolean }) {
   };
 
   const handleDelete = async (id: string) => {
-    await supabase.from('activity_log').delete().eq('id', id);
+    const { error } = await supabase.from('activity_log').delete().eq('id', id);
+    if (error) return toast.error('Kunde inte ta bort aktiviteten');
+    setRevision((value) => value + 1);
     loadActivities();
     toast.success('Borttagen');
   };
 
-  const totalKcal = activities.reduce((sum, a) => sum + a.estimated_kcal, 0);
-  const totalMin = activities.reduce((sum, a) => sum + a.duration_min, 0);
+  const { minutes: totalMin, kcal: totalKcal } = summarizeMovement(activities);
 
   return (
     <>
+    <p className="text-sm text-muted-foreground mb-4">
+      Rörelse räknas inte om till matpoäng. Den gör nytta ändå: för hjärtat, humöret och sömnen.
+    </p>
+    <MovementWeekCard editable revision={revision} />
     {/* Summary */}
-    {activities.length > 0 && (
+    {totalMin > 0 && (
       <div className="grid grid-cols-2 gap-3 mb-4">
         <div className="rounded-2xl bg-card border border-border p-4 text-center">
           <p className="text-xs text-muted-foreground mb-1">Total tid</p>
@@ -94,7 +103,7 @@ export function ActivityTab({ pointsPaused }: { pointsPaused: boolean }) {
         </div>
         <div className="rounded-2xl bg-card border border-border p-4 text-center">
           <p className="text-xs text-muted-foreground mb-1">Uppskattad energi</p>
-          <p className="text-2xl font-bold text-primary">{Math.round(totalKcal)}</p>
+          <p className="text-2xl font-bold text-primary">cirka {Math.round(totalKcal)} kcal</p>
         </div>
       </div>
     )}
@@ -123,12 +132,11 @@ export function ActivityTab({ pointsPaused }: { pointsPaused: boolean }) {
             </div>
             <div className="flex-1">
               <p className="font-medium text-sm">{a.activity}</p>
-              <p className="text-xs text-muted-foreground flex items-center gap-2">
+              {a.source !== 'health_steps' && <p className="text-xs text-muted-foreground flex items-center gap-2">
                 <span className="flex items-center gap-1"><Clock className="h-3 w-3" />{a.duration_min} min</span>
-                <span className="flex items-center gap-1"><Flame className="h-3 w-3" />{Math.round(a.estimated_kcal)} kcal</span>
+                <span className="flex items-center gap-1"><Flame className="h-3 w-3" />cirka {Math.round(a.estimated_kcal)} kcal</span>
                 {a.distance_km && <span>• {a.distance_km} km</span>}
-                {!pointsPaused && a.bonus_points > 0 && <span className="text-primary font-medium">+{formatPoints(a.bonus_points)} poäng</span>}
-              </p>
+              </p>}
             </div>
             <button
               onClick={() => handleDelete(a.id)}
@@ -180,6 +188,7 @@ export function ActivityTab({ pointsPaused }: { pointsPaused: boolean }) {
               <label className="text-sm font-medium">Varaktighet (min)</label>
               <Input
                 type="number"
+                min={1}
                 value={duration}
                 onChange={(e) => setDuration(e.target.value)}
                 className="h-12 rounded-xl"
@@ -217,7 +226,7 @@ export function ActivityTab({ pointsPaused }: { pointsPaused: boolean }) {
               </div>
             </div>
 
-            <Button onClick={handleAddActivity} className="w-full h-12 rounded-xl">
+            <Button disabled={saving || !Number.isInteger(Number(duration)) || Number(duration) <= 0} onClick={handleAddActivity} className="w-full h-12 rounded-xl">
               Lägg till
             </Button>
           </div>

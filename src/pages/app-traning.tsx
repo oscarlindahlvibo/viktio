@@ -1,4 +1,4 @@
-import { usePointsPause } from '@/components/safety/use-points-pause';
+import { StarterProgramCard } from '@/components/training/starter-program-card';
 import { useState } from 'react';
 import { cn } from '@/lib/utils';
 import { ActivityTab } from '@/components/training/activity-tab';
@@ -16,9 +16,9 @@ const TABS = [
 type Tab = (typeof TABS)[number]['key'];
 
 export default function TrainingPage() {
-  const { pointsPaused } = usePointsPause();
   const [tab, setTab] = useState<Tab>('today');
-  const { program, nextDay } = useActiveProgram();
+  const activeProgram = useActiveProgram();
+  const { program, starter, userId, nextDay, reload, loading, failed } = activeProgram;
 
   return (
     <div className="px-4 pt-6 pb-4 min-h-screen">
@@ -38,18 +38,20 @@ export default function TrainingPage() {
 
       {tab === 'today' && (
         <>
-          {program ? (
+          {starter && userId ? (
+            <StarterProgramCard key={starter.next_day} plan={starter} userId={userId} reload={reload} />
+          ) : program ? (
             <NextSessionCard program={program} nextDay={nextDay} />
-          ) : (
+          ) : failed ? <p className="text-sm text-muted-foreground mb-4">Programmet kunde inte hämtas.</p> : !loading && (
             <button onClick={() => setTab('program')} className="w-full rounded-2xl border border-dashed border-primary/40 bg-primary-lighter p-4 mb-4 text-left">
               <p className="font-semibold text-primary">Välj ett träningsprogram</p>
               <p className="text-xs text-primary/70">Färdiga program för hemma och gym – med pass, vilotimer och viktförslag.</p>
             </button>
           )}
-          <ActivityTab pointsPaused={pointsPaused} />
+          <ActivityTab />
         </>
       )}
-      {tab === 'program' && <ProgramTab />}
+      {tab === 'program' && <ProgramTab activeProgram={activeProgram} />}
       {tab === 'exercises' && <ExerciseLibrary />}
       {tab === 'history' && <HistoryTab />}
     </div>
