@@ -38,11 +38,19 @@ export function createFoodSearchHandler(
     if (local?.length >= 30) return json({ results: local });
 
     // Prefer products sold in Sweden; top up with global results when there are few.
-    let products = await searchOFF(`${query} countries_tags:"en:sweden"`, 30);
-    if (products.length < 10) {
-      const seen = new Set(products.map((p) => p.code));
-      const global = await searchOFF(query, 30);
-      products = products.concat(global.filter((p) => !seen.has(p.code)));
+    // When Open Food Facts is unavailable, local hits are still returned; the error
+    // status is only used when there is nothing at all to show.
+    let products: Record<string, unknown>[];
+    try {
+      products = await searchOFF(`${query} countries:"en:sweden"`, 30).catch(() => []);
+      if (products.length < 10) {
+        const seen = new Set(products.map((p) => p.code));
+        const global = await searchOFF(query, 30);
+        products = products.concat(global.filter((p) => !seen.has(p.code)));
+      }
+    } catch (err) {
+      if (local?.length) return json({ results: local, partial: true });
+      throw err;
     }
 
     const results = products

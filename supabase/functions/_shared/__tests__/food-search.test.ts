@@ -27,3 +27,21 @@ it('does not request OFF when the local result page is full',async()=>{
   const handler=createFoodSearchHandler(async()=>Array.from({length:30},(_,i)=>({id:String(i)})),fetcher);
   expect((await handler(request({q:'mjölk'}))).status).toBe(200);expect(fetcher).not.toHaveBeenCalled();
 });
+it('keeps local hits when Open Food Facts fails and uses the countries filter',async()=>{
+  const fetcher=vi.fn().mockResolvedValue(new Response('',{status:400}));
+  const handler=createFoodSearchHandler(async()=>[{id:'local',name:'Kvarg',barcode:null}],fetcher);
+  const response=await handler(request({q:'kvarg'}));
+  expect(response.status).toBe(200);
+  const body=await response.json();
+  expect(body.results.map((r:{id:string})=>r.id)).toEqual(['local']);
+  expect(body.partial).toBe(true);
+  expect(decodeURIComponent(String(fetcher.mock.calls[0][0]))).toContain('countries:"en:sweden"');
+});
+it('falls back to the global search when the Sweden-filtered search fails',async()=>{
+  const fetcher=vi.fn()
+    .mockResolvedValueOnce(new Response('',{status:400}))
+    .mockImplementationOnce(async()=>Response.json({hits:[{code:'9',product_name:'Kvarg',nutriments:{'energy-kcal_100g':60}}]}));
+  const response=await createFoodSearchHandler(async()=>[],fetcher)(request({q:'kvarg'}));
+  expect(response.status).toBe(200);
+  expect((await response.json()).results).toHaveLength(1);
+});
