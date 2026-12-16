@@ -1,4 +1,4 @@
-import { toLocalDate } from './dates';
+import { shiftLocalDate, toLocalDate } from './dates';
 import type { MealType, Recipe } from './types';
 
 export const MEALS: Record<MealType, string> = {
@@ -57,6 +57,12 @@ export function formatLogDate(date: string) {
   return `${day.charAt(0).toUpperCase()}${day.slice(1)} ${calendar.format(parsed).replace(/\.$/, '')}`;
 }
 
+export function formatDiaryDate(date: string, today = toLocalDate()) {
+  if (date === today) return 'Idag';
+  if (date === shiftLocalDate(today, -1)) return 'Igår';
+  return formatLogDate(date);
+}
+
 export function formatLogContext({ date, meal }: LogContext) {
   return `${formatLogDate(date)} · ${MEALS[meal]}`;
 }
@@ -74,7 +80,7 @@ export function recipeLogAmounts(recipe: RecipeNutrition, portions: number) {
     carbohydrate_g: recipe.carbs_per_serving * portions,
     fat_g: recipe.fat_per_serving * portions,
     fiber_g: recipe.fiber_per_serving * portions,
-    points: Math.round(recipe.total_points / Math.max(recipe.servings, 1) * portions * 10) / 10,
+    points: recipe.total_points / Math.max(recipe.servings, 1) * portions,
   };
 }
 

@@ -1,4 +1,6 @@
 
+import { usePointsPause } from '@/components/safety/use-points-pause';
+import { FavoriteButton, useFoodFavorites } from '@/components/food/favorites';
 import { useState, useEffect } from 'react';
 import { useParams, useRouter, useSearchParams } from '@/lib/navigation';
 import { supabase } from '@/lib/supabase/client';
@@ -22,6 +24,8 @@ export default function RecipeDetailPage() {
   const params = useParams();
   const router = useRouter();
   const { user } = useAuth();
+  const { pointsPaused } = usePointsPause();
+  const favorites = useFoodFavorites();
   const recipeId = params.id as string;
   const [recipe, setRecipe] = useState<(Recipe & { unmatched_count?: number }) | null>(null);
   const [ingredients, setIngredients] = useState<RecipeIngredient[]>([]);
@@ -100,9 +104,9 @@ export default function RecipeDetailPage() {
       && (ingredient.food_id || !isSectionHeading(ingredient.raw_text ?? '')),
   );
   const ingredientWarning = hasUnmatched
-    ? 'Några ingredienser kunde inte räknas. Poängen kan vara för låg.'
+    ? pointsPaused ? 'Några ingredienser kunde inte matchas.' : 'Några ingredienser kunde inte räknas. Poängen kan vara för låg.'
     : ingredients.some((ingredient) => ingredient.confidence === 'low')
-      ? 'Poängen baseras delvis på uppskattade värden.'
+      ? pointsPaused ? 'Vissa ingredienser bygger på uppskattningar.' : 'Poängen baseras delvis på uppskattade värden.'
       : null;
   const totalTime = (recipe.prep_time_min || 0) + (recipe.cook_time_min || 0);
 
@@ -137,6 +141,7 @@ export default function RecipeDetailPage() {
         <div className="px-4 pt-4">
           {/* Meta info */}
           <div className="mb-4 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
+            <FavoriteButton favorites={favorites} target={{ column: 'recipe_id', id: recipe.id }} name={recipe.name} />
             <span className="flex items-center gap-1">
               <Clock className="h-4 w-4" />
               {totalTime} min
@@ -186,11 +191,11 @@ export default function RecipeDetailPage() {
             </div>
 
             <p className="mb-2 text-sm text-muted-foreground">Näringsvärden per portion</p>
-            <div className="grid grid-cols-4 gap-2 text-center">
-              <div className="rounded-xl bg-muted p-2">
+            <div className={`grid ${pointsPaused ? 'grid-cols-3' : 'grid-cols-4'} gap-2 text-center`}>
+              {!pointsPaused && <div className="rounded-xl bg-muted p-2">
                 <p className="text-xs text-muted-foreground">Poäng</p>
                 <p className="font-bold text-primary">{formatPoints(perPortion.points)}</p>
-              </div>
+              </div>}
               <div className="rounded-xl bg-muted p-2">
                 <p className="text-xs text-muted-foreground">kcal</p>
                 <p className="font-bold">{Math.round(perPortion.kcal)}</p>
@@ -230,10 +235,10 @@ export default function RecipeDetailPage() {
                       <p className="text-xs text-muted-foreground">
                         {scaledWeight > 0 ? `${Math.round(scaledWeight)} g` : 'Räknas inte'}
                         {ing.confidence === 'low' && ' • Kontrollera ingrediens'}
-                        {ing.confidence === 'unmatched' && ' • Hittades inte, räknas som 0'}
+                        {ing.confidence === 'unmatched' && ' • Hittades inte'}
                       </p>
                     </div>
-                    <span className="text-sm font-semibold">{formatPoints(scaledPoints)}</span>
+                    {!pointsPaused && <span className="text-sm font-semibold">{formatPoints(scaledPoints)}</span>}
                   </div>
                 );
               })}
@@ -306,13 +311,13 @@ export default function RecipeDetailPage() {
             <label className="mb-4 mt-4 block text-sm font-medium">
               Måltid
               <select value={meal} disabled={adding} onChange={(event) => setMeal(event.target.value as MealType)}
-                className="mt-1 block min-h-11 w-full rounded-xl border bg-background px-3">
+                className="mt-1 block min-h-[44px] w-full rounded-xl border bg-background px-3">
                 {Object.entries(MEALS).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
               </select>
             </label>
             {ingredientWarning && <p className="mb-3 text-sm text-warning">{ingredientWarning}</p>}
             <p className="font-medium">{formatLogContext(destination)}</p>
-            <p className="mb-4" aria-live="polite">{formatPoints(loggedAmounts.points)} poäng</p>
+            {!pointsPaused && <p className="mb-4" aria-live="polite">{formatPoints(loggedAmounts.points)} poäng</p>}
             <Button onClick={handleAddToDiary} disabled={adding} className="w-full rounded-2xl">
               {adding ? 'Sparar…' : 'Spara i dagboken'}
             </Button>

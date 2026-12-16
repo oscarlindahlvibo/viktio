@@ -1,13 +1,17 @@
 
-import { useState, useEffect, useMemo } from 'react';
+import { useEffect, useState } from 'react';
 import { supabase } from '@/lib/supabase/client';
 import type { FoodLogEntry, MealType } from '@/lib/types';
-import { X, Minus, Plus, Trash2, Bookmark, Check } from 'lucide-react';
+import { Minus, Plus, Trash2, Bookmark, Check } from 'lucide-react';
 import { toast } from 'sonner';
 import { cn } from '@/lib/utils';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { formatPoints } from '@/lib/points';
+import { usePointsPause } from '@/components/safety/use-points-pause';
+import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
+import { PortionPresets } from '@/components/food/portion-presets';
+import { portionGrams, scaleLogEntry } from '@/lib/food-log';
 
 interface EditLogEntrySheetProps {
   entry: FoodLogEntry;
@@ -23,49 +27,51 @@ const MEAL_OPTIONS: { value: MealType; label: string }[] = [
 ];
 
 export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntrySheetProps) {
+  const { pointsPaused } = usePointsPause();
+  const isRecipe = Boolean(entry.recipe_id);
   const [selectedMeal, setSelectedMeal] = useState<MealType>(entry.meal_type);
   const [amount, setAmount] = useState<number>(Number(entry.quantity) || 1);
-  const [unit, setUnit] = useState(entry.unit || 'g');
+  const [unit, setUnit] = useState(isRecipe ? 'portioner' : entry.unit || 'g');
   const [saving, setSaving] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [showSaveMeal, setShowSaveMeal] = useState(false);
   const [mealName, setMealName] = useState('');
   const [mealTypeForSave, setMealTypeForSave] = useState<MealType>(entry.meal_type);
 
-  const weightG = useMemo(() => {
-    if (unit === 'g' || unit === 'ml') return amount;
-    if (unit === 'piece') return amount * 60;
-    return amount * 100;
-  }, [unit, amount]);
+  const storedServing = Number(entry.nutrition_snapshot?.serving_size_g);
+  const loggedInWeight = entry.unit === 'g' || entry.unit === 'ml';
+  const [serving, setServing] = useState(storedServing > 0 ? storedServing : 100);
+  const [loadingServing, setLoadingServing] = useState(Boolean(entry.food_id && loggedInWeight && !(storedServing > 0)));
+  useEffect(() => {
+    if (!entry.food_id || !loggedInWeight || storedServing > 0) return;
+    let active = true;
+    void supabase.from('foods').select('serving_size_g, serving_description').eq('id', entry.food_id)
+      .maybeSingle().then(({ data }) => {
+        if (!active) return;
+        if (data) setServing(portionGrams(data));
+        setLoadingServing(false);
+      });
+    return () => { active = false; };
+  }, [entry.food_id, loggedInWeight, storedServing]);
 
-  // Scale nutrition based on new weight vs original
-  const originalWeight = Number(entry.weight_g) || 100;
-  const scale = weightG / originalWeight;
-
-  const scaledNutrition = useMemo(() => ({
-    kcal: Math.round(Number(entry.kcal) * scale),
-    protein: Math.round(Number(entry.protein_g) * scale),
-    carbs: Math.round(Number(entry.carbohydrate_g) * scale),
-    fat: Math.round(Number(entry.fat_g) * scale),
-    fiber: Math.round(Number(entry.fiber_g) * scale),
-    points: Math.round(Number(entry.points) * scale * 10) / 10,
-  }), [entry, scale, weightG]);
+  const originalQuantity = Number(entry.quantity) || 1;
+  const gramsPerPortion = loggedInWeight
+    ? serving
+    : Number(entry.weight_g) / originalQuantity || (entry.unit === 'piece' ? 60 : 100);
+  const scaledNutrition = scaleLogEntry(entry, amount, unit, gramsPerPortion);
+  const validAmount = Number.isFinite(amount) && amount > 0;
+  const isWeight = unit === 'g' || unit === 'ml';
+  const step = isWeight ? 25 : 0.5;
+  const unitLabel = unit === 'g' ? 'gram' : unit === 'piece' ? 'styck' : unit === 'ml' ? 'ml' : 'portioner';
 
   const handleSave = async () => {
+    if (!validAmount || saving || deleting) return;
     setSaving(true);
     const { error } = await supabase
       .from('food_log')
       .update({
         meal_type: selectedMeal,
-        quantity: amount,
-        unit,
-        weight_g: weightG,
-        kcal: scaledNutrition.kcal,
-        protein_g: scaledNutrition.protein,
-        carbohydrate_g: scaledNutrition.carbs,
-        fat_g: scaledNutrition.fat,
-        fiber_g: scaledNutrition.fiber,
-        points: scaledNutrition.points,
+        ...scaledNutrition,
       })
       .eq('id', entry.id);
 
@@ -91,7 +97,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
   };
 
   const handleSaveAsMeal = async () => {
-    if (!mealName) return;
+    if (!mealName.trim() || !validAmount || saving || deleting) return;
     setSaving(true);
 
     const { data: { user } } = await supabase.auth.getUser();
@@ -125,42 +131,33 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
       name: entry.name,
       quantity: amount,
       unit,
-      weight_g: weightG,
+      weight_g: scaledNutrition.weight_g,
       points: scaledNutrition.points,
       kcal: scaledNutrition.kcal,
-      protein_g: scaledNutrition.protein,
+      protein_g: scaledNutrition.protein_g,
     });
 
     setSaving(false);
     if (itemError) {
       toast.error('Kunde inte spara matvara');
     } else {
-      toast.success('Sparad som favorit');
+      toast.success('Måltiden sparades');
       setShowSaveMeal(false);
       setMealName('');
     }
   };
 
   const adjustAmount = (delta: number) => {
-    setAmount((a) => Math.max(1, Math.round((a + delta) * 10) / 10));
+    setAmount((value) => Math.max(isWeight ? 1 : 0.25, value + delta));
   };
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-end justify-center">
-      <div className="absolute inset-0 bg-black/40 animate-fade-in" onClick={onClose} />
-      <div className="relative w-full max-w-md bg-background rounded-t-3xl animate-slide-up max-h-[90vh] overflow-y-auto no-scrollbar pb-28">
-        <div className="flex justify-center pt-3 pb-1">
-          <div className="h-1.5 w-10 rounded-full bg-muted" />
-        </div>
-
-        <div className="px-5 pb-3 flex items-start justify-between">
-          <div className="flex-1">
-            <h2 className="text-lg font-bold">{entry.name}</h2>
-            <p className="text-xs text-muted-foreground">Redigera matlogg</p>
-          </div>
-          <button onClick={onClose} className="p-2 rounded-xl hover:bg-muted">
-            <X className="h-5 w-5" />
-          </button>
+    <Sheet open onOpenChange={(open) => { if (!open && !saving && !deleting) onClose(); }}>
+      <SheetContent side="bottom" aria-describedby={undefined}
+        className="mx-auto max-h-[90dvh] max-w-md overflow-y-auto rounded-t-3xl px-0 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+        <div className="px-5 pb-3 pr-16">
+          <SheetTitle>{entry.name}</SheetTitle>
+          <p className="text-xs text-muted-foreground">Redigera matlogg</p>
         </div>
 
         {/* Meal type */}
@@ -170,9 +167,10 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
             {MEAL_OPTIONS.map((m) => (
               <button
                 key={m.value}
+                aria-pressed={selectedMeal === m.value}
                 onClick={() => setSelectedMeal(m.value)}
                 className={cn(
-                  'py-2 rounded-xl text-sm font-medium border-2 transition-all',
+                  'min-h-[44px] py-2 rounded-xl text-sm font-medium border-2 transition-all',
                   selectedMeal === m.value
                     ? 'border-primary bg-primary text-white'
                     : 'border-border bg-card',
@@ -186,25 +184,47 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
 
         {/* Amount */}
         <div className="px-5 mb-4">
-          <p className="text-sm font-medium mb-2">Mängd ({unit})</p>
+          {!isRecipe && <label className="mb-3 block text-sm font-medium">
+            Enhet
+            <select value={unit} disabled={loadingServing} className="ml-2 min-h-[44px] rounded-xl border bg-background px-2"
+              onChange={(event) => {
+                const nextUnit = event.target.value;
+                const weight = scaledNutrition.weight_g ?? 0;
+                setAmount(nextUnit === 'g' || nextUnit === 'ml' ? weight : weight / gramsPerPortion);
+                setUnit(nextUnit);
+              }}>
+              <option value="g">gram</option>
+              {entry.unit === 'ml' && <option value="ml">ml</option>}
+              <option value="serving">portioner</option>
+              {entry.unit === 'piece' && <option value="piece">styck</option>}
+            </select>
+          </label>}
+          <p className="mb-2 text-sm font-medium">Mängd ({unitLabel})</p>
           <div className="flex items-center gap-3">
             <button
-              onClick={() => adjustAmount(unit === 'g' || unit === 'ml' ? -25 : -1)}
+              aria-label="Minska mängden" disabled={isRecipe && amount <= step}
+              onClick={() => adjustAmount(-step)}
               className="flex h-12 w-12 items-center justify-center rounded-xl bg-muted tap-scale"
             >
               <Minus className="h-5 w-5" />
             </button>
             <div className="flex-1 text-center">
               <input
+                aria-label={`Mängd i ${unitLabel}`}
                 type="number"
-                value={amount}
+                step="any"
+                min="0"
+                value={amount || ''}
                 onChange={(e) => setAmount(parseFloat(e.target.value) || 0)}
-                className="w-full text-center text-2xl font-bold bg-transparent outline-none"
+                className="min-h-[44px] w-full text-center text-2xl font-bold bg-transparent outline-none"
               />
-              <p className="text-xs text-muted-foreground">{weightG}g</p>
+              {scaledNutrition.weight_g != null && <p className="text-xs text-muted-foreground">
+                {scaledNutrition.weight_g.toLocaleString('sv-SE')} g
+              </p>}
             </div>
             <button
-              onClick={() => adjustAmount(unit === 'g' || unit === 'ml' ? 25 : 1)}
+              aria-label="Öka mängden"
+              onClick={() => adjustAmount(step)}
               className="flex h-12 w-12 items-center justify-center rounded-xl bg-muted tap-scale"
             >
               <Plus className="h-5 w-5" />
@@ -212,44 +232,50 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
           </div>
         </div>
 
+        <div className="mb-4 px-5">
+          <PortionPresets disabled={loadingServing} selected={isWeight ? 0 : amount} onSelect={(nextAmount) => {
+            setUnit(isRecipe ? 'portioner' : 'serving');
+            setAmount(nextAmount);
+          }} />
+        </div>
+
         {/* Nutrition summary */}
         <div className="mx-5 mb-4 rounded-2xl bg-muted p-4">
           <div className="flex items-center justify-between mb-3">
             <span className="text-sm font-medium">Näringsvärden</span>
-            <span className="text-xs text-muted-foreground">per {weightG}g</span>
+
           </div>
           <div className="grid grid-cols-4 gap-2 text-center">
             <div>
               <p className="text-xs text-muted-foreground">kcal</p>
-              <p className="font-bold">{scaledNutrition.kcal}</p>
+              <p className="font-bold">{Math.round(scaledNutrition.kcal)}</p>
             </div>
             <div>
               <p className="text-xs text-muted-foreground">protein</p>
-              <p className="font-bold">{scaledNutrition.protein}g</p>
+              <p className="font-bold">{Math.round(scaledNutrition.protein_g)} g</p>
             </div>
             <div>
               <p className="text-xs text-muted-foreground">kolh.</p>
-              <p className="font-bold">{scaledNutrition.carbs}g</p>
+              <p className="font-bold">{Math.round(scaledNutrition.carbohydrate_g)} g</p>
             </div>
             <div>
               <p className="text-xs text-muted-foreground">fett</p>
-              <p className="font-bold">{scaledNutrition.fat}g</p>
+              <p className="font-bold">{Math.round(scaledNutrition.fat_g)} g</p>
             </div>
           </div>
         </div>
 
-        {/* Points */}
-        <div className="px-5 mb-4">
+        {!pointsPaused && <div className="px-5 mb-4">
           <div className="flex items-center justify-between">
-            <span className="text-base font-semibold">Points</span>
-            <span className="text-3xl font-bold text-primary">{formatPoints(scaledNutrition.points)}</span>
+            <span className="text-base font-semibold">Poäng</span>
+            <span className="text-3xl font-bold text-primary" aria-live="polite">{formatPoints(scaledNutrition.points)}</span>
           </div>
-        </div>
+        </div>}
 
         {/* Save as favorite meal */}
         {showSaveMeal ? (
           <div className="mx-5 mb-4 rounded-2xl bg-card border border-border p-4 space-y-3 animate-scale-in">
-            <p className="text-sm font-medium">Spara som favoritmåltid</p>
+            <p className="text-sm font-medium">Spara måltid</p>
             <Input
               value={mealName}
               onChange={(e) => setMealName(e.target.value)}
@@ -263,7 +289,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
                   key={m.value}
                   onClick={() => setMealTypeForSave(m.value)}
                   className={cn(
-                    'py-2 rounded-xl text-xs font-medium border-2 transition-all',
+                    'min-h-[44px] py-2 rounded-xl text-xs font-medium border-2 transition-all',
                     mealTypeForSave === m.value
                       ? 'border-primary bg-primary text-white'
                       : 'border-border bg-card',
@@ -274,7 +300,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
               ))}
             </div>
             <div className="flex gap-2">
-              <Button onClick={handleSaveAsMeal} disabled={saving || !mealName} className="flex-1 rounded-xl">
+              <Button onClick={handleSaveAsMeal} disabled={saving || deleting || !mealName.trim() || !validAmount} className="flex-1 rounded-xl">
                 {saving ? 'Sparar...' : 'Spara'}
               </Button>
               <Button variant="outline" onClick={() => setShowSaveMeal(false)} className="rounded-xl">
@@ -288,7 +314,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
         <div className="px-5 pb-8 safe-bottom space-y-2">
           <button
             onClick={handleSave}
-            disabled={saving}
+            disabled={saving || deleting || !validAmount}
             className="w-full h-14 rounded-2xl bg-primary text-white font-semibold text-base flex items-center justify-center gap-2 tap-scale disabled:opacity-50"
           >
             {saving ? (
@@ -307,13 +333,13 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
               className="w-full h-12 rounded-2xl bg-card border border-border font-medium text-sm flex items-center justify-center gap-2 tap-scale"
             >
               <Bookmark className="h-4 w-4" />
-              Spara som favoritmåltid
+              Spara måltid
             </button>
           )}
 
           <button
             onClick={handleDelete}
-            disabled={deleting}
+            disabled={saving || deleting}
             className="w-full h-12 rounded-2xl bg-destructive/10 text-destructive font-medium text-sm flex items-center justify-center gap-2 tap-scale disabled:opacity-50"
           >
             {deleting ? (
@@ -326,7 +352,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
             )}
           </button>
         </div>
-      </div>
-    </div>
+      </SheetContent>
+    </Sheet>
   );
 }

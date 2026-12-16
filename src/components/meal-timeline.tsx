@@ -11,13 +11,17 @@ import { supabase } from '@/lib/supabase/client';
 import { toast } from 'sonner';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
-import { formatLogDate, withLogContext } from '@/lib/log-context';
+import { CopyYesterdayButton } from '@/components/food/diary-copy';
+import { withLogContext } from '@/lib/log-context';
 
 interface MealTimelineProps {
   meals: Record<string, FoodLogEntry[]>;
   onDelete: (id: string) => void;
   date: string;
   onUpdated?: () => void;
+  yesterdayMeals: MealType[];
+  copying: boolean;
+  onCopyYesterday: (meal: MealType) => void;
 }
 
 const MEAL_ICONS: Record<string, typeof Coffee> = {
@@ -27,7 +31,7 @@ const MEAL_ICONS: Record<string, typeof Coffee> = {
   snack: Apple,
 };
 
-export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineProps) {
+export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals, copying, onCopyYesterday }: MealTimelineProps) {
   const mealTypes: MealType[] = ['breakfast', 'lunch', 'dinner', 'snack'];
   const [editingEntry, setEditingEntry] = useState<FoodLogEntry | null>(null);
   const [savingMealType, setSavingMealType] = useState<string | null>(null);
@@ -89,7 +93,7 @@ export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineP
     if (itemsError) {
       toast.error('Kunde inte spara matvaror');
     } else {
-      toast.success('Sparad som favorit');
+      toast.success('Måltiden sparades');
       setSavingMealType(null);
       setMealName('');
     }
@@ -111,7 +115,7 @@ export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineP
                 </div>
                 <span className="font-semibold">{MEAL_LABELS[mealType]}</span>
               </div>
-              <span className="text-sm font-bold text-primary">{formatPoints(mealPoints)}</span>
+              <span className="text-sm font-bold text-primary">{formatPoints(mealPoints)} poäng</span>
             </div>
 
             {entries.length > 0 ? (
@@ -123,7 +127,7 @@ export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineP
                   >
                     <button
                       onClick={() => setEditingEntry(entry)}
-                      className="flex-1 min-h-11 min-w-0 text-left tap-scale"
+                      className="flex-1 min-h-[44px] min-w-0 text-left tap-scale"
                     >
                       <div className="flex items-center gap-1">
                         <p className="text-sm font-medium truncate">{entry.name}</p>
@@ -149,7 +153,7 @@ export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineP
               </div>
             ) : (
               <div className="px-4 pb-3">
-                <p className="text-xs text-muted-foreground py-1">Inget loggat · {formatLogDate(date)}</p>
+                <p className="text-xs text-muted-foreground py-1">Inget loggat</p>
               </div>
             )}
 
@@ -158,7 +162,7 @@ export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineP
                 <Input
                   value={mealName}
                   onChange={(e) => setMealName(e.target.value)}
-                  placeholder="Namn på favoritmåltid"
+                  placeholder="Namn på sparad måltid"
                   className="h-11 rounded-xl"
                   autoFocus
                 />
@@ -184,21 +188,24 @@ export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineP
             {entries.length > 0 && savingMealType !== mealType && (
               <button
                 onClick={() => { setSavingMealType(mealType); setMealName(`${MEAL_LABELS[mealType]} ${new Date(`${date}T12:00:00`).toLocaleDateString('sv-SE')}`); }}
-                className="flex items-center gap-1 min-h-11 px-4 py-2 text-xs font-medium text-muted-foreground border-t border-border/50 hover:bg-muted/50 transition-colors w-full"
+                className="flex items-center gap-1 min-h-[44px] px-4 py-2 text-xs font-medium text-muted-foreground border-t border-border/50 hover:bg-muted/50 transition-colors w-full"
               >
                 <Bookmark className="h-3 w-3" />
-                Spara som favoritmåltid
+                Spara måltid
               </button>
             )}
 
-            <Link
-              href={withLogContext('/app/mat/sok', { date, meal: mealType })}
-              aria-label={`Lägg till mat · ${MEAL_LABELS[mealType]}`}
-              className="flex items-center gap-1 min-h-11 px-4 py-2 text-xs font-medium text-primary border-t border-border/50 hover:bg-primary-lighter/50 transition-colors"
-            >
-              <Plus className="h-3 w-3" />
-              Lägg till
-            </Link>
+            <div className="flex flex-wrap items-center gap-x-1 border-t px-2">
+              <Link href={withLogContext('/app/mat/sok', { date, meal: mealType })}
+                aria-label={`Lägg till mat · ${MEAL_LABELS[mealType]}`}
+                className="inline-flex min-h-[44px] items-center gap-1 rounded-xl px-2 text-sm font-semibold text-primary hover:bg-muted">
+                <Plus className="h-4 w-4" />
+                Lägg till
+              </Link>
+              {yesterdayMeals.includes(mealType) && (
+                <CopyYesterdayButton meal={mealType} disabled={copying} onCopy={onCopyYesterday} />
+              )}
+            </div>
           </div>
         );
       })}
