@@ -30,7 +30,7 @@ export function useExercises() {
 
 export function ExerciseDetail({ exercise, onClose }: { exercise: Exercise; onClose: () => void }) {
   return (
-    <div className="fixed inset-0 z-[70] bg-black/40 flex items-end justify-center animate-fade-in" onClick={onClose}>
+    <div className="fixed inset-0 z-[70] bg-background/80 backdrop-blur-sm flex items-end justify-center animate-fade-in" onClick={onClose}>
       <div className="w-full max-w-md bg-background rounded-t-3xl p-5 pb-10 animate-slide-up max-h-[85vh] overflow-y-auto" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-start justify-between mb-2">
           <div>
@@ -39,7 +39,7 @@ export function ExerciseDetail({ exercise, onClose }: { exercise: Exercise; onCl
               {exercise.muscle_group} · {exercise.equipment || 'Inget'} · {exercise.level ? LEVEL_LABELS[exercise.level] : ''}
             </p>
           </div>
-          <button onClick={onClose} className="p-2 rounded-xl hover:bg-muted">
+          <button onClick={onClose} aria-label="Stäng" className="grid size-11 shrink-0 place-items-center rounded-xl hover:bg-muted">
             <X className="h-5 w-5" />
           </button>
         </div>
@@ -48,7 +48,7 @@ export function ExerciseDetail({ exercise, onClose }: { exercise: Exercise; onCl
         <ol className="space-y-2">
           {exercise.instructions.map((step, i) => (
             <li key={i} className="flex gap-3 text-sm">
-              <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-primary-lighter text-primary text-xs font-bold">{i + 1}</span>
+              <span className="grid size-6 shrink-0 place-items-center rounded-full bg-muted text-xs font-medium tabular-nums text-muted-foreground" aria-hidden>{i + 1}</span>
               <span>{step}</span>
             </li>
           ))}
@@ -78,14 +78,15 @@ export function ExerciseLibrary({ onPick }: { onPick?: (exercise: Exercise) => v
     <div>
       <div className="relative mb-3">
         <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-        <Input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Sök övning eller muskel" className="pl-9 h-11 rounded-xl" />
+        <Input aria-label="Sök övning eller muskel" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Sök övning eller muskel" className="pl-9 h-11 rounded-xl" />
       </div>
       <div className="flex gap-2 mb-3 overflow-x-auto no-scrollbar">
         {['all', ...Object.keys(CATEGORY_LABELS)].map((c) => (
           <button
             key={c}
             onClick={() => setCategory(c)}
-            className={cn('px-3 py-1.5 rounded-full text-xs font-medium border whitespace-nowrap', category === c ? 'bg-foreground text-background border-foreground' : 'border-border')}
+            aria-pressed={category === c}
+            className={cn('min-h-11 whitespace-nowrap rounded-full px-3 text-sm font-medium', category === c ? 'bg-brand-soft font-semibold text-foreground' : 'text-muted-foreground hover:bg-muted')}
           >
             {c === 'all' ? 'Alla' : CATEGORY_LABELS[c]}
           </button>
@@ -96,7 +97,7 @@ export function ExerciseLibrary({ onPick }: { onPick?: (exercise: Exercise) => v
           <button
             key={ex.id}
             onClick={() => (onPick ? onPick(ex) : setSelected(ex))}
-            className="w-full text-left p-3 rounded-2xl bg-card border border-border flex items-center justify-between gap-3"
+            className="w-full text-left p-3 rounded-3xl bg-card text-card-foreground shadow-card flex items-center justify-between gap-3"
           >
             <div>
               <p className="font-medium text-sm">{ex.name}</p>

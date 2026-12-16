@@ -21,20 +21,21 @@ export default function TrainingPage() {
   const { program, starter, userId, nextDay, reload, loading, failed } = activeProgram;
 
   return (
-    <div className="px-4 pt-6 pb-4 min-h-screen">
-      <h1 className="text-2xl font-bold mb-4">Träning</h1>
+    <div className="mx-auto min-h-screen max-w-xl px-4 pb-8 pt-8">
+      <h1 className="mb-6 text-[2rem] font-semibold leading-tight tracking-tight">Träning</h1>
 
-      <div className="grid grid-cols-4 gap-1 mb-4 rounded-xl bg-muted p-1">
+      <nav aria-label="Träningsvyer" className="mb-6 grid grid-cols-4 gap-1 rounded-2xl bg-muted p-1">
         {TABS.map((t) => (
           <button
             key={t.key}
             onClick={() => setTab(t.key)}
-            className={cn('py-2 rounded-lg text-sm font-medium transition-all', tab === t.key ? 'bg-background shadow-sm' : 'text-muted-foreground')}
+            aria-pressed={tab === t.key}
+            className={cn('min-h-11 rounded-xl text-sm font-medium transition-colors', tab === t.key ? 'bg-card font-semibold text-brand shadow-card' : 'text-muted-foreground hover:text-foreground')}
           >
             {t.label}
           </button>
         ))}
-      </div>
+      </nav>
 
       {tab === 'today' && (
         <>
@@ -43,9 +44,9 @@ export default function TrainingPage() {
           ) : program ? (
             <NextSessionCard program={program} nextDay={nextDay} />
           ) : failed ? <p className="text-sm text-muted-foreground mb-4">Programmet kunde inte hämtas.</p> : !loading && (
-            <button onClick={() => setTab('program')} className="w-full rounded-2xl border border-dashed border-primary/40 bg-primary-lighter p-4 mb-4 text-left">
-              <p className="font-semibold text-primary">Välj ett träningsprogram</p>
-              <p className="text-xs text-primary/70">Färdiga program för hemma och gym – med pass, vilotimer och viktförslag.</p>
+            <button onClick={() => setTab('program')} className="mb-6 w-full space-y-2 rounded-3xl bg-surface p-6 text-left text-foreground shadow-card">
+              <span className="block text-lg font-semibold">Välj ett träningsprogram</span>
+              <span className="block text-sm text-muted-foreground">Färdiga program för hemma och gym – med pass, vilotimer och viktförslag.</span>
             </button>
           )}
           <ActivityTab />

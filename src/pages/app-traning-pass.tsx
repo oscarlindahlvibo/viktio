@@ -5,6 +5,7 @@ import { toast } from 'sonner';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
 import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
 import { useRouter, useSearchParams } from '@/lib/navigation';
 import { cn } from '@/lib/utils';
 import { estimateKcal, NO_ACTIVITY_BONUS } from '@/lib/activity';
@@ -281,9 +282,9 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
 
   if (summary) {
     return (
-      <div className="px-4 pt-16 pb-8 text-center">
-        <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white">
-          <Check className="h-8 w-8" />
+      <div className="mx-auto max-w-xl px-4 pb-8 pt-16 text-center">
+        <div className="mx-auto mb-4 grid size-12 place-items-center rounded-full bg-surface shadow-card">
+          <Check className="size-5 text-brand" aria-hidden />
         </div>
         <h1 className="text-2xl font-bold mb-1">Passet är sparat.</h1>
         <div className="mt-4 grid grid-cols-2 gap-3 mb-6">
@@ -291,9 +292,9 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
           <Stat label="Uppskattad energi" value={summary.kcal == null ? '–' : `cirka ${summary.kcal} kcal`} />
         </div>
         {summary.records.length > 0 && (
-          <div className="rounded-2xl bg-primary-lighter p-4 mb-6 text-left">
-            <p className="font-semibold text-primary flex items-center gap-2 mb-1"><Trophy className="h-4 w-4" />Nya personliga rekord</p>
-            <p className="text-sm text-primary/80">{summary.records.join(', ')}</p>
+          <div className="mb-6 rounded-3xl bg-card p-4 text-left text-card-foreground shadow-card">
+            <p className="mb-1 flex items-center gap-2 font-semibold"><Trophy className="size-4 text-muted-foreground" aria-hidden />Nya personliga rekord</p>
+            <p className="text-sm text-muted-foreground">{summary.records.join(', ')}</p>
           </div>
         )}
         {draft?.payload && (
@@ -308,7 +309,7 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
   if (!draft) {
     return (
       <div className="flex min-h-screen items-center justify-center">
-        <Loader2 className="h-8 w-8 animate-spin text-primary" />
+        <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />
       </div>
     );
   }
@@ -324,27 +325,27 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
   const restLeft = rest ? Math.max(0, Math.ceil((rest.endsAt - now) / 1000)) : 0;
 
   return (
-    <div className="px-4 pt-6 pb-40">
+    <div className="mx-auto max-w-xl px-4 pb-56 pt-8">
       <div className="flex items-center justify-between mb-4">
-        <button onClick={returnToPreviousPage} disabled={saving} className="p-2 -ml-2 rounded-xl hover:bg-muted" aria-label="Tillbaka">
+        <button onClick={returnToPreviousPage} disabled={saving} className="grid size-11 shrink-0 place-items-center rounded-xl hover:bg-muted" aria-label="Tillbaka">
           <ChevronLeft className="h-5 w-5" />
         </button>
         <div className="text-center">
-          <p className="font-bold">{day?.name ?? 'Eget pass'}</p>
+          <h1 className="text-xl font-semibold tracking-tight">{day?.name ?? 'Eget pass'}</h1>
           {program && <p className="text-xs text-muted-foreground">{program.name}</p>}
         </div>
-        <button onClick={discard} disabled={saving} className="p-2 -mr-2 rounded-xl hover:bg-muted text-muted-foreground" aria-label="Avbryt pass">
+        <button onClick={discard} disabled={saving} className="grid size-11 shrink-0 place-items-center rounded-xl text-muted-foreground hover:bg-muted" aria-label="Avbryt pass">
           <Trash2 className="h-5 w-5" />
         </button>
       </div>
 
-      <div className="h-1.5 rounded-full bg-muted mb-5 overflow-hidden">
-        <div className="h-full bg-primary transition-all" style={{ width: `${totalSets ? (doneSets / totalSets) * 100 : 0}%` }} />
+      <div className="mb-6 h-1 overflow-hidden rounded-full bg-muted text-brand">
+        <div className="h-full bg-current transition-all" style={{ width: `${totalSets ? (doneSets / totalSets) * 100 : 0}%` }} />
       </div>
 
       <fieldset disabled={pending} className="space-y-4">
         {exercises.map((e, ei) => (
-          <div key={`${e.slug}-${ei}`} className="rounded-2xl bg-card border border-border p-4">
+          <div key={`${e.slug}-${ei}`} className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
             <div className="flex items-start justify-between mb-1">
               <div>
                 <p className="font-semibold">{e.name}</p>
@@ -359,44 +360,46 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
               )}
             </div>
             {(e.previous || e.suggestion) && (
-              <p className="text-xs text-primary mb-2">
+              <p className="text-xs text-muted-foreground mb-2">
                 {e.previous && <>Förra gången: {e.previous}</>}
                 {e.suggestion && <> · Förslag: {e.suggestion} kg</>}
               </p>
             )}
             <div className="space-y-2 mt-2">
-              <div className="grid grid-cols-[2rem_1fr_1fr_2.5rem] gap-2 text-[11px] text-muted-foreground px-1">
+              <div className="grid grid-cols-[2rem_minmax(0,1fr)_minmax(0,1fr)_2.75rem] gap-2 text-[11px] text-muted-foreground px-1">
                 <span>Set</span>
                 {!e.timed && <span>kg</span>}
                 <span className={e.timed ? 'col-span-2' : ''}>{e.timed ? 'Sekunder' : 'Reps'}</span>
                 <span />
               </div>
               {e.sets.map((s, si) => (
-                <div key={si} className={cn('grid grid-cols-[2rem_1fr_1fr_2.5rem] gap-2 items-center', s.done && 'opacity-70')}>
+                <div key={si} className="grid grid-cols-[2rem_minmax(0,1fr)_minmax(0,1fr)_2.75rem] items-center gap-2">
                   <span className="text-sm font-medium text-center">{si + 1}</span>
                   {!e.timed && (
-                    <input
+                    <Input
+                      aria-label={`Vikt i kg för ${e.name}, set ${si + 1}`}
                       inputMode="decimal"
                       disabled={s.done}
                       value={s.weight}
                       placeholder="–"
                       onChange={(ev) => updateSet(ei, si, { weight: ev.target.value })}
-                      className="h-10 rounded-lg border border-border bg-background text-center text-sm"
+                      className="rounded-xl text-center tabular-nums"
                     />
                   )}
-                  <input
+                  <Input
+                    aria-label={`${e.timed ? 'Sekunder' : 'Repetitioner'} för ${e.name}, set ${si + 1}`}
                     inputMode="numeric"
                     disabled={s.done}
                     value={s.reps}
                     placeholder={e.target}
                     onChange={(ev) => updateSet(ei, si, { reps: ev.target.value })}
-                    className={cn('h-10 rounded-lg border border-border bg-background text-center text-sm', e.timed && 'col-span-2')}
+                    className={cn('rounded-xl text-center tabular-nums', e.timed && 'col-span-2')}
                   />
                   <button
                     onClick={() => toggleDone(ei, si)}
-                    className={cn('h-10 w-10 rounded-lg flex items-center justify-center border', s.done ? 'bg-primary border-primary text-white' : 'border-border')}
+                    className={cn('grid size-11 place-items-center rounded-xl border', s.done ? 'border-current bg-brand-soft text-foreground' : 'border-border text-muted-foreground')}
                     aria-pressed={s.done}
-                    aria-label={`Set ${si + 1} klart`}
+                    aria-label={`Markera set ${si + 1} klart för ${e.name}`}
                   >
                     <Check className="h-4 w-4" />
                   </button>
@@ -404,7 +407,7 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
               ))}
               <button
                 onClick={() => setExercises((list) => list.map((x, i) => (i === ei ? { ...x, sets: [...x.sets, { reps: '', weight: x.sets[x.sets.length - 1]?.weight ?? '', done: false }] } : x)))}
-                className="text-xs text-primary font-medium mt-1"
+                className="text-xs text-muted-foreground font-medium mt-1"
               >
                 + Lägg till set
               </button>
@@ -419,16 +422,16 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
 
       <div className="fixed bottom-20 left-1/2 -translate-x-1/2 w-full max-w-md px-4 z-40 space-y-2">
         {!pending && rest && restLeft > 0 && (
-          <div className="rounded-2xl bg-foreground text-background p-3 flex items-center gap-3 shadow-lg">
-            <Timer className="h-5 w-5" />
-            <div className="flex-1">
-              <p className="text-sm font-semibold">Vila {Math.floor(restLeft / 60)}:{String(restLeft % 60).padStart(2, '0')}</p>
-              <div className="h-1 rounded-full bg-background/20 mt-1 overflow-hidden">
-                <div className="h-full bg-background" style={{ width: `${(restLeft / rest.total) * 100}%` }} />
+          <div className="flex items-center gap-2 rounded-3xl bg-surface p-3 text-foreground shadow-card">
+            <Timer className="size-4 shrink-0 text-muted-foreground" aria-hidden />
+            <div className="min-w-0 flex-1">
+              <p className="text-sm font-semibold tabular-nums">Vila {Math.floor(restLeft / 60)}:{String(restLeft % 60).padStart(2, '0')}</p>
+              <div className="mt-1 h-1 overflow-hidden rounded-full bg-muted text-brand">
+                <div className="h-full bg-current" style={{ width: `${(restLeft / rest.total) * 100}%` }} />
               </div>
             </div>
-            <button onClick={() => changeRest({ ...rest, endsAt: rest.endsAt + 15000, total: rest.total + 15 })} className="text-xs font-medium px-2">+15 s</button>
-            <button onClick={() => changeRest(null)} className="text-xs font-medium px-2">Hoppa över</button>
+            <button onClick={() => changeRest({ ...rest, endsAt: rest.endsAt + 15000, total: rest.total + 15 })} className="min-h-11 rounded-xl px-2 text-sm font-medium hover:bg-muted">+15 s</button>
+            <button onClick={() => changeRest(null)} className="min-h-11 rounded-xl px-2 text-sm font-medium hover:bg-muted">Hoppa över vilan</button>
           </div>
         )}
         {!pending && (
@@ -446,11 +449,11 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
       </div>
 
       {picking && (
-        <div className="fixed inset-0 z-[70] bg-black/40 flex items-end justify-center" onClick={() => setPicking(false)}>
+        <div className="fixed inset-0 z-[70] bg-background/80 backdrop-blur-sm flex items-end justify-center" onClick={() => setPicking(false)}>
           <div className="w-full max-w-md bg-background rounded-t-3xl p-5 pb-10 max-h-[85vh] overflow-y-auto" onClick={(ev) => ev.stopPropagation()}>
             <div className="flex items-center justify-between mb-3">
               <h2 className="text-lg font-bold">Lägg till övning</h2>
-              <button onClick={() => setPicking(false)} className="p-2 rounded-xl hover:bg-muted"><X className="h-5 w-5" /></button>
+              <button onClick={() => setPicking(false)} aria-label="Stäng" className="grid size-11 place-items-center rounded-xl hover:bg-muted"><X className="h-5 w-5" /></button>
             </div>
             <ExerciseLibrary onPick={addExercise} />
           </div>
@@ -463,9 +466,9 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
 
 function Stat({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-2xl bg-card border border-border p-3">
+    <div className="rounded-3xl bg-card text-card-foreground shadow-card p-3">
       <p className="text-xs text-muted-foreground">{label}</p>
-      <p className="text-lg font-bold">{value}</p>
+      <p className="text-2xl font-light tabular-nums tracking-tight">{value}</p>
     </div>
   );
 }

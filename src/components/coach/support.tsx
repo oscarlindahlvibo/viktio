@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import { Check } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Textarea } from '@/components/ui/textarea';
@@ -96,18 +97,21 @@ export function Support({ userId }: { userId: string }) {
   }
 
   return (
-    <Card className="space-y-4 rounded-2xl p-4">
-      <fieldset className="space-y-3">
-        <legend className="font-semibold">Vad skulle hjälpa just nu?</legend>
-        <div className="flex flex-wrap gap-2">
+    <Card className="space-y-4 rounded-3xl border-0 p-6 shadow-card">
+      <fieldset className="min-w-0">
+        <legend className="mb-4 text-lg font-semibold tracking-tight">Vad skulle hjälpa just nu?</legend>
+        <div className="grid gap-2 sm:grid-cols-2">
           {CHOICES.map(({ label, value }) => (
-            <Button className="min-h-11 whitespace-normal text-left" key={value} type="button"
-              disabled={loading || saving} variant={choice === value ? 'default' : 'outline'}
-              aria-pressed={choice === value} onClick={() => void ask(value)}>{label}</Button>
+            <Button className="h-auto min-h-11 justify-between gap-2 whitespace-normal bg-muted px-4 py-2 text-left font-normal text-foreground aria-pressed:bg-brand-soft aria-pressed:font-semibold" key={value} type="button"
+              disabled={loading || saving} variant="ghost"
+              aria-pressed={choice === value} onClick={() => void ask(value)}>
+              {label}
+              {choice === value && <Check className="size-4 shrink-0 text-brand" aria-hidden />}
+            </Button>
           ))}
         </div>
       </fieldset>
-      <button type="button" className="min-h-11 text-left text-sm text-primary underline"
+      <button type="button" className="min-h-11 text-left text-sm font-medium text-foreground underline underline-offset-4"
         aria-pressed={choice === 'eating_concern'} onClick={() => void ask('eating_concern')}>
         Jag är orolig för mitt ätande
       </button>
@@ -123,7 +127,7 @@ export function Support({ userId }: { userId: string }) {
         </label>
       )}
       {message && (
-        <div className="space-y-3 rounded-xl bg-muted p-4">
+        <div className="space-y-4 rounded-[20px] bg-surface p-4 text-foreground">
           <CoachMessageContent message={message} />
           {message.id !== PRIVATE_SUPPORT_ID && (answer ? (
             <p className="text-sm text-muted-foreground" role="status">Ditt svar har sparats.</p>

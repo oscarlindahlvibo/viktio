@@ -8,6 +8,7 @@ import { Loader2, Shield, Database, Settings, Package } from 'lucide-react';
 import { toast } from 'sonner';
 import type { FoodStatus } from '@/lib/types';
 import { cn } from '@/lib/utils';
+import { Input } from '@/components/ui/input';
 
 const FOOD_STATUS_LABELS: Record<FoodStatus, string> = {
   imported: 'Importerad',
@@ -31,7 +32,7 @@ export default function AdminPage() {
   if (loading || (user && isAdmin === null)) {
     return (
       <div className="flex min-h-screen items-center justify-center">
-        <Loader2 className="h-8 w-8 animate-spin text-primary" />
+        <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />
       </div>
     );
   }
@@ -46,7 +47,7 @@ export default function AdminPage() {
       <div className="flex min-h-screen flex-col items-center justify-center gap-3 bg-background px-4 text-center">
         <Shield className="h-8 w-8 text-muted-foreground" />
         <p className="font-medium">Du har inte behörighet till adminsidan.</p>
-        <button onClick={() => router.replace('/app')} className="min-h-11 text-sm text-primary">
+        <button onClick={() => router.replace('/app')} className="min-h-11 text-sm text-muted-foreground">
           Tillbaka till appen
         </button>
       </div>
@@ -56,11 +57,11 @@ export default function AdminPage() {
   return (
     <div className="min-h-screen bg-background">
       {/* Admin header */}
-      <div className="border-b border-border bg-card">
-        <div className="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
+      <header className="bg-card text-card-foreground shadow-card">
+        <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-2 px-4 py-6">
           <div className="flex items-center gap-2">
-            <Shield className="h-5 w-5 text-primary" />
-            <h1 className="text-xl font-bold">Admin</h1>
+            <Shield className="size-4 text-muted-foreground" aria-hidden />
+            <h1 className="text-[2rem] font-semibold leading-tight tracking-tight">Admin</h1>
           </div>
           <button
             onClick={() => router.push('/app')}
@@ -69,11 +70,11 @@ export default function AdminPage() {
             Tillbaka till appen
           </button>
         </div>
-      </div>
+      </header>
 
       <div className="max-w-4xl mx-auto px-4 py-6">
         {/* Tabs */}
-        <div className="flex gap-2 mb-6 overflow-x-auto no-scrollbar">
+        <nav aria-label="Adminvyer" className="mb-6 grid grid-cols-2 gap-1 rounded-2xl bg-muted p-1 sm:grid-cols-4">
           {[
             { key: 'foods', label: 'Matdatabas', icon: Database },
             { key: 'engine', label: 'Poängmotor', icon: Settings },
@@ -85,19 +86,20 @@ export default function AdminPage() {
               <button
                 key={t.key}
                 onClick={() => setTab(t.key as typeof tab)}
+                aria-pressed={tab === t.key}
                 className={cn(
-                  'flex min-h-11 items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium whitespace-nowrap border-2 transition-all',
+                  'flex min-h-11 items-center gap-2 rounded-xl px-2 py-2 text-sm transition-colors sm:px-4',
                   tab === t.key
-                    ? 'border-primary bg-primary text-white'
-                    : 'border-border bg-card',
+                    ? 'bg-card font-semibold text-brand shadow-card'
+                    : 'font-medium text-muted-foreground hover:text-foreground',
                 )}
               >
-                <Icon className="h-4 w-4" />
+                <Icon className="size-4 shrink-0" aria-hidden />
                 {t.label}
               </button>
             );
           })}
-        </div>
+        </nav>
 
         {tab === 'foods' && <FoodsAdmin />}
         {tab === 'engine' && <EngineAdmin />}
@@ -134,18 +136,19 @@ function FoodsAdmin() {
 
   return (
     <div>
-      <input
+      <Input
         type="text"
+        aria-label="Sök i matdatabasen"
         value={search}
         onChange={(e) => setSearch(e.target.value)}
         placeholder="Sök i matdatabasen..."
-        className="w-full h-12 rounded-xl border border-border bg-card px-4 mb-4"
+        className="mb-4 h-12 rounded-xl"
       />
       <p className="text-sm text-muted-foreground mb-3">{foods.length} livsmedel</p>
       <div className="space-y-2">
         {foods.map((f) => (
-          <div key={f.id} className="flex items-center justify-between p-3 rounded-xl bg-card border border-border">
-            <div>
+          <div key={f.id} className="flex flex-wrap items-center justify-between gap-2 rounded-[20px] bg-card p-4 text-card-foreground shadow-card">
+            <div className="min-w-0 break-words">
               <p className="text-sm font-medium">{f.name}</p>
               <p className="text-xs text-muted-foreground">
                 {f.brand && `${f.brand} • `}
@@ -158,7 +161,7 @@ function FoodsAdmin() {
               </p>
             </div>
             {f.zero_point && (
-              <span className="px-2 py-1 rounded-full bg-primary-lighter text-primary text-xs font-bold">Nollpoäng</span>
+              <span className="rounded-full bg-muted px-2 py-1 text-xs font-medium text-foreground">Nollpoäng</span>
             )}
           </div>
         ))}
@@ -206,19 +209,19 @@ function EngineAdmin() {
   return <div className="space-y-6">
     <h2 className="text-lg font-bold">Versioner av poängmotorn</h2>
     <p className="text-sm text-muted-foreground">V2 är ett inaktivt förslag. Aktivering kräver Oscars beslut och granskning av budget, nollpoäng och klientintegration.</p>
-    {versions.map(v => <div key={v.id} className="flex items-center justify-between rounded-xl border p-3">
+    {versions.map(v => <div key={v.id} className="flex items-center justify-between gap-3 rounded-3xl bg-card p-4 text-card-foreground shadow-card">
       <button onClick={() => setSelected(v.id)} className="text-left"><span className="font-medium">{v.label.replace(/points engine/gi, 'Poängmotor').replace(/points?/gi, 'poäng')}</span><br />{v.version}</button>
-      {v.is_active ? <span>Aktiv</span> : <button disabled={busy} onClick={() => handleActivate(v.version)} className="min-h-11 rounded-xl bg-muted px-3">Aktivera</button>}
+      {v.is_active ? <span className="text-sm font-medium text-brand">Aktiv</span> : <button disabled={busy} onClick={() => handleActivate(v.version)} className="min-h-11 rounded-xl bg-muted px-3 text-sm font-medium">Aktivera</button>}
     </div>)}
-    <label className="block">Visa regler för<select className="ml-2 rounded border p-2" value={selected} onChange={e => setSelected(e.target.value)}>
+    <label className="block text-sm font-medium">Visa regler för<select className="mt-2 block min-h-11 w-full rounded-xl border border-current bg-background px-3 text-muted-foreground" value={selected} onChange={e => setSelected(e.target.value)}>
       {versions.map(v => <option key={v.id} value={v.id}>{v.version}</option>)}
     </select></label>
-    <dl className="space-y-2 rounded-xl border p-4">{rules.filter(r => r.engine_version_id === selected).map(r => <div key={r.id} className="flex justify-between gap-3 text-sm">
+    <dl className="divide-y divide-border rounded-3xl bg-card px-4 text-card-foreground shadow-card">{rules.filter(r => r.engine_version_id === selected).map(r => <div key={r.id} className="flex justify-between gap-3 py-2 text-sm tabular-nums">
       <dt>{ruleLabels[r.rule_key] ?? r.rule_key.replace(/points/gi, 'poäng').replace(/_/g, ' ')}</dt><dd>{r.rule_value}</dd>
     </div>)}</dl>
-    <details className="rounded-xl border p-4"><summary className="cursor-pointer font-semibold">Simuleringsresultat v1 mot v2</summary>
+    <details className="rounded-3xl bg-card p-4 text-card-foreground shadow-card"><summary className="cursor-pointer font-semibold">Simuleringsresultat v1 mot v2</summary>
       <p className="my-2 text-sm text-muted-foreground">Versionsbundet lokalt seed- och golden-underlag. Ingen produktionsdata. Rapporten uppdateras med simuleringsskriptet före nytt bygge.</p>
-      <pre className="max-h-[70vh] overflow-auto whitespace-pre-wrap text-xs">{simulationReport}</pre>
+      <pre className="max-h-[70vh] overflow-auto whitespace-pre-wrap break-words text-xs">{simulationReport}</pre>
     </details>
   </div>;
 }
@@ -241,7 +244,7 @@ function ProvidersAdmin() {
       </p>
       <div className="space-y-2">
         {providers.map((p) => (
-          <div key={p.name} className="flex items-center justify-between p-3 rounded-xl bg-card border border-border">
+          <div key={p.name} className="flex items-center justify-between p-3 rounded-[20px] bg-card text-card-foreground shadow-card">
             <span className="font-medium">{p.name}</span>
             <span className={`text-sm ${p.color}`}>{p.status}</span>
           </div>
@@ -285,7 +288,7 @@ function SettingsAdmin() {
   return (
     <div>
       <h2 className="text-lg font-bold mb-3">Appinställningar</h2>
-      <div className="rounded-2xl bg-card border border-border p-4 space-y-2">
+      <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4 space-y-2">
         {settings.map((s) => (
           <div key={s.key} className="flex items-center justify-between text-sm">
             <span className="text-muted-foreground">{SETTING_LABELS[s.key] ?? s.key}</span>

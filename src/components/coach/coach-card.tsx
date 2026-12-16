@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { MessageCircle } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { useAuth } from '@/components/providers/auth-provider';
 import { toLocalDate } from '@/lib/dates';
@@ -12,11 +13,14 @@ const CARE_URL = 'https://www.1177.se/sjukdomar--besvar/psykiska-sjukdomar-och-b
 
 export function CoachMessageContent({ message }: { message: CoachMessage }) {
   return (
-    <div className="space-y-2" aria-live="polite">
-      <p>{message.text}</p>
-      {message.suggestion && <p className="text-sm">{message.suggestion}</p>}
+    <div className="space-y-4 leading-relaxed" aria-live="polite">
+      <div className="flex items-start gap-3">
+        <MessageCircle className="mt-1 size-4 shrink-0 text-highlight" aria-hidden />
+        <p>{message.text}</p>
+      </div>
+      {message.suggestion && <p className="text-sm text-muted-foreground">{message.suggestion}</p>}
       {message.id === PRIVATE_SUPPORT_ID && (
-        <a className="inline-flex min-h-11 items-center font-medium text-primary underline" href={CARE_URL} target="_blank" rel="noreferrer">
+        <a className="inline-flex min-h-11 items-center font-medium text-muted-foreground underline" href={CARE_URL} target="_blank" rel="noreferrer">
           Läs om stöd och vård på 1177
         </a>
       )}
@@ -98,9 +102,9 @@ export function ProactiveCoach({ date, event, occurrence, food }: {
   }, [day, viewedDay, userId, ownProfile, visible, scope, foreground, timeBucket, sleepStarted, sleepEnded]);
 
   return visible ? (
-    <Card className="mb-4 space-y-2 rounded-2xl p-4 text-left">
+    <Card className="mb-6 space-y-2 rounded-3xl border-0 p-6 text-left shadow-card">
       <CoachMessageContent message={card.message} />
-      <Link to="/app/coach" className="inline-flex min-h-11 items-center text-sm font-medium text-primary underline">Stöd just nu</Link>
+      <Link to="/app/coach" className="inline-flex min-h-11 items-center text-sm font-medium text-muted-foreground underline">Stöd just nu</Link>
     </Card>
   ) : null;
 }

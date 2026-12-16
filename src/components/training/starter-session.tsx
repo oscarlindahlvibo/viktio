@@ -126,11 +126,11 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
 
   const walkRange = starterWalkMinutes(state, easier);
   return (
-    <main className="px-4 pt-6 pb-24 space-y-4">
+    <main className="mx-auto max-w-xl space-y-4 px-4 pb-24 pt-8">
       <p className="text-sm text-muted-foreground">Kom igång · vecka {state.week + 1}</p>
-      <h1 className="text-xl font-bold">{name}</h1>
+      <h1 className="text-2xl font-semibold tracking-tight">{name}</h1>
       <div className="sticky top-0 z-10 flex flex-wrap gap-2 bg-background py-2">
-        <Button className="min-h-11" onClick={leave}>Avsluta</Button>
+        <Button variant="outline" className="min-h-11" onClick={leave}>Avsluta</Button>
         <Button variant="outline" className="min-h-11" aria-pressed={easier} onClick={() => setEasy(true)}>
           Byt till enklare variant
         </Button>
@@ -161,7 +161,7 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
               <p>Prova ett set av en övning som känns bekväm. Därifrån kan du välja om du vill fortsätta.</p>
               <p className="text-sm text-muted-foreground">Prova omkring 5–8 bekväma repetitioner per övning.</p>
               {STARTER_STRENGTH.map(({ name: exerciseName, slug, easy }) => (
-                <fieldset key={slug} className="rounded-xl border p-3 space-y-2">
+                <fieldset key={slug} className="min-w-0 space-y-2 rounded-3xl bg-card p-4 text-card-foreground shadow-card">
                   <legend className="px-1 text-sm font-medium">{exerciseName}</legend>
                   {easier && <p className="text-sm text-muted-foreground">{easy}</p>}
                   {(easier || state.strengthSets === 1 ? [1] : [1, 2]).map((set) => (

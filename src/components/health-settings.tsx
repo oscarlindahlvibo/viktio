@@ -47,9 +47,9 @@ export function HealthSettings() {
   const sync = lastHealthSync();
 
   return (
-    <Card className="p-5 rounded-2xl mb-4">
+    <Card className="rounded-3xl border-0 shadow-card p-4 sm:p-6 mb-6">
       <div className="flex items-center gap-2 mb-1">
-        <HeartPulse className="h-4 w-4 text-primary" />
+        <HeartPulse className="h-4 w-4 text-muted-foreground" />
         <h2 className="font-semibold">{name}</h2>
       </div>
       <p className="text-xs text-muted-foreground mb-3">

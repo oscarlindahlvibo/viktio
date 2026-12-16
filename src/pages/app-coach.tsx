@@ -17,17 +17,17 @@ export default function CoachPage() {
   const ownProfile = profile && profile.id === user?.id ? profile : null;
 
   return (
-    <div className="mx-auto max-w-xl space-y-4 px-4 pb-8 pt-6">
-      <div className="flex items-center gap-2">
+    <div className="mx-auto max-w-xl space-y-6 px-4 pb-8 pt-8">
+      <header className="flex items-center gap-2">
         <Link to="/app" aria-label="Till Idag" className="flex size-11 shrink-0 items-center justify-center rounded-xl hover:bg-muted">
-          <ArrowLeft className="size-5" aria-hidden />
+          <ArrowLeft className="size-5 text-muted-foreground" aria-hidden />
         </Link>
-        <h1 className="text-2xl font-bold">Stöd just nu</h1>
-      </div>
+        <h1 className="text-[2rem] font-semibold leading-tight tracking-tight">Stöd just nu</h1>
+      </header>
       {loading && !user && <p role="status">Hämtar ditt konto</p>}
       {!loading && !user && <p>Logga in för att använda coachen.</p>}
       {user && (
-        <div key={user.id} className="space-y-4">
+        <div key={user.id} className="space-y-6">
           <Support userId={user.id} />
           <CoachPlans userId={user.id} />
           {week && <WeeklyReflection key={week.start} userId={user.id} start={week.start} end={week.end}

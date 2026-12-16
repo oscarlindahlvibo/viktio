@@ -120,7 +120,7 @@ export default function ProfilePage() {
   if (loading) {
     return (
       <div className="flex items-center justify-center min-h-screen">
-        <Loader2 className="h-8 w-8 animate-spin text-primary" />
+        <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />
       </div>
     );
   }
@@ -131,23 +131,24 @@ export default function ProfilePage() {
   const bmiInfo = bmi ? bmiCategory(bmi) : null;
 
   return (
-    <div className="px-4 pt-6 pb-4">
+    <div className="mx-auto max-w-xl px-4 pb-8 pt-8">
       {/* Header */}
       <div className="flex items-center gap-3 mb-6">
         <button
           onClick={() => router.back()}
-          className="p-2 rounded-xl hover:bg-muted transition-colors"
+          aria-label="Tillbaka"
+          className="grid size-11 shrink-0 place-items-center rounded-xl hover:bg-muted transition-colors"
         >
           <ChevronLeft className="h-5 w-5" />
         </button>
-        <h1 className="text-2xl font-bold">Min profil</h1>
+        <h1 className="text-[2rem] font-semibold leading-tight tracking-tight">Min profil</h1>
       </div>
 
       {/* Personal info */}
-      <Card className="p-5 mb-4 rounded-2xl">
+      <Card className="mb-6 rounded-3xl border-0 p-4 shadow-card sm:p-6">
         <div className="flex items-center gap-2 mb-4">
-          <User className="h-5 w-5 text-primary" />
-          <h2 className="font-semibold">Personuppgifter</h2>
+          <User className="size-4 text-muted-foreground" aria-hidden />
+          <h2 className="text-lg font-semibold">Personuppgifter</h2>
         </div>
 
         <div className="space-y-4">
@@ -169,9 +170,10 @@ export default function ProfilePage() {
                   key={s}
                   type="button"
                   onClick={() => setSex(s)}
-                  className={`h-12 rounded-xl border-2 font-medium transition-all ${
+                  aria-pressed={sex === s}
+                  className={`h-12 rounded-xl border font-medium transition-colors ${
                     sex === s
-                      ? 'border-primary bg-primary text-white'
+                      ? 'border-current bg-brand-soft text-foreground'
                       : 'border-border bg-card text-foreground'
                   }`}
                 >
@@ -197,10 +199,10 @@ export default function ProfilePage() {
       </Card>
 
       {/* Body metrics */}
-      <Card className="p-5 mb-4 rounded-2xl">
+      <Card className="mb-6 rounded-3xl border-0 p-4 shadow-card sm:p-6">
         <div className="flex items-center gap-2 mb-4">
-          <Target className="h-5 w-5 text-primary" />
-          <h2 className="font-semibold">Kropp och mål</h2>
+          <Target className="size-4 text-muted-foreground" aria-hidden />
+          <h2 className="text-lg font-semibold">Kropp och mål</h2>
         </div>
 
         <div className="space-y-4">
@@ -256,7 +258,7 @@ export default function ProfilePage() {
             <div className="p-3 rounded-xl bg-muted">
               <div className="flex justify-between items-center">
                 <span className="text-sm text-muted-foreground">BMI</span>
-                <span className={`text-sm font-bold ${bmiInfo.color}`}>
+                <span className="text-sm font-medium tabular-nums">
                   {bmi} – {bmiInfo.label}
                 </span>
               </div>
@@ -266,10 +268,10 @@ export default function ProfilePage() {
       </Card>
 
       {/* Activity */}
-      <Card className="p-5 mb-4 rounded-2xl">
+      <Card className="mb-6 rounded-3xl border-0 p-4 shadow-card sm:p-6">
         <div className="flex items-center gap-2 mb-4">
-          <Activity className="h-5 w-5 text-primary" />
-          <h2 className="font-semibold">Aktivitet</h2>
+          <Activity className="size-4 text-muted-foreground" aria-hidden />
+          <h2 className="text-lg font-semibold">Aktivitet</h2>
         </div>
 
         <div className="space-y-4">
@@ -281,9 +283,10 @@ export default function ProfilePage() {
                   key={opt.value}
                   type="button"
                   onClick={() => setActivityLevel(opt.value)}
-                  className={`w-full text-left p-3 rounded-xl border-2 transition-all ${
+                  aria-pressed={activityLevel === opt.value}
+                  className={`w-full text-left p-3 rounded-xl border transition-colors ${
                     activityLevel === opt.value
-                      ? 'border-primary bg-primary-lighter'
+                      ? 'border-current bg-brand-soft text-foreground'
                       : 'border-border bg-card'
                   }`}
                 >
@@ -301,9 +304,10 @@ export default function ProfilePage() {
                   key={opt.value}
                   type="button"
                   onClick={() => setPace(opt.value)}
-                  className={`p-3 rounded-xl border-2 text-center transition-all ${
+                  aria-pressed={pace === opt.value}
+                  className={`p-3 rounded-xl border text-center transition-colors ${
                     pace === opt.value
-                      ? 'border-primary bg-primary text-white'
+                      ? 'border-current bg-brand-soft text-foreground'
                       : 'border-border bg-card'
                   }`}
                 >
@@ -320,7 +324,7 @@ export default function ProfilePage() {
       <Button
         onClick={handleSave}
         disabled={saving || pause.saving || !validProfile}
-        className="w-full h-12 rounded-xl text-base font-semibold"
+        className="min-h-11"
       >
         {saving ? <Loader2 className="h-5 w-5 animate-spin" /> : 'Spara ändringar'}
       </Button>

@@ -80,22 +80,22 @@ export function WeeklyReflection({ userId, start, end, preferences }: {
   }
 
   return (
-    <Card className="space-y-4 rounded-2xl p-4">
-      <div>
-        <h2 className="font-semibold">Veckoreflektion</h2>
+    <Card className="space-y-4 rounded-3xl border-0 p-6 shadow-card">
+      <div className="space-y-2">
+        <h2 className="text-lg font-semibold tracking-tight">Veckoreflektion</h2>
         <p className="text-sm text-muted-foreground">{formatDay(start)}–{formatDay(end)}</p>
       </div>
       {stats ? (
-        <dl aria-label="Veckans registreringar" className="grid grid-cols-2 gap-3 text-sm">
+        <dl aria-label="Veckans registreringar" className="grid grid-cols-2 gap-2 text-sm">
           {[
             { label: 'Dagar med matlogg', value: stats.loggedDays },
             { label: 'Registrerade glas vatten', value: (stats.waterMl / GLASS_ML).toLocaleString('sv-SE', { maximumFractionDigits: 1 }) },
             { label: 'Registrerade rörelseminuter', value: stats.movementMinutes },
             { label: 'Avklarade tillfällen för dina valda rutiner', value: stats.routinesDone },
           ].map(({ label, value }) => (
-            <div key={label} className="rounded-xl bg-muted p-3">
+            <div key={label} className="rounded-[20px] bg-surface p-4 text-foreground">
               <dt>{label}</dt>
-              <dd className="mt-1 text-lg font-semibold">{value}</dd>
+              <dd className="mt-1 text-2xl font-light tabular-nums tracking-tight">{value}</dd>
             </div>
           ))}
         </dl>
@@ -115,11 +115,11 @@ export function WeeklyReflection({ userId, start, end, preferences }: {
       {loadFailed && <p role="alert" className="text-sm text-destructive">Reflektionen kunde inte hämtas.</p>}
       {!values && !loadFailed && <p role="status" className="text-sm text-muted-foreground">Hämtar reflektion</p>}
       {values && (
-        <form className="space-y-3" onSubmit={(event) => void save(event)}>
+        <form className="space-y-4" onSubmit={(event) => void save(event)}>
           {QUESTIONS.map(({ key, label }) => (
             <div key={key} className="space-y-2">
               {key === 'next_try' && <label className="block text-sm">Förslag för nästa vecka
-                <select className="mt-1 block min-h-11 w-full rounded-md border bg-background px-2"
+                <select className="mt-2 block min-h-11 w-full rounded-xl border border-current bg-background px-3 text-muted-foreground"
                   value="" disabled={saving} onChange={(event) => { if (event.target.value) change(key, event.target.value); }}>
                   <option value="">Välj ett förslag</option>
                   {NEXT_TRY_SUGGESTIONS.map((suggestion) => <option key={suggestion}>{suggestion}</option>)}

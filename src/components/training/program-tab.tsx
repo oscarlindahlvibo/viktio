@@ -44,19 +44,22 @@ export function useActiveProgram() {
 export function NextSessionCard({ program, nextDay }: { program: Program; nextDay: number }) {
   const day = program.days[nextDay % program.days.length];
   return (
-    <div className="rounded-2xl bg-primary p-4 text-white mb-4">
-      <p className="text-xs text-white/70 mb-1">{program.name}</p>
-      <p className="text-lg font-bold mb-1">Nästa pass: {day.name}</p>
-      <p className="text-xs text-white/80 mb-3">
-        {day.exercises.length} övningar · ca {program.minutes} min
+    <section className="mb-6 space-y-4 rounded-3xl bg-surface p-6 text-foreground shadow-card">
+      <div className="space-y-1">
+        <p className="text-sm font-medium text-muted-foreground">Nästa pass</p>
+        <h2 className="text-2xl font-semibold tracking-tight">{day.name}</h2>
+        <p className="text-sm text-muted-foreground">{program.name}</p>
+      </div>
+      <p className="flex items-center gap-2 text-sm text-muted-foreground">
+        <Clock className="size-4 shrink-0" aria-hidden />
+        {day.exercises.length} övningar · cirka {program.minutes} min
       </p>
-      <Link
-        href={`/app/traning/pass?program=${program.key}&day=${nextDay % program.days.length}`}
-        className="inline-flex items-center gap-2 rounded-xl bg-white text-primary px-4 py-2 text-sm font-semibold"
-      >
-        <Play className="h-4 w-4" /> Starta pass
-      </Link>
-    </div>
+      <Button asChild className="min-h-11 gap-2">
+        <Link href={`/app/traning/pass?program=${program.key}&day=${nextDay % program.days.length}`}>
+          <Play className="size-4" aria-hidden /> Starta pass
+        </Link>
+      </Button>
+    </section>
   );
 }
 
@@ -90,7 +93,7 @@ export function ProgramTab({ activeProgram }: { activeProgram: ReturnType<typeof
       {starter && userId && <StarterProgramCard key={starter.next_day} plan={starter} userId={userId} reload={reload} />}
       {failed && <p className="text-sm text-muted-foreground mb-4">Programmet kunde inte hämtas.</p>}
       {!starter && (
-        <section className="rounded-2xl border bg-card p-4 mb-4 space-y-2">
+        <section className="rounded-3xl bg-card text-card-foreground shadow-card p-4 mb-4 space-y-2">
           <h2 className="font-semibold">Kom igång</h2>
           <p className="text-sm text-muted-foreground">Fyra veckor med korta promenader eller sittande rörelse och enkel styrka. Du väljer takten.</p>
           <Button className="min-h-11" variant="outline" disabled={saving || loading || !!failed} onClick={() => choose(STARTER_KEY)}>
@@ -104,7 +107,8 @@ export function ProgramTab({ activeProgram }: { activeProgram: ReturnType<typeof
           <button
             key={f}
             onClick={() => setFilter(f)}
-            className={cn('px-3 py-1.5 rounded-full text-xs font-medium border', filter === f ? 'bg-foreground text-background border-foreground' : 'border-border')}
+            aria-pressed={filter === f}
+            className={cn('min-h-11 rounded-full px-4 text-sm font-medium', filter === f ? 'bg-brand-soft text-foreground' : 'text-muted-foreground hover:bg-muted')}
           >
             {f === 'all' ? 'Alla' : f === 'home' ? 'Hemma' : 'Gym'}
           </button>
@@ -115,13 +119,13 @@ export function ProgramTab({ activeProgram }: { activeProgram: ReturnType<typeof
         {visible.map((p) => {
           const isActive = active?.key === p.key;
           return (
-            <div key={p.key} className={cn('rounded-2xl border p-4 bg-card', isActive ? 'border-primary' : 'border-border')}>
+            <div key={p.key} className="rounded-3xl bg-card p-4 text-card-foreground shadow-card">
               <div className="flex items-start justify-between gap-3 mb-2">
                 <div>
                   <p className="font-semibold">{p.name}</p>
                   <p className="text-xs text-muted-foreground">{p.description}</p>
                 </div>
-                {isActive && <Check className="h-5 w-5 text-primary flex-shrink-0" />}
+                {isActive && <span className="flex shrink-0 items-center gap-1 text-sm text-brand"><Check className="size-4" aria-hidden />Aktivt</span>}
               </div>
               <div className="flex flex-wrap gap-3 text-xs text-muted-foreground mb-3">
                 <span className="flex items-center gap-1"><CalendarDays className="h-3 w-3" />{p.perWeek} pass/vecka</span>
