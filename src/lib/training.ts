@@ -139,3 +139,27 @@ export function sessionMet(categories: string[]): number {
   const hiitShare = categories.filter((c) => c === 'hiit').length / categories.length;
   return 5 + hiitShare * 3;
 }
+
+export interface SessionPayload {
+  id: string;
+  name: string;
+  program_key: string | null;
+  program_day: number | null;
+  next_program_day: number | null;
+  started_at: string;
+  finished_at: string;
+  logged_at: string;
+  active_seconds: number;
+  paused_seconds: number;
+  estimated_kcal: number;
+  bonus_points: number;
+  completed_as_planned: boolean;
+  sets: {
+    exercise_slug: string;
+    exercise_name: string;
+    set_number: number;
+    reps: number | null;
+    duration_sec: number | null;
+    weight_kg: number | null;
+  }[];
+}

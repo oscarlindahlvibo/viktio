@@ -1,6 +1,6 @@
 import { toLocalDate } from './dates';
 
-// Lifestyle tracking: water goal, habit streaks and the daily life score.
+// Lifestyle tracking helpers.
 
 export const GLASS_ML = 250;
 
@@ -15,9 +15,8 @@ export const STRESS_LABELS = ['Mycket låg', 'Låg', 'Medel', 'Hög', 'Mycket h�
 export const HABIT_SUGGESTIONS = [
   { name: 'Grönsaker till varje måltid', icon: '🥦' },
   { name: '10 minuters promenad efter middagen', icon: '🚶' },
-  { name: 'Frukt istället för godis', icon: '🍎' },
   { name: 'Ingen skärm sista timmen före sömn', icon: '📵' },
-  { name: 'Ett glas vatten före varje måltid', icon: '💧' },
+  { name: 'Ställ fram vatten till maten', icon: '💧' },
   { name: 'Stretcha 5 minuter', icon: '🧘' },
   { name: 'Planera morgondagens måltider', icon: '📝' },
   { name: 'Ät långsamt, utan mobil', icon: '🍽️' },
@@ -60,6 +59,7 @@ export interface LifeScore {
   parts: { key: string; label: string; value: number; max: number }[];
 }
 
+/** @deprecated Use individual routine statuses. */
 export function lifeScore(i: LifeScoreInput): LifeScore {
   const over = Math.max(i.pointsUsed - i.pointsBudget, 0);
   const food = i.foodLogged ? Math.max(30 - over * 2, 0) : 0;

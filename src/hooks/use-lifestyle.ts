@@ -1,67 +1,93 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { toast } from 'sonner';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
-import { streak } from '@/lib/lifestyle';
 import type { DailyCheckin, Habit } from '@/lib/types';
-import { toLocalDate } from '@/lib/dates';
+import type { RoutineCheckins, RoutinePreferences } from '@/lib/routines';
+
+type Checkin = Partial<DailyCheckin> & RoutineCheckins;
 
 export function useLifestyle(date: string) {
-  const { user } = useAuth();
-  const [checkin, setCheckin] = useState<Partial<DailyCheckin>>({});
-  const [habits, setHabits] = useState<Habit[]>([]);
-  const [habitDates, setHabitDates] = useState<Record<string, string[]>>({});
-  const [loading, setLoading] = useState(true);
+  const { user, profile, refreshProfile } = useAuth();
+  const userId = user?.id;
+  const scope = `${userId}:${date}`;
+  const currentScope = useRef(scope);
+  currentScope.current = scope;
+  const [day, setDay] = useState<{ scope: string; checkin: Checkin; habits: Habit[]; habitsDone: Record<string, boolean> }>();
+  const [errorScope, setErrorScope] = useState<string>();
+  const [savingScope, setSavingScope] = useState<string>();
+  const write = useRef<string | null>(null);
+  const loaded = day?.scope === scope ? day : undefined;
+  const preferences = profile && profile.id === userId ? profile as typeof profile & Partial<RoutinePreferences> : null;
 
   const load = useCallback(async () => {
-    if (!user) return;
-    const since = new Date(`${date}T12:00:00`);
-    since.setDate(since.getDate() - 90);
+    if (!userId) return;
     const [c, h, l] = await Promise.all([
-      supabase.from('daily_checkins').select('*').eq('user_id', user.id).eq('date', date).maybeSingle(),
-      supabase.from('habits').select('*').eq('user_id', user.id).eq('active', true).order('created_at'),
-      supabase.from('habit_logs').select('habit_id, date').eq('user_id', user.id).gte('date', toLocalDate(since)),
+      supabase.from('daily_checkins').select('*').eq('user_id', userId).eq('date', date).maybeSingle(),
+      supabase.from('habits').select('*').eq('user_id', userId).eq('active', true).order('created_at'),
+      supabase.from('habit_logs').select('habit_id').eq('user_id', userId).eq('date', date),
     ]);
-    setCheckin((c.data as DailyCheckin) ?? {});
-    setHabits((h.data as Habit[]) ?? []);
-    const byHabit: Record<string, string[]> = {};
-    (l.data ?? []).forEach((r: { habit_id: string; date: string }) => (byHabit[r.habit_id] ||= []).push(r.date));
-    setHabitDates(byHabit);
-    setLoading(false);
-  }, [user, date]);
+    if (currentScope.current !== scope) return;
+    if (c.error || h.error || l.error) {
+      setErrorScope(scope);
+      return;
+    }
+    setErrorScope(undefined);
+    setDay({
+      scope,
+      checkin: c.data ?? {},
+      habits: h.data ?? [],
+      habitsDone: Object.fromEntries((l.data ?? []).map(({ habit_id }) => [habit_id, true])),
+    });
+  }, [userId, date, scope]);
 
-  useEffect(() => {
-    load();
-  }, [load]);
+  useEffect(() => { void load(); }, [load]);
 
-  const updateCheckin = async (patch: Partial<DailyCheckin>) => {
-    if (!user) return;
-    setCheckin((c) => ({ ...c, ...patch }));
-    await supabase
-      .from('daily_checkins')
-      .upsert({ user_id: user.id, date, ...patch, updated_at: new Date().toISOString() }, { onConflict: 'user_id,date' });
+  async function save(operation: () => PromiseLike<{ error: unknown }>, reload = load) {
+    if (!userId || !loaded || write.current === scope) return false;
+    write.current = scope;
+    setSavingScope(scope);
+    try {
+      const { error } = await operation();
+      if (error) throw error;
+      await reload();
+      return true;
+    } catch {
+      toast.error('Kunde inte spara. Försök igen.');
+      return false;
+    } finally {
+      if (write.current === scope) {
+        write.current = null;
+        setSavingScope(undefined);
+      }
+    }
+  }
+
+  return {
+    checkin: loaded?.checkin ?? {},
+    habits: loaded?.habits ?? [],
+    habitsDone: loaded?.habitsDone ?? {},
+    preferences: {
+      routine_keys: preferences?.routine_keys ?? [],
+      routine_water_glasses: preferences?.routine_water_glasses ?? 6,
+      routine_sleep_start: preferences?.routine_sleep_start ?? '22:00',
+      routine_sleep_end: preferences?.routine_sleep_end ?? '23:00',
+    },
+    loading: !loaded,
+    failed: errorScope === scope,
+    saving: savingScope === scope,
+    reload: load,
+    updateCheckin: (patch: Checkin) => save(() => supabase.from('daily_checkins')
+      .upsert({ user_id: userId, date, ...patch, updated_at: new Date().toISOString() }, { onConflict: 'user_id,date' })),
+    toggleHabit: (id: string) => save(() => loaded?.habitsDone[id]
+      ? supabase.from('habit_logs').delete().eq('user_id', userId!).eq('habit_id', id).eq('date', date)
+      : supabase.from('habit_logs').insert({ habit_id: id, user_id: userId, date })),
+    addHabit: (name: string, icon?: string) => name.trim()
+      ? save(() => supabase.from('habits').insert({ user_id: userId, name: name.trim(), icon: icon ?? '✅' }))
+      : Promise.resolve(false),
+    removeHabit: (id: string) => save(() => supabase.from('habits').update({ active: false }).eq('user_id', userId!).eq('id', id)),
+    savePreferences: (patch: RoutinePreferences) => save(
+      () => supabase.from('profiles').update(patch).eq('id', userId!).select('id').single(), refreshProfile,
+    ),
   };
-
-  const toggleHabit = async (habitId: string) => {
-    if (!user) return;
-    const done = habitDates[habitId]?.includes(date);
-    setHabitDates((m) => ({ ...m, [habitId]: done ? (m[habitId] ?? []).filter((d) => d !== date) : [...(m[habitId] ?? []), date] }));
-    if (done) await supabase.from('habit_logs').delete().eq('habit_id', habitId).eq('date', date);
-    else await supabase.from('habit_logs').insert({ habit_id: habitId, user_id: user.id, date });
-  };
-
-  const addHabit = async (name: string, icon?: string) => {
-    if (!user || !name.trim()) return;
-    await supabase.from('habits').insert({ user_id: user.id, name: name.trim(), icon: icon ?? '✅' });
-    load();
-  };
-
-  const removeHabit = async (habitId: string) => {
-    await supabase.from('habits').update({ active: false }).eq('id', habitId);
-    setHabits((list) => list.filter((h) => h.id !== habitId));
-  };
-
-  const habitsDoneToday = habits.filter((h) => habitDates[h.id]?.includes(date)).length;
-  const streakFor = (habitId: string) => streak(habitDates[habitId] ?? [], date);
-
-  return { checkin, habits, habitDates, habitsDoneToday, streakFor, loading, updateCheckin, toggleHabit, addHabit, removeHabit, reload: load };
 }

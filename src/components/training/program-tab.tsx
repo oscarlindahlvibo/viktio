@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { CalendarDays, Check, Clock, Dumbbell, Home, Play } from 'lucide-react';
 import { toast } from 'sonner';
 import { supabase } from '@/lib/supabase/client';
@@ -7,22 +7,38 @@ import { Button } from '@/components/ui/button';
 import { Link } from '@/lib/navigation';
 import { cn } from '@/lib/utils';
 import { PROGRAMS, programByKey, type Program } from '@/lib/training';
+import { STARTER_KEY, type StarterEnrollment } from '@/lib/starter-program';
+import { StarterProgramCard } from './starter-program-card';
 
 export function useActiveProgram() {
   const { user } = useAuth();
-  const [state, setState] = useState<{ program: Program | null; nextDay: number; loading: boolean }>({ program: null, nextDay: 0, loading: true });
+  const [state, setState] = useState<{ owner: string; row: (StarterEnrollment & { program_key: string }) | null; failed: boolean }>();
+  const userId = user?.id;
+  const currentUserId = useRef(userId);
+  currentUserId.current = userId;
 
   const load = async () => {
-    if (!user) return;
-    const { data } = await supabase.from('training_programs').select('program_key, next_day').eq('user_id', user.id).maybeSingle();
-    setState({ program: programByKey(data?.program_key), nextDay: data?.next_day ?? 0, loading: false });
+    if (!userId) return;
+    const { data, error } = await supabase.from('training_programs')
+      .select('program_key, next_day, started_at, starter_deferred_until, starter_deferred_day')
+      .eq('user_id', userId).maybeSingle();
+    if (currentUserId.current === userId) setState({ owner: userId, row: data, failed: !!error });
   };
 
   useEffect(() => {
     load();
-  }, [user]);
+  }, [userId]);
 
-  return { ...state, reload: load };
+  const row = state?.owner === userId ? state?.row : null;
+  return {
+    userId,
+    program: programByKey(row?.program_key),
+    starter: row?.program_key === STARTER_KEY ? row : null,
+    nextDay: row?.next_day ?? 0,
+    loading: state?.owner !== userId,
+    failed: state?.owner === userId && state?.failed,
+    reload: load,
+  };
 }
 
 export function NextSessionCard({ program, nextDay }: { program: Program; nextDay: number }) {
@@ -44,22 +60,26 @@ export function NextSessionCard({ program, nextDay }: { program: Program; nextDa
   );
 }
 
-export function ProgramTab() {
-  const { user } = useAuth();
-  const { program: active, nextDay, reload } = useActiveProgram();
+export function ProgramTab({ activeProgram }: { activeProgram: ReturnType<typeof useActiveProgram> }) {
+  const { userId, program: active, starter, nextDay, reload, loading, failed } = activeProgram;
+  const [saving, setSaving] = useState(false);
   const [filter, setFilter] = useState<'all' | 'home' | 'gym'>('all');
 
-  const choose = async (program: Program) => {
-    if (!user) return;
-    const { error } = await supabase
-      .from('training_programs')
-      .upsert({ user_id: user.id, program_key: program.key, next_day: 0, started_at: new Date().toISOString() });
-    if (error) {
+  const choose = async (key: string) => {
+    if (!userId || saving || loading || failed) return;
+    setSaving(true);
+    try {
+      const { error } = await supabase.from('training_programs').upsert({
+        user_id: userId, program_key: key, next_day: 0, started_at: new Date().toISOString(),
+        starter_deferred_until: null, starter_deferred_day: null,
+      });
+      if (error) throw error;
+      await reload();
+    } catch {
       toast.error('Kunde inte välja program');
-      return;
+    } finally {
+      setSaving(false);
     }
-    toast.success(`${program.name} är ditt program`);
-    reload();
   };
 
   const visible = PROGRAMS.filter((p) => filter === 'all' || p.location === filter);
@@ -67,6 +87,17 @@ export function ProgramTab() {
   return (
     <div>
       {active && <NextSessionCard program={active} nextDay={nextDay} />}
+      {starter && userId && <StarterProgramCard key={starter.next_day} plan={starter} userId={userId} reload={reload} />}
+      {failed && <p className="text-sm text-muted-foreground mb-4">Programmet kunde inte hämtas.</p>}
+      {!starter && (
+        <section className="rounded-2xl border bg-card p-4 mb-4 space-y-2">
+          <h2 className="font-semibold">Kom igång</h2>
+          <p className="text-sm text-muted-foreground">Fyra veckor med korta promenader eller sittande rörelse och enkel styrka. Du väljer takten.</p>
+          <Button className="min-h-11" variant="outline" disabled={saving || loading || !!failed} onClick={() => choose(STARTER_KEY)}>
+            Välj Kom igång
+          </Button>
+        </section>
+      )}
 
       <div className="flex gap-2 mb-3">
         {(['all', 'home', 'gym'] as const).map((f) => (
@@ -104,7 +135,7 @@ export function ProgramTab() {
                 ))}
               </div>
               {!isActive && (
-                <Button variant="outline" className="w-full rounded-xl h-10" onClick={() => choose(p)}>
+                <Button variant="outline" className="w-full rounded-xl h-10" disabled={saving || loading || !!failed} onClick={() => choose(p.key)}>
                   Välj program
                 </Button>
               )}

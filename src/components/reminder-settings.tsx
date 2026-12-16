@@ -8,7 +8,7 @@ import { loadReminders, remindersSupported, saveReminders, type Reminder } from 
 
 const pad = (n: number) => String(n).padStart(2, '0');
 
-export function ReminderSettings() {
+export function ReminderSettings({ userId, pointsPaused }: { userId: string; pointsPaused: boolean }) {
   const [reminders, setReminders] = useState<Reminder[]>(loadReminders);
   const [dirty, setDirty] = useState(false);
 
@@ -18,7 +18,7 @@ export function ReminderSettings() {
   };
 
   const handleSave = async () => {
-    const scheduled = await saveReminders(reminders);
+    const scheduled = await saveReminders(reminders, userId, pointsPaused);
     setDirty(false);
     if (scheduled) toast.success('Påminnelser sparade');
     else if (remindersSupported()) toast.error('Tillåt notiser för Viktio i telefonens inställningar');
@@ -54,7 +54,7 @@ export function ReminderSettings() {
         ))}
       </div>
       {dirty && (
-        <Button onClick={handleSave} className="w-full h-11 rounded-xl mt-3">
+        <Button onClick={() => void handleSave().catch(() => toast.error('Kunde inte spara påminnelserna.'))} className="w-full h-11 rounded-xl mt-3">
           Spara påminnelser
         </Button>
       )}

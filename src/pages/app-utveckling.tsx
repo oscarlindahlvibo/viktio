@@ -1,3 +1,4 @@
+import { MovementWeekCard } from '@/components/training/movement-week-card';
 import { usePointsPause } from '@/components/safety/use-points-pause';
 
 import { useState, useEffect, useMemo } from 'react';
@@ -358,7 +359,6 @@ function WeeklyReport({ userId, goal, weeklyWeightChange, pointsPaused }: { user
     avgPoints: number;
     daysInTarget: number;
     avgProtein: number;
-    workouts: number;
   } | null>(null);
   const [chartData, setChartData] = useState<{ day: string; points: number }[]>([]);
 
@@ -372,12 +372,6 @@ function WeeklyReport({ userId, goal, weeklyWeightChange, pointsPaused }: { user
       const { data: logs } = await supabase
         .from('food_log')
         .select('points, protein_g, logged_at')
-        .eq('user_id', userId)
-        .gte('logged_at', startDate);
-
-      const { data: activities } = await supabase
-        .from('activity_log')
-        .select('id')
         .eq('user_id', userId)
         .gte('logged_at', startDate);
 
@@ -411,7 +405,6 @@ function WeeklyReport({ userId, goal, weeklyWeightChange, pointsPaused }: { user
         avgPoints: Math.round(avgPoints * 10) / 10,
         daysInTarget,
         avgProtein: Math.round(avgProtein),
-        workouts: activities?.length || 0,
       });
 
       const chartArr = Object.entries(byDay).map(([key, val], idx) => ({
@@ -446,11 +439,9 @@ function WeeklyReport({ userId, goal, weeklyWeightChange, pointsPaused }: { user
           <p className="text-xs text-muted-foreground mb-1">Snitt protein/dag</p>
           <p className="text-2xl font-bold">{report.avgProtein}g</p>
         </div>
-        <div className="rounded-2xl bg-card border border-border p-4">
-          <p className="text-xs text-muted-foreground mb-1">Träningspass</p>
-          <p className="text-2xl font-bold">{report.workouts}</p>
-        </div>
       </div>
+
+      <MovementWeekCard />
 
       {/* Weight change */}
       <div className="rounded-2xl bg-card border border-border p-4">
@@ -496,11 +487,6 @@ function WeeklyReport({ userId, goal, weeklyWeightChange, pointsPaused }: { user
           {report.avgProtein < (goal?.protein_target_g || 100) && (
             <p className="text-sm text-primary/80">
               Ditt proteinsnitt ({report.avgProtein}g) ligger under ditt mål ({Math.round(goal?.protein_target_g || 0)}g). Försök lägga till mer protein i frukosten.
-            </p>
-          )}
-          {report.workouts === 0 && (
-            <p className="text-sm text-primary/80">
-              Du har inte loggat någon träning denna vecka. Du kan börja med en kort promenad om du vill.
             </p>
           )}
         </div>

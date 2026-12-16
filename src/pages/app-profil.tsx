@@ -39,7 +39,7 @@ const PACE_OPTIONS: { value: WeightLossPace; label: string }[] = [
 
 export default function ProfilePage() {
   const router = useRouter();
-  const { profile, refreshProfile } = useAuth();
+  const { user, profile, refreshProfile } = useAuth();
   const pause = usePointsPause();
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
@@ -328,7 +328,7 @@ export default function ProfilePage() {
       <PointsPauseControl pause={pause} />
 
       <HealthSettings />
-      {!pause.pointsPaused && <ReminderSettings />}
+      {user && !pause.pointsPaused && <ReminderSettings userId={user.id} pointsPaused={pause.pointsPaused} />}
       <AccountSettings />
     </div>
   );

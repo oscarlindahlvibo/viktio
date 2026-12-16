@@ -20,13 +20,17 @@ describe('data export', () => {
     expect(new Set(PERSONAL_TABLES.flatMap(({ table, children = [] }) => [table, ...children]))).toEqual(owned);
   });
 
-  it('collects the profile pause fields and pages through training sets', async () => {
-    const profile = { id: 'alice', points_paused: true, pause_reason: 'user' };
+  it('collects routine preferences, daily status and Kom igång state alongside training sets', async () => {
+    const profile = { id: 'alice', points_paused: true, pause_reason: 'user', routine_keys: ['sleep', 'water'],
+      routine_water_glasses: 4, routine_sleep_start: '23:30:00', routine_sleep_end: '00:30:00', weekly_movement_minutes: 20 };
+    const plan = { user_id: 'alice', program_key: 'kom-igang', started_at: '2026-12-16T12:00:00Z', next_day: 112, starter_deferred_day: 112, starter_deferred_until: '2026-12-20' };
+    const checkin = { id: 'day', user_id: 'alice', routine_sleep_done: true };
+    const rows: Record<string, unknown[]> = { profiles: [profile], training_programs: [plan], daily_checkins: [checkin] };
     const firstPage = Array.from({ length: 500 }, (_, id) => ({ id }));
     from.mockImplementation((table: string) => ({
       select: () => ({ eq: () => ({ order: () => ({
         range: (start: number) => ({
-          data: table === 'profiles' ? [profile] : table === 'training_sets' ? (start === 0 ? firstPage : [{ id: 500 }]) : [],
+          data: table === 'training_sets' ? (start === 0 ? firstPage : [{ id: 500 }]) : (rows[table] ?? []),
         }),
       }) }) }),
     }));
@@ -34,7 +38,9 @@ describe('data export', () => {
     expect(data.profiles).toEqual([profile]);
     expect(data.training_sets).toHaveLength(501);
     expect(data.training_sessions).toEqual([]);
-    expect(data.training_programs).toEqual([]);
+    expect(data.training_programs).toEqual([plan]);
+    expect(data.daily_checkins).toEqual([checkin]);
+    expect(data.kom_igang).toEqual({ week: 2, completed_sessions_this_week: 2, completed_program: false, deferred_until: '2026-12-20' });
   });
 
   it('propagates read failures to avoid silently downloading an incomplete export', async () => {

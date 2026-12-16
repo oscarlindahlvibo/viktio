@@ -1,14 +1,13 @@
 import { Capacitor } from '@capacitor/core';
 import { Health } from '@capgo/capacitor-health';
 import { supabase } from '@/lib/supabase/client';
-import { activityPoints } from '@/lib/activity';
+import { NO_ACTIVITY_BONUS } from '@/lib/activity';
 
 const CONNECTED_KEY = 'viktio.health.connected';
 const LAST_SYNC_KEY = 'viktio.health.lastSync';
 const SYNC_DAYS = 7;
 
-// Everyday walking is already part of the activity level in the budget, so only steps above
-// this baseline earn activity points. ~40 kcal per 1 000 steps for a 75 kg person.
+// The legacy step energy estimate covers steps above this baseline.
 export const STEP_BASELINE = 6000;
 const KCAL_PER_STEP_AT_75KG = 0.04;
 
@@ -68,7 +67,7 @@ const localDate = (iso: string) => {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 };
 
-// Pulls steps and weight for the last week into daily check-ins, activity points and weight entries.
+// Pulls steps and weight for the last week into daily check-ins, activity rows and weight entries.
 export async function syncHealth(userId: string, weightKg: number): Promise<{ days: number; weights: number }> {
   if (!isHealthConnected() || !(await isHealthAvailable())) return { days: 0, weights: 0 };
 
@@ -96,7 +95,7 @@ export async function syncHealth(userId: string, weightKg: number): Promise<{ da
           activity: `${Math.round(stepsByDay[date]).toLocaleString('sv-SE')} steg`,
           duration_min: 0,
           estimated_kcal: kcal,
-          bonus_points: activityPoints(kcal),
+          bonus_points: NO_ACTIVITY_BONUS,
           source: 'health_steps',
           logged_at: date,
         };

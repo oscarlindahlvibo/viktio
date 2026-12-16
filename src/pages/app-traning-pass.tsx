@@ -6,13 +6,13 @@ import { useAuth } from '@/components/providers/auth-provider';
 import { Button } from '@/components/ui/button';
 import { useRouter, useSearchParams } from '@/lib/navigation';
 import { cn } from '@/lib/utils';
-import { activityPoints, estimateKcal } from '@/lib/activity';
-import { formatPoints } from '@/lib/points';
-import { advanceTrainingClock, programByKey, sessionMet, suggestWeight, type ProgramExercise, type TrainingClock } from '@/lib/training';
+import { estimateKcal, NO_ACTIVITY_BONUS } from '@/lib/activity';
+import { advanceTrainingClock, programByKey, sessionMet, suggestWeight, type ProgramExercise, type SessionPayload, type TrainingClock } from '@/lib/training';
 import { ExerciseDetail, ExerciseLibrary, useExercises } from '@/components/training/exercise-library';
 import type { Exercise, TrainingSet } from '@/lib/types';
 import { toLocalDate } from '@/lib/dates';
-import { usePointsPause } from '@/components/safety/use-points-pause';
+import { STARTER_KEY } from '@/lib/starter-program';
+import { StarterSession } from '@/components/training/starter-session';
 
 interface SetRow {
   reps: string;
@@ -33,32 +33,8 @@ interface SessionExercise {
 }
 
 type Rest = { endsAt: number; total: number };
-type SavedSummary = { id: string; minutes: number; points: number | null; kcal: number | null; records: string[] };
+type SavedSummary = { id: string; minutes: number; kcal: number | null; records: string[] };
 type HistorySession = { completed_as_planned: boolean; training_sets: TrainingSet[] };
-
-interface SessionPayload {
-  id: string;
-  name: string;
-  program_key: string | null;
-  program_day: number | null;
-  next_program_day: number | null;
-  started_at: string;
-  finished_at: string;
-  logged_at: string;
-  active_seconds: number;
-  paused_seconds: number;
-  estimated_kcal: number;
-  bonus_points: number;
-  completed_as_planned: boolean;
-  sets: {
-    exercise_slug: string;
-    exercise_name: string;
-    set_number: number;
-    reps: number | null;
-    duration_sec: number | null;
-    weight_kg: number | null;
-  }[];
-}
 
 interface TrainingDraft {
   id: string;
@@ -93,6 +69,9 @@ export default function TrainingSessionPage() {
   const params = useSearchParams();
   const program = programByKey(params.get('program'));
   const dayIndex = Number(params.get('day') ?? 0);
+  if (user && params.get('program') === STARTER_KEY) {
+    return <StarterSession key={`${user.id}:${dayIndex}`} userId={user.id} day={dayIndex} />;
+  }
   const day = program?.days[dayIndex] ?? null;
   const draftKey = `viktio.training.draft.v2:${user?.id}:${day ? `${program?.key}:${dayIndex}` : 'free'}`;
   return user ? <TrainingSession key={draftKey} userId={user.id} draftKey={draftKey} program={day ? program : null} dayIndex={dayIndex} /> : null;
@@ -105,7 +84,6 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
   dayIndex: number;
 }) {
   const { profile } = useAuth();
-  const { pointsPaused } = usePointsPause();
   const router = useRouter();
   const day = program?.days[dayIndex];
   const library = useExercises();
@@ -273,7 +251,7 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
         active_seconds: Math.floor(checkpoint.clock.activeMs / 1000),
         paused_seconds: Math.floor(checkpoint.clock.pausedMs / 1000),
         estimated_kcal: kcal,
-        bonus_points: activityPoints(kcal),
+        bonus_points: NO_ACTIVITY_BONUS,
         completed_as_planned: draft.exercises.every((exercise) => exercise.sets.every((set) => set.done)),
         sets: draft.exercises.flatMap((e) => e.sets.flatMap((s, i) => s.done ? [{
           exercise_slug: e.slug,
@@ -288,7 +266,7 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
       setDraft(pending);
       persistDraft(draftKey, pending);
 
-      const { data, error } = await supabase.rpc('save_training_session', { p_session: payload });
+      const { data, error } = await supabase.rpc('save_training_session', { p_session: { ...payload, bonus_points: NO_ACTIVITY_BONUS } });
       if (error || data?.id !== payload.id) throw error ?? new Error('Session confirmation missing');
       persistDraft(draftKey, null);
       setSummary(data as SavedSummary);
@@ -307,10 +285,9 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
           <Check className="h-8 w-8" />
         </div>
         <h1 className="text-2xl font-bold mb-1">Passet är sparat.</h1>
-        <div className={cn('mt-4 grid gap-3 mb-6', pointsPaused || summary.points == null ? 'grid-cols-2' : 'grid-cols-3')}>
+        <div className="mt-4 grid grid-cols-2 gap-3 mb-6">
           <Stat label="Tid" value={`${summary.minutes} min`} />
-          <Stat label="kcal" value={summary.kcal == null ? '–' : String(summary.kcal)} />
-          {!pointsPaused && summary.points != null && <Stat label="Poäng" value={`+${formatPoints(summary.points)}`} highlight />}
+          <Stat label="Uppskattad energi" value={summary.kcal == null ? '–' : `cirka ${summary.kcal} kcal`} />
         </div>
         {summary.records.length > 0 && (
           <div className="rounded-2xl bg-primary-lighter p-4 mb-6 text-left">
@@ -479,11 +456,11 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
   );
 }
 
-function Stat({ label, value, highlight }: { label: string; value: string; highlight?: boolean }) {
+function Stat({ label, value }: { label: string; value: string }) {
   return (
     <div className="rounded-2xl bg-card border border-border p-3">
       <p className="text-xs text-muted-foreground">{label}</p>
-      <p className={cn('text-lg font-bold', highlight && 'text-primary')}>{value}</p>
+      <p className="text-lg font-bold">{value}</p>
     </div>
   );
 }
