@@ -1,3 +1,4 @@
+import { getRecipePointsForUser } from '@/lib/api';
 import { supabase } from '@/lib/supabase/client';
 import { shiftLocalDate } from '@/lib/dates';
 import {
@@ -79,7 +80,12 @@ export async function preparePlanRows(target: PlanTarget, quantity: number, conf
   if (target.column === 'recipe_id') {
     const { data, error } = await supabase.from('recipes').select('*').eq('id', target.id).single();
     if (error) throw error;
-    const recipe = data as Recipe;
+    // The preview uses the same personal, engine-bound figures as the database triggers.
+    const personal = await getRecipePointsForUser(target.id);
+    if (personal.total_points == null || personal.kcal_per_serving == null) {
+      throw new Error('Receptet saknar näringsunderlag och kan inte planeras ännu');
+    }
+    const recipe = { ...data, ...personal } as Recipe;
     return [{
       ...emptyValues, recipe_id: recipe.id, name: recipe.name, unit: 'portioner', weight_g: null,
       engine_version_id: recipe.engine_version_id ?? engineVersionId ?? null,

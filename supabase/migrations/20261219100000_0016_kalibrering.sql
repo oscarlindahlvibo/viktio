@@ -94,10 +94,10 @@ BEGIN
   IF personal->>'total_points' IS NULL OR personal->>'kcal_per_serving' IS NULL THEN RAISE EXCEPTION 'Ofullständigt recept'; END IF;
   result:=jsonb_build_object('points',(personal->>'total_points')::numeric/greatest(r.servings,1)*quantity,
    'kcal',(personal->>'kcal_per_serving')::numeric*quantity,
-   'protein_g',(personal->>'protein_per_serving')::numeric*quantity,
-   'carbohydrate_g',(personal->>'carbs_per_serving')::numeric*quantity,
-   'fat_g',(personal->>'fat_per_serving')::numeric*quantity,
-   'fiber_g',(personal->>'fiber_per_serving')::numeric*quantity,'nutrition_snapshot',personal);
+   'protein_g',coalesce((personal->>'protein_per_serving')::numeric,0)*quantity,
+   'carbohydrate_g',coalesce((personal->>'carbs_per_serving')::numeric,0)*quantity,
+   'fat_g',coalesce((personal->>'fat_per_serving')::numeric,0)*quantity,
+   'fiber_g',coalesce((personal->>'fiber_per_serving')::numeric,0)*quantity,'nutrition_snapshot',personal);
  ELSIF row_data->>'food_id' IS NOT NULL THEN
   SELECT * INTO f FROM foods WHERE id=(row_data->>'food_id')::uuid;
   IF NOT FOUND THEN RAISE EXCEPTION 'Varan kunde inte läsas'; END IF;
@@ -107,9 +107,10 @@ BEGIN
    CASE WHEN row_data->>'unit' IN ('g','ml') THEN quantity ELSE quantity*coalesce(f.serving_size_g,100) END);
   IF n.kcal IS NULL OR n.per_amount IS NULL OR n.per_amount<=0 THEN RAISE EXCEPTION 'Varans energivärde är okänt'; END IF;
   result:=jsonb_build_object('weight_g',weight,'points',round(food_score_v(f.id,version)*weight/100,1),
-   'kcal',n.kcal*weight/n.per_amount,'protein_g',n.protein_g*weight/n.per_amount,
-   'carbohydrate_g',n.carbohydrate_g*weight/n.per_amount,'fat_g',n.fat_g*weight/n.per_amount,
-   'fiber_g',n.fiber_g*weight/n.per_amount,
+   -- Unknown nutrients other than energy are stored as 0, as the points formula treats them.
+   'kcal',n.kcal*weight/n.per_amount,'protein_g',coalesce(n.protein_g,0)*weight/n.per_amount,
+   'carbohydrate_g',coalesce(n.carbohydrate_g,0)*weight/n.per_amount,'fat_g',coalesce(n.fat_g,0)*weight/n.per_amount,
+   'fiber_g',coalesce(n.fiber_g,0)*weight/n.per_amount,
    'nutrition_snapshot',to_jsonb(n)||jsonb_build_object('food_category',(SELECT slug FROM food_categories WHERE id=f.category_id),'food_name',f.name));
  ELSE
   -- A free-text meal has no source from which new points can honestly be derived.

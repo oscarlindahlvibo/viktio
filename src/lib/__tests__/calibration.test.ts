@@ -124,6 +124,15 @@ async function asUser(user:string,sql:string,params:unknown[]=[]) {
     expect(inserted.engine_version_id).toBe(engine);expect(Number(inserted.points)).toBeLessThan(999);
     await asUser(A,"SELECT copy_food_log('2026-12-15','2026-12-16')");
     expect((await asUser(A,"SELECT points,engine_version_id FROM food_log WHERE logged_at='2026-12-16' AND name='History'")).rows).toEqual([{points:'999',engine_version_id:old.engine_version_id}]);
+    // Products often lack fiber or other values; only unknown energy may block a new log.
+    const partial=(await db.query("INSERT INTO foods(name,status,zero_point) VALUES('Fil utan fiber','imported',false) RETURNING id")).rows[0].id;
+    await db.query("INSERT INTO food_nutrition(food_id,kcal,protein_g,carbohydrate_g,fat_g,fiber_g,per_amount,unit) VALUES($1,80,3.1,9.6,2.8,NULL,100,'g')",[partial]);
+    const fil=(await asUser(A,"INSERT INTO food_log(user_id,food_id,name,meal_type,quantity,unit,weight_g) VALUES($1,$2,'Fil','snack',200,'g',200) RETURNING kcal,fiber_g,points,engine_version_id",[A,partial])).rows[0];
+    expect({kcal:Number(fil.kcal),fiber:Number(fil.fiber_g),engine:fil.engine_version_id}).toEqual({kcal:160,fiber:0,engine});
+    expect(Number(fil.points)).toBeGreaterThan(0);
+    const unknown=(await db.query("INSERT INTO foods(name,status,zero_point) VALUES('Okänd energi','imported',false) RETURNING id")).rows[0].id;
+    await db.query("INSERT INTO food_nutrition(food_id,kcal,protein_g,per_amount,unit) VALUES($1,NULL,3,100,'g')",[unknown]);
+    await expect(asUser(A,"INSERT INTO food_log(user_id,food_id,name,meal_type,quantity,unit,weight_g) VALUES($1,$2,'X','snack',100,'g',100)",[A,unknown])).rejects.toThrow(/energivärde/);
     await asUser(A,'INSERT INTO user_goals(user_id,calorie_target,daily_points_budget) VALUES($1,1200,1)',[A]);
     expect((await db.query('SELECT calorie_target,daily_points_budget FROM user_goals WHERE user_id=$1 ORDER BY created_at DESC',[A])).rows[0]).toEqual({calorie_target:'1500',daily_points_budget:'41'});
   });

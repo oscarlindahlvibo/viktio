@@ -96,6 +96,8 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
 
     importedIds.current ??= { food: createLogWriteId(), nutrition: createLogWriteId() };
     const ids = importedIds.current;
+    // External products keep their source and provenance; no zero-point category is assigned automatically.
+    const { data: source } = await supabase.from('food_sources').select('id').eq('slug', 'open_food_facts').maybeSingle();
     const { error: foodError } = await supabase.from('foods').upsert({
       id: ids.food,
       name: food.name,
@@ -103,9 +105,14 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
       barcode: food.barcode,
       package_size: food.package_size,
       image_url: food.image_url,
-      status: 'user_created',
+      status: 'imported',
       zero_point: false,
       created_by: user.id,
+      source_id: source?.id ?? null,
+      source_version: food.source_version ?? null,
+      source_fetched_at: food.source_fetched_at ?? null,
+      serving_size_g: food.serving_size_g ?? null,
+      serving_description: food.serving_description ?? null,
     }, { ignoreDuplicates: true });
     if (foodError) throw new Error('Kunde inte spara varan');
 
@@ -113,6 +120,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
       kcal: nutrition.kcal, protein_g: nutrition.protein_g, carbohydrate_g: nutrition.carbohydrate_g,
       sugar_g: nutrition.sugar_g, fat_g: nutrition.fat_g, saturated_fat_g: nutrition.saturated_fat_g,
       fiber_g: nutrition.fiber_g, sodium_mg: nutrition.sodium_mg, per_amount: nutrition.per_amount, unit: nutrition.unit,
+      added_sugar_g: nutrition.added_sugar_g ?? null, salt_g: nutrition.salt_g ?? null,
       id: ids.nutrition,
       food_id: ids.food,
     }, { ignoreDuplicates: true });
