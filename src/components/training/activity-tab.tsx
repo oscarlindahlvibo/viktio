@@ -17,7 +17,7 @@ const INTENSITY_OPTIONS = [
   { value: 'high', label: 'Hög' },
 ] as const;
 
-export function ActivityTab() {
+export function ActivityTab({ pointsPaused }: { pointsPaused: boolean }) {
   const { user, profile } = useAuth();
   const [activities, setActivities] = useState<ActivityLogEntry[]>([]);
   const [loading, setLoading] = useState(true);
@@ -65,7 +65,8 @@ export function ActivityTab() {
     if (error) {
       toast.error('Kunde inte lägga till');
     } else {
-      toast.success(`${activityName} tillagd! +${formatPoints(activityPoints(kcal))} points`);
+      const bonus = pointsPaused ? '' : ` +${formatPoints(activityPoints(kcal))} poäng`;
+      toast.success(`${activityName} tillagd.${bonus}`);
       setShowAdd(false);
       setDuration('30');
       setDistance('');
@@ -92,7 +93,7 @@ export function ActivityTab() {
           <p className="text-2xl font-bold">{totalMin} min</p>
         </div>
         <div className="rounded-2xl bg-card border border-border p-4 text-center">
-          <p className="text-xs text-muted-foreground mb-1">Brända kcal</p>
+          <p className="text-xs text-muted-foreground mb-1">Uppskattad energi</p>
           <p className="text-2xl font-bold text-primary">{Math.round(totalKcal)}</p>
         </div>
       </div>
@@ -126,7 +127,7 @@ export function ActivityTab() {
                 <span className="flex items-center gap-1"><Clock className="h-3 w-3" />{a.duration_min} min</span>
                 <span className="flex items-center gap-1"><Flame className="h-3 w-3" />{Math.round(a.estimated_kcal)} kcal</span>
                 {a.distance_km && <span>• {a.distance_km} km</span>}
-                {a.bonus_points > 0 && <span className="text-primary font-medium">+{formatPoints(a.bonus_points)} p</span>}
+                {!pointsPaused && a.bonus_points > 0 && <span className="text-primary font-medium">+{formatPoints(a.bonus_points)} poäng</span>}
               </p>
             </div>
             <button

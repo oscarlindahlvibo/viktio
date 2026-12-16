@@ -1,3 +1,4 @@
+import { usePointsPause } from '@/components/safety/use-points-pause';
 
 import { useState, useEffect, useMemo } from 'react';
 import { supabase } from '@/lib/supabase/client';
@@ -17,6 +18,7 @@ import { toLocalDate } from '@/lib/dates';
 
 export default function DevelopmentPage() {
   const { user, profile, refreshProfile } = useAuth();
+  const { pointsPaused, ageReason } = usePointsPause();
   const [weightEntries, setWeightEntries] = useState<WeightEntry[]>([]);
   const [goal, setGoal] = useState<UserGoal | null>(null);
   const [loading, setLoading] = useState(true);
@@ -66,7 +68,7 @@ export default function DevelopmentPage() {
       // A new weight changes the calorie target, so the points budget follows it.
       await updateWeightAndGoals(user.id, parseFloat(weight)).catch(() => undefined);
       await refreshProfile();
-      toast.success('Vikt sparad!');
+      toast.success('Vikten är sparad.');
       setShowAdd(false);
       setWeight('');
       setWaist('');
@@ -95,6 +97,7 @@ export default function DevelopmentPage() {
     ? parseFloat(weightEntries[0].weight_kg.toFixed(1))
     : profile?.current_weight_kg || 0;
   const targetWeight = profile?.target_weight_kg || 0;
+  const showGoal = !pointsPaused && targetWeight > 0;
   const totalLost = Math.round((startWeight - currentWeight) * 10) / 10;
   const toGoal = Math.round((currentWeight - targetWeight) * 10) / 10;
   const bmi = profile ? calculateBMI(currentWeight, profile.height_cm || 0) : 0;
@@ -105,7 +108,7 @@ export default function DevelopmentPage() {
     { label: '-10 kg', achieved: totalLost >= 10 },
     { label: '5% av kroppsvikt', achieved: totalLost >= startWeight * 0.05 },
     { label: '10% av kroppsvikt', achieved: totalLost >= startWeight * 0.1 },
-    { label: 'Målvikt', achieved: currentWeight <= targetWeight },
+    ...(showGoal ? [{ label: 'Målvikt', achieved: currentWeight <= targetWeight }] : []),
   ];
 
   // Weekly report data
@@ -148,7 +151,7 @@ export default function DevelopmentPage() {
       {tab === 'weight' && (
         <>
           {/* Weight summary cards */}
-          <div className="grid grid-cols-3 gap-3 mb-4">
+          <div className={`grid ${showGoal ? 'grid-cols-3' : 'grid-cols-2'} gap-3 mb-4`}>
             <div className="rounded-2xl bg-card border border-border p-3 text-center">
               <p className="text-xs text-muted-foreground mb-1">Startvikt</p>
               <p className="text-lg font-bold">{startWeight}</p>
@@ -159,33 +162,34 @@ export default function DevelopmentPage() {
               <p className="text-lg font-bold text-primary">{currentWeight}</p>
               <p className="text-xs text-primary">kg</p>
             </div>
-            <div className="rounded-2xl bg-card border border-border p-3 text-center">
+            {showGoal && <div className="rounded-2xl bg-card border border-border p-3 text-center">
               <p className="text-xs text-muted-foreground mb-1">Målvikt</p>
               <p className="text-lg font-bold">{targetWeight}</p>
               <p className="text-xs text-muted-foreground">kg</p>
-            </div>
+            </div>}
           </div>
 
-          {/* Progress bar */}
-          <div className="rounded-2xl bg-card border border-border p-4 mb-4">
-            <div className="flex justify-between items-center mb-2">
-              <span className="text-sm font-medium flex items-center gap-1">
-                <TrendingDown className="h-4 w-4 text-success" />
-                {totalLost > 0 ? `−${totalLost} kg` : `${totalLost} kg`}
-              </span>
-              <span className="text-sm text-muted-foreground">
-                {toGoal > 0 ? `${toGoal} kg kvar` : 'Mål uppnått!'}
-              </span>
+          {showGoal && (
+            <div className="rounded-2xl bg-card border border-border p-4 mb-4">
+              <div className="flex justify-between items-center mb-2">
+                <span className="text-sm font-medium flex items-center gap-1">
+                  <TrendingDown className="h-4 w-4 text-success" />
+                  {totalLost > 0 ? `−${totalLost} kg` : `${totalLost} kg`}
+                </span>
+                <span className="text-sm text-muted-foreground">
+                  {toGoal > 0 ? `${toGoal} kg kvar` : 'Mål uppnått'}
+                </span>
+              </div>
+              <div className="h-3 rounded-full bg-muted overflow-hidden">
+                <div
+                  className="h-full rounded-full bg-primary transition-all duration-700"
+                  style={{
+                    width: `${Math.min((totalLost / Math.max(startWeight - targetWeight, 0.1)) * 100, 100)}%`,
+                  }}
+                />
+              </div>
             </div>
-            <div className="h-3 rounded-full bg-muted overflow-hidden">
-              <div
-                className="h-full rounded-full bg-primary transition-all duration-700"
-                style={{
-                  width: `${Math.min((totalLost / Math.max(startWeight - targetWeight, 0.1)) * 100, 100)}%`,
-                }}
-              />
-            </div>
-          </div>
+          )}
 
           {/* Chart */}
           {chartData.length > 1 && (
@@ -217,7 +221,7 @@ export default function DevelopmentPage() {
           )}
 
           {/* BMI */}
-          {bmi > 0 && (
+          {!ageReason && bmi > 0 && (
             <div className="rounded-2xl bg-card border border-border p-4 mb-4">
               <div className="flex justify-between items-center">
                 <span className="text-sm font-medium">BMI</span>
@@ -226,32 +230,33 @@ export default function DevelopmentPage() {
             </div>
           )}
 
-          {/* Milestones */}
-          <div className="mb-4">
-            <h3 className="text-sm font-semibold mb-3 flex items-center gap-2">
-              <Award className="h-4 w-4 text-primary" />
-              Milstolpar
-            </h3>
-            <div className="space-y-2">
-              {milestones.map((m) => (
-                <div
-                  key={m.label}
-                  className={`flex items-center gap-3 p-3 rounded-xl border ${
-                    m.achieved ? 'bg-primary-lighter border-primary/30' : 'bg-card border-border'
-                  }`}
-                >
-                  <div className={`flex h-8 w-8 items-center justify-center rounded-full ${
-                    m.achieved ? 'bg-primary text-white' : 'bg-muted text-muted-foreground'
-                  }`}>
-                    {m.achieved ? '✓' : '○'}
+          {!pointsPaused && (
+            <div className="mb-4">
+              <h3 className="text-sm font-semibold mb-3 flex items-center gap-2">
+                <Award className="h-4 w-4 text-primary" />
+                Milstolpar
+              </h3>
+              <div className="space-y-2">
+                {milestones.map((m) => (
+                  <div
+                    key={m.label}
+                    className={`flex items-center gap-3 p-3 rounded-xl border ${
+                      m.achieved ? 'bg-primary-lighter border-primary/30' : 'bg-card border-border'
+                    }`}
+                  >
+                    <div className={`flex h-8 w-8 items-center justify-center rounded-full ${
+                      m.achieved ? 'bg-primary text-white' : 'bg-muted text-muted-foreground'
+                    }`}>
+                      {m.achieved ? '✓' : '○'}
+                    </div>
+                    <span className={`text-sm font-medium ${m.achieved ? 'text-primary' : 'text-muted-foreground'}`}>
+                      {m.label}
+                    </span>
                   </div>
-                  <span className={`text-sm font-medium ${m.achieved ? 'text-primary' : 'text-muted-foreground'}`}>
-                    {m.label}
-                  </span>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
-          </div>
+          )}
 
           <Button onClick={() => setShowAdd(true)} className="w-full h-12 rounded-xl mb-4">
             <Plus className="h-5 w-5 mr-2" />
@@ -340,6 +345,7 @@ export default function DevelopmentPage() {
         <WeeklyReport
           userId={user?.id || ''}
           goal={goal}
+          pointsPaused={pointsPaused}
           weeklyWeightChange={weeklyReport.weightChange}
         />
       )}
@@ -347,7 +353,7 @@ export default function DevelopmentPage() {
   );
 }
 
-function WeeklyReport({ userId, goal, weeklyWeightChange }: { userId: string; goal: UserGoal | null; weeklyWeightChange: number }) {
+function WeeklyReport({ userId, goal, weeklyWeightChange, pointsPaused }: { userId: string; goal: UserGoal | null; weeklyWeightChange: number; pointsPaused: boolean }) {
   const [report, setReport] = useState<{
     avgPoints: number;
     daysInTarget: number;
@@ -426,14 +432,16 @@ function WeeklyReport({ userId, goal, weeklyWeightChange }: { userId: string; go
 
       {/* Key stats */}
       <div className="grid grid-cols-2 gap-3">
+        {!pointsPaused && <>
         <div className="rounded-2xl bg-card border border-border p-4">
-          <p className="text-xs text-muted-foreground mb-1">Snitt points/dag</p>
+          <p className="text-xs text-muted-foreground mb-1">Snitt poäng/dag</p>
           <p className="text-2xl font-bold">{report.avgPoints}</p>
         </div>
         <div className="rounded-2xl bg-card border border-border p-4">
           <p className="text-xs text-muted-foreground mb-1">Dagar inom budget</p>
           <p className="text-2xl font-bold text-primary">{report.daysInTarget}/7</p>
         </div>
+        </>}
         <div className="rounded-2xl bg-card border border-border p-4">
           <p className="text-xs text-muted-foreground mb-1">Snitt protein/dag</p>
           <p className="text-2xl font-bold">{report.avgProtein}g</p>
@@ -456,9 +464,9 @@ function WeeklyReport({ userId, goal, weeklyWeightChange }: { userId: string; go
       </div>
 
       {/* Points chart */}
-      {chartData.length > 0 && (
+      {!pointsPaused && chartData.length > 0 && (
         <div className="rounded-2xl bg-card border border-border p-4">
-          <h3 className="text-sm font-semibold mb-3">Points per dag</h3>
+          <h3 className="text-sm font-semibold mb-3">Poäng per dag</h3>
           <ResponsiveContainer width="100%" height={180}>
             <BarChart data={chartData} margin={{ top: 5, right: 5, bottom: 5, left: -20 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
@@ -472,18 +480,18 @@ function WeeklyReport({ userId, goal, weeklyWeightChange }: { userId: string; go
                   fontSize: '12px',
                 }}
               />
-              <Bar dataKey="points" fill="hsl(var(--primary))" radius={[8, 8, 0, 0]} />
+              <Bar name="Poäng" dataKey="points" fill="hsl(var(--primary))" radius={[8, 8, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
       )}
 
       {/* Insights */}
-      <div className="rounded-2xl bg-primary-lighter p-4">
+      {!pointsPaused && <div className="rounded-2xl bg-primary-lighter p-4">
         <h3 className="text-sm font-semibold text-primary mb-2">Insikter</h3>
         <div className="space-y-2">
           <p className="text-sm text-primary/80">
-            Du låg inom din pointbudget {report.daysInTarget} av 7 dagar.
+            Du låg inom din poängbudget {report.daysInTarget} av 7 dagar.
           </p>
           {report.avgProtein < (goal?.protein_target_g || 100) && (
             <p className="text-sm text-primary/80">
@@ -492,11 +500,11 @@ function WeeklyReport({ userId, goal, weeklyWeightChange }: { userId: string; go
           )}
           {report.workouts === 0 && (
             <p className="text-sm text-primary/80">
-              Du har inte loggat någon träning denna vecka. En kort prommenad är ett bra början!
+              Du har inte loggat någon träning denna vecka. Du kan börja med en kort promenad om du vill.
             </p>
           )}
         </div>
-      </div>
+      </div>}
     </div>
   );
 }

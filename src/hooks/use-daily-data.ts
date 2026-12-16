@@ -1,5 +1,5 @@
 
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
 import type { FoodLogEntry, UserGoal, ActivityLogEntry } from '@/lib/types';
@@ -9,7 +9,8 @@ import type { PointEngineConfig } from '@/lib/types';
 const METRIC_KEYS = ['calorie_weight','protein_weight','sugar_weight','saturated_fat_weight','fat_weight','fiber_weight','sodium_weight','min_points','round_precision','points_per_100g_divisor'] as const;
 
 export function useDailyData(date: string) {
-  const { user } = useAuth();
+  const { user, profile } = useAuth();
+  const request = useRef(0);
   const [logEntries, setLogEntries] = useState<FoodLogEntry[]>([]);
   const [activityEntries, setActivityEntries] = useState<ActivityLogEntry[]>([]);
   const [goal, setGoal] = useState<UserGoal | null>(null);
@@ -17,6 +18,7 @@ export function useDailyData(date: string) {
 
   const loadData = useCallback(async () => {
     if (!user) return;
+    const version = ++request.current;
     setLoading(true);
 
     const [logRes, activityRes, goalRes] = await Promise.all([
@@ -39,6 +41,7 @@ export function useDailyData(date: string) {
         .maybeSingle(),
     ]);
 
+    if (version !== request.current) return;
     setLogEntries((logRes.data as FoodLogEntry[]) || []);
     setActivityEntries((activityRes.data as ActivityLogEntry[]) || []);
     setGoal((goalRes.data as UserGoal) || null);
@@ -47,13 +50,15 @@ export function useDailyData(date: string) {
 
   useEffect(() => {
     loadData();
-  }, [loadData]);
+    return () => { request.current++; };
+  }, [loadData, profile]);
 
   return { logEntries, activityEntries, goal, loading, reload: loadData };
 }
 
 export function usePointEngineConfig() {
   const [config, setConfig] = useState<PointEngineConfig | null>(null);
+  const [engineVersionId, setEngineVersionId] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -85,6 +90,7 @@ export function usePointEngineConfig() {
           rules: ruleMap,
         };
         setConfig(cfg);
+        setEngineVersionId(version.id);
         setPointEngineConfig(cfg);
       } catch {
         // Use default config
@@ -94,7 +100,7 @@ export function usePointEngineConfig() {
     })();
   }, []);
 
-  return { config, loading };
+  return { config, engineVersionId, loading };
 }
 
 export function useGoals() {

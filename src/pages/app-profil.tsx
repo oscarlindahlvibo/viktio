@@ -1,3 +1,7 @@
+import { usePointsPause } from '@/components/safety/use-points-pause';
+import { PointsPauseControl } from '@/components/safety/points-pause-control';
+import { ageBlockReason, goalPolicy, GOAL_BLOCK_TEXT, positiveNumber } from '@/lib/safety';
+import { toLocalDate } from '@/lib/dates';
 
 import { useState, useEffect } from 'react';
 import { useRouter } from '@/lib/navigation';
@@ -36,6 +40,7 @@ const PACE_OPTIONS: { value: WeightLossPace; label: string }[] = [
 export default function ProfilePage() {
   const router = useRouter();
   const { profile, refreshProfile } = useAuth();
+  const pause = usePointsPause();
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
 
@@ -62,32 +67,36 @@ export default function ProfilePage() {
       setPace(profile.weight_loss_pace || 'moderate');
       setLoading(false);
     }
-  }, [profile]);
+  }, [profile?.id, profile?.first_name, profile?.sex, profile?.date_of_birth, profile?.height_cm,
+    profile?.current_weight_kg, profile?.target_weight_kg, profile?.waist_cm, profile?.activity_level, profile?.weight_loss_pace]);
+
+  const today = new Date();
+  const ageReason = ageBlockReason(dateOfBirth, today);
+  const goalInput = { sex, dateOfBirth, heightCm: Number(heightCm), weightKg: Number(currentWeight), activityLevel, pace };
+  const targetWeightKg = targetWeight ? Number(targetWeight) : null;
+  const policyInput = { ...goalInput, today, activity: activityLevel };
+  const canSetWeightGoal = goalPolicy(policyInput).allowed;
+  const policy = goalPolicy({ ...policyInput, targetWeightKg });
+  const validProfile = firstName.trim() && ageReason !== 'birth_date'
+    && positiveNumber(goalInput.heightCm) && positiveNumber(goalInput.weightKg);
 
   const handleSave = async () => {
-    if (!profile) return;
+    if (!profile || !validProfile || pause.saving) return;
     setSaving(true);
 
     try {
-      const hCm = parseFloat(heightCm);
-      const cWeight = parseFloat(currentWeight);
-      const tWeight = parseFloat(targetWeight);
-      const goals = computeGoals({
-        sex: sex as Sex,
-        dateOfBirth,
-        heightCm: hCm,
-        weightKg: cWeight,
-        activityLevel,
-        pace,
-      });
+      const goals = computeGoals({ ...goalInput, targetWeightKg }, today);
+      // Preserve a manual pause, including one set from another view.
+      const safetyPause = !goals ? { points_paused: true, pause_reason: ageReason ? 'age' : 'user' } : {};
 
       const { error: profileError } = await supabase.from('profiles').update({
         first_name: firstName,
         sex,
         date_of_birth: dateOfBirth,
-        height_cm: hCm,
-        current_weight_kg: cWeight,
-        target_weight_kg: tWeight,
+        height_cm: goalInput.heightCm,
+        current_weight_kg: goalInput.weightKg,
+        target_weight_kg: policy.allowed ? targetWeightKg : null,
+        ...safetyPause,
         waist_cm: waistCm ? parseFloat(waistCm) : null,
         activity_level: activityLevel,
         weight_loss_pace: pace,
@@ -95,10 +104,10 @@ export default function ProfilePage() {
 
       if (profileError) throw profileError;
 
-      await saveGoals(profile.id, goals);
+      if (goals) await saveGoals(profile.id, goals);
 
       await refreshProfile();
-      toast.success('Profil uppdaterad!');
+      toast.success('Profilen är uppdaterad.');
       router.push('/app');
     } catch (err) {
       toast.error('Kunde inte uppdatera profilen');
@@ -177,6 +186,8 @@ export default function ProfilePage() {
             <Input
               id="dob"
               type="date"
+              required
+              max={toLocalDate(today)}
               value={dateOfBirth}
               onChange={(e) => setDateOfBirth(e.target.value)}
               className="h-12 rounded-xl"
@@ -217,7 +228,7 @@ export default function ProfilePage() {
             />
           </div>
 
-          <div className="space-y-2">
+          {canSetWeightGoal && <div className="space-y-2">
             <Label htmlFor="targetWeight">Målvikt (kg)</Label>
             <Input
               id="targetWeight"
@@ -227,7 +238,7 @@ export default function ProfilePage() {
               onChange={(e) => setTargetWeight(e.target.value)}
               className="h-12 rounded-xl"
             />
-          </div>
+          </div>}
 
           <div className="space-y-2">
             <Label htmlFor="waist">Midja (cm) – frivilligt</Label>
@@ -241,7 +252,7 @@ export default function ProfilePage() {
             />
           </div>
 
-          {bmi !== null && bmiInfo && (
+          {!ageReason && bmi !== null && bmiInfo && (
             <div className="p-3 rounded-xl bg-muted">
               <div className="flex justify-between items-center">
                 <span className="text-sm text-muted-foreground">BMI</span>
@@ -282,7 +293,7 @@ export default function ProfilePage() {
             </div>
           </div>
 
-          <div className="space-y-2">
+          {policy.allowed && <div className="space-y-2">
             <Label>Tempo för viktnedgång</Label>
             <div className="grid grid-cols-3 gap-2">
               {PACE_OPTIONS.map((opt) => (
@@ -300,25 +311,24 @@ export default function ProfilePage() {
                 </button>
               ))}
             </div>
-          </div>
+          </div>}
         </div>
       </Card>
 
+      {policy.reason && <p className="mb-3 text-sm text-muted-foreground">{GOAL_BLOCK_TEXT[policy.reason]} {policy.reason === 'target_weight' && 'Om du sparar nu pausas poängen och målvikten tas bort.'}</p>}
       {/* Save button */}
       <Button
         onClick={handleSave}
-        disabled={saving || !firstName || !heightCm || !currentWeight || !targetWeight}
+        disabled={saving || pause.saving || !validProfile}
         className="w-full h-12 rounded-xl text-base font-semibold"
       >
         {saving ? <Loader2 className="h-5 w-5 animate-spin" /> : 'Spara ändringar'}
       </Button>
 
-      <p className="text-xs text-muted-foreground text-center mt-4 mb-6">
-        Ändringar räknar om dina poäng och mål automatiskt.
-      </p>
+      <PointsPauseControl pause={pause} />
 
       <HealthSettings />
-      <ReminderSettings />
+      {!pause.pointsPaused && <ReminderSettings />}
       <AccountSettings />
     </div>
   );

@@ -58,7 +58,7 @@ export const PROGRAMS: Program[] = [
   {
     key: 'gym-fullbody',
     name: 'Gym – helkropp',
-    description: 'Tre helkroppspass i veckan med basövningar. Bygger styrka och förbränning.',
+    description: 'Tre helkroppspass i veckan med basövningar för styrka.',
     level: 'beginner',
     location: 'gym',
     perWeek: 3,
@@ -97,15 +97,35 @@ export interface LoggedSet {
   weight_kg: number | null;
 }
 
-// Double progression: when every set reached the top of the rep range, add weight next time.
-export function suggestWeight(previous: LoggedSet[], reps: string): number | null {
-  const weights = previous.map((s) => s.weight_kg ?? 0).filter((w) => w > 0);
-  if (weights.length === 0) return null;
-  const last = Math.max(...weights);
+export interface PreviousTrainingSession {
+  completedAsPlanned: boolean;
+  sets: LoggedSet[];
+}
+
+export function suggestWeight(previous: PreviousTrainingSession[], reps: string, plannedSets: number): number | null {
+  const latest = previous[0]?.sets ?? [];
+  const weight = Math.max(0, ...latest.map((set) => set.weight_kg ?? 0));
+  if (weight <= 0) return null;
   const top = topOfRange(reps);
-  const allTop = previous.length > 0 && previous.every((s) => (s.reps ?? 0) >= top);
-  if (!allTop) return last;
-  return Math.round((last + (last >= 40 ? 2.5 : 1)) * 2) / 2;
+  const recent = previous.slice(0, 2);
+  const ready = top > 0 && recent.length === 2 && recent.every((session) =>
+    session.completedAsPlanned && session.sets.length >= plannedSets &&
+    session.sets.every((set) => set.weight_kg === weight && (set.reps ?? 0) >= top));
+  if (!ready) return weight;
+  return Math.round((weight + (weight >= 40 ? 2.5 : 1)) * 2) / 2;
+}
+
+export interface TrainingClock {
+  activeMs: number;
+  pausedMs: number;
+  checkpoint: number;
+}
+
+export function advanceTrainingClock(clock: TrainingClock, now: number, paused: boolean, restEndsAt?: number): TrainingClock {
+  const elapsed = Math.max(0, now - clock.checkpoint);
+  const restMs = Math.max(0, (restEndsAt ?? clock.checkpoint) - clock.checkpoint);
+  const pauseMs = paused ? elapsed : Math.min(restMs, elapsed);
+  return { activeMs: clock.activeMs + elapsed - pauseMs, pausedMs: clock.pausedMs + pauseMs, checkpoint: now };
 }
 
 // Epley estimate of a one-rep max, used to compare sets with different reps.

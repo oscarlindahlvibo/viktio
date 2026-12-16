@@ -8,10 +8,11 @@ import { useRouter, useSearchParams } from '@/lib/navigation';
 import { cn } from '@/lib/utils';
 import { activityPoints, estimateKcal } from '@/lib/activity';
 import { formatPoints } from '@/lib/points';
-import { estimatedOneRepMax, programByKey, sessionMet, suggestWeight, type ProgramExercise } from '@/lib/training';
+import { advanceTrainingClock, programByKey, sessionMet, suggestWeight, type ProgramExercise, type TrainingClock } from '@/lib/training';
 import { ExerciseDetail, ExerciseLibrary, useExercises } from '@/components/training/exercise-library';
 import type { Exercise, TrainingSet } from '@/lib/types';
 import { toLocalDate } from '@/lib/dates';
+import { usePointsPause } from '@/components/safety/use-points-pause';
 
 interface SetRow {
   reps: string;
@@ -31,43 +32,110 @@ interface SessionExercise {
   sets: SetRow[];
 }
 
-const DRAFT_KEY = 'viktio.training.draft.v1';
+type Rest = { endsAt: number; total: number };
+type SavedSummary = { id: string; minutes: number; points: number | null; kcal: number | null; records: string[] };
+type HistorySession = { completed_as_planned: boolean; training_sets: TrainingSet[] };
 
-function readDraft(key: string): { startedAt: string; exercises: SessionExercise[] } | null {
+interface SessionPayload {
+  id: string;
+  name: string;
+  program_key: string | null;
+  program_day: number | null;
+  next_program_day: number | null;
+  started_at: string;
+  finished_at: string;
+  logged_at: string;
+  active_seconds: number;
+  paused_seconds: number;
+  estimated_kcal: number;
+  bonus_points: number;
+  completed_as_planned: boolean;
+  sets: {
+    exercise_slug: string;
+    exercise_name: string;
+    set_number: number;
+    reps: number | null;
+    duration_sec: number | null;
+    weight_kg: number | null;
+  }[];
+}
+
+interface TrainingDraft {
+  id: string;
+  startedAt: string;
+  exercises: SessionExercise[];
+  clock: TrainingClock;
+  paused: boolean;
+  rest: Rest | null;
+  payload?: SessionPayload;
+}
+
+function readDraft(key: string): TrainingDraft | null {
   try {
-    const draft = JSON.parse(localStorage.getItem(DRAFT_KEY) ?? 'null');
-    return draft?.key === key ? draft : null;
+    const draft: TrainingDraft | null = JSON.parse(localStorage.getItem(key) ?? 'null');
+    return draft?.id && Array.isArray(draft.exercises) && draft.clock ? draft : null;
   } catch {
     return null;
   }
 }
 
-export default function TrainingSessionPage() {
-  const { user, profile } = useAuth();
-  const router = useRouter();
-  const params = useSearchParams();
-  const programKey = params.get('program');
-  const dayIndex = Number(params.get('day') ?? 0);
-  const program = programByKey(programKey);
-  const day = program?.days[dayIndex] ?? null;
-  const draftKey = `${programKey ?? 'free'}:${dayIndex}`;
+function persistDraft(key: string, draft: TrainingDraft | null) {
+  try {
+    if (draft) localStorage.setItem(key, JSON.stringify(draft));
+    else localStorage.removeItem(key);
+  } catch {
+    // Training remains available when device storage is unavailable.
+  }
+}
 
+export default function TrainingSessionPage() {
+  const { user } = useAuth();
+  const params = useSearchParams();
+  const program = programByKey(params.get('program'));
+  const dayIndex = Number(params.get('day') ?? 0);
+  const day = program?.days[dayIndex] ?? null;
+  const draftKey = `viktio.training.draft.v2:${user?.id}:${day ? `${program?.key}:${dayIndex}` : 'free'}`;
+  return user ? <TrainingSession key={draftKey} userId={user.id} draftKey={draftKey} program={day ? program : null} dayIndex={dayIndex} /> : null;
+}
+
+function TrainingSession({ userId, draftKey, program, dayIndex }: {
+  userId: string;
+  draftKey: string;
+  program: ReturnType<typeof programByKey>;
+  dayIndex: number;
+}) {
+  const { profile } = useAuth();
+  const { pointsPaused } = usePointsPause();
+  const router = useRouter();
+  const day = program?.days[dayIndex];
   const library = useExercises();
-  const [exercises, setExercises] = useState<SessionExercise[] | null>(null);
-  const [startedAt, setStartedAt] = useState(() => new Date().toISOString());
-  const [rest, setRest] = useState<{ endsAt: number; total: number } | null>(null);
-  const [now, setNow] = useState(Date.now());
+  const [history, setHistory] = useState<HistorySession[] | null>(null);
+  const [draft, setDraft] = useState(() => {
+    const saved = readDraft(draftKey);
+    if (!saved) return null;
+    // The local checkpoint ends when the view is closed. Time away is excluded.
+    return { ...saved, clock: { ...saved.clock, checkpoint: Date.now() } };
+  });
+  const [now, setNow] = useState(Date.now);
   const [picking, setPicking] = useState(false);
   const [info, setInfo] = useState<Exercise | null>(null);
   const [saving, setSaving] = useState(false);
-  const [summary, setSummary] = useState<{ minutes: number; points: number; kcal: number; records: string[] } | null>(null);
-  const history = useRef<TrainingSet[]>([]);
+  const [saveError, setSaveError] = useState(false);
+  const [summary, setSummary] = useState<SavedSummary | null>(null);
+  const inFlight = useRef(false);
 
-  const bySlug = useMemo(() => Object.fromEntries(library.map((e) => [e.slug, e])), [library]);
+  const bySlug = useMemo(() => Object.fromEntries((library ?? []).map((e) => [e.slug, e])), [library]);
 
   const buildExercise = (pe: ProgramExercise, ex: Exercise | undefined): SessionExercise => {
-    const prevSets = latestSessionSets(history.current, pe.slug);
-    const suggestion = pe.timed ? null : suggestWeight(prevSets, pe.reps);
+    const previous = (history ?? [])
+      .map((session) => ({
+        completedAsPlanned: session.completed_as_planned,
+        sets: session.training_sets.filter((set) => set.completed && set.exercise_slug === pe.slug)
+          .sort((a, b) => a.set_number - b.set_number),
+      }))
+      .filter((session) => session.sets.length > 0);
+    const previousSets = previous[0]?.sets ?? [];
+    const suggestion = pe.timed ? null : suggestWeight(previous, pe.reps, pe.sets);
     return {
       slug: pe.slug,
       name: ex?.name ?? pe.slug,
@@ -76,69 +144,94 @@ export default function TrainingSessionPage() {
       timed: !!pe.timed,
       restSec: pe.restSec,
       suggestion,
-      previous: prevSets.length
-        ? prevSets.map((s) => (s.weight_kg ? `${s.weight_kg}×${s.reps}` : `${s.reps}`)).join(', ')
+      previous: previousSets.length
+        ? previousSets.map((set) => {
+          const count = set.reps ?? set.duration_sec;
+          return set.weight_kg ? `${set.weight_kg}×${count ?? '–'}` : String(count ?? '–');
+        }).join(', ')
         : null,
       sets: Array.from({ length: pe.sets }, () => ({ reps: '', weight: suggestion ? String(suggestion) : '', done: false })),
     };
   };
 
-  // Load history once the library is ready, then restore a draft or build from the program.
   useEffect(() => {
-    if (!user || library.length === 0 || exercises) return;
-    (async () => {
-      const { data } = await supabase
-        .from('training_sets')
-        .select('*')
-        .eq('user_id', user.id)
-        .order('created_at', { ascending: false })
-        .limit(1000);
-      history.current = (data as TrainingSet[]) ?? [];
-
-      const draft = readDraft(draftKey);
-      if (draft) {
-        setStartedAt(draft.startedAt);
-        setExercises(draft.exercises);
-        return;
-      }
-      setExercises(day ? day.exercises.map((pe) => buildExercise(pe, bySlug[pe.slug])) : []);
-    })();
-  }, [user, library]);
+    let cancelled = false;
+    supabase.from('training_sessions')
+      .select('completed_as_planned, training_sets(*)')
+      .eq('user_id', userId)
+      .not('finished_at', 'is', null)
+      .order('finished_at', { ascending: false })
+      .order('id', { ascending: false })
+      .limit(30)
+      .then(({ data }) => { if (!cancelled) setHistory((data as HistorySession[]) ?? []); });
+    return () => { cancelled = true; };
+  }, [userId]);
 
   useEffect(() => {
-    if (!exercises) return;
-    try {
-      localStorage.setItem(DRAFT_KEY, JSON.stringify({ key: draftKey, startedAt, exercises }));
-    } catch {
-      // Draft persistence is best effort.
-    }
-  }, [exercises]);
+    if (draft || !history || !library) return;
+    const start = Date.now();
+    setDraft({
+      id: crypto.randomUUID(),
+      startedAt: new Date(start).toISOString(),
+      exercises: day ? day.exercises.map((pe) => buildExercise(pe, bySlug[pe.slug])) : [],
+      clock: { activeMs: 0, pausedMs: 0, checkpoint: start },
+      paused: false,
+      rest: null,
+    });
+  }, [draft, history, library, day, bySlug]);
 
   useEffect(() => {
-    if (!rest) return;
-    const id = setInterval(() => {
-      setNow(Date.now());
-      if (Date.now() >= rest.endsAt) {
-        setRest(null);
-        navigator.vibrate?.(300);
-        toast('Vilan är slut – nästa set!');
-      }
-    }, 250);
-    return () => clearInterval(id);
-  }, [rest]);
+    if (draft && !summary) persistDraft(draftKey, draft);
+  }, [draft, draftKey, summary]);
+
+  const ticking = !!draft && !draft.payload && !summary;
+  useEffect(() => {
+    if (!ticking) return;
+    let visible = !document.hidden;
+    const tick = () => {
+      const currentTime = Date.now();
+      const wasVisible = visible;
+      setNow(currentTime);
+      setDraft((current) => current && !current.payload ? checkpointDraft(current, currentTime, wasVisible) : current);
+    };
+    const onVisibilityChange = () => {
+      tick();
+      visible = !document.hidden;
+    };
+    const id = window.setInterval(() => { if (visible) tick(); }, 1000);
+    document.addEventListener('visibilitychange', onVisibilityChange);
+    return () => {
+      window.clearInterval(id);
+      document.removeEventListener('visibilitychange', onVisibilityChange);
+    };
+  }, [ticking]);
+
+  const setExercises = (update: (list: SessionExercise[]) => SessionExercise[]) => {
+    setDraft((current) => current && !current.payload ? { ...current, exercises: update(current.exercises) } : current);
+  };
 
   const updateSet = (ei: number, si: number, patch: Partial<SetRow>) => {
     setExercises((list) =>
-      list!.map((e, i) => (i !== ei ? e : { ...e, sets: e.sets.map((s, j) => (j === si ? { ...s, ...patch } : s)) })),
+      list.map((e, i) => (i !== ei ? e : { ...e, sets: e.sets.map((s, j) => (j === si ? { ...s, ...patch } : s)) })),
     );
   };
 
+  const changeRest = (rest: Rest | null) => {
+    const at = Date.now();
+    setNow(at);
+    setDraft((current) => current && !current.payload ? { ...checkpointDraft(current, at, !document.hidden), rest } : current);
+  };
+
   const toggleDone = (ei: number, si: number) => {
-    const ex = exercises![ei];
+    if (!draft || draft.payload) return;
+    const ex = draft.exercises[ei];
     const set = ex.sets[si];
-    if (!set.done && !set.reps) updateSet(ei, si, { reps: String(parseInt(ex.target) || '') });
+    if (!set.done && !validSet(set)) {
+      toast.error(ex.timed ? 'Ange antal sekunder för setet.' : 'Ange reps och eventuell vikt för setet.');
+      return;
+    }
     updateSet(ei, si, { done: !set.done });
-    if (!set.done) setRest({ endsAt: Date.now() + ex.restSec * 1000, total: ex.restSec });
+    if (!set.done) changeRest({ endsAt: Date.now() + ex.restSec * 1000, total: ex.restSec });
   };
 
   const addExercise = (ex: Exercise) => {
@@ -148,80 +241,61 @@ export default function TrainingSessionPage() {
   };
 
   const discard = () => {
-    try {
-      localStorage.removeItem(DRAFT_KEY);
-    } catch {
-      // ignore
-    }
+    persistDraft(draftKey, null);
     router.replace('/app/traning');
   };
 
   const finish = async () => {
-    if (!user || !exercises) return;
-    const done = exercises.flatMap((e) => e.sets.filter((s) => s.done).map((s, i) => ({ e, s, i })));
-    if (done.length === 0) {
-      toast.error('Bocka av minst ett set först');
+    if (!draft || inFlight.current) return;
+    const done = draft.exercises.flatMap((exercise) => exercise.sets.filter((set) => set.done));
+    if (done.length === 0 || !done.every(validSet)) {
+      toast.error('Bocka av minst ett set med giltiga värden.');
       return;
     }
+    inFlight.current = true;
     setSaving(true);
+    setSaveError(false);
     try {
-      const minutes = Math.max(1, Math.round((Date.now() - new Date(startedAt).getTime()) / 60000));
-      const met = sessionMet(exercises.filter((e) => e.sets.some((s) => s.done)).map((e) => e.category));
-      const kcal = estimateKcal(met, profile?.current_weight_kg ?? 75, Math.min(minutes, 120));
-      const points = activityPoints(kcal);
-      const name = day ? `${program!.name}: ${day.name}` : 'Eget pass';
+      const at = Date.now();
+      const checkpoint = checkpointDraft(draft, at, !document.hidden);
+      const minutes = Math.max(1, Math.round(checkpoint.clock.activeMs / 60000));
+      const met = sessionMet(draft.exercises.filter((e) => e.sets.some((s) => s.done)).map((e) => e.category));
+      const kcal = estimateKcal(met, (profile?.id === userId ? profile.current_weight_kg : null) ?? 75, Math.min(minutes, 120));
+      const payload: SessionPayload = draft.payload ?? {
+        id: draft.id,
+        name: day && program ? `${program.name}: ${day.name}` : 'Eget pass',
+        program_key: program?.key ?? null,
+        program_day: day ? dayIndex : null,
+        next_program_day: program ? (dayIndex + 1) % program.days.length : null,
+        started_at: draft.startedAt,
+        finished_at: new Date(at).toISOString(),
+        logged_at: toLocalDate(new Date(at)),
+        active_seconds: Math.floor(checkpoint.clock.activeMs / 1000),
+        paused_seconds: Math.floor(checkpoint.clock.pausedMs / 1000),
+        estimated_kcal: kcal,
+        bonus_points: activityPoints(kcal),
+        completed_as_planned: draft.exercises.every((exercise) => exercise.sets.every((set) => set.done)),
+        sets: draft.exercises.flatMap((e) => e.sets.flatMap((s, i) => s.done ? [{
+          exercise_slug: e.slug,
+          exercise_name: e.name,
+          set_number: i + 1,
+          reps: e.timed ? null : Number(s.reps),
+          duration_sec: e.timed ? Number(s.reps) : null,
+          weight_kg: s.weight.trim() ? Number(s.weight.replace(',', '.')) : null,
+        }] : [])),
+      };
+      const pending = { ...checkpoint, payload };
+      setDraft(pending);
+      persistDraft(draftKey, pending);
 
-      const { data: activity } = await supabase
-        .from('activity_log')
-        .insert({ user_id: user.id, activity: name, duration_min: minutes, intensity: 'moderate', estimated_kcal: kcal, bonus_points: points, source: 'training', logged_at: toLocalDate() })
-        .select('id')
-        .single();
-
-      const { data: session, error } = await supabase
-        .from('training_sessions')
-        .insert({ user_id: user.id, name, program_key: programKey, program_day: day ? dayIndex : null, started_at: startedAt, finished_at: new Date().toISOString(), duration_min: minutes, activity_log_id: activity?.id ?? null })
-        .select('id')
-        .single();
-      if (error || !session) throw error;
-
-      await supabase.from('training_sets').insert(
-        exercises.flatMap((e) =>
-          e.sets
-            .filter((s) => s.done)
-            .map((s, i) => ({
-              session_id: session.id,
-              user_id: user.id,
-              exercise_slug: e.slug,
-              exercise_name: e.name,
-              set_number: i + 1,
-              reps: e.timed ? null : parseInt(s.reps) || null,
-              duration_sec: e.timed ? parseInt(s.reps) || null : null,
-              weight_kg: parseFloat(s.weight.replace(',', '.')) || null,
-            })),
-        ),
-      );
-
-      if (program && day) {
-        await supabase.from('training_programs').update({ next_day: (dayIndex + 1) % program.days.length }).eq('user_id', user.id);
-      }
-
-      // New personal records compared with everything logged before this session.
-      const records: string[] = [];
-      for (const e of exercises) {
-        const best = Math.max(0, ...e.sets.filter((s) => s.done).map((s) => estimatedOneRepMax(parseFloat(s.weight.replace(',', '.')) || 0, parseInt(s.reps) || 0)));
-        const before = Math.max(0, ...history.current.filter((h) => h.exercise_slug === e.slug).map((h) => estimatedOneRepMax(h.weight_kg ?? 0, h.reps ?? 0)));
-        if (best > 0 && best > before && before > 0) records.push(e.name);
-      }
-
-      try {
-        localStorage.removeItem(DRAFT_KEY);
-      } catch {
-        // ignore
-      }
-      setSummary({ minutes, points, kcal, records });
+      const { data, error } = await supabase.rpc('save_training_session', { p_session: payload });
+      if (error || data?.id !== payload.id) throw error ?? new Error('Session confirmation missing');
+      persistDraft(draftKey, null);
+      setSummary(data as SavedSummary);
     } catch {
-      toast.error('Kunde inte spara passet');
+      setSaveError(true);
     } finally {
+      inFlight.current = false;
       setSaving(false);
     }
   };
@@ -232,12 +306,11 @@ export default function TrainingSessionPage() {
         <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white">
           <Check className="h-8 w-8" />
         </div>
-        <h1 className="text-2xl font-bold mb-1">Bra jobbat!</h1>
-        <p className="text-muted-foreground mb-6">Passet är sparat.</p>
-        <div className="grid grid-cols-3 gap-3 mb-6">
+        <h1 className="text-2xl font-bold mb-1">Passet är sparat.</h1>
+        <div className={cn('mt-4 grid gap-3 mb-6', pointsPaused || summary.points == null ? 'grid-cols-2' : 'grid-cols-3')}>
           <Stat label="Tid" value={`${summary.minutes} min`} />
-          <Stat label="kcal" value={String(summary.kcal)} />
-          <Stat label="Points" value={`+${formatPoints(summary.points)}`} highlight />
+          <Stat label="kcal" value={summary.kcal == null ? '–' : String(summary.kcal)} />
+          {!pointsPaused && summary.points != null && <Stat label="Poäng" value={`+${formatPoints(summary.points)}`} highlight />}
         </div>
         {summary.records.length > 0 && (
           <div className="rounded-2xl bg-primary-lighter p-4 mb-6 text-left">
@@ -250,7 +323,7 @@ export default function TrainingSessionPage() {
     );
   }
 
-  if (!exercises) {
+  if (!draft) {
     return (
       <div className="flex min-h-screen items-center justify-center">
         <Loader2 className="h-8 w-8 animate-spin text-primary" />
@@ -258,21 +331,27 @@ export default function TrainingSessionPage() {
     );
   }
 
+  const { exercises, rest, paused } = draft;
+  const pending = !!draft.payload;
   const doneSets = exercises.reduce((n, e) => n + e.sets.filter((s) => s.done).length, 0);
   const totalSets = exercises.reduce((n, e) => n + e.sets.length, 0);
+  const returnToPreviousPage = () => {
+    persistDraft(draftKey, draft.payload ? draft : checkpointDraft(draft, Date.now(), !document.hidden));
+    router.back();
+  };
   const restLeft = rest ? Math.max(0, Math.ceil((rest.endsAt - now) / 1000)) : 0;
 
   return (
     <div className="px-4 pt-6 pb-40">
       <div className="flex items-center justify-between mb-4">
-        <button onClick={() => router.back()} className="p-2 -ml-2 rounded-xl hover:bg-muted">
+        <button onClick={returnToPreviousPage} disabled={saving} className="p-2 -ml-2 rounded-xl hover:bg-muted" aria-label="Tillbaka">
           <ChevronLeft className="h-5 w-5" />
         </button>
         <div className="text-center">
           <p className="font-bold">{day?.name ?? 'Eget pass'}</p>
           {program && <p className="text-xs text-muted-foreground">{program.name}</p>}
         </div>
-        <button onClick={discard} className="p-2 -mr-2 rounded-xl hover:bg-muted text-muted-foreground" aria-label="Avbryt pass">
+        <button onClick={discard} disabled={saving} className="p-2 -mr-2 rounded-xl hover:bg-muted text-muted-foreground" aria-label="Avbryt pass">
           <Trash2 className="h-5 w-5" />
         </button>
       </div>
@@ -281,7 +360,7 @@ export default function TrainingSessionPage() {
         <div className="h-full bg-primary transition-all" style={{ width: `${totalSets ? (doneSets / totalSets) * 100 : 0}%` }} />
       </div>
 
-      <div className="space-y-4">
+      <fieldset disabled={pending} className="space-y-4">
         {exercises.map((e, ei) => (
           <div key={`${e.slug}-${ei}`} className="rounded-2xl bg-card border border-border p-4">
             <div className="flex items-start justify-between mb-1">
@@ -316,6 +395,7 @@ export default function TrainingSessionPage() {
                   {!e.timed && (
                     <input
                       inputMode="decimal"
+                      disabled={s.done}
                       value={s.weight}
                       placeholder="–"
                       onChange={(ev) => updateSet(ei, si, { weight: ev.target.value })}
@@ -324,6 +404,7 @@ export default function TrainingSessionPage() {
                   )}
                   <input
                     inputMode="numeric"
+                    disabled={s.done}
                     value={s.reps}
                     placeholder={e.target}
                     onChange={(ev) => updateSet(ei, si, { reps: ev.target.value })}
@@ -332,14 +413,15 @@ export default function TrainingSessionPage() {
                   <button
                     onClick={() => toggleDone(ei, si)}
                     className={cn('h-10 w-10 rounded-lg flex items-center justify-center border', s.done ? 'bg-primary border-primary text-white' : 'border-border')}
-                    aria-label="Klart"
+                    aria-pressed={s.done}
+                    aria-label={`Set ${si + 1} klart`}
                   >
                     <Check className="h-4 w-4" />
                   </button>
                 </div>
               ))}
               <button
-                onClick={() => setExercises((list) => list!.map((x, i) => (i === ei ? { ...x, sets: [...x.sets, { reps: '', weight: x.sets[x.sets.length - 1]?.weight ?? '', done: false }] } : x)))}
+                onClick={() => setExercises((list) => list.map((x, i) => (i === ei ? { ...x, sets: [...x.sets, { reps: '', weight: x.sets[x.sets.length - 1]?.weight ?? '', done: false }] } : x)))}
                 className="text-xs text-primary font-medium mt-1"
               >
                 + Lägg till set
@@ -347,14 +429,14 @@ export default function TrainingSessionPage() {
             </div>
           </div>
         ))}
-      </div>
+      </fieldset>
 
-      <button onClick={() => setPicking(true)} className="mt-4 w-full flex items-center justify-center gap-2 rounded-xl border border-dashed border-border p-3 text-sm text-muted-foreground">
+      <button disabled={pending} onClick={() => setPicking(true)} className="mt-4 w-full flex items-center justify-center gap-2 rounded-xl border border-dashed border-border p-3 text-sm text-muted-foreground">
         <Plus className="h-4 w-4" /> Lägg till övning
       </button>
 
       <div className="fixed bottom-20 left-1/2 -translate-x-1/2 w-full max-w-md px-4 z-40 space-y-2">
-        {rest && (
+        {!pending && rest && restLeft > 0 && (
           <div className="rounded-2xl bg-foreground text-background p-3 flex items-center gap-3 shadow-lg">
             <Timer className="h-5 w-5" />
             <div className="flex-1">
@@ -363,12 +445,21 @@ export default function TrainingSessionPage() {
                 <div className="h-full bg-background" style={{ width: `${(restLeft / rest.total) * 100}%` }} />
               </div>
             </div>
-            <button onClick={() => setRest({ ...rest, endsAt: rest.endsAt + 15000, total: rest.total + 15 })} className="text-xs font-medium px-2">+15 s</button>
-            <button onClick={() => setRest(null)} className="text-xs font-medium px-2">Hoppa över</button>
+            <button onClick={() => changeRest({ ...rest, endsAt: rest.endsAt + 15000, total: rest.total + 15 })} className="text-xs font-medium px-2">+15 s</button>
+            <button onClick={() => changeRest(null)} className="text-xs font-medium px-2">Hoppa över</button>
           </div>
         )}
-        <Button onClick={finish} disabled={saving} className="w-full h-12 rounded-xl text-base font-semibold shadow-lg">
-          {saving ? <Loader2 className="h-5 w-5 animate-spin" /> : `Avsluta pass (${doneSets}/${totalSets} set)`}
+        {!pending && (
+          <Button variant="outline" type="button" className="w-full" onClick={() => {
+            const at = Date.now();
+            setDraft((current) => current ? { ...checkpointDraft(current, at, !document.hidden), paused: !current.paused } : current);
+          }}>
+            {paused ? 'Återuppta pass' : 'Pausa pass'}
+          </Button>
+        )}
+        {saveError && <p role="alert" className="rounded-xl bg-card p-3 text-sm text-destructive">Passet kunde inte sparas. Försök igen.</p>}
+        <Button onClick={finish} disabled={saving || doneSets === 0} className="w-full h-12 rounded-xl text-base font-semibold shadow-lg">
+          {saving ? <Loader2 className="h-5 w-5 animate-spin" /> : pending ? 'Försök igen' : `Avsluta pass (${doneSets}/${totalSets} set)`}
         </Button>
       </div>
 
@@ -397,12 +488,18 @@ function Stat({ label, value, highlight }: { label: string; value: string; highl
   );
 }
 
-// The sets from the most recent session that included the exercise.
-function latestSessionSets(history: TrainingSet[], slug: string) {
-  const latest = history.find((h) => h.exercise_slug === slug);
-  if (!latest) return [];
-  return history
-    .filter((h) => h.session_id === latest.session_id && h.exercise_slug === slug)
-    .sort((a, b) => a.set_number - b.set_number)
-    .map((h) => ({ reps: h.reps ?? h.duration_sec, weight_kg: h.weight_kg }));
+function checkpointDraft(draft: TrainingDraft, at: number, visible: boolean): TrainingDraft {
+  return {
+    ...draft,
+    clock: visible
+      ? advanceTrainingClock(draft.clock, at, draft.paused, draft.rest?.endsAt)
+      : { ...draft.clock, checkpoint: at },
+    rest: draft.rest && draft.rest.endsAt > at ? draft.rest : null,
+  };
+}
+
+function validSet(set: SetRow) {
+  const count = Number(set.reps);
+  const weight = Number(set.weight.replace(',', '.'));
+  return Number.isInteger(count) && count > 0 && count <= 2147483647 && Number.isFinite(weight) && weight >= 0;
 }

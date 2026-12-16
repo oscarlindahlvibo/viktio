@@ -16,7 +16,7 @@ const LEVEL_LABELS: Record<string, string> = { beginner: 'Nybörjare', intermedi
 const LOCATION_LABELS: Record<string, string> = { home: 'Hemma', gym: 'Gym', both: 'Hemma & gym', outdoors: 'Utomhus' };
 
 export function useExercises() {
-  const [exercises, setExercises] = useState<Exercise[]>([]);
+  const [exercises, setExercises] = useState<Exercise[] | null>(null);
   useEffect(() => {
     supabase
       .from('exercises')
@@ -66,7 +66,7 @@ export function ExerciseLibrary({ onPick }: { onPick?: (exercise: Exercise) => v
 
   const filtered = useMemo(
     () =>
-      exercises.filter(
+      (exercises ?? []).filter(
         (e) =>
           (category === 'all' || e.category === category) &&
           (!query || `${e.name} ${e.muscle_group ?? ''}`.toLowerCase().includes(query.toLowerCase())),

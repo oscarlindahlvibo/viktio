@@ -1,3 +1,5 @@
+import { ageBlockReason, goalPolicy, GOAL_BLOCK_TEXT, positiveNumber } from '@/lib/safety';
+import { toLocalDate } from '@/lib/dates';
 
 import { useState } from 'react';
 import { useRouter } from '@/lib/navigation';
@@ -18,7 +20,6 @@ import {
   Target,
   HeartPulse,
   Apple,
-  AlertCircle,
   Loader2,
   Leaf,
 } from 'lucide-react';
@@ -91,38 +92,41 @@ export default function OnboardingPage() {
   const toggleArrayItem = (arr: string[], item: string): string[] =>
     arr.includes(item) ? arr.filter((x) => x !== item) : [...arr, item];
 
+  const today = new Date();
+  const ageReason = ageBlockReason(dateOfBirth, today);
+  const goalInput = { sex, dateOfBirth, heightCm: Number(heightCm), weightKg: Number(currentWeight), activityLevel, pace };
+  const targetWeightKg = targetWeight ? Number(targetWeight) : null;
+  const policyInput = { ...goalInput, today, activity: activityLevel };
+  const canSetWeightGoal = goalPolicy(policyInput).allowed;
+  const policy = goalPolicy({ ...policyInput, targetWeightKg });
+  const displayedReason = step === 0 ? ageReason : policy.reason;
+  const validProfile = firstName.trim() && ageReason !== 'birth_date'
+    && positiveNumber(goalInput.heightCm) && positiveNumber(goalInput.weightKg);
+
   const canProceed = () => {
-    if (step === 0) return firstName && sex && dateOfBirth;
-    if (step === 1) return heightCm && currentWeight && targetWeight;
+    if (step === 0) return firstName.trim() && ageReason !== 'birth_date';
+    if (step === 1 || step === 3) return validProfile;
     if (step === 2) return activityLevel && pace;
     return true;
   };
 
   const handleComplete = async () => {
-    if (!user) return;
+    if (!user || !validProfile) return;
     setLoading(true);
 
     try {
-      const hCm = parseFloat(heightCm);
-      const cWeight = parseFloat(currentWeight);
-      const tWeight = parseFloat(targetWeight);
-      const goals = computeGoals({
-        sex: sex as Sex,
-        dateOfBirth,
-        heightCm: hCm,
-        weightKg: cWeight,
-        activityLevel,
-        pace,
-      });
+      const goals = computeGoals({ ...goalInput, targetWeightKg }, today);
 
       const { error: profileError } = await supabase.from('profiles').upsert({
         id: user.id,
         first_name: firstName,
         sex,
         date_of_birth: dateOfBirth,
-        height_cm: hCm,
-        current_weight_kg: cWeight,
-        target_weight_kg: tWeight,
+        height_cm: goalInput.heightCm,
+        current_weight_kg: goalInput.weightKg,
+        target_weight_kg: policy.allowed ? targetWeightKg : null,
+        points_paused: !goals,
+        pause_reason: goals ? null : ageReason ? 'age' : 'user',
         waist_cm: waistCm ? parseFloat(waistCm) : null,
         activity_level: activityLevel,
         weight_loss_pace: pace,
@@ -137,10 +141,10 @@ export default function OnboardingPage() {
 
       if (profileError) throw profileError;
 
-      await saveGoals(user.id, goals);
+      if (goals) await saveGoals(user.id, goals);
 
       await refreshProfile();
-      toast.success('Välkommen till Viktio, ' + firstName + '!');
+      toast.success('Välkommen till Viktio, ' + firstName + '.');
       router.replace('/app');
     } catch (err) {
       toast.error('Något gick fel. Försök igen.');
@@ -174,6 +178,9 @@ export default function OnboardingPage() {
 
         {/* Step content */}
         <div className="flex-1 animate-fade-in">
+          {displayedReason && (
+            <p className="mb-4 text-sm text-muted-foreground">{GOAL_BLOCK_TEXT[displayedReason]} {displayedReason === 'target_weight' && 'Du kan fortsätta i poängfritt läge utan att spara målvikten.'}</p>
+          )}
           {step === 0 && (
             <div className="space-y-5">
               <div>
@@ -214,6 +221,8 @@ export default function OnboardingPage() {
                 <Input
                   id="dob"
                   type="date"
+                  required
+                  max={toLocalDate(today)}
                   value={dateOfBirth}
                   onChange={(e) => setDateOfBirth(e.target.value)}
                   className="h-12 rounded-xl"
@@ -252,7 +261,7 @@ export default function OnboardingPage() {
                   className="h-12 rounded-xl"
                 />
               </div>
-              <div className="space-y-2">
+              {canSetWeightGoal && <div className="space-y-2">
                 <Label htmlFor="targetWeight">Målvikt (kg)</Label>
                 <Input
                   id="targetWeight"
@@ -263,7 +272,7 @@ export default function OnboardingPage() {
                   placeholder="85"
                   className="h-12 rounded-xl"
                 />
-              </div>
+              </div>}
               <div className="space-y-2">
                 <Label htmlFor="waist">Midja (cm) – frivilligt</Label>
                 <Input
@@ -305,7 +314,7 @@ export default function OnboardingPage() {
                   ))}
                 </div>
               </div>
-              <div className="space-y-2">
+              {policy.allowed && <div className="space-y-2">
                 <Label>Tempo för viktnedgång</Label>
                 <div className="grid grid-cols-3 gap-2">
                   {PACE_OPTIONS.map((opt) => (
@@ -326,7 +335,7 @@ export default function OnboardingPage() {
                     </button>
                   ))}
                 </div>
-              </div>
+              </div>}
             </div>
           )}
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { estimatedOneRepMax, PROGRAMS, sessionMet, suggestWeight, topOfRange } from '../training';
+import { advanceTrainingClock, estimatedOneRepMax, PROGRAMS, sessionMet, suggestWeight, topOfRange } from '../training';
 
 describe('training', () => {
   it('reads the top of a rep range', () => {
@@ -7,11 +7,35 @@ describe('training', () => {
     expect(topOfRange('15')).toBe(15);
   });
 
-  it('keeps the weight until every set reaches the top of the range', () => {
-    expect(suggestWeight([{ reps: 12, weight_kg: 20 }, { reps: 10, weight_kg: 20 }], '8–12')).toBe(20);
-    expect(suggestWeight([{ reps: 12, weight_kg: 20 }, { reps: 12, weight_kg: 20 }], '8–12')).toBe(21);
-    expect(suggestWeight([{ reps: 8, weight_kg: 60 }, { reps: 8, weight_kg: 60 }], '6–8')).toBe(62.5);
-    expect(suggestWeight([{ reps: 10, weight_kg: null }], '8–12')).toBeNull();
+  it('increases only after two complete sessions at the same weight and rep target', () => {
+    const complete = (weight: number, reps = 12) => ({
+      completedAsPlanned: true,
+      sets: [{ reps, weight_kg: weight }, { reps, weight_kg: weight }],
+    });
+    const good = complete(20);
+    const partial = { ...good, completedAsPlanned: false };
+    const oneSet = { ...good, sets: good.sets.slice(0, 1) };
+    const mixed = { ...good, sets: [good.sets[0], { ...good.sets[1], weight_kg: 15 }] };
+
+    expect(suggestWeight([good], '8–12', 2)).toBe(20);
+    expect(suggestWeight([good, partial], '8–12', 2)).toBe(20);
+    expect(suggestWeight([good, oneSet], '8–12', 2)).toBe(20);
+    expect(suggestWeight([good, mixed], '8–12', 2)).toBe(20);
+    expect(suggestWeight([good, complete(18)], '8–12', 2)).toBe(20);
+    expect(suggestWeight([good, complete(20, 10)], '8–12', 2)).toBe(20);
+    expect(suggestWeight([good, good], '8–12', 2)).toBe(21);
+    expect(suggestWeight([complete(60), complete(60)], '8–12', 2)).toBe(62.5);
+    expect(suggestWeight([], '8–12', 2)).toBeNull();
+  });
+
+  it('separates set rest and manual pause from active time across checkpoints', () => {
+    const initial = { activeMs: 2000, pausedMs: 3000, checkpoint: 10000 };
+    const rest = advanceTrainingClock(initial, 14000, false, 13000);
+    expect(rest).toEqual({ activeMs: 3000, pausedMs: 6000, checkpoint: 14000 });
+    const paused = advanceTrainingClock(rest, 20000, true);
+    expect(paused).toEqual({ activeMs: 3000, pausedMs: 12000, checkpoint: 20000 });
+    const reopened = advanceTrainingClock({ ...paused, checkpoint: 91000000 }, 91001000, false);
+    expect(reopened).toEqual({ activeMs: 4000, pausedMs: 12000, checkpoint: 91001000 });
   });
 
   it('estimates a one-rep max', () => {
