@@ -1,7 +1,7 @@
 
 import { readLogContext, withLogContext } from '@/lib/log-context';
 import { Link, useSearchParams } from '@/lib/navigation';
-import { Plus, ScanLine, BookOpen, UtensilsCrossed } from 'lucide-react';
+import { Plus, ScanLine, BookOpen, CalendarDays, UtensilsCrossed } from 'lucide-react';
 import { useFoodFavorites } from '@/components/food/favorites';
 import { QuickFoodLists } from '@/components/food/quick-food-lists';
 
@@ -14,13 +14,13 @@ export default function MatPage() {
       <h1 className="text-2xl font-bold mb-4">Mat</h1>
 
       <QuickFoodLists context={context} favorites={favorites} />
-      <div className="grid grid-cols-2 gap-3 mb-6">
+      <div className="grid grid-cols-2 gap-3 md:grid-cols-3 mb-6">
         <Link
           href={withLogContext('/app/mat/sok', context)}
           className="flex items-center gap-3 p-4 rounded-2xl bg-card border border-border tap-scale"
         >
           <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary">
-            <Plus className="h-6 w-6 text-white" />
+            <Plus className="h-6 w-6 text-primary-foreground" />
           </div>
           <div>
             <p className="font-semibold">Lägg till mat</p>
@@ -61,6 +61,16 @@ export default function MatPage() {
           <div>
             <p className="font-semibold">Recept</p>
             <p className="text-xs text-muted-foreground">Hitta inspiration</p>
+          </div>
+        </Link>
+        <Link href={withLogContext('/app/plan', context)}
+          className="flex items-center gap-3 rounded-2xl border border-border bg-card p-4 tap-scale">
+          <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-primary-lighter text-primary">
+            <CalendarDays className="h-6 w-6" aria-hidden="true" />
+          </div>
+          <div>
+            <p className="font-semibold">Veckoplan</p>
+            <p className="text-xs text-muted-foreground">Planera måltider</p>
           </div>
         </Link>
       </div>

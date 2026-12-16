@@ -170,7 +170,7 @@ export default function RecipesPage() {
               aria-pressed={activeFilter === f.key}
               className={`min-h-11 px-3 py-1.5 rounded-full text-sm font-medium whitespace-nowrap border-2 transition-all ${
                 activeFilter === f.key
-                  ? 'border-primary bg-primary text-white'
+                  ? 'border-primary bg-primary text-primary-foreground'
                   : 'border-border bg-card'
               }`}
             >
