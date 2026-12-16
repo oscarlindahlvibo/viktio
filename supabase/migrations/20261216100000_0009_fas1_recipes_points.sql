@@ -69,17 +69,16 @@ AS $$
     SELECT rule_key, rule_value FROM point_engine_rules
     WHERE engine_version_id = (SELECT id FROM point_engine_versions WHERE is_active LIMIT 1)
   )
-  -- GREATEST ignores NULL in Postgres; guard unknown source data before clamping.
-  SELECT CASE WHEN num_nonnulls(n.kcal, n.protein_g, n.sugar_g, n.saturated_fat_g,
-      n.fat_g, n.fiber_g, n.sodium_mg) <> 7 OR n.per_amount IS NULL OR n.per_amount <= 0
+  -- Unknown energy means unknown points. Other missing nutrients count as 0, like src/lib/points.ts.
+  SELECT CASE WHEN n.kcal IS NULL OR n.per_amount IS NULL OR n.per_amount <= 0
     THEN NULL ELSE GREATEST(
       (n.kcal * n_or((SELECT rule_value FROM r WHERE rule_key = 'calorie_weight'), 0.03)
-     + n.protein_g * n_or((SELECT rule_value FROM r WHERE rule_key = 'protein_weight'), -0.012)
-     + n.sugar_g * n_or((SELECT rule_value FROM r WHERE rule_key = 'sugar_weight'), 0.04)
-     + n.saturated_fat_g * n_or((SELECT rule_value FROM r WHERE rule_key = 'saturated_fat_weight'), 0.035)
-     + n.fat_g * n_or((SELECT rule_value FROM r WHERE rule_key = 'fat_weight'), 0.018)
-     + n.fiber_g * n_or((SELECT rule_value FROM r WHERE rule_key = 'fiber_weight'), -0.02)
-     + n.sodium_mg * n_or((SELECT rule_value FROM r WHERE rule_key = 'sodium_weight'), 0.0008))
+     + COALESCE(n.protein_g, 0) * n_or((SELECT rule_value FROM r WHERE rule_key = 'protein_weight'), -0.012)
+     + COALESCE(n.sugar_g, 0) * n_or((SELECT rule_value FROM r WHERE rule_key = 'sugar_weight'), 0.04)
+     + COALESCE(n.saturated_fat_g, 0) * n_or((SELECT rule_value FROM r WHERE rule_key = 'saturated_fat_weight'), 0.035)
+     + COALESCE(n.fat_g, 0) * n_or((SELECT rule_value FROM r WHERE rule_key = 'fat_weight'), 0.018)
+     + COALESCE(n.fiber_g, 0) * n_or((SELECT rule_value FROM r WHERE rule_key = 'fiber_weight'), -0.02)
+     + COALESCE(n.sodium_mg, 0) * n_or((SELECT rule_value FROM r WHERE rule_key = 'sodium_weight'), 0.0008))
      * 100 / NULLIF(n.per_amount, 0),
     n_or((SELECT rule_value FROM r WHERE rule_key = 'min_points'), 0)) END;
 $$;

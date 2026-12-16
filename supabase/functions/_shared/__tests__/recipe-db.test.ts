@@ -128,10 +128,12 @@ dbTests('PGlite migrations 0001–0009, RLS and TS/SQL parity', () => {
     expect(second[0].kcal).toBe('100');
     expect((await db.query('SELECT id FROM food_nutrition WHERE id=$1', [unrelated])).rows).toHaveLength(1);
   });
-  it('keeps missing point nutrition unknown and restricts matching RPCs to service role', async () => {
-    const n = { kcal: 100, protein_g: null, sugar_g: 0, saturated_fat_g: 0, fat_g: 0, fiber_g: 0, sodium_mg: 0, per_amount: 100 };
-    const result = await db.query(`SELECT food_points_100g(jsonb_populate_record(NULL::food_nutrition, $1::jsonb)) AS points`, [JSON.stringify(n)]);
-    expect(result.rows[0].points).toBeNull();
+  it('treats missing energy as unknown, other missing nutrients as 0, and restricts matching RPCs to service role', async () => {
+    const points = async (n: Record<string, number | null>) => (await db.query(
+      `SELECT food_points_100g(jsonb_populate_record(NULL::food_nutrition, $1::jsonb)) AS points`, [JSON.stringify(n)])).rows[0].points;
+    const base = { kcal: 100, protein_g: 0, sugar_g: 0, saturated_fat_g: 0, fat_g: 0, fiber_g: 0, sodium_mg: 0, per_amount: 100 };
+    expect(Number(await points({ ...base, protein_g: null }))).toBeCloseTo(3, 5);
+    expect(await points({ ...base, kcal: null })).toBeNull();
     await expect(asRole('authenticated', A, 'SELECT recalculate_recipe($1)', [privateA])).rejects.toThrow();
     await expect(asRole('service_role', null, 'SELECT recalculate_recipe($1)', [privateA])).resolves.toBeDefined();
     const badFood = (await db.query("SELECT id FROM foods WHERE external_id='999001'")).rows[0].id;
