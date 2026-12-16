@@ -3,6 +3,8 @@ import { Link } from '@/lib/navigation';
 import { GLASS_ML, lifeScore, MOOD_EMOJI, waterGoalMl } from '@/lib/lifestyle';
 import { useLifestyle } from '@/hooks/use-lifestyle';
 import { useAuth } from '@/components/providers/auth-provider';
+import { formatLogDate } from '@/lib/log-context';
+import { toLocalDate } from '@/lib/dates';
 import { cn } from '@/lib/utils';
 
 export function ScoreRing({ score, size = 64 }: { score: number; size?: number }) {
@@ -72,9 +74,10 @@ export function LifestyleCard({ date, pointsUsed, pointsBudget, foodLogged, acti
           {Array.from({ length: glasses }, (_, i) => (
             <button
               key={i}
-              aria-label={`${i + 1} glas`}
+              aria-label={`Registrera ${i + 1} glas vatten`}
+              aria-pressed={(i + 1) * GLASS_ML <= water}
               onClick={() => updateCheckin({ water_ml: (i + 1) * GLASS_ML === water ? i * GLASS_ML : (i + 1) * GLASS_ML })}
-              className={cn('h-6 w-4 rounded-sm border', (i + 1) * GLASS_ML <= water ? 'bg-chart-2 border-chart-2' : 'border-border')}
+              className={cn('h-11 w-11 shrink-0 rounded-lg border', (i + 1) * GLASS_ML <= water ? 'bg-chart-2 border-chart-2' : 'border-border')}
             />
           ))}
         </div>
@@ -82,21 +85,21 @@ export function LifestyleCard({ date, pointsUsed, pointsBudget, foodLogged, acti
       </div>
 
       <div className="grid grid-cols-3 gap-2 text-center text-xs">
-        <Link href={`/app/livsstil?date=${date}`} className="rounded-xl bg-muted/60 p-2">
+        <Link href={`/app/livsstil?date=${date}`} className="min-h-11 rounded-xl bg-muted/60 p-2">
           <Moon className="h-4 w-4 mx-auto mb-1 text-muted-foreground" />
           {checkin.sleep_hours != null ? `${String(checkin.sleep_hours).replace('.', ',')} h` : 'Sömn'}
         </Link>
-        <Link href={`/app/livsstil?date=${date}`} className="rounded-xl bg-muted/60 p-2">
+        <Link href={`/app/livsstil?date=${date}`} className="min-h-11 rounded-xl bg-muted/60 p-2">
           <span className="block text-base leading-4 mb-1">{checkin.mood ? MOOD_EMOJI[checkin.mood - 1] : '🙂'}</span>
           {checkin.mood ? 'Humör' : 'Hur mår du?'}
         </Link>
-        <Link href={`/app/livsstil?date=${date}`} className="rounded-xl bg-muted/60 p-2">
+        <Link href={`/app/livsstil?date=${date}`} className="min-h-11 rounded-xl bg-muted/60 p-2">
           <Footprints className="h-4 w-4 mx-auto mb-1 text-muted-foreground" />
           {checkin.steps != null ? checkin.steps.toLocaleString('sv-SE') : 'Steg'}
         </Link>
       </div>
       {habits.length > 0 && (
-        <p className="text-xs text-muted-foreground mt-3">Vanor idag: {habitsDoneToday} av {habits.length}</p>
+        <p className="text-xs text-muted-foreground mt-3">Vanor {date === toLocalDate() ? 'idag' : formatLogDate(date)} · {habitsDoneToday} av {habits.length}</p>
       )}
     </div>
   );

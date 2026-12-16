@@ -1,8 +1,9 @@
 
 import { useState, useEffect } from 'react';
-import { useRouter, useParams } from '@/lib/navigation';
+import { Link, useParams, useSearchParams } from '@/lib/navigation';
 import { supabase } from '@/lib/supabase/client';
-import { useAuth } from '@/components/providers/auth-provider';
+import { readLogContext, withLogContext } from '@/lib/log-context';
+import { Sheet, SheetContent, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 import { usePointEngineConfig } from '@/hooks/use-daily-data';
 import { calculatePointsFromNutrition, formatPoints } from '@/lib/points';
 import type { SavedMealItem } from '@/lib/types';
@@ -12,10 +13,9 @@ import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
 
 export default function SavedMealDetailPage() {
-  const router = useRouter();
+  const context = readLogContext(useSearchParams());
   const params = useParams();
   const mealId = params.id as string;
-  const { user } = useAuth();
   const { config } = usePointEngineConfig();
   const [mealName, setMealName] = useState('');
   const [items, setItems] = useState<SavedMealItem[]>([]);
@@ -134,20 +134,45 @@ export default function SavedMealDetailPage() {
       <div className="flex items-center justify-between mb-6">
         <div>
           <h1 className="text-2xl font-bold">{mealName}</h1>
-          <p className="text-sm text-muted-foreground">{formatPoints(totalPoints)} points totalt</p>
+          <p className="text-sm text-muted-foreground">{formatPoints(totalPoints)} poäng totalt</p>
         </div>
-        <button onClick={() => router.back()} className="p-2 rounded-xl hover:bg-muted">
+        <Link href={withLogContext('/app/mat/sparade', context)} aria-label="Tillbaka till sparade måltider"
+          className="grid h-11 w-11 place-items-center rounded-xl hover:bg-muted">
           <X className="h-5 w-5" />
-        </button>
+        </Link>
       </div>
 
-      <Button
-        onClick={() => setShowSearch(true)}
-        className="w-full h-12 rounded-xl mb-4"
-      >
-        <Plus className="h-5 w-5 mr-2" />
-        Lägg till matvara
-      </Button>
+      <Sheet open={showSearch} onOpenChange={setShowSearch}>
+        <SheetTrigger asChild>
+          <Button className="mb-4 h-12 w-full rounded-xl">
+            <Plus className="mr-2 h-5 w-5" />
+            Lägg till matvara
+          </Button>
+        </SheetTrigger>
+        <SheetContent side="bottom" aria-describedby={undefined}
+          className="mx-auto max-h-[90dvh] max-w-md overflow-y-auto rounded-t-3xl pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+          <SheetTitle className="mb-4 pr-10">Lägg till matvara</SheetTitle>
+          <div className="relative mb-4">
+            <Search className="absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
+            <Input value={searchQuery} onChange={(event) => {
+              setSearchQuery(event.target.value);
+              handleSearch(event.target.value);
+            }} aria-label="Sök matvara" placeholder="Sök matvara" className="h-12 rounded-xl pl-10" />
+          </div>
+          <div className="space-y-2">
+            {searchResults.map((food) => (
+              <button key={food.id} onClick={() => handleAddItem(food)}
+                className="flex min-h-11 w-full items-center justify-between rounded-2xl border border-border bg-card p-3 text-left hover:border-primary/30 tap-scale">
+                <div>
+                  <p className="text-sm font-medium">{food.name}</p>
+                  {food.brand && <p className="text-xs text-muted-foreground">{food.brand}</p>}
+                </div>
+                <Plus className="h-5 w-5 text-primary" />
+              </button>
+            ))}
+          </div>
+        </SheetContent>
+      </Sheet>
 
       {items.length === 0 ? (
         <p className="text-center text-muted-foreground py-8">Inga matvaror än</p>
@@ -158,14 +183,15 @@ export default function SavedMealDetailPage() {
               <div>
                 <p className="font-medium text-sm">{item.name}</p>
                 <p className="text-xs text-muted-foreground">
-                  {item.weight_g}g • {item.kcal} kcal • {item.protein_g}g protein
+                  {item.weight_g} g • {item.kcal} kcal • {item.protein_g} g protein
                 </p>
               </div>
               <div className="flex items-center gap-2">
                 <span className="font-semibold text-sm">{formatPoints(item.points)}</span>
                 <button
                   onClick={() => handleDeleteItem(item.id)}
-                  className="p-1.5 rounded-lg text-muted-foreground hover:text-destructive"
+                  aria-label={`Ta bort ${item.name}`}
+                  className="grid h-11 w-11 place-items-center rounded-lg text-muted-foreground hover:text-destructive"
                 >
                   <Trash2 className="h-4 w-4" />
                 </button>
@@ -175,46 +201,6 @@ export default function SavedMealDetailPage() {
         </div>
       )}
 
-      {/* Search overlay */}
-      {showSearch && (
-        <div className="fixed inset-0 z-50 bg-background animate-fade-in">
-          <div className="px-4 pt-6 pb-4">
-            <div className="flex items-center gap-2 mb-4">
-              <button onClick={() => setShowSearch(false)} className="p-2 rounded-xl hover:bg-muted">
-                <X className="h-5 w-5" />
-              </button>
-              <div className="relative flex-1">
-                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-                <Input
-                  autoFocus
-                  value={searchQuery}
-                  onChange={(e) => {
-                    setSearchQuery(e.target.value);
-                    handleSearch(e.target.value);
-                  }}
-                  placeholder="Sök matvara"
-                  className="h-12 rounded-xl pl-10"
-                />
-              </div>
-            </div>
-            <div className="space-y-2">
-              {searchResults.map((food) => (
-                <button
-                  key={food.id}
-                  onClick={() => handleAddItem(food)}
-                  className="w-full flex items-center justify-between p-3 rounded-2xl bg-card border border-border hover:border-primary/30 tap-scale text-left"
-                >
-                  <div>
-                    <p className="font-medium text-sm">{food.name}</p>
-                    {food.brand && <p className="text-xs text-muted-foreground">{food.brand}</p>}
-                  </div>
-                  <Plus className="h-5 w-5 text-primary" />
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

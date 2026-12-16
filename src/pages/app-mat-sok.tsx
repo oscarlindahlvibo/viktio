@@ -1,30 +1,63 @@
 
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { useRouter, useSearchParams } from '@/lib/navigation';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
 import { usePointEngineConfig } from '@/hooks/use-daily-data';
 import { calculatePointsPer100g, formatPoints } from '@/lib/points';
-import type { FoodSearchResult, FoodCategory } from '@/lib/types';
+import type { FoodSearchResult, FoodCategory, ExternalNutrition, PointEngineConfig } from '@/lib/types';
 import { Search, ScanLine, X, Loader2, Star, Clock, BookOpen } from 'lucide-react';
 import { Link } from '@/lib/navigation';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
+import { readLogContext, withLogContext } from '@/lib/log-context';
 import { FoodAddSheet } from '@/components/food-add-sheet';
+
+type ExternalFood = ExternalNutrition & Pick<FoodSearchResult,
+  'name' | 'brand' | 'image_url' | 'package_size' | 'barcode' | 'serving_description'
+>;
+
+type SearchResponse = {
+  term: string;
+  results: FoodSearchResult[];
+  error?: boolean;
+};
+
+function mapExternalResult(food: ExternalFood, config: PointEngineConfig | null): FoodSearchResult {
+  const { name, brand, image_url, package_size, barcode, serving_description } = food;
+  const nutrition = {
+    kcal: food.kcal, protein_g: food.protein_g, carbohydrate_g: food.carbohydrate_g,
+    sugar_g: food.sugar_g, fat_g: food.fat_g, saturated_fat_g: food.saturated_fat_g,
+    fiber_g: food.fiber_g, sodium_mg: food.sodium_mg, per_amount: 100, unit: 'g',
+  };
+  const points = calculatePointsPer100g({
+    ...nutrition, id: '', food_id: '', salt_g: 0,
+  }, false, null, config ?? undefined);
+  return {
+    id: `off_${barcode || name}`,
+    name, brand, image_url, package_size, barcode, serving_description,
+    zero_point: false,
+    status: 'estimated',
+    kcal: nutrition.kcal,
+    protein_g: nutrition.protein_g,
+    points_per_100g: points,
+    points_per_serving: points,
+    nutrition,
+  };
+}
 
 export default function FoodSearchPage() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const mealType = searchParams.get('meal') || 'snack';
+  const context = readLogContext(searchParams);
   const [query, setQuery] = useState('');
-  const [results, setResults] = useState<FoodSearchResult[]>([]);
-  const [loading, setLoading] = useState(false);
+  const [local, setLocal] = useState<SearchResponse | null>(null);
+  const [external, setExternal] = useState<SearchResponse | null>(null);
   const [recentFoods, setRecentFoods] = useState<FoodSearchResult[]>([]);
   const [selectedFood, setSelectedFood] = useState<FoodSearchResult | null>(null);
   const [categories, setCategories] = useState<FoodCategory[]>([]);
   const { config } = usePointEngineConfig();
-  const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const { user } = useAuth();
 
   // Load categories
@@ -74,7 +107,7 @@ export default function FoodSearchPage() {
     }
   };
 
-  const mapFoodToResult = (f: Record<string, unknown>): FoodSearchResult | null => {
+  const mapFoodToResult = useCallback((f: Record<string, unknown>): FoodSearchResult | null => {
     if (!f) return null;
     const nutrition = (f.nutrition as Record<string, number>[])?.[0];
     if (!nutrition) return null;
@@ -120,98 +153,68 @@ export default function FoodSearchPage() {
       category_name: category?.name,
       category_slug: category?.slug,
     };
-  };
-
-  const performSearch = useCallback(async (q: string) => {
-    if (q.length < 2) {
-      setResults([]);
-      return;
-    }
-    setLoading(true);
-
-    // Search local database
-    const { data: localData } = await supabase
-      .from('foods')
-      .select(`
-        id, name, brand, image_url, package_size, barcode, zero_point, status, serving_size_g, serving_description, manual_points,
-        category:food_categories(name, slug),
-        nutrition:food_nutrition(*)
-      `)
-      .ilike('name', `%${q}%`)
-      .limit(20);
-
-    const localResults = (localData || []).map(mapFoodToResult).filter(Boolean) as FoodSearchResult[];
-
-    // Search external (Open Food Facts) in parallel
-    let externalResults: FoodSearchResult[] = [];
-    try {
-      const { data, error: fnError } = await supabase.functions.invoke('food-search', { body: { q } });
-      if (!fnError && data) {
-        const localIds = new Set(localResults.map((r) => r.id));
-        const localBarcodes = new Set(localResults.map((r) => r.barcode).filter(Boolean));
-        externalResults = (data.results || [])
-          .filter((r: { barcode?: string | null }) => !localBarcodes.has(r.barcode ?? ''))
-          .map((r: {
-            name: string; brand: string | null; image_url: string | null;
-            package_size: string | null; barcode: string; kcal: number;
-            protein_g: number; carbohydrate_g: number; fat_g: number;
-            saturated_fat_g: number; fiber_g: number; sugar_g: number;
-            sodium_mg: number; serving_description: string | null;
-          }) => {
-            const pointsPer100g = calculatePointsPer100g(
-              {
-                id: '', food_id: '',
-                kcal: r.kcal, protein_g: r.protein_g,
-                carbohydrate_g: r.carbohydrate_g, sugar_g: r.sugar_g,
-                fat_g: r.fat_g, saturated_fat_g: r.saturated_fat_g,
-                fiber_g: r.fiber_g, sodium_mg: r.sodium_mg,
-                salt_g: 0, per_amount: 100, unit: 'g',
-              },
-              false, null, config || undefined,
-            );
-            return {
-              id: `off_${r.barcode || r.name}`,
-              name: r.name,
-              brand: r.brand,
-              image_url: r.image_url,
-              package_size: r.package_size,
-              barcode: r.barcode,
-              zero_point: false,
-              status: 'estimated' as const,
-              kcal: r.kcal,
-              protein_g: r.protein_g,
-              points_per_100g: pointsPer100g,
-              points_per_serving: pointsPer100g,
-              serving_description: r.serving_description,
-              nutrition: {
-                kcal: r.kcal, protein_g: r.protein_g, carbohydrate_g: r.carbohydrate_g, sugar_g: r.sugar_g,
-                fat_g: r.fat_g, saturated_fat_g: r.saturated_fat_g, fiber_g: r.fiber_g, sodium_mg: r.sodium_mg,
-                per_amount: 100, unit: 'g',
-              },
-              category_name: undefined,
-              category_slug: undefined,
-            };
-          });
-      }
-    } catch {
-      // External search failed, continue with local only
-    }
-
-    setResults([...localResults, ...externalResults]);
-    setLoading(false);
   }, [config]);
 
+  const searchTerm = query.trim();
   useEffect(() => {
-    if (debounceRef.current) clearTimeout(debounceRef.current);
-    if (query.length >= 2) {
-      debounceRef.current = setTimeout(() => performSearch(query), 250);
-    } else {
-      setResults([]);
-    }
-    return () => {
-      if (debounceRef.current) clearTimeout(debounceRef.current);
+    if (searchTerm.length < 2) return;
+    let active = true;
+    const searchLocal = async () => {
+      try {
+        const { data, error } = await supabase
+          .from('foods')
+          .select(`
+            id, name, brand, image_url, package_size, barcode, zero_point, status, serving_size_g, serving_description, manual_points,
+            category:food_categories(name, slug),
+            nutrition:food_nutrition(*)
+          `)
+          .ilike('name', `%${searchTerm}%`)
+          .limit(20);
+        if (error) throw error;
+        if (active) {
+          const results = (data ?? []).map(mapFoodToResult).filter((food) => food !== null);
+          setLocal({ term: searchTerm, results });
+        }
+      } catch {
+        if (active) setLocal({ term: searchTerm, error: true, results: [] });
+      }
     };
-  }, [query, performSearch]);
+    const searchExternal = async () => {
+      try {
+        const { data, error } = await supabase.functions.invoke<{ results: ExternalFood[] }>(
+          'food-search', { body: { q: searchTerm } },
+        );
+        if (error || !Array.isArray(data?.results)) throw new Error();
+        if (active) {
+          setExternal({
+            term: searchTerm,
+            results: data.results.map((food) => mapExternalResult(food, config)),
+          });
+        }
+      } catch {
+        if (active) setExternal({ term: searchTerm, error: true, results: [] });
+      }
+    };
+
+    const timer = setTimeout(() => {
+      void searchLocal();
+      void searchExternal();
+    }, 250);
+    return () => {
+      active = false;
+      clearTimeout(timer);
+    };
+  }, [searchTerm, config, mapFoodToResult]);
+
+  const localResponse = local?.term === searchTerm ? local : null;
+  const externalResponse = external?.term === searchTerm ? external : null;
+  const localBarcodes = new Set(localResponse?.results.flatMap((food) => food.barcode ? [food.barcode] : []));
+  const results = [
+    ...(localResponse?.results ?? []),
+    ...(externalResponse?.results.filter((food) => !food.barcode || !localBarcodes.has(food.barcode)) ?? []),
+  ];
+  const pending = !localResponse || !externalResponse;
+  const searchFailed = localResponse?.error || externalResponse?.error;
 
   return (
     <div className="px-4 pt-6 pb-4 min-h-screen">
@@ -219,7 +222,8 @@ export default function FoodSearchPage() {
       <div className="flex items-center gap-2 mb-4">
         <button
           onClick={() => router.back()}
-          className="p-2 rounded-xl hover:bg-muted transition-colors flex-shrink-0"
+          aria-label="Stäng matsökningen"
+          className="grid h-11 w-11 shrink-0 place-items-center rounded-xl hover:bg-muted transition-colors"
         >
           <X className="h-5 w-5" />
         </button>
@@ -228,23 +232,30 @@ export default function FoodSearchPage() {
           <Input
             autoFocus
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Sök mat, produkt eller recept"
+            onChange={(e) => {
+              if (e.target.value.trim() !== searchTerm) {
+                setLocal(null);
+                setExternal(null);
+              }
+              setQuery(e.target.value);
+            }}
+            placeholder="Sök livsmedel"
+            aria-label="Sök livsmedel"
             className="h-12 rounded-xl pl-10"
           />
         </div>
       </div>
 
-      {query.length < 2 ? (
+      {searchTerm.length < 2 ? (
         <div className="space-y-6 animate-fade-in">
           {/* Quick actions */}
           <div className="grid grid-cols-2 gap-3">
             <Link
-              href="/app/mat/skanna"
+              href={withLogContext('/app/mat/skanna', context)}
               className="flex items-center gap-3 p-4 rounded-2xl bg-card border border-border tap-scale"
             >
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-chart-2">
-                <ScanLine className="h-5 w-5 text-white" />
+                <ScanLine className="h-5 w-5 text-slate-950" />
               </div>
               <div>
                 <p className="font-semibold text-sm">Skanna streckkod</p>
@@ -252,11 +263,11 @@ export default function FoodSearchPage() {
               </div>
             </Link>
             <Link
-              href="/app/recept"
+              href={withLogContext('/app/recept', context)}
               className="flex items-center gap-3 p-4 rounded-2xl bg-card border border-border tap-scale"
             >
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-chart-3">
-                <BookOpen className="h-5 w-5 text-white" />
+                <BookOpen className="h-5 w-5 text-slate-950" />
               </div>
               <div>
                 <p className="font-semibold text-sm">Sök recept</p>
@@ -288,7 +299,7 @@ export default function FoodSearchPage() {
           <div>
             <div className="flex items-center gap-2 mb-3">
               <Star className="h-4 w-4 text-primary" />
-              <h3 className="text-sm font-semibold text-muted-foreground">Noll-points mat</h3>
+              <h3 className="text-sm font-semibold text-muted-foreground">Mat med nollpoäng</h3>
             </div>
             <div className="flex flex-wrap gap-2">
               {categories.filter((c) => c.zero_point).map((cat) => (
@@ -304,36 +315,34 @@ export default function FoodSearchPage() {
         </div>
       ) : (
         <div className="space-y-2 animate-fade-in">
-          {loading && (
-            <div className="flex justify-center py-8">
-              <Loader2 className="h-6 w-6 animate-spin text-primary" />
-            </div>
+          {results.map((food) => (
+            <FoodResultRow key={food.id} food={food} onClick={() => setSelectedFood(food)} />
+          ))}
+          {pending && (
+            <p className="flex items-center justify-center gap-2 py-4 text-sm text-muted-foreground" role="status">
+              <Loader2 className="h-5 w-5 animate-spin text-primary" />
+              Söker efter fler livsmedel…
+            </p>
           )}
-          {!loading && results.length === 0 && (
-            <div className="text-center py-12">
-              <p className="text-muted-foreground mb-4">Inga resultat för &quot;{query}&quot;</p>
-              <Button
-                variant="outline"
-                onClick={() => router.push(`/app/mat/skanna?manual=1&name=${encodeURIComponent(query)}`)}
-                className="rounded-xl"
-              >
-                Lägg till mat manuellt
-              </Button>
+          {!pending && (
+            <div className="py-4 text-center">
+              {searchFailed && (
+                <p className="mb-3 text-sm text-warning" role="status">
+                  {results.length ? 'Kunde inte söka i alla källor.' : 'Kunde inte söka efter livsmedel.'}
+                </p>
+              )}
+              {results.length === 0 && (
+                <>
+                  {!searchFailed && <p className="mb-3 text-muted-foreground">Inga träffar för ”{searchTerm}”.</p>}
+                  <Button variant="outline" className="rounded-xl" onClick={() => {
+                    const params = new URLSearchParams({ manual: '1', name: searchTerm });
+                    router.push(withLogContext(`/app/mat/skanna?${params}`, context));
+                  }}>
+                    Lägg till mat manuellt
+                  </Button>
+                </>
+              )}
             </div>
-          )}
-          {!loading && results.length > 0 && (
-            <>
-              <p className="text-xs text-muted-foreground px-1">
-                {results.length} resultat
-              </p>
-              {results.map((food) => (
-                <FoodResultRow
-                  key={food.id}
-                  food={food}
-                  onClick={() => setSelectedFood(food)}
-                />
-              ))}
-            </>
           )}
         </div>
       )}
@@ -342,12 +351,12 @@ export default function FoodSearchPage() {
       {selectedFood && (
         <FoodAddSheet
           food={selectedFood}
-          mealType={mealType}
+          context={context}
           onClose={() => setSelectedFood(null)}
-          onAdded={() => {
+          onAdded={(destination) => {
             setSelectedFood(null);
-            toast.success('Tillagt!');
-            router.push('/app');
+            toast.success('Tillagt i dagboken');
+            router.push(withLogContext('/app', destination));
           }}
         />
       )}
@@ -375,8 +384,8 @@ function FoodResultRow({ food, onClick }: { food: FoodSearchResult; onClick: () 
           {food.package_size && <span>• {food.package_size}</span>}
         </div>
         <div className="flex items-center gap-2 mt-0.5">
-          <span className="text-xs text-muted-foreground">{Math.round(food.kcal)} kcal/100g</span>
-          <span className="text-xs text-muted-foreground">• {Math.round(food.protein_g)}g protein</span>
+          <span className="text-xs text-muted-foreground">{Math.round(food.kcal)} kcal/100 g</span>
+          <span className="text-xs text-muted-foreground">• {Math.round(food.protein_g)} g protein</span>
         </div>
       </div>
       <div className="text-right flex-shrink-0">
@@ -385,7 +394,7 @@ function FoodResultRow({ food, onClick }: { food: FoodSearchResult; onClick: () 
         ) : (
           <span className="text-sm font-bold">{formatPoints(food.points_per_100g)}</span>
         )}
-        <p className="text-[10px] text-muted-foreground">per 100g</p>
+        <p className="text-[10px] text-muted-foreground">poäng/100 g</p>
       </div>
     </button>
   );

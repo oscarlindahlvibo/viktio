@@ -1,6 +1,6 @@
 
-import { useState, useEffect, useMemo } from 'react';
-import { useParams, useRouter } from '@/lib/navigation';
+import { useState, useEffect } from 'react';
+import { useParams, useRouter, useSearchParams } from '@/lib/navigation';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
 import type { Recipe, RecipeIngredient } from '@/lib/types';
@@ -8,8 +8,9 @@ import { formatPoints } from '@/lib/points';
 import { ChevronLeft, Clock, Users, Flame, AlertTriangle, ExternalLink, Plus, Minus } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
-import { cn } from '@/lib/utils';
-import { toLocalDate } from '@/lib/dates';
+import { MEALS, formatLogContext, readLogContext, recipeLogAmounts, withLogContext } from '@/lib/log-context';
+import { Sheet, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
+import type { MealType } from '@/lib/types';
 
 // Mirrors isHeading in supabase/functions/_shared/ingredients.ts, which the matcher uses.
 function isSectionHeading(raw: string) {
@@ -22,81 +23,64 @@ export default function RecipeDetailPage() {
   const router = useRouter();
   const { user } = useAuth();
   const recipeId = params.id as string;
-  const [recipe, setRecipe] = useState<Recipe | null>(null);
+  const [recipe, setRecipe] = useState<(Recipe & { unmatched_count?: number }) | null>(null);
   const [ingredients, setIngredients] = useState<RecipeIngredient[]>([]);
   const [loading, setLoading] = useState(true);
   const [servings, setServings] = useState(4);
   const [adding, setAdding] = useState(false);
+  const [loadError, setLoadError] = useState(false);
+  const [showLog, setShowLog] = useState(false);
+  const [logPortions, setLogPortions] = useState(1);
+  const context = readLogContext(useSearchParams());
+  const [meal, setMeal] = useState(context.meal);
+  const destination = { date: context.date, meal };
 
   useEffect(() => {
-    (async () => {
-      const { data: r } = await supabase
-        .from('recipes')
-        .select('*')
-        .eq('id', recipeId)
-        .maybeSingle();
-      setRecipe(r as Recipe);
-      if (r) setServings((r as Recipe).servings);
-
-      const { data: ing } = await supabase
-        .from('recipe_ingredients')
-        .select('*')
-        .eq('recipe_id', recipeId);
-      setIngredients((ing as RecipeIngredient[]) || []);
+    let active = true;
+    setLoading(true);
+    setLoadError(false);
+    setShowLog(false);
+    void Promise.all([
+      supabase.from('recipes').select('*').eq('id', recipeId).maybeSingle(),
+      supabase.from('recipe_ingredients').select('*').eq('recipe_id', recipeId),
+    ]).then(([recipeResponse, ingredientResponse]) => {
+      if (!active) return;
+      setRecipe(recipeResponse.data as typeof recipe);
+      setServings(recipeResponse.data?.servings ?? 1);
+      setIngredients((ingredientResponse.data ?? []) as RecipeIngredient[]);
+      setLoadError(Boolean(recipeResponse.error || ingredientResponse.error));
       setLoading(false);
-    })();
+    });
+    return () => { active = false; };
   }, [recipeId]);
 
-  const scalingFactor = recipe ? servings / recipe.servings : 1;
-
-  const scaledTotals = useMemo(() => {
-    const totalPoints = ingredients.reduce((sum, i) => sum + i.points, 0) * scalingFactor;
-    const totalKcal = ingredients.reduce((sum, i) => sum + i.kcal, 0) * scalingFactor;
-    const totalProtein = ingredients.reduce((sum, i) => sum + i.protein_g, 0) * scalingFactor;
-    const totalCarbs = ingredients.reduce((sum, i) => sum + i.carbohydrate_g, 0) * scalingFactor;
-    const totalFat = ingredients.reduce((sum, i) => sum + i.fat_g, 0) * scalingFactor;
-    return {
-      points: totalPoints,
-      kcal: totalKcal / servings,
-      protein: totalProtein / servings,
-      carbs: totalCarbs / servings,
-      fat: totalFat / servings,
-    };
-  }, [ingredients, servings, scalingFactor]);
-
   const handleAddToDiary = async () => {
-    if (!user) return;
+    if (!user || !recipe || adding) return;
     setAdding(true);
-    const today = toLocalDate();
-    const { data: engineVersion } = await supabase
-      .from('point_engine_versions')
-      .select('id')
-      .eq('is_active', true)
-      .maybeSingle();
+    try {
+      const { data: engineVersion } = await supabase
+        .from('point_engine_versions')
+        .select('id')
+        .eq('is_active', true)
+        .maybeSingle();
 
-    const { error } = await supabase.from('food_log').insert({
-      user_id: user.id,
-      recipe_id: recipeId,
-      name: `${recipe?.name} (${servings} port)`,
-      meal_type: 'dinner',
-      quantity: servings,
-      unit: 'portioner',
-      kcal: Math.round(scaledTotals.kcal * servings),
-      protein_g: Math.round(scaledTotals.protein * servings),
-      carbohydrate_g: Math.round(scaledTotals.carbs * servings),
-      fat_g: Math.round(scaledTotals.fat * servings),
-      fiber_g: 0,
-      points: Math.round(scaledTotals.points * 10) / 10,
-      engine_version_id: engineVersion?.id || null,
-      logged_at: today,
-    });
-
-    setAdding(false);
-    if (error) {
-      toast.error('Kunde inte lägga till');
-    } else {
-      toast.success(`${recipe?.name} tillagd!`);
-      router.push('/app');
+      const { error } = await supabase.from('food_log').insert({
+        user_id: user.id,
+        recipe_id: recipeId,
+        name: recipe.name,
+        meal_type: destination.meal,
+        unit: 'portioner',
+        ...recipeLogAmounts(recipe, logPortions),
+        engine_version_id: recipe.engine_version_id ?? engineVersion?.id ?? null,
+        logged_at: destination.date,
+      });
+      if (error) throw error;
+      toast.success(`${recipe.name} har lagts till`);
+      router.push(withLogContext('/app', destination));
+    } catch {
+      toast.error('Kunde inte lägga till receptet i dagboken');
+    } finally {
+      setAdding(false);
     }
   };
 
@@ -104,188 +88,236 @@ export default function RecipeDetailPage() {
     return <div className="flex items-center justify-center min-h-screen text-muted-foreground">Laddar...</div>;
   }
 
-  if (!recipe) {
-    return <div className="flex items-center justify-center min-h-screen text-muted-foreground">Recept hittades inte</div>;
+  if (loadError || !recipe) {
+    return <div className="flex items-center justify-center min-h-screen text-muted-foreground">{loadError ? 'Kunde inte läsa receptet' : 'Recept hittades inte'}</div>;
   }
 
+  const scalingFactor = servings / Math.max(recipe.servings, 1);
+  const perPortion = recipeLogAmounts(recipe, 1);
+  const loggedAmounts = recipeLogAmounts(recipe, logPortions);
+  const hasUnmatched = (recipe.unmatched_count ?? 0) > 0 || ingredients.some(
+    (ingredient) => ingredient.confidence === 'unmatched'
+      && (ingredient.food_id || !isSectionHeading(ingredient.raw_text ?? '')),
+  );
+  const ingredientWarning = hasUnmatched
+    ? 'Några ingredienser kunde inte räknas. Poängen kan vara för låg.'
+    : ingredients.some((ingredient) => ingredient.confidence === 'low')
+      ? 'Poängen baseras delvis på uppskattade värden.'
+      : null;
   const totalTime = (recipe.prep_time_min || 0) + (recipe.cook_time_min || 0);
 
   return (
-    <div className="min-h-screen pb-24">
-      {/* Hero image */}
-      <div className="relative h-56 bg-muted">
-        {recipe.image_url ? (
-          <img src={recipe.image_url} alt={recipe.name} className="h-full w-full object-cover" />
-        ) : (
-          <div className="h-full w-full flex items-center justify-center text-6xl">🍽️</div>
-        )}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-        <button
-          onClick={() => router.back()}
-          className="absolute top-4 left-4 p-2 rounded-xl bg-black/50 backdrop-blur text-white"
-        >
-          <ChevronLeft className="h-5 w-5" />
-        </button>
-        {recipe.source_name && recipe.source_name !== 'Viktio' && (
-          <div className="absolute top-4 right-4 px-3 py-1.5 rounded-full bg-black/50 backdrop-blur text-white text-xs font-medium">
-            {recipe.source_name}
+    <div className="flex h-[calc(100dvh-var(--app-nav-offset))] flex-col">
+      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
+        {/* Hero image */}
+        <div className="relative h-56 bg-muted">
+          {recipe.image_url ? (
+            <img src={recipe.image_url} alt={recipe.name} className="h-full w-full object-cover" />
+          ) : (
+            <div className="h-full w-full flex items-center justify-center text-6xl">🍽️</div>
+          )}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+          <button
+            onClick={() => router.back()}
+            aria-label="Tillbaka"
+            className="absolute left-4 top-[max(1rem,env(safe-area-inset-top))] grid h-11 w-11 place-items-center rounded-xl bg-black/50 backdrop-blur text-white"
+          >
+            <ChevronLeft className="h-5 w-5" />
+          </button>
+          {recipe.source_name && recipe.source_name !== 'Viktio' && (
+            <div className="absolute right-4 top-[max(1rem,env(safe-area-inset-top))] px-3 py-1.5 rounded-full bg-black/50 backdrop-blur text-white text-xs font-medium">
+              {recipe.source_name}
+            </div>
+          )}
+          <div className="absolute bottom-4 left-4 right-4">
+            <h1 className="text-xl font-bold text-white">{recipe.name}</h1>
           </div>
-        )}
-        <div className="absolute bottom-4 left-4 right-4">
-          <h1 className="text-xl font-bold text-white">{recipe.name}</h1>
+        </div>
+
+        <div className="px-4 pt-4">
+          {/* Meta info */}
+          <div className="mb-4 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
+            <span className="flex items-center gap-1">
+              <Clock className="h-4 w-4" />
+              {totalTime} min
+            </span>
+            <span className="flex items-center gap-1">
+              <Users className="h-4 w-4" />
+              {recipe.servings} portioner
+            </span>
+            <span className="flex items-center gap-1">
+              <Flame className="h-4 w-4" />
+              {Math.round(recipe.kcal_per_serving)} kcal/portion
+            </span>
+          </div>
+
+          {/* Tags */}
+          {recipe.tags && recipe.tags.length > 0 && (
+            <div className="flex flex-wrap gap-2 mb-4">
+              {recipe.tags.map((tag) => (
+                <span key={tag} className="px-2 py-1 rounded-full bg-muted text-xs font-medium">
+                  {tag}
+                </span>
+              ))}
+            </div>
+          )}
+
+          {/* Servings adjuster */}
+          <div className="rounded-2xl bg-card border border-border p-4 mb-4">
+            <div className="flex items-center justify-between mb-3">
+              <span className="font-semibold">Portioner i receptet</span>
+              <div className="flex items-center gap-3">
+                <button
+                  onClick={() => setServings((s) => Math.max(1, s - 1))}
+                  aria-label="Minska antalet portioner i receptet"
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-muted tap-scale"
+                >
+                  <Minus className="h-4 w-4" />
+                </button>
+                <span className="text-xl font-bold w-8 text-center">{servings.toLocaleString('sv-SE')}</span>
+                <button
+                  onClick={() => setServings((s) => s + 1)}
+                  aria-label="Öka antalet portioner i receptet"
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-muted tap-scale"
+                >
+                  <Plus className="h-4 w-4" />
+                </button>
+              </div>
+            </div>
+
+            <p className="mb-2 text-sm text-muted-foreground">Näringsvärden per portion</p>
+            <div className="grid grid-cols-4 gap-2 text-center">
+              <div className="rounded-xl bg-muted p-2">
+                <p className="text-xs text-muted-foreground">Poäng</p>
+                <p className="font-bold text-primary">{formatPoints(perPortion.points)}</p>
+              </div>
+              <div className="rounded-xl bg-muted p-2">
+                <p className="text-xs text-muted-foreground">kcal</p>
+                <p className="font-bold">{Math.round(perPortion.kcal)}</p>
+              </div>
+              <div className="rounded-xl bg-muted p-2">
+                <p className="text-xs text-muted-foreground">protein</p>
+                <p className="font-bold">{Math.round(perPortion.protein_g)} g</p>
+              </div>
+              <div className="rounded-xl bg-muted p-2">
+                <p className="text-xs text-muted-foreground">fett</p>
+                <p className="font-bold">{Math.round(perPortion.fat_g)} g</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Ingredients */}
+          <div className="mb-4">
+            <h2 className="text-lg font-bold mb-3">Ingredienser</h2>
+            <div className="space-y-2">
+              {ingredients.map((ing) => {
+                const scaledWeight = (ing.weight_g || 0) * scalingFactor;
+                const scaledPoints = ing.points * scalingFactor;
+                if (!ing.food_id && isSectionHeading(ing.raw_text ?? '')) {
+                  return (
+                    <h3 key={ing.id} className="pt-3 text-sm font-semibold text-muted-foreground">
+                      {ing.raw_text}
+                    </h3>
+                  );
+                }
+                return (
+                  <div
+                    key={ing.id}
+                    className="flex items-center justify-between p-3 rounded-xl bg-card border border-border"
+                  >
+                    <div className="flex-1">
+                      <p className="text-sm font-medium">{ing.raw_text || 'Okänd ingrediens'}</p>
+                      <p className="text-xs text-muted-foreground">
+                        {scaledWeight > 0 ? `${Math.round(scaledWeight)} g` : 'Räknas inte'}
+                        {ing.confidence === 'low' && ' • Kontrollera ingrediens'}
+                        {ing.confidence === 'unmatched' && ' • Hittades inte, räknas som 0'}
+                      </p>
+                    </div>
+                    <span className="text-sm font-semibold">{formatPoints(scaledPoints)}</span>
+                  </div>
+                );
+              })}
+            </div>
+            {ingredientWarning && (
+              <div className="mt-3 rounded-xl bg-warning/10 p-3 flex items-center gap-2">
+                <AlertTriangle className="h-4 w-4 text-warning flex-shrink-0" />
+                <span className="text-xs text-warning">
+                  {ingredientWarning}
+                </span>
+              </div>
+            )}
+          </div>
+
+          {/* Instructions */}
+          {recipe.instructions && (
+            <div className="mb-4">
+              <h2 className="text-lg font-bold mb-3">Tillagning</h2>
+              <p className="text-sm text-muted-foreground whitespace-pre-line">{recipe.instructions}</p>
+            </div>
+          )}
+
+          {/* External source link */}
+          {recipe.source_url && recipe.source_name && recipe.source_name !== 'Viktio' && (
+            <a
+              href={recipe.source_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 p-3 rounded-xl bg-primary-lighter text-primary text-sm font-medium mb-4"
+            >
+              <ExternalLink className="h-4 w-4" />
+              Visa tillagning hos {recipe.source_name}
+            </a>
+          )}
+
         </div>
       </div>
 
-      <div className="px-4 pt-4">
-        {/* Meta info */}
-        <div className="flex items-center gap-4 mb-4 text-sm text-muted-foreground">
-          <span className="flex items-center gap-1">
-            <Clock className="h-4 w-4" />
-            {totalTime} min
-          </span>
-          <span className="flex items-center gap-1">
-            <Users className="h-4 w-4" />
-            {recipe.servings} port
-          </span>
-          <span className="flex items-center gap-1">
-            <Flame className="h-4 w-4" />
-            {Math.round(recipe.kcal_per_serving)} kcal/port
-          </span>
-        </div>
-
-        {/* Tags */}
-        {recipe.tags && recipe.tags.length > 0 && (
-          <div className="flex flex-wrap gap-2 mb-4">
-            {recipe.tags.map((tag) => (
-              <span key={tag} className="px-2 py-1 rounded-full bg-muted text-xs font-medium">
-                {tag}
-              </span>
-            ))}
-          </div>
-        )}
-
-        {/* Servings adjuster */}
-        <div className="rounded-2xl bg-card border border-border p-4 mb-4">
-          <div className="flex items-center justify-between mb-3">
-            <span className="font-semibold">Portioner</span>
+      <div className="shrink-0 border-t border-border bg-background px-4 py-2">
+        <Sheet open={showLog} onOpenChange={(open) => {
+          if (adding) return;
+          if (open) {
+            setLogPortions(1);
+            setMeal(context.meal);
+          }
+          setShowLog(open);
+        }}>
+          <SheetTrigger asChild>
+            <Button className="w-full rounded-2xl py-3">
+              <Plus className="mr-2 h-5 w-5" />
+              Lägg till i dagbok
+            </Button>
+          </SheetTrigger>
+          <SheetContent side="bottom" className="mx-auto max-h-[90dvh] max-w-md overflow-y-auto rounded-t-3xl pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+            <SheetTitle className="pr-10">Lägg till i dagbok</SheetTitle>
+            <SheetDescription className="mt-2">{recipe.name}</SheetDescription>
+            <p className="mb-1 mt-4 text-sm font-medium">Antal portioner du åt</p>
             <div className="flex items-center gap-3">
-              <button
-                onClick={() => setServings((s) => Math.max(1, s - 1))}
-                className="flex h-9 w-9 items-center justify-center rounded-xl bg-muted tap-scale"
-              >
-                <Minus className="h-4 w-4" />
-              </button>
-              <span className="text-xl font-bold w-8 text-center">{servings}</span>
-              <button
-                onClick={() => setServings((s) => s + 1)}
-                className="flex h-9 w-9 items-center justify-center rounded-xl bg-muted tap-scale"
-              >
-                <Plus className="h-4 w-4" />
-              </button>
-            </div>
-          </div>
-
-          {/* Nutrition per serving */}
-          <div className="grid grid-cols-4 gap-2 text-center">
-            <div className="rounded-xl bg-muted p-2">
-              <p className="text-xs text-muted-foreground">Points</p>
-              <p className="font-bold text-primary">{formatPoints(scaledTotals.points / servings)}</p>
-            </div>
-            <div className="rounded-xl bg-muted p-2">
-              <p className="text-xs text-muted-foreground">kcal</p>
-              <p className="font-bold">{Math.round(scaledTotals.kcal)}</p>
-            </div>
-            <div className="rounded-xl bg-muted p-2">
-              <p className="text-xs text-muted-foreground">protein</p>
-              <p className="font-bold">{Math.round(scaledTotals.protein)}g</p>
-            </div>
-            <div className="rounded-xl bg-muted p-2">
-              <p className="text-xs text-muted-foreground">fett</p>
-              <p className="font-bold">{Math.round(scaledTotals.fat)}g</p>
-            </div>
-          </div>
-        </div>
-
-        {/* Ingredients */}
-        <div className="mb-4">
-          <h2 className="text-lg font-bold mb-3">Ingredienser</h2>
-          <div className="space-y-2">
-            {ingredients.map((ing) => {
-              const scaledWeight = (ing.weight_g || 0) * scalingFactor;
-              const scaledPoints = ing.points * scalingFactor;
-              if (!ing.food_id && isSectionHeading(ing.raw_text ?? '')) {
-                return (
-                  <h3 key={ing.id} className="pt-3 text-sm font-semibold text-muted-foreground">
-                    {ing.raw_text}
-                  </h3>
-                );
-              }
-              return (
-                <div
-                  key={ing.id}
-                  className="flex items-center justify-between p-3 rounded-xl bg-card border border-border"
-                >
-                  <div className="flex-1">
-                    <p className="text-sm font-medium">{ing.raw_text || 'Okänd ingrediens'}</p>
-                    <p className="text-xs text-muted-foreground">
-                      {scaledWeight > 0 ? `${Math.round(scaledWeight)}g` : 'Räknas inte'}
-                      {ing.confidence === 'low' && ' • Kontrollera ingrediens'}
-                      {ing.confidence === 'unmatched' && ' • Hittades inte, räknas som 0'}
-                    </p>
-                  </div>
-                  <span className="text-sm font-semibold">{formatPoints(scaledPoints)}</span>
-                </div>
-              );
-            })}
-          </div>
-          {ingredients.some((i) => i.confidence === 'low' || i.confidence === 'unmatched') && (
-            <div className="mt-3 rounded-xl bg-warning/10 p-3 flex items-center gap-2">
-              <AlertTriangle className="h-4 w-4 text-warning flex-shrink-0" />
-              <span className="text-xs text-warning">
-                Vissa ingredienser behöver kontrolleras. Points baseras delvis på uppskattade värden.
-              </span>
-            </div>
-          )}
-        </div>
-
-        {/* Instructions */}
-        {recipe.instructions && (
-          <div className="mb-4">
-            <h2 className="text-lg font-bold mb-3">Tillagning</h2>
-            <p className="text-sm text-muted-foreground whitespace-pre-line">{recipe.instructions}</p>
-          </div>
-        )}
-
-        {/* External source link */}
-        {recipe.source_url && recipe.source_name && recipe.source_name !== 'Viktio' && (
-          <a
-            href={recipe.source_url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 p-3 rounded-xl bg-primary-lighter text-primary text-sm font-medium mb-4"
-          >
-            <ExternalLink className="h-4 w-4" />
-            Visa tillagning hos {recipe.source_name}
-          </a>
-        )}
-
-        {/* Add to diary button */}
-        <div className="fixed bottom-20 left-1/2 -translate-x-1/2 w-full max-w-md px-4 z-40">
-          <button
-            onClick={handleAddToDiary}
-            disabled={adding}
-            className="w-full h-14 rounded-2xl bg-primary text-white font-semibold flex items-center justify-center gap-2 tap-scale disabled:opacity-50 shadow-lg"
-          >
-            {adding ? (
-              <div className="h-5 w-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
-            ) : (
-              <>
+              <Button variant="outline" size="icon" aria-label="Minska loggningen med en halv portion"
+                disabled={logPortions <= 0.5 || adding}
+                onClick={() => setLogPortions((portions) => portions - 0.5)}>
+                <Minus className="h-5 w-5" />
+              </Button>
+              <output className="w-12 text-center font-semibold">{logPortions.toLocaleString('sv-SE')}</output>
+              <Button variant="outline" size="icon" aria-label="Öka loggningen med en halv portion"
+                disabled={adding} onClick={() => setLogPortions((portions) => portions + 0.5)}>
                 <Plus className="h-5 w-5" />
-                Lägg till i dagbok ({formatPoints(scaledTotals.points / servings)} points/port)
-              </>
-            )}
-          </button>
-        </div>
+              </Button>
+            </div>
+            <label className="mb-4 mt-4 block text-sm font-medium">
+              Måltid
+              <select value={meal} disabled={adding} onChange={(event) => setMeal(event.target.value as MealType)}
+                className="mt-1 block min-h-11 w-full rounded-xl border bg-background px-3">
+                {Object.entries(MEALS).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+              </select>
+            </label>
+            {ingredientWarning && <p className="mb-3 text-sm text-warning">{ingredientWarning}</p>}
+            <p className="font-medium">{formatLogContext(destination)}</p>
+            <p className="mb-4" aria-live="polite">{formatPoints(loggedAmounts.points)} poäng</p>
+            <Button onClick={handleAddToDiary} disabled={adding} className="w-full rounded-2xl">
+              {adding ? 'Sparar…' : 'Spara i dagboken'}
+            </Button>
+          </SheetContent>
+        </Sheet>
       </div>
     </div>
   );
