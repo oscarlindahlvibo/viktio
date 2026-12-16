@@ -1,3 +1,4 @@
+import type { FoodLogEntry, FoodSourceInfo, LocalFoodSearchResult, MealType } from './types';
 import { FunctionsHttpError } from '@supabase/supabase-js';
 import { supabase } from '@/lib/supabase/client';
 
@@ -12,4 +13,32 @@ export async function callFunction<T>(name: string, body: Record<string, unknown
     throw error;
   }
   return data as T;
+}
+
+// Typed RPC contracts shared with the food UI. Each call runs with the caller's RLS.
+
+export async function getFoodSourceInfo(foodId: string): Promise<FoodSourceInfo | null> {
+  const { data, error } = await supabase.rpc('food_source_info', { p_food_id: foodId });
+  if (error) throw error;
+  return (data?.[0] as FoodSourceInfo) ?? null;
+}
+
+export async function searchLocalFoods(query: string, limit = 30): Promise<LocalFoodSearchResult[]> {
+  const { data, error } = await supabase.rpc('search_foods', { p_query: query, p_limit: limit });
+  if (error) throw error;
+  return data ?? [];
+}
+
+/** Full latest food_log snapshots, one per food/recipe; quantity/unit/meal_type are the last choice. */
+export async function getRecentFoods(limit = 20): Promise<FoodLogEntry[]> {
+  const { data, error } = await supabase.rpc('recent_foods', { p_limit: limit });
+  if (error) throw error;
+  return data ?? [];
+}
+
+/** Returns rows copied, or 0 for an empty source or a retry inside ten seconds. */
+export async function copyFoodLog(from: string, to: string, meal: MealType | null = null): Promise<number> {
+  const { data, error } = await supabase.rpc('copy_food_log', { p_from: from, p_to: to, p_meal: meal });
+  if (error) throw error;
+  return data;
 }

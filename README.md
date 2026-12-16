@@ -92,18 +92,66 @@ Import via `import-recipe` kräver inloggning och sparar `created_by` samt `visi
 
 Migration 0009 döljer befintliga Köket-recept och gör ägda importer privata. Anonyma ser offentliga recept, inloggade även sina egna och administratörer alla. Ingredienser och sparade receptlänkar följer synligheten; andra användares privata dagboks-/planrader förblir skyddade av sina ägarpolicyer. `unmatched_count` räknar ingredienser som saknar livsmedelsmatch eller användbar vikt, utom avsiktligt ignorerade rader med vikt 0 och säkerhet `high`. Befintliga recept får initialt 0 i den nya kolumnen; kör om matchning/omräkning efter granskning för att fylla befintliga värden.
 
-`food-search` bevarar saknade näringsfält som `null`, stoppar nollenergi när protein/fett/kolhydrater är positiva och härleder saknat natrium från salt med 400 mg per gram salt. Klientens typer och visning måste hantera okända värden; befintliga historiska nollor kan inte rekonstrueras. SQL-poängfunktionen returnerar `NULL` vid saknat poängunderlag; ingrediensmatchning mot ofullständig näringsdata ger då fel och importen städas bort, i stället för att spara ett skenbart nollvärde. Detta jobb ändrar inte klientens näringstyper eller gränssnitt.
+`food-search` bevarar saknade näringsfält som `null` och nekar produkter utan energi. Kontrollerna nekar makron över 100 g/100 g, makrosumma inklusive fiber över 105 g, socker över kolhydrater, mättat fett över fett, salt över 100 g och energiavvikelser större än både 25 % av deklarerad energi och 40 kcal. Energi jämförs med 4 × protein + 4 × kolhydrater + 9 × fett; när makron saknas används deras kända del bara som undre gräns. Verklig nollenergi godtas, men inte tillsammans med positiva energigivande makron. kJ räknas om med 4,184. Portionsvärden räknas om enbart när OFF anger positiv `serving_quantity` i gram (saknad enhet följer OFF:s gramkonvention); explicit ml konverteras inte till gram. Saknat natrium härleds från salt med 400 mg/g. Produkter som nekas skrivs inte till databasen. HTTP-fel, timeout och ogiltig JSON från OFF ger HTTP 502 med svensk `error`, inte en tom lyckad sökning.
 
-För driftsättning: kör `supabase/migrations/20261216100000_0009_fas1_recipes_points.sql` efter 0008 och kopiera `supabase/functions/_shared/`, `import-recipe/` och `food-search/` till Edge Functions-katalogen innan tjänsten startas om. `match-recipes` använder den uppdaterade delade matchningskoden. Bygg också om webbappen för poängrättningen. SLV-skriptet ska köras separat först efter datagranskning.
+SQL och TypeScript ger okända poäng (`NULL`/`null`) vid saknad energi eller ogiltig beräkningsbas. Andra saknade näringsvärden bidrar med 0 endast i poängformeln, inte i API-data. Nollpoängsmarkering och manuella poäng har fortsatt företräde. `formatPoints(null)` ger ”Okänt”. Koefficienter, nollpoängsregler och budgetformel är oförändrade. Historiska nollor kan inte rekonstrueras.
 
-PGlite-testerna kör alla åtta tidigare migrationer i ordning med `pg_trgm`, stubbar bara Supabase-roller och `auth.uid()`, kör 0009 två gånger och kontrollerar RLS, `unmatched_count`, SLV-upsert samt tio TS/SQL-poängfall (även nollkoefficienter, tolerans ±0,05). Installera testberoendet utanför worktree:
+#### Källor, licenser och attribution (0011)
+
+`food_sources` har `license`, `license_url`, `attribution`, `homepage_url`, `version` och `imported_at`. Varje vara har `source_version` och `source_fetched_at`; historiska okända versioner/datum lämnas NULL. `food_source_info(p_food_id uuid)` körs med anroparens RLS och är tillgänglig för anon/authenticated. Den returnerar en rad med `food_id uuid`, `source_name text`, `license text`, `license_url text`, `attribution text`, `homepage_url text`, `source_version text`, `source_fetched_at timestamptz` (ingen rad om varan inte syns). En senare källversion används aldrig som antagen version för en äldre vara.
+
+Appen ska visa följande vid varans källinformation:
+
+- **Livsmedelsverket:** ”Källa: Livsmedelsverket (CC BY 4.0), version …”, med käll- och [licenslänk](https://creativecommons.org/licenses/by/4.0/). Visa ”Version saknas” när versionen är okänd. API:s [licensangivelse](https://dataportal.livsmedelsverket.se/livsmedel/swagger/v1/swagger.json) anger CC BY 4.0. Visa Viktios beräknade poäng separat från källans originaluppgifter.
+- **Open Food Facts:** ”Källa: Open Food Facts. Databas: ODbL 1.0. Innehåll: DbCL 1.0.” Länka till [ODbL](https://opendatacommons.org/licenses/odbl/1-0/), [DbCL](https://opendatacommons.org/licenses/dbcl/1-0/) och `https://world.openfoodfacts.org/product/<streckkod>`. Produktbilder omfattas av CC BY-SA och kan ha ytterligare rättigheter: visa även bildens källa och licens när bilder används. Följ OFF:s [licensdokumentation](https://github.com/openfoodfacts/openfoodfacts-server/blob/main/docs/api/tutorials/license-be-on-the-legal-side.md), inklusive reglerna för bearbetade databaser.
+- **Viktio:** ”Källa: Viktio, egna uppgifter”. Källregistret anger egna/seeduppgifter utan att påstå en extern öppen licens. Poster utan registrerad källa ska visas som okänd källa.
+
+SLV-skriptet sparar `version` och hämtningstid i cachefilen och skriver dem till varan vid import; `food_sources.imported_at` är SQL-importens tid. Källans gemensamma version sätts bara när alla importerade poster anger samma version. Hämta därför en ny cache efter uppgraderingen. Gamla cachefiler kan användas, men får okänd hämtningstid/version om uppgifterna saknas.
+
+OFF-svaren innehåller `source='openfoodfacts'`, `status='imported'`, `source_version` (produktens `last_modified_t`, inte OFF:s API-version) och `source_fetched_at` (hämtningstid). **Klienten måste bevara dessa fält vid mappning och sparande**, sätta `foods.source_id` till källan med slug `open_food_facts` och skriva version/tid till `foods`. Edge-funktionen skriver inga sökträffar till databasen. Befintliga klienter som sparar OFF som `user_created` utan källa behöver uppdateras av gränssnittsjobbet; metadata kan inte återställas i efterhand här.
+
+#### Sökning, favoriter och senaste (0011)
+
+Alla RPC:er använder `SECURITY INVOKER`. `src/lib/api.ts` har typade läshjälpare och `copyFoodLog`.
+
+| Kontrakt | Retur och beteende |
+| --- | --- |
+| `search_foods(p_query text, p_limit int default 30)` | Tabell: `id uuid`, `name text`, `brand text`, `barcode text`, `image_url text`, `package_size text`, `status text`, `zero_point boolean`, `kcal numeric`, `protein_g numeric`, `points_per_100g numeric`, `points_per_serving numeric`, `serving_size_g numeric`, `serving_description text`, `nutrition jsonb`, `source_version text`, `source_fetched_at timestamptz`. Näring/poäng kan vara NULL. |
+| `food_favorites` | `user_id uuid NOT NULL default auth.uid()`, `food_id uuid NULL`, `recipe_id uuid NULL`, `saved_meal_id uuid NULL`, `created_at timestamptz NOT NULL default now()`. Exakt ett mål, unikt per användare och mål. Ingen separat `id`. Endast egna SELECT/INSERT/DELETE. Recept måste vara synliga och sparade måltider egna vid INSERT. |
+| `recent_foods(p_limit int default 20)` | `SETOF food_log`: hela senaste dagboksraden per unik kombination av `food_id`/`recipe_id`, inklusive senaste `quantity numeric`, `unit text`, `weight_g numeric`, `meal_type text`, `logged_at date` och näringsögonblicksbild. Nyast datum, sedan skapandetid och ID. Endast egna varor/recept; fristående sparade måltider ingår inte. |
+| `copy_food_log(p_from date, p_to date, p_meal text default null)` | `integer`: antal kopierade rader. Måltid är `breakfast`, `lunch`, `dinner` eller `snack`; NULL kopierar hela dagen. Samma datum eller ogiltiga parametrar nekas. Historiska poäng och näringsögonblicksbilder bevaras. |
+
+Sökning använder ett GIN/pg_trgm-index på `foods.name` och rankar exakt namn, ordbörjan, trigramlikhet, därefter verifierad status och annan källa före OFF. Kolumner för `name_sv` eller synonymer finns inte i nuvarande schema. Resultatet innehåller standardportion och vald näringsrad i samma svar. Limit begränsas till 0–100; kortare än två tecken ger inga träffar. `food-search` använder RPC:n för lokala namnsökningar och fyller på med OFF; lokala UUID:n och `nutrition` behålls, medan externa träffar fortfarande har näringsvärden på toppnivån och `source='openfoodfacts'`. **Klienten får inte mappa lokala svar som externa OFF-produkter.** Använd typerna `LocalFoodSearchResult` respektive `ExternalFoodSearchResult` från `src/lib/types.ts` och skilj grenarna på lokalt `id` respektive `source='openfoodfacts'`. När 30 lokala träffar finns görs inget OFF-anrop. Annars ger ett OFF-fel 502 för hela Edge-anropet även om lokala träffar finns.
+
+Kopiering tar ett transaktionsbundet advisory lock per användare. En RLS-skyddad tabell, `food_log_copy_requests(user_id uuid, source_log_id uuid, target_date date, copied_at timestamptz)`, registrerar varje källrad/måldatum. Förnyad kopiering inom 10 sekunder returnerar 0 för redan kopierade rader, även när heldag och enskild måltid överlappar. Efter 10 sekunder är en medveten ny kopiering tillåten. Loggrader och kvitton skrivs i samma transaktion och rullas tillbaka tillsammans vid fel. `clock_timestamp()` används så att väntan på låset inte förlänger skyddet felaktigt.
+
+#### Referensdata, verifiering och integration
+
+`src/lib/__fixtures__/golden-foods.json` innehåller 43 livsmedelsfall och 10 viktade receptfall. Näringsvärdena är representativa, syntetiska regressionsunderlag och **inte en källverifierad SLV-export**. Poängfacit har räknats separat med v1-formeln, inte lästs från appens beräkning. Samma lista testas mot TypeScript och `food_points_100g` med tolerans ±0,05, inklusive nollkoefficient, saknad fiber, annan `per_amount`, olja, vatten, lightläsk och hög salthalt. Tio ingredienslistor testas radvis med ±10 % vikt. Seedögonblicksbilden omfattar samtliga **15** seedrecept i denna checkout; briefens ytterligare tre saknas. Testet jämför både lagrade totaler och ny SQL-beräkning från ingredienser och larmar över 10 % avvikelse eller ändrad receptuppsättning. Uppdatera bilden endast efter medveten granskning.
+
+Installera PGlite utanför worktree, och använd miljövariabeln för databastesterna:
 
 ```bash
 npm install --prefix /tmp/pglite-viktio-k1 --cache /tmp/pglite-viktio-k1/npm-cache @electric-sql/pglite
-PGLITE_MODULE=/tmp/pglite-viktio-k1/node_modules/@electric-sql/pglite/dist/index.js npm test
+PGLITE_MODULE=/tmp/pglite-viktio-k1/node_modules/@electric-sql/pglite/dist/index.js node scripts/verify-data.mjs test
+npm run typecheck
+node scripts/check-golden-foods.mjs
+node scripts/verify-data.mjs build
 ```
 
-Utan `PGLITE_MODULE` hoppas endast databastesterna över. De rena parser-, import-, OFF- och poängtesterna körs alltid. Om Vite inte kan skriva temporär konfiguration/cache i en skrivskyddad `node_modules`-symlänk behöver test- och byggkommandot en tillfällig motsvarande Vite-konfiguration och `cacheDir` i `/tmp`; ändra inte symlänken.
+Skriptet kör `npm test` respektive Vite med motsvarande React/alias-konfiguration och cache i en tempkatalog. Inga paket installeras i worktree och inga tester filtreras bort. Byggsteget kör enbart Vite; typecheck är ett separat krav. Utan `PGLITE_MODULE` hoppas databastesterna över.
+
+PGlite kör 0001–0010 i ordning och 0011 två gånger, med riktig pg_trgm och endast stubbar för Supabase-roller, `auth.users` och `auth.uid()`. Testerna kontrollerar poängparitet, källmetadata, återkörbar SLV-upsert, favoriter/RLS, privata recept, senaste-rader och kopiering med/utan måltid samt tiosekundersgränsen. Sökningen tog cirka 2–3 ms på den lilla seedmängden, inte på en full SLV-import. Flera samtidiga PostgreSQL-sessioner, Deno-runtime och verkliga OFF-anrop är inte verifierade av dessa tester.
+
+Vid integration behöver Codex 2/Claude anpassa följande, utanför datajobbets filägande:
+
+- `src/components/food-add-sheet.tsx`: nullable näringsstate; visa okänt och stoppa poängloggning utan energiunderlag; bevara OFF:s käll-ID/version/tid och salt; använd explicit `serving_size_g`. Historiska dagboksfält är fortfarande NOT NULL och får inte tyst fyllas med påhittad näring.
+- `src/pages/app-mat-sok.tsx`: nullsäker portionsskalning och näringsvisning, behåll lokala UUID:n/näringsrad, bevara externa källfält och använd RPC i stället för den gamla lokala extra-hämtningen.
+- `src/pages/app-mat-skanna.tsx`: nullsäker portionsskalning, bevara okända näringsvärden och OFF-metadata.
+- `src/components/safety/paused-food-log.ts`: hantera nullable näring utan att förvandla okänt till känt nollvärde (samordnas med Codex 3).
+- `src/lib/privacy.ts`: lägg till `food_favorites` och `food_log_copy_requests` i `PERSONAL_TABLES`, med stabil sortering som inte antar en `id`-kolumn (exempelvis `user_id` och därefter målkolumnerna). Befintligt integritetstest larmar tills detta är gjort.
+
+**Driftsättning efter integration/granskning:** kör `20261217100000_0011_fas2_data.sql` efter fas 1-migrationerna, kopiera `_shared/` och `food-search/` och starta om Edge Functions. `import-recipe` och `match-recipes` har inga egna nya ändringar i fas 2. Bygg webbappen efter att gränssnittets null-anpassningar och dataexport är klara. Kör därefter vid behov SLV `fetch` till en ny cache, granska SQL och importera i en transaktion. Inget skript behöver köras för att aktivera favoriter/senaste/kopiering och ingen omräkning/formeländring ingår i 0011.
 
 ### Admin
 
