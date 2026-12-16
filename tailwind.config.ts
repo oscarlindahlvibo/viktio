@@ -9,7 +9,19 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Inter Variable"', 'system-ui', '-apple-system', 'sans-serif'],
+        sans: ['"Viktio Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+      },
+      fontSize: {
+        xs: ['0.8125rem', '1.125rem'],
+        sm: ['0.9375rem', '1.375rem'],
+        base: ['1rem', '1.5rem'],
+        title: ['2.125rem', '2.5rem'],
+        section: ['1.375rem', '1.75rem'],
+      },
+      minHeight: { 11: '2.75rem' },
+      minWidth: { 11: '2.75rem' },
+      boxShadow: {
+        card: 'var(--card-shadow)',
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
@@ -24,6 +36,11 @@ const config: Config = {
       },
       colors: {
         background: 'hsl(var(--background))',
+        surface: 'hsl(var(--surface))',
+        brand: 'hsl(var(--brand))',
+        'brand-soft': 'hsl(var(--brand-soft))',
+        highlight: 'hsl(var(--highlight))',
+        scrim: 'hsl(var(--scrim))',
         foreground: 'hsl(var(--foreground))',
         card: {
           DEFAULT: 'hsl(var(--card))',
@@ -37,7 +54,7 @@ const config: Config = {
           DEFAULT: 'hsl(var(--primary))',
           foreground: 'hsl(var(--primary-foreground))',
           light: 'hsl(var(--primary-light))',
-          lighter: 'hsl(var(--primary-lighter))',
+          lighter: 'hsl(var(--brand-soft))',
         },
         secondary: {
           DEFAULT: 'hsl(var(--secondary))',

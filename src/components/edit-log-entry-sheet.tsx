@@ -156,14 +156,14 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
       <SheetContent side="bottom" aria-describedby={undefined}
         className="mx-auto max-h-[90dvh] max-w-md overflow-y-auto rounded-t-3xl px-0 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
         <div className="px-5 pb-3 pr-16">
-          <SheetTitle>{entry.name}</SheetTitle>
+          <SheetTitle className="break-words pr-0">{entry.name}</SheetTitle>
           <p className="text-xs text-muted-foreground">Redigera matlogg</p>
         </div>
 
         {/* Meal type */}
         <div className="px-5 mb-4">
           <p className="text-sm font-medium mb-2">Måltid</p>
-          <div className="grid grid-cols-4 gap-2">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
             {MEAL_OPTIONS.map((m) => (
               <button
                 key={m.value}
@@ -172,7 +172,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
                 className={cn(
                   'min-h-[44px] py-2 rounded-xl text-sm font-medium border-2 transition-all',
                   selectedMeal === m.value
-                    ? 'border-primary bg-primary text-primary-foreground'
+                    ? 'border-brand bg-brand-soft text-foreground'
                     : 'border-border bg-card',
                 )}
               >
@@ -186,7 +186,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
         <div className="px-5 mb-4">
           {!isRecipe && <label className="mb-3 block text-sm font-medium">
             Enhet
-            <select value={unit} disabled={loadingServing} className="ml-2 min-h-[44px] rounded-xl border bg-background px-2"
+            <select value={unit} disabled={loadingServing} className="ml-2 min-h-[44px] rounded-xl border border-input bg-background px-2"
               onChange={(event) => {
                 const nextUnit = event.target.value;
                 const weight = scaledNutrition.weight_g ?? 0;
@@ -216,7 +216,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
                 min="0"
                 value={amount || ''}
                 onChange={(e) => setAmount(parseFloat(e.target.value) || 0)}
-                className="min-h-[44px] w-full text-center text-2xl font-bold bg-transparent outline-none"
+                className="min-h-[44px] w-full text-center text-2xl font-medium bg-transparent rounded-lg"
               />
               {scaledNutrition.weight_g != null && <p className="text-xs text-muted-foreground">
                 {scaledNutrition.weight_g.toLocaleString('sv-SE')} g
@@ -268,13 +268,13 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
         {!pointsPaused && <div className="px-5 mb-4">
           <div className="flex items-center justify-between">
             <span className="text-base font-semibold">Poäng</span>
-            <span className="text-3xl font-bold text-primary" aria-live="polite">{formatPoints(scaledNutrition.points)}</span>
+            <span className="text-3xl font-light text-brand" aria-live="polite">{formatPoints(scaledNutrition.points)}</span>
           </div>
         </div>}
 
         {/* Save as favorite meal */}
         {showSaveMeal ? (
-          <div className="mx-5 mb-4 rounded-2xl bg-card border border-border p-4 space-y-3 animate-scale-in">
+          <div className="mx-5 mb-4 rounded-3xl bg-card shadow-card p-4 space-y-3 animate-scale-in">
             <p className="text-sm font-medium">Spara måltid</p>
             <Input
               value={mealName}
@@ -283,7 +283,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
               className="h-12 rounded-xl"
               autoFocus
             />
-            <div className="grid grid-cols-4 gap-2">
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
               {MEAL_OPTIONS.map((m) => (
                 <button
                   key={m.value}
@@ -291,7 +291,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
                   className={cn(
                     'min-h-[44px] py-2 rounded-xl text-xs font-medium border-2 transition-all',
                     mealTypeForSave === m.value
-                      ? 'border-primary bg-primary text-primary-foreground'
+                      ? 'border-brand bg-brand-soft text-foreground'
                       : 'border-border bg-card',
                   )}
                 >
@@ -318,7 +318,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
             className="w-full h-14 rounded-2xl bg-primary text-primary-foreground font-semibold text-base flex items-center justify-center gap-2 tap-scale disabled:opacity-50"
           >
             {saving ? (
-              <div className="h-5 w-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
+              <div className="h-5 w-5 border-2 border-current border-t-transparent rounded-full animate-spin" />
             ) : (
               <>
                 <Check className="h-5 w-5" />
@@ -330,7 +330,7 @@ export function EditLogEntrySheet({ entry, onClose, onUpdated }: EditLogEntryShe
           {!showSaveMeal && (
             <button
               onClick={() => setShowSaveMeal(true)}
-              className="w-full h-12 rounded-2xl bg-card border border-border font-medium text-sm flex items-center justify-center gap-2 tap-scale"
+              className="w-full h-12 rounded-3xl bg-card shadow-card font-medium text-sm flex items-center justify-center gap-2 tap-scale"
             >
               <Bookmark className="h-4 w-4" />
               Spara måltid

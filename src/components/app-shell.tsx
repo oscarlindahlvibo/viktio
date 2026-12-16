@@ -28,7 +28,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
         {/* Bottom Navigation */}
         <nav aria-label="Huvudmeny" className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md md:max-w-3xl xl:max-w-5xl z-50 glass border-t border-border safe-bottom">
-          <div className="flex items-center justify-around px-2 py-2">
+          <div className="flex items-center justify-around gap-1 px-2 py-2">
             {NAV_ITEMS.map((item) => {
               const isActive =
                 item.href === '/app'
@@ -44,12 +44,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   aria-current={isActive ? 'page' : undefined}
                   className={cn(
                     'flex flex-col items-center gap-1 min-h-11 min-w-11 px-1 py-2 rounded-xl transition-all tap-scale',
-                    item.wideOnly && 'hidden xl:flex',
-                    isActive ? 'text-primary' : 'text-muted-foreground',
+                    item.wideOnly && 'hidden md:flex',
+                    isActive ? 'text-brand' : 'text-muted-foreground hover:text-foreground',
                   )}
                 >
-                  <Icon aria-hidden="true" className={cn('h-6 w-6', isActive && 'stroke-[2.5]')} />
-                  <span className="text-[11px] font-medium">{item.label}</span>
+                  <span className={cn('grid h-7 w-11 place-items-center rounded-full', isActive && 'bg-brand-soft')}>
+                    <Icon aria-hidden="true" className="h-5 w-5 stroke-[1.65]" />
+                  </span>
+                  <span className="text-[11px] font-medium leading-none">{item.label}</span>
                 </Link>
               );
             })}

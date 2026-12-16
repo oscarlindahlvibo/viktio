@@ -53,7 +53,7 @@ export function PlanShoppingList({ planId, items }: { planId: string | null; ite
   }
 
   return (
-    <section aria-labelledby="shopping-heading" className="space-y-3 rounded-2xl border bg-card p-4">
+    <section aria-labelledby="shopping-heading" className="space-y-3 rounded-3xl bg-card shadow-card p-4">
       <h2 id="shopping-heading" className="font-semibold">Inköpslista</h2>
       {error ? (
         <div className="flex flex-wrap items-center gap-3">
@@ -75,7 +75,7 @@ export function PlanShoppingList({ planId, items }: { planId: string | null; ite
                   return (
                     <li key={item.key}>
                       <label className="flex min-h-11 cursor-pointer items-center gap-3 text-sm">
-                        <input type="checkbox" className="size-4 accent-primary" checked={checked}
+                        <input type="checkbox" className="h-4 w-4 accent-primary" checked={checked}
                           disabled={pending !== undefined} onChange={(event) => void toggle(item, event.currentTarget.checked)} />
                         <span className={checked ? 'text-muted-foreground line-through' : undefined}>{item.name}</span>
                         <span className="ml-auto shrink-0 text-muted-foreground">

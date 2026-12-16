@@ -97,7 +97,7 @@ export default function SavedMealsPage() {
     <div className="px-4 pt-6 pb-4 min-h-screen">
       <div className="flex items-center justify-between mb-6">
         <div>
-          <h1 className="text-2xl font-bold">Mina måltider</h1>
+          <h1 className="text-title font-semibold tracking-tight">Mina måltider</h1>
           <p className="text-sm text-muted-foreground">Spara och återanvänd dina favoriter</p>
         </div>
         <button
@@ -118,7 +118,7 @@ export default function SavedMealsPage() {
       </Button>
 
       {showCreate && (
-        <div className="rounded-2xl bg-card border border-border p-4 mb-4 space-y-3 animate-scale-in">
+        <div className="rounded-3xl bg-card shadow-card p-4 mb-4 space-y-3 animate-scale-in">
           <div>
             <label className="text-sm font-medium">Namn</label>
             <Input
@@ -139,7 +139,7 @@ export default function SavedMealsPage() {
                   onClick={() => setNewMealType(value)}
                   className={`min-h-[44px] py-2 rounded-xl text-sm font-medium border-2 ${
                     newMealType === value
-                      ? 'border-primary bg-primary text-primary-foreground'
+                      ? 'border-brand bg-brand-soft text-foreground'
                       : 'border-border'
                   }`}
                 >
@@ -171,7 +171,7 @@ export default function SavedMealsPage() {
           {meals.map((meal) => (
             <div
               key={meal.id}
-              className="rounded-2xl bg-card border border-border p-4"
+              className="rounded-3xl bg-card shadow-card p-4"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex-1">
@@ -185,7 +185,7 @@ export default function SavedMealsPage() {
                   <FavoriteButton favorites={favorites} target={{ column: 'saved_meal_id', id: meal.id }} name={meal.name} />
                   <Link
                     href={withLogContext(`/app/mat/sparade/${meal.id}`, context)}
-                    className="inline-flex min-h-[44px] items-center px-3 py-2 rounded-xl text-sm font-medium text-primary bg-primary-lighter tap-scale"
+                    className="inline-flex min-h-[44px] items-center px-3 py-2 rounded-xl text-sm font-medium text-brand bg-brand-soft tap-scale"
                   >
                     Redigera
                   </Link>

@@ -5,7 +5,7 @@ import { useState, useEffect, useMemo } from 'react';
 import { supabase } from '@/lib/supabase/client';
 import type { Recipe } from '@/lib/types';
 import { formatPoints } from '@/lib/points';
-import { Search, Link2, Clock, Users, Flame, Plus, Loader2 } from 'lucide-react';
+import { Utensils, Search, Link2, Clock, Users, Flame, Plus, Loader2 } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
@@ -138,11 +138,11 @@ export default function RecipesPage() {
         if (!open) setSearchResults([]);
       }
     }}>
-      <div className="px-4 pt-6 pb-4 min-h-screen">
-        <div className="flex items-center justify-between mb-4">
-          <h1 className="text-2xl font-bold">Recept</h1>
+      <div className="px-4 py-6 md:px-6">
+        <div className="mb-6 flex items-center justify-between gap-3">
+          <h1 className="text-title font-semibold tracking-tight">Recept</h1>
           <SheetTrigger asChild>
-            <Button className="gap-1 rounded-xl">
+            <Button variant="outline" className="gap-2">
               <Link2 className="h-4 w-4" />
               Importera
             </Button>
@@ -162,16 +162,16 @@ export default function RecipesPage() {
         </div>
 
         {/* Filters */}
-        <div className="flex gap-2 overflow-x-auto no-scrollbar pb-3 mb-3">
+        <div className="flex gap-2 overflow-x-auto no-scrollbar px-1 pb-2 pt-1">
           {FILTERS.filter((filter) => !pointsPaused || filter.key !== 'laggpoints').map((f) => (
             <button
               key={f.key}
               onClick={() => setActiveFilter(f.key)}
               aria-pressed={activeFilter === f.key}
-              className={`min-h-11 px-3 py-1.5 rounded-full text-sm font-medium whitespace-nowrap border-2 transition-all ${
+              className={`min-h-11 px-3 py-1.5 rounded-full text-sm font-medium whitespace-nowrap border transition-colors ${
                 activeFilter === f.key
-                  ? 'border-primary bg-primary text-primary-foreground'
-                  : 'border-border bg-card'
+                  ? 'border-brand bg-brand-soft text-foreground'
+                  : 'border-transparent bg-muted text-muted-foreground hover:text-foreground'
               }`}
             >
               {f.label}
@@ -180,7 +180,7 @@ export default function RecipesPage() {
         </div>
 
         {/* Sort */}
-        <div className="flex gap-2 overflow-x-auto no-scrollbar pb-3">
+        <div className="flex gap-2 overflow-x-auto no-scrollbar px-1 pb-4 pt-1">
           {SORTS.filter((sort) => !pointsPaused || sort.key !== 'points_asc').map((s) => (
             <button
               key={s.key}
@@ -188,7 +188,7 @@ export default function RecipesPage() {
               aria-pressed={(pointsPaused && activeSort === 'points_asc' ? 'name_asc' : activeSort) === s.key}
               className={`min-h-11 px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap ${
                 (pointsPaused && activeSort === 'points_asc' ? 'name_asc' : activeSort) === s.key
-                  ? 'bg-primary-lighter text-primary'
+                  ? 'bg-brand-soft text-foreground'
                   : 'text-muted-foreground'
               }`}
             >
@@ -205,51 +205,51 @@ export default function RecipesPage() {
             Inga recept hittades
           </div>
         ) : (
-          <div className="space-y-3">
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             {filtered.map((recipe) => {
               const pointsPerServing = recipeLogAmounts(recipe, 1).points;
               const totalTime = (recipe.prep_time_min || 0) + (recipe.cook_time_min || 0);
               return (
-                <div key={recipe.id} className="relative">
-                <Link
-                  href={withLogContext(`/app/recept/${recipe.id}`, context)}
-                  className="block rounded-2xl bg-card border border-border overflow-hidden tap-scale hover:border-primary/30 transition-all"
-                >
-                  <div className="flex">
-                    <div className="flex h-24 w-24 items-center justify-center bg-muted flex-shrink-0">
-                      {recipe.image_url ? (
-                        <img loading="lazy" src={recipe.image_url} alt={recipe.name} className="h-full w-full object-cover" />
-                      ) : (
-                        <span className="text-4xl">🍽️</span>
-                      )}
-                    </div>
-                    <div className="min-w-0 flex-1 p-3 pr-12">
-                      <h3 className="font-semibold text-sm truncate">{recipe.name}</h3>
-                      <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
-                        <span className="flex items-center gap-1">
-                          <Clock className="h-3 w-3" />
-                          {totalTime} min
-                        </span>
-                        <span className="flex items-center gap-1">
-                          <Users className="h-3 w-3" />
-                          {recipe.servings} portioner
-                        </span>
-                        <span className="flex items-center gap-1">
-                          <Flame className="h-3 w-3" />
-                          {Math.round(recipe.kcal_per_serving)} kcal
-                        </span>
-                      </div>
-                      <div className="flex items-center gap-2 mt-2">
-                        {!pointsPaused && <span className="px-2 py-0.5 rounded-full bg-primary-lighter text-primary text-xs font-bold">
-                          {formatPoints(pointsPerServing)} poäng/portion
-                        </span>}
-                        {recipe.source_name && recipe.source_name !== 'Viktio' && (
-                          <span className="text-xs text-muted-foreground">{recipe.source_name}</span>
+                <div key={recipe.id} className="relative min-w-0">
+                  <Link
+                    href={withLogContext(`/app/recept/${recipe.id}`, context)}
+                    className="block rounded-3xl bg-card shadow-card overflow-hidden tap-scale hover:bg-surface transition-colors"
+                  >
+                    <div className="flex">
+                      <div className="m-2 grid w-16 shrink-0 place-items-center self-stretch overflow-hidden rounded-2xl bg-muted sm:w-20">
+                        {recipe.image_url ? (
+                          <img loading="lazy" src={recipe.image_url} alt={recipe.name} className="h-full w-full object-cover" />
+                        ) : (
+                          <Utensils className="h-6 w-6 stroke-[1.65] text-muted-foreground" aria-hidden="true" />
                         )}
                       </div>
+                      <div className="min-w-0 flex-1 py-4 pl-1 pr-12">
+                        <h2 className="break-words font-semibold leading-snug">{recipe.name}</h2>
+                        <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
+                          <span className="flex items-center gap-1">
+                            <Clock className="h-3 w-3" />
+                            {totalTime} min
+                          </span>
+                          <span className="flex items-center gap-1">
+                            <Users className="h-3 w-3" />
+                            {recipe.servings} portioner
+                          </span>
+                          <span className="flex items-center gap-1">
+                            <Flame className="h-3 w-3" />
+                            {Math.round(recipe.kcal_per_serving)} kcal
+                          </span>
+                        </div>
+                        <div className="mt-2 flex flex-wrap items-center gap-2">
+                          {!pointsPaused && <span className="px-2 py-0.5 rounded-full bg-brand-soft text-foreground text-xs font-medium">
+                            {formatPoints(pointsPerServing)} poäng/portion
+                          </span>}
+                          {recipe.source_name && recipe.source_name !== 'Viktio' && (
+                            <span className="text-xs text-muted-foreground">{recipe.source_name}</span>
+                          )}
+                        </div>
+                      </div>
                     </div>
-                  </div>
-                </Link>
+                  </Link>
                   <FavoriteButton favorites={favorites} target={{ column: 'recipe_id', id: recipe.id }}
                     name={recipe.name} className="absolute right-1 top-1" />
                 </div>
@@ -304,13 +304,13 @@ export default function RecipesPage() {
                       key={i}
                       onClick={() => handleImport(r.url)}
                       disabled={importing}
-                      className="w-full text-left p-3 rounded-xl border border-border hover:bg-primary-lighter/50 transition-colors flex items-center justify-between gap-2"
+                      className="w-full text-left p-3 rounded-xl border border-border hover:bg-brand-soft/50 transition-colors flex items-center justify-between gap-2"
                     >
                       <div className="flex-1 min-w-0">
                         <p className="text-sm font-medium truncate">{r.name}</p>
                         <p className="text-xs text-muted-foreground">{r.source}</p>
                       </div>
-                      {importing ? <Loader2 className="h-4 w-4 animate-spin text-primary" /> : <Plus className="h-4 w-4 text-primary" />}
+                      {importing ? <Loader2 className="h-4 w-4 animate-spin text-brand" /> : <Plus className="h-4 w-4 text-brand" />}
                     </button>
                   ))}
                 </div>

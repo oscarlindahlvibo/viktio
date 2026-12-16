@@ -288,25 +288,25 @@ export default function ScannerPage() {
   };
 
   return (
-    <div className="min-h-screen bg-black">
+    <div className="min-h-screen bg-background">
       <div className="max-w-md mx-auto relative min-h-screen">
         {/* Header */}
         <div className="absolute top-0 left-0 right-0 z-20 flex items-center justify-between px-4 pb-2 pt-[max(1rem,env(safe-area-inset-top))]">
           <button
             onClick={() => router.back()}
             aria-label="Stäng skannern"
-            className="grid h-11 w-11 place-items-center rounded-xl bg-black/70 text-white"
+            className="grid h-11 w-11 place-items-center rounded-xl bg-surface text-foreground"
           >
             <X className="h-5 w-5" />
           </button>
-          <span className="rounded-lg bg-black/70 px-2 py-1 text-white font-medium">{showManualFood ? 'Registrera vara' : 'Skanna streckkod'}</span>
+          <span className="rounded-lg bg-surface px-3 py-2 text-foreground font-medium">{showManualFood ? 'Registrera vara' : 'Skanna streckkod'}</span>
           {!showManualFood ? <button
             aria-label="Ange streckkoden manuellt"
             onClick={() => {
               stopCamera();
               setManualMode(true);
             }}
-            className="grid h-11 w-11 place-items-center rounded-xl bg-black/70 text-white"
+            className="grid h-11 w-11 place-items-center rounded-xl bg-surface text-foreground"
           >
             <Keyboard className="h-5 w-5" />
           </button> : <div className="w-11" />}
@@ -324,19 +324,14 @@ export default function ScannerPage() {
             {/* Scan frame overlay */}
             {scanning && (
               <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                <div className="w-72 h-44 border-2 border-white/70 rounded-2xl relative">
-                  <div className="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 border-primary rounded-tl-lg" />
-                  <div className="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 border-primary rounded-tr-lg" />
-                  <div className="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 border-primary rounded-bl-lg" />
-                  <div className="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 border-primary rounded-br-lg" />
-                </div>
+                <div className="h-44 w-72 rounded-2xl border-2 border-card shadow-[0_0_0_2px_hsl(var(--scrim))] dark:border-foreground" />
               </div>
             )}
 
             {cameraError && (
-              <div className="absolute inset-0 bg-black flex flex-col items-center justify-center px-6 text-center">
-                <AlertCircle className="h-12 w-12 text-white/50 mb-4" />
-                <p className="text-white mb-4">{error}</p>
+              <div className="absolute inset-0 bg-background flex flex-col items-center justify-center px-6 text-center">
+                <AlertCircle className="h-12 w-12 text-muted-foreground mb-4" />
+                <p className="text-foreground mb-4">{error}</p>
                 <Button
                   onClick={() => {
                     setManualMode(true);
@@ -352,7 +347,7 @@ export default function ScannerPage() {
             {/* Bottom hint */}
             {scanning && !cameraError && (
               <div className="absolute bottom-24 left-0 right-0 text-center">
-                <p className="text-white/80 text-sm">
+                <p className="inline-block rounded-full bg-surface px-4 py-2 text-sm text-foreground">
                   Rikta kameran mot en streckkod
                 </p>
               </div>
@@ -385,10 +380,10 @@ export default function ScannerPage() {
 
         {/* Searching */}
         {searching && (
-          <div className="absolute inset-0 bg-black/80 flex items-center justify-center z-30">
-            <div className="text-center">
-              <Loader2 className="h-10 w-10 animate-spin text-white mx-auto mb-3" />
-              <p className="text-white">Söker efter produkt...</p>
+          <div className="absolute inset-0 bg-scrim/[0.60] flex items-center justify-center z-30">
+            <div className="rounded-3xl bg-surface p-6 text-center shadow-card">
+              <Loader2 className="mx-auto mb-3 h-8 w-8 animate-spin text-brand" />
+              <p className="text-foreground">Söker efter produkt...</p>
             </div>
           </div>
         )}

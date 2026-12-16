@@ -5,7 +5,6 @@ import type { FoodLogEntry, MealType } from '@/lib/types';
 import { MEAL_LABELS } from '@/hooks/use-daily-data';
 import { formatPoints } from '@/lib/points';
 import { Trash2, Plus, Coffee, Sun, Moon, Apple, ChevronRight, Bookmark } from 'lucide-react';
-import { cn } from '@/lib/utils';
 import { EditLogEntrySheet } from './edit-log-entry-sheet';
 import { supabase } from '@/lib/supabase/client';
 import { toast } from 'sonner';
@@ -107,15 +106,15 @@ export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals,
         const Icon = MEAL_ICONS[mealType];
 
         return (
-          <div key={mealType} className="rounded-2xl bg-card border border-border overflow-hidden">
-            <div className="flex items-center justify-between p-4 pb-2">
+          <div key={mealType} className="overflow-hidden rounded-3xl bg-card shadow-card">
+            <div className="flex items-center justify-between gap-2 px-4 pt-4 pb-2">
               <div className="flex items-center gap-2">
-                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary-lighter">
-                  <Icon className="h-5 w-5 text-primary" />
+                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-muted">
+                  <Icon className="h-[18px] w-[18px] stroke-[1.75] text-muted-foreground" />
                 </div>
                 <span className="font-semibold">{MEAL_LABELS[mealType]}</span>
               </div>
-              <span className="text-sm font-bold text-primary">{formatPoints(mealPoints)} poäng</span>
+              <span className="text-sm font-medium text-muted-foreground">{formatPoints(mealPoints)} poäng</span>
             </div>
 
             {entries.length > 0 ? (
@@ -123,7 +122,7 @@ export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals,
                 {entries.map((entry) => (
                   <div
                     key={entry.id}
-                    className="flex items-center justify-between py-2 border-t border-border/50 group"
+                    className="flex items-center justify-between py-2 border-t border-border group"
                   >
                     <button
                       onClick={() => setEditingEntry(entry)}
@@ -153,12 +152,12 @@ export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals,
               </div>
             ) : (
               <div className="px-4 pb-3">
-                <p className="text-xs text-muted-foreground py-1">Inget loggat</p>
+                <p className="text-xs text-muted-foreground">Inget loggat</p>
               </div>
             )}
 
             {entries.length > 0 && savingMealType === mealType && (
-              <div className="px-4 py-3 border-t border-border/50 space-y-2 animate-scale-in">
+              <div className="px-4 py-3 border-t border-border space-y-2 animate-scale-in">
                 <Input
                   value={mealName}
                   onChange={(e) => setMealName(e.target.value)}
@@ -188,17 +187,17 @@ export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals,
             {entries.length > 0 && savingMealType !== mealType && (
               <button
                 onClick={() => { setSavingMealType(mealType); setMealName(`${MEAL_LABELS[mealType]} ${new Date(`${date}T12:00:00`).toLocaleDateString('sv-SE')}`); }}
-                className="flex items-center gap-1 min-h-[44px] px-4 py-2 text-xs font-medium text-muted-foreground border-t border-border/50 hover:bg-muted/50 transition-colors w-full"
+                className="flex items-center gap-1 min-h-[44px] px-4 py-2 text-xs font-medium text-muted-foreground border-t border-border hover:bg-muted/50 transition-colors w-full"
               >
                 <Bookmark className="h-3 w-3" />
                 Spara måltid
               </button>
             )}
 
-            <div className="flex flex-wrap items-center gap-x-1 border-t px-2">
+            <div className="flex flex-wrap items-center gap-x-1 px-2 pb-1">
               <Link href={withLogContext('/app/mat/sok', { date, meal: mealType })}
                 aria-label={`Lägg till mat · ${MEAL_LABELS[mealType]}`}
-                className="inline-flex min-h-[44px] items-center gap-1 rounded-xl px-2 text-sm font-semibold text-primary hover:bg-muted">
+                className="inline-flex min-h-[44px] items-center gap-1 rounded-xl px-2 text-sm font-medium text-brand hover:bg-muted">
                 <Plus className="h-4 w-4" />
                 Lägg till
               </Link>

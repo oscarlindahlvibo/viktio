@@ -7,6 +7,7 @@ import { PointsPauseControl } from '@/components/safety/points-pause-control';
 import { PausedFoodDiary } from '@/components/safety/paused-food-diary';
 import { useAuth } from '@/components/providers/auth-provider';
 import { useDailyData, usePointEngineConfig, calculateMealTotals, groupByMeal } from '@/hooks/use-daily-data';
+import { PointsRing } from '@/components/points-ring';
 import { MealTimeline } from '@/components/meal-timeline';
 import { DateSelector } from '@/components/date-selector';
 import { CopyYesterdayButton, DiaryCopy } from '@/components/food/diary-copy';
@@ -144,7 +145,7 @@ export default function DashboardPage() {
     ? previous.meals : [];
 
   return (
-    <div className="space-y-4 px-4 pb-4 pt-4">
+    <div className="space-y-6 px-4 pb-8 pt-[max(1.5rem,env(safe-area-inset-top))] md:px-6">
       <DateSelector date={date} onChange={(selected) => {
         setParams((current) => {
           const next = new URLSearchParams(current);
@@ -155,37 +156,28 @@ export default function DashboardPage() {
 
       {loading ? (
         <div className="flex items-center justify-center py-16" role="status" aria-label="Laddar dagboken">
-          <Loader2 className="h-8 w-8 animate-spin text-primary" />
+          <Loader2 className="h-8 w-8 animate-spin text-brand" />
         </div>
       ) : (
-        <div className="space-y-4 xl:grid xl:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] xl:grid-rows-[auto_1fr] xl:gap-5 xl:space-y-0">
-          <div className={pointsPaused ? 'hidden' : 'xl:col-start-2 xl:row-start-1'}>
-            {!pointsPaused && (
-              <section aria-label="Poängöversikt" className="rounded-2xl border bg-card px-4 py-3">
-                <dl className="grid grid-cols-3 gap-2 text-sm">
-                  <div>
-                    <dt className="text-xs text-muted-foreground">Använda poäng</dt>
-                    <dd className="font-bold">{formatPoints(usedPoints)}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-xs text-muted-foreground">Kvar av {formatPoints(dailyBudget)}</dt>
-                    <dd className="font-bold text-primary">{formatPoints(remainingPoints)}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-xs text-muted-foreground">Veckopool kvar</dt>
-                    <dd className="font-bold">{poolLeft == null ? '–' : formatPoints(poolLeft)}</dd>
-                  </div>
-                </dl>
-                <div aria-hidden="true" className="mt-2 h-1.5 overflow-hidden rounded-full bg-muted">
-                  <div className="h-full rounded-full bg-primary"
-                    style={{ width: `${Math.min(usedPoints / (dailyBudget || 1), 1) * 100}%` }} />
+        <div className="grid gap-6 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:grid-rows-[auto_1fr] md:gap-x-8">
+          {!pointsPaused && (
+            <section aria-label="Poängöversikt" className="rounded-3xl bg-card px-4 pt-6 shadow-card md:col-start-1 md:row-start-1 md:self-start">
+              <PointsRing used={usedPoints} budget={dailyBudget} remaining={remainingPoints} />
+              <dl className="mt-6 grid grid-cols-2 divide-x border-t py-4 text-center">
+                <div>
+                  <dt className="text-xs text-muted-foreground">Använda poäng</dt>
+                  <dd className="text-section font-normal">{formatPoints(usedPoints)}</dd>
                 </div>
-              </section>
-            )}
-          </div>
-          <section aria-labelledby="diary-heading" className="min-w-0 xl:col-start-1 xl:row-start-1 xl:row-span-2">
+                <div>
+                  <dt className="text-xs text-muted-foreground">Veckopool kvar</dt>
+                  <dd className="text-section font-normal text-highlight">{poolLeft == null ? '–' : formatPoints(poolLeft)}</dd>
+                </div>
+              </dl>
+            </section>
+          )}
+          <section aria-labelledby="diary-heading" className="min-w-0 md:col-start-2 md:row-start-1 md:row-span-2">
             <div className="mb-1 flex min-h-[44px] items-center justify-between">
-              <h2 id="diary-heading" className="text-lg font-bold">Dagbok</h2>
+              <h2 id="diary-heading" className="text-section font-semibold tracking-tight">Dagbok</h2>
               {copyAvailable && logEntries.length > 0 && (
                 <DiaryCopy date={date} busy={copying} onCopy={(destination) => handleCopy(date, destination)} />
               )}
@@ -209,28 +201,28 @@ export default function DashboardPage() {
             )}
           </section>
 
-          <div className="min-w-0 space-y-4 xl:col-start-2 xl:row-start-2">
+          <div className="min-w-0 space-y-4 md:col-start-1 md:self-start">
             {!pointsPaused && (
-              <div className="rounded-2xl border bg-card p-4">
+              <div className="rounded-3xl bg-card p-4 shadow-card">
                 <div className="mb-2 flex items-center justify-between text-sm">
                   <span className="font-medium">Protein</span>
                   <span className="font-bold">{Math.round(totals.protein)} / {Math.round(proteinTarget)} g</span>
                 </div>
                 <div className="h-2 overflow-hidden rounded-full bg-muted">
-                  <div className="h-full rounded-full bg-primary transition-all duration-500"
+                  <div className="h-full rounded-full bg-brand motion-safe:transition-all motion-safe:duration-500"
                     style={{ width: `${Math.min(totals.protein / (proteinTarget || 1), 1) * 100}%` }} />
                 </div>
               </div>
             )}
 
             {activityEntries.length > 0 && (
-              <div className="flex items-center gap-3 rounded-2xl bg-primary-lighter p-4">
-                <div className="grid h-10 w-10 place-items-center rounded-xl bg-primary">
-                  <Dumbbell className="h-5 w-5 text-primary-foreground" />
+              <div className="flex items-center gap-3 rounded-3xl bg-card p-4 shadow-card">
+                <div className="grid h-10 w-10 place-items-center rounded-xl bg-muted">
+                  <Dumbbell className="h-5 w-5 text-muted-foreground" />
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-primary">Träning</p>
-                  <p className="text-xs text-primary">{Math.round(activeMinutes)} min · {Math.round(activityKcal)} kcal</p>
+                  <p className="text-sm font-semibold">Träning</p>
+                  <p className="text-xs text-muted-foreground">{Math.round(activeMinutes)} min · {Math.round(activityKcal)} kcal</p>
                 </div>
               </div>
             )}
@@ -246,14 +238,16 @@ export default function DashboardPage() {
         </div>
       )}
 
-      <Link href="/app/coach" className="inline-flex min-h-11 items-center gap-2 rounded-xl px-2 text-sm font-medium text-primary hover:bg-muted">
-        <HeartHandshake className="h-4 w-4" aria-hidden="true" /> Stöd just nu
-      </Link>
-      <PointsPauseControl pause={pause} />
-      {profile && pause.ageReason === 'birth_date' && (
-        <Link href="/app/profil" className="text-sm font-medium text-primary underline">Ange födelsedatum i profilen</Link>
-      )}
-      {userId && <AppSettings userId={userId} pointsPaused={pointsPaused} />}
+      <section aria-label="Stöd och inställningar" className="flex flex-wrap items-center gap-x-3 gap-y-1 border-t pt-3">
+        <Link href="/app/coach" className="inline-flex min-h-11 items-center gap-2 rounded-xl px-2 text-sm font-medium text-muted-foreground hover:bg-muted">
+          <HeartHandshake className="h-4 w-4" aria-hidden="true" /> Stöd just nu
+        </Link>
+        <PointsPauseControl pause={pause} />
+        {profile && pause.ageReason === 'birth_date' && (
+          <Link href="/app/profil" className="text-sm font-medium text-brand underline underline-offset-4">Ange födelsedatum i profilen</Link>
+        )}
+        {userId && <AppSettings userId={userId} pointsPaused={pointsPaused} />}
+      </section>
     </div>
   );
 }

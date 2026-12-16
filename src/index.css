@@ -2,68 +2,84 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: "Viktio Inter";
+  src: url("/fonts/inter-latin-wght-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 @layer base {
   :root {
     color-scheme: light;
-    --background: 0 0% 100%;
-    --foreground: 222 47% 11%;
-    --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
-    --primary: 162 84% 22%;
-    --primary-foreground: 0 0% 100%;
-    --primary-light: 162 60% 38%;
-    --primary-lighter: 162 48% 92%;
-    --secondary: 210 40% 96%;
-    --secondary-foreground: 222 47% 11%;
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 20% 39%;
-    --accent: 162 48% 92%;
-    --accent-foreground: 162 84% 22%;
-    --destructive: 0 72% 42%;
-    --destructive-foreground: 0 0% 98%;
-    --success: 142 65% 28%;
-    --success-foreground: 0 0% 100%;
-    --warning: 33 90% 30%;
-    --warning-foreground: 0 0% 100%;
-    --border: 214 32% 91%;
-    --input: 214 32% 91%;
-    --ring: 162 84% 22%;
-    --chart-1: 162 84% 22%;
-    --chart-2: 173 55% 48%;
-    --chart-3: 197 37% 50%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
-    --radius: 1rem;
+    --background: 50.00 27.27% 95.69%;
+    --foreground: 102.86 10.45% 13.14%;
+    --card: 0.00 0.00% 100.00%;
+    --surface: 0.00 0.00% 100.00%;
+    --muted: 52.50 20.00% 92.16%;
+    --muted-foreground: 90.00 5.38% 36.47%;
+    --primary: 151.58 33.93% 21.96%;
+    --primary-foreground: 0.00 0.00% 100.00%;
+    --brand: 150.00 32.43% 29.02%;
+    --brand-soft: 105.00 21.05% 92.55%;
+    --highlight: 29.32 52.38% 32.94%;
+    --border: 54.00 16.13% 87.84%;
+    --input: 77.14 5.60% 50.98%;
+    --destructive: 355.30 54.50% 41.37%;
+    --destructive-foreground: 0.00 0.00% 100.00%;
+    --success: 150.00 32.43% 29.02%;
+    --success-foreground: 0.00 0.00% 100.00%;
+    --warning: 29.32 52.38% 32.94%;
+    --warning-foreground: 0.00 0.00% 100.00%;
+    --scrim: 96.00 12.82% 7.65%;
+    --chart-1: 150.00 32.43% 29.02%;
+    --chart-2: 182.07 15.85% 35.88%;
+    --chart-3: 254.21 17.43% 42.75%;
+    --chart-4: 29.32 52.38% 32.94%;
+    --chart-5: 6.35 39.17% 42.55%;
+    --card-shadow: 0 1px 3px hsl(var(--scrim) / 0.04), 0 8px 24px hsl(var(--scrim) / 0.045);
+    --card-foreground: var(--foreground);
+    --popover: var(--surface);
+    --popover-foreground: var(--foreground);
+    --primary-light: var(--brand);
+    --primary-lighter: var(--brand-soft);
+    --secondary: var(--muted);
+    --secondary-foreground: var(--foreground);
+    --accent: var(--brand-soft);
+    --accent-foreground: var(--foreground);
+    --ring: var(--brand);
+    --radius: 0.875rem;
   }
   .dark {
     color-scheme: dark;
-    --background: 222 47% 8%;
-    --foreground: 210 40% 98%;
-    --card: 222 47% 11%;
-    --card-foreground: 210 40% 98%;
-    --popover: 222 47% 11%;
-    --popover-foreground: 210 40% 98%;
-    --primary: 162 63% 65%;
-    --primary-foreground: 162 65% 9%;
-    --primary-light: 162 60% 58%;
-    --primary-lighter: 162 30% 20%;
-    --secondary: 217 33% 17%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 217 33% 17%;
-    --muted-foreground: 215 20% 65%;
-    --accent: 162 30% 20%;
-    --accent-foreground: 162 70% 60%;
-    --destructive: 0 78% 73%;
-    --destructive-foreground: 0 59% 12%;
-    --success: 142 52% 64%;
-    --success-foreground: 142 55% 10%;
-    --warning: 38 85% 70%;
-    --warning-foreground: 35 65% 10%;
-    --border: 217 33% 20%;
-    --input: 217 33% 20%;
-    --ring: 162 63% 65%;
+    --background: 90.00 8.70% 9.02%;
+    --foreground: 48.00 29.41% 93.33%;
+    --card: 96.00 7.69% 12.75%;
+    --surface: 94.29 8.64% 15.88%;
+    --muted: 94.29 7.87% 17.45%;
+    --muted-foreground: 77.14 9.09% 69.80%;
+    --primary: 48.00 29.41% 93.33%;
+    --primary-foreground: 102.86 10.45% 13.14%;
+    --brand: 126.00 20.00% 70.59%;
+    --brand-soft: 128.57 15.22% 18.04%;
+    --highlight: 29.66 53.29% 67.25%;
+    --border: 97.50 8.16% 19.22%;
+    --input: 90.00 5.74% 47.84%;
+    --destructive: 356.59 78.57% 78.04%;
+    --destructive-foreground: 355.00 20.00% 11.76%;
+    --success: 126.00 20.00% 70.59%;
+    --success-foreground: 140.00 20.00% 11.76%;
+    --warning: 29.66 53.29% 67.25%;
+    --warning-foreground: 26.25 26.67% 11.76%;
+    --scrim: 96.00 12.82% 7.65%;
+    --chart-1: 126.00 20.00% 70.59%;
+    --chart-2: 176.36 21.29% 69.61%;
+    --chart-3: 255.48 25.62% 76.27%;
+    --chart-4: 29.66 53.29% 67.25%;
+    --chart-5: 9.23 63.93% 76.08%;
+    --card-shadow: 0 2px 6px hsl(var(--scrim) / 0.14), 0 8px 24px hsl(var(--scrim) / 0.12);
   }
 }
 
@@ -72,12 +88,18 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background font-sans text-foreground;
+    font-variant-numeric: tabular-nums;
     -webkit-tap-highlight-color: transparent;
     overscroll-behavior-y: none;
   }
-  html {
-    scroll-behavior: smooth;
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: hsl(var(--brand-soft));
+    color: hsl(var(--foreground));
   }
   input[type="text"],
   input[type="number"],
@@ -89,7 +111,7 @@
   input[type="url"],
   textarea,
   select {
-    font-size: 16px;
+    font-size: max(1rem, 16px);
   }
   @media (min-width: 640px) {
     input[type="text"],
@@ -118,7 +140,7 @@
       transform: translate(-50%, -50%);
       overflow-y: auto;
       border-radius: 1.5rem;
-      border: 1px solid hsl(var(--border));
+      border: 0;
       animation: none;
     }
   }
@@ -140,8 +162,8 @@
     @apply transition-transform duration-150 active:scale-95;
   }
   .glass {
-    backdrop-filter: blur(12px);
-    background-color: hsl(var(--background) / 0.8);
+    backdrop-filter: blur(20px) saturate(115%);
+    background-color: hsl(var(--surface) / 0.93);
   }
 }
 
