@@ -179,3 +179,100 @@ Efter ändringar i webbkoden räcker `npm run cap:sync`. App-id: `se.vibogruppen
 **Apple Hälsa:** HealthKit-rättigheten finns i `ios/App/App/App.entitlements`. Första gången du bygger till en riktig iPhone behöver du välja ditt team under *Signing & Capabilities* i Xcode, så att HealthKit läggs till i provisioneringsprofilen.
 
 **Health Connect** kräver Android 8 eller senare (minSdk 26). På Android 13 och äldre måste användaren installera appen Health Connect från Play Butik.
+
+#### Fas 3: säker motor, inaktiv v2 och personliga rättningar (0013)
+
+Migration `20261218100000_0013_fas3_data.sql` körs efter 0001–0012. V1:s koefficienter, aktivering och befintliga dagboks-/receptögonblicksbilder ändras inte vid migreringen. V2 skapas **inaktiv**. Återkörning återställer varken regelvärden eller aktiv version. Migrationen deduplicerar äldre ingrediensmappningar med samma användare och text (senaste `created_at`, därefter ID vinner); säkerhetskopiera dessa före driftsättning. Nya radbundna rättningar dedupliceras inte över olika ingrediensrader.
+
+V2 är en förenklad variant av riktningen i översynen, inte en exakt implementering av dess fria socker, alkoholpåslag, dryckesundantag eller energigolv. Denna brief använder tillsatt socker. V2 är ett beräkningsförslag för granskning, inte ett validerat nutritionssystem. Samtliga vikter avser näring per 100 g; resultatet skalas till vald vikt och avrundas till en decimal. `food_points_100g_v(n, version)` och TypeScript använder samma regler. `food_score_v(food_id, version)` väljer en enda näringsrad deterministiskt (standardbas 100 g först, därefter skapandetid och ID), tillämpar versionsspecifika undantag och returnerar oavrundat underlag. Avrundning sker efter portionsskalning, även radvis i recept. Service-RPC:n `recalculate_recipe` beräknar också från näringsunderlaget för den aktuella versionen, så gamla ingredienspoäng inte märks om med ett nytt motor-ID. Den använder enbart globala mappningar och startas aldrig av en personlig rättning eller aktivering. `food_points_100g(n)` följer aktiv version. Okänd energi/bas ger NULL; övriga saknade näringsvärden bidrar med 0 i formeln, men ändras inte i källdatan.
+
+| Regel | V1 | V2 | Skäl till förslaget |
+| --- | ---: | ---: | --- |
+| `calorie_weight` | 0,03 | 0,03 | Behåller energins grundvikt. |
+| `protein_weight` | −0,012 | −0,06 | Större avdrag för protein som mättnadsindikator. |
+| `fiber_weight` | −0,02 | −0,08 | Större avdrag för fiber som mättnadsindikator. |
+| `sugar_weight` | 0,04 | 0,04 | Behåller grundvikten för totalt socker. |
+| `added_sugar_weight` | saknas/0 | 0,08 | Extra vikt enbart för känt tillsatt socker, totalt 0,12 när samma gram ingår i totalsocker. Saknat tillsatt socker antas inte motsvara totalsocker. |
+| `saturated_fat_weight` | 0,035 | 0,07 | Högre vikt för mättat fett. |
+| `fat_weight` | 0,018 | 0,018 | Behåller totalfettets grundvikt. |
+| `sodium_weight` | 0,0008 per mg | 0,0008 per mg | Oförändrad natriumvikt. |
+| `min_points` | 0 | 0,1 per 100 g | Undviker nya formelbaserade nollor utanför godkända grönsaker/svampar. Även energifria drycker får därmed detta golv i förslaget; Oscar behöver ta ställning till det. |
+| `round_precision` | 1 | 1 | En decimal. |
+| `vegetables_only_zero` | saknas | 1 | Enbart redan godkända nollvaror i `gronsaker`/`svamp`, med namnundantag för potatis, avokado/avocado och oliver. |
+
+V1:s `foods.zero_point` och `manual_points` får inte användas som undantag för v2 utanför dess egna regler. Fisk, kyckling, ägg, frukt, baljväxter och magra mejerier får därför beräknade poäng i v2. Nya nordiska poster får konservativt `zero_point=false` och ingen antagen kategori; de behöver granskas innan något nollundantag tilldelas. Den nya kolumnen `food_nutrition.added_sugar_g` är nullable. Seeddata saknar tillsatt socker, vilket begränsar simuleringens slutsatser.
+
+`active_engine_config()` returnerar `{id, version, rules}` i samma databasögonblick. Hooken använder detta kontrakt. Adminsektionen visar versioner, valbara regler och den byggbundna [simuleringsrapporten](docs/simulering-v2.md). Aktivering använder bekräftelse och `activate_engine_version(p_version text)`, en adminskyddad SECURITY DEFINER-funktion med lås och transaktion. Den sätter exakt en aktiv version; ett partiellt unikt index hindrar två aktiva. Befintliga dagboksrader och deras `engine_version_id` räknas inte om. Redan öppna klienter behöver läsas in igen efter ett motorbyte.
+
+**Integrationskrav före aktivering:** `src/lib/food-log.ts` ligger utanför detta jobbs filägande. Dess `foodLogPoints` bygger om näringen från en fast lista som tappar `added_sugar_g`, `food_category` och `food_name`, och använder manuella poäng före versionskontrollen. Den måste bevara metadata och respektera vald version. `src/pages/app-mat-sok.tsx` läser dessutom `foods` direkt; den måste använda `search_foods` eller motsvarande kanonisk filtrering, annars gäller inte dubblettskyddet i den vyn. Receptlistor/veckoplan och andra konsumenter av lagrade `recipes.total_points` behöver använda personligt/versionsbundet underlag; deras cachade v1-värden uppdateras inte av aktiveringen. Filägaren behöver samordna detta. V2 ska inte aktiveras enbart för att knappen finns.
+
+##### Policygranskning
+
+0006 hade redan stängt motor- och de flesta referenspolicyerna. 0013 ersätter samtliga skrivpolicyer på nedanstående 14 tabeller och lämnar deras SELECT-policyer oförändrade. Service role använder sin vanliga BYPASSRLS. Följande äldre policyer tas bort på en databas med 0001–0012:
+
+| Tabell | Borttagna policyer |
+| --- | --- |
+| `point_engine_versions` | `insert_point_engine_versions`, `update_point_engine_versions` |
+| `point_engine_rules` | `insert_point_engine_rules`, `update_point_engine_rules` |
+| `zero_point_rules` | `insert_zero_point_rules`, `delete_zero_point_rules` |
+| `foods` | `insert_foods_user`, `update_foods_owner` |
+| `food_nutrition` | `insert_food_nutrition`, `update_food_nutrition` |
+| `food_servings` | `insert_food_servings` |
+| `external_products` | `insert_external_products`, `update_external_products` |
+| `exercises` | `insert_exercises` |
+| `app_settings` | `insert_app_settings`, `update_app_settings` |
+| `provider_cache` | `insert_provider_cache`, `update_provider_cache`, `delete_provider_cache` |
+| `ingredient_mappings` | `insert_ingredient_mappings`, `update_ingredient_mappings` |
+| `food_categories`, `food_sources`, `recipe_sources` | Inga tidigare skrivpolicyer. |
+
+För **varje** tabell ovan skapas de tre policyerna `fas3_<tabell>_insert`, `fas3_<tabell>_update`, `fas3_<tabell>_delete` (42 namngivna policyer totalt). Delade referenser kräver `is_admin()`. `foods` tillåter även `created_by=auth.uid()`; näring och portioner tillåter även livsmedlets ägare. Mappningar tillåter bara egna rader, eller global rad med `user_id IS NULL` för admin. Även DELETE och tidigare saknad adminhantering täcks uttryckligen. 0009:s ägarskydd för recept/ingredienser och 0010–0012:s ägarskydd för träning/persondata kvarstår.
+
+Granskningen av `.insert(`/`.update(`/`.upsert(` i `src` och Edge Functions visar att manuell vara och klientens sparade OFF-vara anger ägare, och att receptimport skriver via ägda recept/service-klient. Sökfunktionen gör inga katalogskrivningar. Befintlig klient tappar fortfarande OFF:s källmetadata vid sparande (`food-add-sheet.tsx`, utanför tilldelningen); det är ett separat integrationsbehov. Ingen funktionstestning mot riktiga servrar har gjorts.
+
+##### Nordiska källor och offlineimport
+
+Båda källorna har CC BY 4.0 enligt primärkällor kontrollerade 2026-12-16. Migrationen registrerar källor och attribution, **inga nordiska varor** och inga påhittade importdatum/versioner.
+
+- **Fineli, THL:** [öppna data och CSV-paket](https://fineli.fi/fineli/en/avoin-data), [filinstruktion](https://fineli.fi/fineli/content/file/8/Fineli_data_file_instructions), [näringskoder/enheter](https://fineli.fi/fineli/content/file/11/Fineli_nutrient_factors). CC BY 4.0, attribution: ”Finnish Institute for Health and Welfare. (2019). Finnish food composition database Fineli. Release 20. [Dataset]. https://fineli.fi”. Paket innehåller finska, svenska och engelska namn. Hemsidan erbjuder release 20 från 2019; paketets ålder ska inte döljas. Det finns även JSON-API. CSV-paketets hämtning gav HTTP 403 här; full verklig Fineli-export är **inte verifierad**.
+- **Matvaretabellen, Mattilsynet:** [aktuella användningsvillkor](https://mattilsynet.no/mat-og-drikke/matvaretabellen/opphavsrett), [API och JSON/EDN](https://matvaretabellen.mattilsynet.io/en/api/), [Excel/ODS](https://www.mattilsynet.no/mat-og-drikke/matvaretabellen/last-ned). CC BY 4.0, obligatorisk attribution: ”Matvaretabellen 2026. Mattilsynet. www.matvaretabellen.no”. Skriptet använder `/api/nb/foods.json` och `/api/en/foods.json`. Tio verkliga poster från vardera språkexporten finns i testfixturen med licens/källa/hämtningstid. API är inte versionsbundet; spara releaseår, hämtningstid och gärna egen filkontrollsumma i cachen.
+
+Båda skripten är offlineverktyg som **enbart skriver SQL till stdout**. De innehåller ingen databasanslutning och läser inga miljöhemligheter. Granska SQL och tillämpa senare i separat driftsättning. Ingen import har körts mot riktig databas.
+
+```bash
+# metadata.json i cachekatalogen: {"version":"2026","fetched_at":"2026-12-16T12:00:00Z"}
+node scripts/matvaretabellen.mjs /private/tmp/matvaretabellen-cache > /private/tmp/matvaretabellen-review.sql
+# Där finns foods-nb.json och foods-en.json som oförändrade API-filer.
+
+# Uppackad Fineli-cache: food.csv och component_value.csv (Windows-1252, semikolon).
+# Namnfiler: foodname.csv (FOODID, LANG/ LANGUAGE/ LANGCODE = EN/SV, FOODNAME),
+# eller separat exporterade food_en.csv och food_sv.csv (FOODID, FOODNAME).
+node scripts/fineli.mjs /private/tmp/fineli-cache > /private/tmp/fineli-review.sql
+```
+
+Fineli-mapparen använder ENERC kJ/4,184 → kcal, PROT → protein (även alias PROCNT), CHOAVL → kolhydrat, SUGAR → totalsocker, FAT → fett, FASAT → mättat fett, FIBC → fiber (FIBT som reserv) och NA → natrium i mg. SUGADD stöds om det finns, annars NULL. Namnfilernas exakta layout behöver kontrolleras mot det nedladdade paketet; dokumenterat cachekontrakt ovan testas med tio **syntetiska**, tydligt märkta poster. Matvaretabellen använder `calories` kcal eller `energy` kJ, samt Protein, Karbo, Mono+Di, Fett, Mettet, Fiber och Na; Sukker är tillsatt socker. Endast rätt enhet godtas. Tomma, negativa och ogiltiga värden blir NULL, verkliga nollor bevaras. Importen gör upsert per källa/externt ID, behåller originalnamn i `original_name`, engelska i `name_en`, svensk källtext om tillgänglig i `name`, och källversion/hämtningstid. Ingen automatisk översättning.
+
+`canonical_food_id` pekar på en befintlig SLV-vara vid exakt matchning av ett svenskt källnamn. `search_foods` döljer då sekundärposten, men behåller dess näring och proveniens. Ingen fuzzy- eller norsk/engelsk namnlikhet antas betyda samma livsmedel; rå/kokt och olika produkter får inte slås ihop av misstag. Matvaretabellen saknar svensk namnexport, så motsvarigheter behöver en granskad mappning före bred import. Omatchade originalposter finns kvar som egna poster tills detta har gjorts.
+
+##### Personlig ingrediensrättning
+
+Receptvyn visar vald vara och gram. Inloggade kan rätta publika recept, och ägaren kan rätta sitt privata recept. `save_ingredient_correction(p_ingredient_id uuid,p_food_id uuid,p_weight_g numeric)` sätter alltid anroparens användar-ID och kräver läsbart publikt/eget recept samt vikt större än 0 och högst 100 000 g. UI anger att vikten avser hela originalreceptet. Ändringar av vald vara och/eller vikt påverkar bara användaren.
+
+`recipe_points_for_user(p_recipe_id uuid)` kör SECURITY INVOKER och returnerar ett JSON-objekt med `engine_version_id`, `version`, `total_points`, näringsvärden per portion och `ingredients` med `id`, `food_id`, `food_name`, `weight_g`, `points`, `corrected`. Prioritet: egen radbunden rättning, egen textmappning, global mappning, receptets matchning. Unika partiella index separerar användare, globala texter och individuella ingrediensrader. A:s rättning ändrar inte recepttabellen eller B:s beräkning. Vid okänd viktig ingrediens/energi blir totalpoängen NULL. Saknade näringsvärden ger NULL per näringsfält, och loggningen stoppas om underlaget är ofullständigt. Vid loggning läses personligt underlag igen och dess motor-ID sparas tillsammans med poäng och näringsögonblicksbild.
+
+##### Lokal validering och driftsättning
+
+```bash
+npm i --prefix /tmp/pglite-fas3 --cache /tmp/pglite-fas3/cache @electric-sql/pglite
+PGLITE_MODULE=/tmp/pglite-fas3/node_modules/@electric-sql/pglite/dist/index.js node scripts/verify-data.mjs test
+PGLITE_MODULE=/tmp/pglite-fas3/node_modules/@electric-sql/pglite/dist/index.js node scripts/simulate-engine.mjs
+npm run typecheck
+node scripts/verify-data.mjs build
+```
+
+Simuleringen kan i stället läsa en lokal JSON-dump: `{foods:[{name,category,zero_point,manual_points,nutrition}],recipes:[{name,servings,ingredients:[{food_index,weight_g}]}]}`. Kör `node scripts/simulate-engine.mjs dump.json` med samma `PGLITE_MODULE`. Rapporten skrivs till `docs/simulering-v2.md`; den innehåller kategorifördelning, 30 största förändringar, alla **15 tillgängliga** seedrecept (tre av briefens 18 saknas) och tre explicita, syntetiska exempeldagar mot budgeterna 23, 30, 40, 50 och 60. Den är inte ett kostråd. Bygg webbappen igen när rapporten uppdaterats eftersom adminvyn visar rapporten från bygget.
+
+**Slutresultat: `npm run typecheck` godkänt, 296/296 Vitest-tester i 28 filer godkända med `PGLITE_MODULE` och temporär konfiguration, samt godkänt Vite-produktionsbygge via `verify-data.mjs build`.**
+
+PGlite kör 0001–0012 i ordning och 0013 två gånger, med riktig `pg_trgm`, Supabase-roller och stubbar för `auth.users`/`auth.uid()`. Tester täcker motor-/nollregel-RLS, egna/delade/andras varor inklusive näring och portioner, admin, TS/SQL-paritet ±0,05 för båda motorerna mot separat golden-facit, personliga rättningars isolering/prioritet, bevarade historiska loggar, aktivering, återkörbarhet, nordiska upserts, nullvärden, original-/engelska namn, kanonisk sökning och simulering med seed respektive JSON-dump. Test och Vite-bygge använder temporär konfiguration/cache via `verify-data.mjs` för att undvika skrivning genom `node_modules`-symlänken. Standardkommandona `npm test` och `npx vite build` gav EPERM i `.vite-temp`; typecheck körs separat.
+
+Claude ska granska och köra **endast 0013 efter 0012**, därefter bygga/driftsätta webbappen. Inga nya Edge Functions behöver driftsättas för RPC-funktionerna; de ligger i SQL. Inga importer eller globala omräkningar ska startas automatiskt. Innan v2 får aktiveras behövs Oscars beslut om koefficienter, nollpoäng (inklusive vatten/energifria produkter och portionsavrundning), budget och underlagets begränsningar, samt klientintegrationen ovan. Verklig Fineli-export, full nordisk import, Deno-/mobilruntime, visuell UI-funktion och flera samtidiga PostgreSQL-sessioner är inte verifierade här.

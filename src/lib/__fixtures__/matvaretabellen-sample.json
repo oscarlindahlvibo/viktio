@@ -1,0 +1,695 @@
+{
+  "attribution": "Matvaretabellen 2026. Mattilsynet. www.matvaretabellen.no",
+  "license": "CC BY 4.0",
+  "url": "https://www.matvaretabellen.no/api/nb/foods.json",
+  "fetched_at": "2026-12-16T19:09:22.247Z",
+  "nb": {
+    "foods": [
+      {
+        "foodId": "06.178",
+        "foodName": "Adzukibønner, tørr",
+        "calories": {
+          "sourceId": "MI0115",
+          "quantity": 310,
+          "unit": "kcal"
+        },
+        "energy": {
+          "sourceId": "MI0114",
+          "quantity": 1312.4,
+          "unit": "kJ"
+        },
+        "constituents": [
+          {
+            "sourceId": "MI_SUGAR_NO",
+            "quantity": 3,
+            "unit": "g",
+            "nutrientId": "Mono+Di"
+          },
+          {
+            "sourceId": "50",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Sukker"
+          },
+          {
+            "sourceId": "460g",
+            "quantity": 0.2,
+            "unit": "g",
+            "nutrientId": "Mettet"
+          },
+          {
+            "sourceId": "460g",
+            "quantity": 5,
+            "unit": "mg",
+            "nutrientId": "Na"
+          },
+          {
+            "sourceId": "MI0181",
+            "quantity": 50.2,
+            "unit": "g",
+            "nutrientId": "Karbo"
+          },
+          {
+            "sourceId": "460g",
+            "quantity": 13,
+            "unit": "g",
+            "nutrientId": "Fiber"
+          },
+          {
+            "sourceId": "460g",
+            "quantity": 19.9,
+            "unit": "g",
+            "nutrientId": "Protein"
+          },
+          {
+            "sourceId": "460g",
+            "quantity": 0.5,
+            "unit": "g",
+            "nutrientId": "Fett"
+          }
+        ]
+      },
+      {
+        "foodId": "09.179",
+        "foodName": "Agavesirup",
+        "calories": {
+          "sourceId": "MI0115",
+          "quantity": 285,
+          "unit": "kcal"
+        },
+        "energy": {
+          "sourceId": "MI0114",
+          "quantity": 1211.9,
+          "unit": "kJ"
+        },
+        "constituents": [
+          {
+            "sourceId": "430c",
+            "quantity": 0.5,
+            "unit": "g",
+            "nutrientId": "Fett"
+          },
+          {
+            "sourceId": "430c",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Protein"
+          },
+          {
+            "sourceId": "MI0181",
+            "quantity": 70.2,
+            "unit": "g",
+            "nutrientId": "Karbo"
+          },
+          {
+            "sourceId": "430c",
+            "quantity": 70.2,
+            "unit": "g",
+            "nutrientId": "Mono+Di"
+          },
+          {
+            "sourceId": "430c",
+            "quantity": 4,
+            "unit": "mg",
+            "nutrientId": "Na"
+          },
+          {
+            "sourceId": "MI0208",
+            "quantity": 0.3,
+            "unit": "g",
+            "nutrientId": "Mettet"
+          },
+          {
+            "sourceId": "50",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Fiber"
+          },
+          {
+            "sourceId": "20",
+            "quantity": 70.2,
+            "unit": "g",
+            "nutrientId": "Sukker"
+          }
+        ]
+      },
+      {
+        "foodId": "06.010",
+        "foodName": "Agurk, norsk, rå",
+        "calories": {
+          "sourceId": "MI0115",
+          "quantity": 9,
+          "unit": "kcal"
+        },
+        "energy": {
+          "sourceId": "MI0114",
+          "quantity": 38,
+          "unit": "kJ"
+        },
+        "constituents": [
+          {
+            "sourceId": "50",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Mettet"
+          },
+          {
+            "sourceId": "50",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Sukker"
+          },
+          {
+            "sourceId": "237",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Fett"
+          },
+          {
+            "sourceId": "237",
+            "quantity": 1,
+            "unit": "mg",
+            "nutrientId": "Na"
+          },
+          {
+            "sourceId": "237",
+            "quantity": 0.4,
+            "unit": "g",
+            "nutrientId": "Fiber"
+          },
+          {
+            "sourceId": "MI0181",
+            "quantity": 1.3,
+            "unit": "g",
+            "nutrientId": "Karbo"
+          },
+          {
+            "sourceId": "237",
+            "quantity": 0.8,
+            "unit": "g",
+            "nutrientId": "Protein"
+          },
+          {
+            "sourceId": "237",
+            "quantity": 1.3,
+            "unit": "g",
+            "nutrientId": "Mono+Di"
+          }
+        ]
+      },
+      {
+        "foodId": "06.076",
+        "foodName": "Agurker, syltede",
+        "calories": {
+          "sourceId": "MI0115",
+          "quantity": 37,
+          "unit": "kcal"
+        },
+        "energy": {
+          "sourceId": "MI0114",
+          "quantity": 156,
+          "unit": "kJ"
+        },
+        "constituents": [
+          {
+            "sourceId": "400c",
+            "quantity": 0.7,
+            "unit": "g",
+            "nutrientId": "Fett"
+          },
+          {
+            "sourceId": "400c",
+            "quantity": 0.2,
+            "unit": "g",
+            "nutrientId": "Mettet"
+          },
+          {
+            "sourceId": "400c",
+            "quantity": 825,
+            "unit": "mg",
+            "nutrientId": "Na"
+          },
+          {
+            "sourceId": "331",
+            "quantity": 6.1,
+            "unit": "g",
+            "nutrientId": "Sukker"
+          },
+          {
+            "sourceId": "MI0181",
+            "quantity": 6.1,
+            "unit": "g",
+            "nutrientId": "Karbo"
+          },
+          {
+            "sourceId": "400c",
+            "quantity": 2,
+            "unit": "g",
+            "nutrientId": "Fiber"
+          },
+          {
+            "sourceId": "400c",
+            "quantity": 0.7,
+            "unit": "g",
+            "nutrientId": "Protein"
+          },
+          {
+            "sourceId": "MI_SUGAR_NO",
+            "quantity": 6.1,
+            "unit": "g",
+            "nutrientId": "Mono+Di"
+          }
+        ]
+      },
+      {
+        "foodId": "06.669",
+        "foodName": "Agurksalat",
+        "calories": {
+          "sourceId": "MI0115",
+          "quantity": 21,
+          "unit": "kcal"
+        },
+        "energy": {
+          "sourceId": "MI0114",
+          "quantity": 90,
+          "unit": "kJ"
+        },
+        "constituents": [
+          {
+            "sourceId": "MI0002",
+            "quantity": 0.3,
+            "unit": "g",
+            "nutrientId": "Fiber"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 599,
+            "unit": "mg",
+            "nutrientId": "Na"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Fett"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0.7,
+            "unit": "g",
+            "nutrientId": "Protein"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 3.3,
+            "unit": "g",
+            "nutrientId": "Sukker"
+          },
+          {
+            "sourceId": "MI0181",
+            "quantity": 4.4,
+            "unit": "g",
+            "nutrientId": "Karbo"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 4.4,
+            "unit": "g",
+            "nutrientId": "Mono+Di"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Mettet"
+          }
+        ]
+      },
+      {
+        "foodId": "08.254",
+        "foodName": "Aioli",
+        "calories": {
+          "sourceId": "MI0115",
+          "quantity": 728,
+          "unit": "kcal"
+        },
+        "energy": {
+          "sourceId": "MI0114",
+          "quantity": 2996.188862745098,
+          "unit": "kJ"
+        },
+        "constituents": [
+          {
+            "sourceId": "MI0002",
+            "quantity": 3,
+            "unit": "g",
+            "nutrientId": "Protein"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0.1,
+            "unit": "g",
+            "nutrientId": "Mono+Di"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 228,
+            "unit": "mg",
+            "nutrientId": "Na"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 79.4,
+            "unit": "g",
+            "nutrientId": "Fett"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0.1,
+            "unit": "g",
+            "nutrientId": "Fiber"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Sukker"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 9.2,
+            "unit": "g",
+            "nutrientId": "Mettet"
+          },
+          {
+            "sourceId": "MI0181",
+            "quantity": 0.5,
+            "unit": "g",
+            "nutrientId": "Karbo"
+          }
+        ]
+      },
+      {
+        "foodId": "06.790",
+        "foodName": "Ajvar, paprikasaus, hjemmelaget",
+        "calories": {
+          "sourceId": "MI0115",
+          "quantity": 53,
+          "unit": "kcal"
+        },
+        "energy": {
+          "sourceId": "MI0114",
+          "quantity": 222,
+          "unit": "kJ"
+        },
+        "constituents": [
+          {
+            "sourceId": "MI0002",
+            "quantity": 4,
+            "unit": "g",
+            "nutrientId": "Fiber"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 1.9,
+            "unit": "g",
+            "nutrientId": "Fett"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 428,
+            "unit": "mg",
+            "nutrientId": "Na"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0.3,
+            "unit": "g",
+            "nutrientId": "Mettet"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 1.3,
+            "unit": "g",
+            "nutrientId": "Protein"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 5,
+            "unit": "g",
+            "nutrientId": "Mono+Di"
+          },
+          {
+            "sourceId": "MI0181",
+            "quantity": 5.5,
+            "unit": "g",
+            "nutrientId": "Karbo"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0.5,
+            "unit": "g",
+            "nutrientId": "Sukker"
+          }
+        ]
+      },
+      {
+        "foodId": "04.208",
+        "foodName": "Akkar, tiarmet blekksprut, innbakt, forfritert, fryst ",
+        "calories": {
+          "sourceId": "MI0115",
+          "quantity": 197,
+          "unit": "kcal"
+        },
+        "energy": {
+          "sourceId": "MI0114",
+          "quantity": 829,
+          "unit": "kJ"
+        },
+        "constituents": [
+          {
+            "sourceId": "MI0002",
+            "quantity": 1.1,
+            "unit": "g",
+            "nutrientId": "Mono+Di"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0.8,
+            "unit": "g",
+            "nutrientId": "Mettet"
+          },
+          {
+            "sourceId": "MI0181",
+            "quantity": 24.3,
+            "unit": "g",
+            "nutrientId": "Karbo"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 1,
+            "unit": "g",
+            "nutrientId": "Fiber"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 6.6,
+            "unit": "g",
+            "nutrientId": "Fett"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 9.6,
+            "unit": "g",
+            "nutrientId": "Protein"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 1,
+            "unit": "g",
+            "nutrientId": "Sukker"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 773,
+            "unit": "mg",
+            "nutrientId": "Na"
+          }
+        ]
+      },
+      {
+        "foodId": "04.313",
+        "foodName": "Akkar, tiarmet blekksprut, innbakt, forfritert, stekt i fett",
+        "calories": {
+          "sourceId": "MI0115",
+          "quantity": 301,
+          "unit": "kcal"
+        },
+        "energy": {
+          "sourceId": "MI0114",
+          "quantity": 1260.6169889130265,
+          "unit": "kJ"
+        },
+        "constituents": [
+          {
+            "sourceId": "MI0181",
+            "quantity": 28.8,
+            "unit": "g",
+            "nutrientId": "Karbo"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 10.8,
+            "unit": "g",
+            "nutrientId": "Protein"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 1,
+            "unit": "g",
+            "nutrientId": "Fiber"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 1.2,
+            "unit": "g",
+            "nutrientId": "Sukker"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 1.4,
+            "unit": "g",
+            "nutrientId": "Mono+Di"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 3.3,
+            "unit": "g",
+            "nutrientId": "Mettet"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 809,
+            "unit": "mg",
+            "nutrientId": "Na"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 15.6,
+            "unit": "g",
+            "nutrientId": "Fett"
+          }
+        ]
+      },
+      {
+        "foodId": "04.302",
+        "foodName": "Akkar, tiarmet blekksprut, kokt",
+        "calories": {
+          "sourceId": "MI0115",
+          "quantity": 117,
+          "unit": "kcal"
+        },
+        "energy": {
+          "sourceId": "MI0114",
+          "quantity": 492,
+          "unit": "kJ"
+        },
+        "constituents": [
+          {
+            "sourceId": "MI0002",
+            "quantity": 2.9,
+            "unit": "g",
+            "nutrientId": "Fett"
+          },
+          {
+            "sourceId": "MI0181",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Karbo"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0.7,
+            "unit": "g",
+            "nutrientId": "Mettet"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Mono+Di"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Fiber"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 0,
+            "unit": "g",
+            "nutrientId": "Sukker"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 183,
+            "unit": "mg",
+            "nutrientId": "Na"
+          },
+          {
+            "sourceId": "MI0002",
+            "quantity": 22.6,
+            "unit": "g",
+            "nutrientId": "Protein"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "foods": [
+      {
+        "foodId": "06.178",
+        "foodName": "Adzuki beans, uncooked"
+      },
+      {
+        "foodId": "09.179",
+        "foodName": "Agave syrup"
+      },
+      {
+        "foodId": "08.254",
+        "foodName": "Aioli"
+      },
+      {
+        "foodId": "06.790",
+        "foodName": "Ajvar, sweet pepper sauce, home-made"
+      },
+      {
+        "foodId": "06.669",
+        "foodName": "Cucumber salad, with vinegar"
+      },
+      {
+        "foodId": "06.010",
+        "foodName": "Cucumber, Norwegian, raw"
+      },
+      {
+        "foodId": "06.076",
+        "foodName": "Cucumber, pickled"
+      },
+      {
+        "foodId": "04.313",
+        "foodName": "Squid, battered, pre-fried, fried in fat"
+      },
+      {
+        "foodId": "04.208",
+        "foodName": "Squid, battered, pre-fried, frozen"
+      },
+      {
+        "foodId": "04.302",
+        "foodName": "Squid, boiled"
+      }
+    ]
+  },
+  "modifications": "Urval av tio poster och fält; behållna näringsvärden är oförändrade."
+}

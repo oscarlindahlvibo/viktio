@@ -1,3 +1,6 @@
+import { IngredientCorrection } from '@/components/recipe/ingredient-correction';
+import { getRecipePointsForUser } from '@/lib/api';
+import type { PersonalRecipePoints } from '@/lib/types';
 
 import { usePointsPause } from '@/components/safety/use-points-pause';
 import { FavoriteButton, useFoodFavorites } from '@/components/food/favorites';
@@ -28,6 +31,12 @@ export default function RecipeDetailPage() {
   const favorites = useFoodFavorites();
   const recipeId = params.id as string;
   const [recipe, setRecipe] = useState<(Recipe & { unmatched_count?: number }) | null>(null);
+  const [personal, setPersonal] = useState<PersonalRecipePoints | null>(null);
+  const [personalError, setPersonalError] = useState(false);
+  async function reloadPersonal() {
+    try { setPersonal(await getRecipePointsForUser(recipeId)); setPersonalError(false); }
+    catch { setPersonalError(true); throw new Error('Kunde inte läsa dina receptpoäng'); }
+  }
   const [ingredients, setIngredients] = useState<RecipeIngredient[]>([]);
   const [loading, setLoading] = useState(true);
   const [servings, setServings] = useState(4);
@@ -46,7 +55,7 @@ export default function RecipeDetailPage() {
     setShowLog(false);
     void Promise.all([
       supabase.from('recipes').select('*').eq('id', recipeId).maybeSingle(),
-      supabase.from('recipe_ingredients').select('*').eq('recipe_id', recipeId),
+      supabase.from('recipe_ingredients').select('*, food:foods(name)').eq('recipe_id', recipeId),
     ]).then(([recipeResponse, ingredientResponse]) => {
       if (!active) return;
       setRecipe(recipeResponse.data as typeof recipe);
@@ -58,24 +67,31 @@ export default function RecipeDetailPage() {
     return () => { active = false; };
   }, [recipeId]);
 
+  useEffect(() => {
+    let active = true;
+    setPersonal(null);
+    if (user) void getRecipePointsForUser(recipeId).then(p => { if (active) { setPersonal(p); setPersonalError(false); } }).catch(() => { if (active) setPersonalError(true); });
+    return () => { active = false; };
+  }, [recipeId, user?.id]);
+
   const handleAddToDiary = async () => {
     if (!user || !recipe || adding) return;
     setAdding(true);
     try {
-      const { data: engineVersion } = await supabase
-        .from('point_engine_versions')
-        .select('id')
-        .eq('is_active', true)
-        .maybeSingle();
-
+      const latest = await getRecipePointsForUser(recipeId);
+      if (latest.total_points == null) throw new Error('Ofullständigt recept');
+      if ([latest.kcal_per_serving, latest.protein_per_serving, latest.carbs_per_serving, latest.fat_per_serving, latest.fiber_per_serving].some(v => v == null)) throw new Error('Ofullständiga näringsvärden');
+      const logRecipe = { ...recipe, total_points: latest.total_points,
+        kcal_per_serving: latest.kcal_per_serving!, protein_per_serving: latest.protein_per_serving!,
+        carbs_per_serving: latest.carbs_per_serving!, fat_per_serving: latest.fat_per_serving!, fiber_per_serving: latest.fiber_per_serving! };
       const { error } = await supabase.from('food_log').insert({
         user_id: user.id,
         recipe_id: recipeId,
         name: recipe.name,
         meal_type: destination.meal,
         unit: 'portioner',
-        ...recipeLogAmounts(recipe, logPortions),
-        engine_version_id: recipe.engine_version_id ?? engineVersion?.id ?? null,
+        ...recipeLogAmounts(logRecipe, logPortions),
+        engine_version_id: latest.engine_version_id,
         logged_at: destination.date,
       });
       if (error) throw error;
@@ -97,15 +113,17 @@ export default function RecipeDetailPage() {
   }
 
   const scalingFactor = servings / Math.max(recipe.servings, 1);
-  const perPortion = recipeLogAmounts(recipe, 1);
-  const loggedAmounts = recipeLogAmounts(recipe, logPortions);
-  const hasUnmatched = (recipe.unmatched_count ?? 0) > 0 || ingredients.some(
+  const displayRecipe = personal?.total_points != null ? { ...recipe, total_points: personal.total_points } : recipe;
+  const perPortion = recipeLogAmounts(displayRecipe, 1);
+  const loggedAmounts = recipeLogAmounts(displayRecipe, logPortions);
+  const pointsUnknown = Boolean(user) && (!personal || personal.total_points == null || personalError);
+  const hasUnmatched = personal ? personal.total_points == null : (recipe.unmatched_count ?? 0) > 0 || ingredients.some(
     (ingredient) => ingredient.confidence === 'unmatched'
       && (ingredient.food_id || !isSectionHeading(ingredient.raw_text ?? '')),
   );
   const ingredientWarning = hasUnmatched
     ? pointsPaused ? 'Några ingredienser kunde inte matchas.' : 'Några ingredienser kunde inte räknas. Poängen kan vara för låg.'
-    : ingredients.some((ingredient) => ingredient.confidence === 'low')
+    : ingredients.some((ingredient) => ingredient.confidence === 'low' && !personal?.ingredients.find(i => i.id === ingredient.id)?.corrected)
       ? pointsPaused ? 'Vissa ingredienser bygger på uppskattningar.' : 'Poängen baseras delvis på uppskattade värden.'
       : null;
   const totalTime = (recipe.prep_time_min || 0) + (recipe.cook_time_min || 0);
@@ -152,7 +170,7 @@ export default function RecipeDetailPage() {
             </span>
             <span className="flex items-center gap-1">
               <Flame className="h-4 w-4" />
-              {Math.round(recipe.kcal_per_serving)} kcal/portion
+              {personal?.kcal_per_serving == null && user ? '–' : Math.round(personal?.kcal_per_serving ?? recipe.kcal_per_serving)} kcal/portion
             </span>
           </div>
 
@@ -194,19 +212,19 @@ export default function RecipeDetailPage() {
             <div className={`grid ${pointsPaused ? 'grid-cols-3' : 'grid-cols-4'} gap-2 text-center`}>
               {!pointsPaused && <div className="rounded-xl bg-muted p-2">
                 <p className="text-xs text-muted-foreground">Poäng</p>
-                <p className="font-bold text-primary">{formatPoints(perPortion.points)}</p>
+                <p className="font-bold text-primary">{formatPoints(pointsUnknown ? null : perPortion.points)}</p>
               </div>}
               <div className="rounded-xl bg-muted p-2">
                 <p className="text-xs text-muted-foreground">kcal</p>
-                <p className="font-bold">{Math.round(perPortion.kcal)}</p>
+                <p className="font-bold">{personal?.kcal_per_serving == null && user ? '–' : Math.round(personal?.kcal_per_serving ?? perPortion.kcal)}</p>
               </div>
               <div className="rounded-xl bg-muted p-2">
                 <p className="text-xs text-muted-foreground">protein</p>
-                <p className="font-bold">{Math.round(perPortion.protein_g)} g</p>
+                <p className="font-bold">{personal?.protein_per_serving == null && user ? '–' : Math.round(personal?.protein_per_serving ?? perPortion.protein_g)} g</p>
               </div>
               <div className="rounded-xl bg-muted p-2">
                 <p className="text-xs text-muted-foreground">fett</p>
-                <p className="font-bold">{Math.round(perPortion.fat_g)} g</p>
+                <p className="font-bold">{personal?.fat_per_serving == null && user ? '–' : Math.round(personal?.fat_per_serving ?? perPortion.fat_g)} g</p>
               </div>
             </div>
           </div>
@@ -216,9 +234,10 @@ export default function RecipeDetailPage() {
             <h2 className="text-lg font-bold mb-3">Ingredienser</h2>
             <div className="space-y-2">
               {ingredients.map((ing) => {
-                const scaledWeight = (ing.weight_g || 0) * scalingFactor;
-                const scaledPoints = ing.points * scalingFactor;
-                if (!ing.food_id && isSectionHeading(ing.raw_text ?? '')) {
+                const chosen = personal?.ingredients.find(i => i.id === ing.id);
+                const scaledWeight = (chosen?.weight_g ?? ing.weight_g ?? 0) * scalingFactor;
+                const scaledPoints = chosen ? chosen.points == null ? null : chosen.points * scalingFactor : ing.points * scalingFactor;
+                if (!(chosen?.food_id ?? ing.food_id) && isSectionHeading(ing.raw_text ?? '')) {
                   return (
                     <h3 key={ing.id} className="pt-3 text-sm font-semibold text-muted-foreground">
                       {ing.raw_text}
@@ -228,17 +247,21 @@ export default function RecipeDetailPage() {
                 return (
                   <div
                     key={ing.id}
-                    className="flex items-center justify-between p-3 rounded-xl bg-card border border-border"
+                    className="flex flex-wrap items-center justify-between p-3 rounded-xl bg-card border border-border"
                   >
                     <div className="flex-1">
                       <p className="text-sm font-medium">{ing.raw_text || 'Okänd ingrediens'}</p>
+                      <p className="text-xs text-muted-foreground">Vald vara: {chosen?.food_name ?? ing.food?.name ?? 'Ingen matchning'}{chosen?.corrected ? ' • Din rättning' : ''}</p>
                       <p className="text-xs text-muted-foreground">
                         {scaledWeight > 0 ? `${Math.round(scaledWeight)} g` : 'Räknas inte'}
-                        {ing.confidence === 'low' && ' • Kontrollera ingrediens'}
-                        {ing.confidence === 'unmatched' && ' • Hittades inte'}
+                        {ing.confidence === 'low' && !chosen?.corrected && ' • Kontrollera ingrediens'}
+                        {ing.confidence === 'unmatched' && !chosen?.food_id && ' • Hittades inte'}
                       </p>
                     </div>
                     {!pointsPaused && <span className="text-sm font-semibold">{formatPoints(scaledPoints)}</span>}
+                    {user && (recipe.visibility === 'public' || recipe.created_by === user.id) && <IngredientCorrection
+                      ingredientId={ing.id} foodId={chosen?.food_id ?? ing.food_id}
+                      weightG={chosen?.weight_g ?? ing.weight_g} onSaved={reloadPersonal} />}
                   </div>
                 );
               })}
@@ -315,10 +338,11 @@ export default function RecipeDetailPage() {
                 {Object.entries(MEALS).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
               </select>
             </label>
+            {personalError && <p className="text-sm text-warning">Kunde inte läsa dina receptpoäng. Försök igen senare.</p>}
             {ingredientWarning && <p className="mb-3 text-sm text-warning">{ingredientWarning}</p>}
             <p className="font-medium">{formatLogContext(destination)}</p>
-            {!pointsPaused && <p className="mb-4" aria-live="polite">{formatPoints(loggedAmounts.points)} poäng</p>}
-            <Button onClick={handleAddToDiary} disabled={adding} className="w-full rounded-2xl">
+            {!pointsPaused && <p className="mb-4" aria-live="polite">{formatPoints(pointsUnknown ? null : loggedAmounts.points)} poäng</p>}
+            <Button onClick={handleAddToDiary} disabled={adding || pointsUnknown} className="w-full rounded-2xl">
               {adding ? 'Sparar…' : 'Spara i dagboken'}
             </Button>
           </SheetContent>
