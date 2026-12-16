@@ -5,7 +5,16 @@ import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
 import { Loader2, Shield, Database, Settings, Package } from 'lucide-react';
 import { toast } from 'sonner';
+import type { FoodStatus } from '@/lib/types';
 import { cn } from '@/lib/utils';
+
+const FOOD_STATUS_LABELS: Record<FoodStatus, string> = {
+  imported: 'Importerad',
+  verified: 'Verifierad',
+  user_created: 'Eget',
+  estimated: 'Uppskattad',
+  needs_review: 'Behöver granskas',
+};
 
 export default function AdminPage() {
   const router = useRouter();
@@ -36,7 +45,7 @@ export default function AdminPage() {
       <div className="flex min-h-screen flex-col items-center justify-center gap-3 bg-background px-4 text-center">
         <Shield className="h-8 w-8 text-muted-foreground" />
         <p className="font-medium">Du har inte behörighet till adminsidan.</p>
-        <button onClick={() => router.replace('/app')} className="text-sm text-primary">
+        <button onClick={() => router.replace('/app')} className="min-h-11 text-sm text-primary">
           Tillbaka till appen
         </button>
       </div>
@@ -54,7 +63,7 @@ export default function AdminPage() {
           </div>
           <button
             onClick={() => router.push('/app')}
-            className="text-sm text-muted-foreground hover:text-foreground"
+            className="min-h-11 text-sm text-muted-foreground hover:text-foreground"
           >
             Tillbaka till appen
           </button>
@@ -66,7 +75,7 @@ export default function AdminPage() {
         <div className="flex gap-2 mb-6 overflow-x-auto no-scrollbar">
           {[
             { key: 'foods', label: 'Matdatabas', icon: Database },
-            { key: 'engine', label: 'Points-motor', icon: Settings },
+            { key: 'engine', label: 'Poängmotor', icon: Settings },
             { key: 'providers', label: 'Leverantörer', icon: Package },
             { key: 'settings', label: 'Inställningar', icon: Settings },
           ].map((t) => {
@@ -76,7 +85,7 @@ export default function AdminPage() {
                 key={t.key}
                 onClick={() => setTab(t.key as typeof tab)}
                 className={cn(
-                  'flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium whitespace-nowrap border-2 transition-all',
+                  'flex min-h-11 items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium whitespace-nowrap border-2 transition-all',
                   tab === t.key
                     ? 'border-primary bg-primary text-white'
                     : 'border-border bg-card',
@@ -100,7 +109,7 @@ export default function AdminPage() {
 
 function FoodsAdmin() {
   const [foods, setFoods] = useState<
-    { id: string; name: string; brand: string | null; status: string; zero_point: boolean; barcode: string | null }[]
+    { id: string; name: string; brand: string | null; status: FoodStatus; zero_point: boolean; barcode: string | null }[]
   >([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState('');
@@ -143,12 +152,12 @@ function FoodsAdmin() {
                   f.status === 'verified' ? 'text-success' :
                   f.status === 'needs_review' ? 'text-warning' :
                   'text-muted-foreground'
-                }>{f.status}</span>
+                }>{FOOD_STATUS_LABELS[f.status] ?? 'Okänd status'}</span>
                 {f.barcode && ` • ${f.barcode}`}
               </p>
             </div>
             {f.zero_point && (
-              <span className="px-2 py-1 rounded-full bg-primary-lighter text-primary text-xs font-bold">0p</span>
+              <span className="px-2 py-1 rounded-full bg-primary-lighter text-primary text-xs font-bold">Nollpoäng</span>
             )}
           </div>
         ))}
@@ -204,7 +213,7 @@ function EngineAdmin() {
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="text-lg font-bold mb-3">Points-motor versioner</h2>
+        <h2 className="text-lg font-bold mb-3">Versioner av poängmotorn</h2>
         <div className="space-y-2">
           {versions.map((v) => (
             <div key={v.id} className="flex items-center justify-between p-3 rounded-xl bg-card border border-border">
@@ -218,7 +227,7 @@ function EngineAdmin() {
                 ) : (
                   <button
                     onClick={() => handleActivate(v.id)}
-                    className="px-3 py-1 rounded-full bg-muted text-xs font-medium hover:bg-primary hover:text-white"
+                    className="min-h-11 px-3 py-1 rounded-full bg-muted text-xs font-medium hover:bg-primary hover:text-white"
                   >
                     Aktivera
                   </button>
@@ -242,7 +251,7 @@ function EngineAdmin() {
           </div>
         </div>
         <p className="text-xs text-muted-foreground mt-2">
-          Ändra regler via SQL eller Supabase dashboard. Varje motorversion behåller historiska beräkningar.
+          Ändra regler via SQL eller Supabase kontrollpanel. Varje motorversion behåller historiska beräkningar.
         </p>
       </div>
     </div>
@@ -277,6 +286,16 @@ function ProvidersAdmin() {
   );
 }
 
+const SETTING_LABELS: Record<string, string> = {
+  points_label: 'Namn på poäng',
+  points_label_plural: 'Namn på poäng i plural',
+  weekly_points_default: 'Standardvärde för veckopool',
+  exercise_bonus_enabled: 'Aktivitetspoäng aktiverade',
+  exercise_bonus_rate: 'Faktor för aktivitetspoäng',
+  app_name: 'Appnamn',
+  language: 'Språk',
+};
+
 function SettingsAdmin() {
   const [settings, setSettings] = useState<
     { key: string; value: string }[]
@@ -290,7 +309,9 @@ function SettingsAdmin() {
         if (data) {
           setSettings(data.map((s: { key: string; value: string }) => ({
             key: s.key,
-            value: typeof s.value === 'string' ? s.value : JSON.stringify(s.value),
+            value: s.value === 'points' || s.value === 'Points' ? 'poäng' :
+                  typeof s.value === 'boolean' ? (s.value ? 'Ja' : 'Nej') :
+                  typeof s.value === 'string' ? s.value : JSON.stringify(s.value),
           })));
         }
       });
@@ -298,17 +319,17 @@ function SettingsAdmin() {
 
   return (
     <div>
-      <h2 className="text-lg font-bold mb-3">App-inställningar</h2>
+      <h2 className="text-lg font-bold mb-3">Appinställningar</h2>
       <div className="rounded-2xl bg-card border border-border p-4 space-y-2">
         {settings.map((s) => (
           <div key={s.key} className="flex items-center justify-between text-sm">
-            <code className="text-muted-foreground">{s.key}</code>
+            <span className="text-muted-foreground">{SETTING_LABELS[s.key] ?? s.key}</span>
             <span className="font-mono">{s.value}</span>
           </div>
         ))}
       </div>
       <p className="text-xs text-muted-foreground mt-2">
-        Här kan du byta namn på &quot;points&quot; till något annat, ändra veckopoolens storlek och mer.
+        Här kan du byta namn på poäng till något annat, ändra veckopoolens storlek och mer.
       </p>
     </div>
   );

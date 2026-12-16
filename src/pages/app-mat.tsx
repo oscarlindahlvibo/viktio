@@ -1,5 +1,6 @@
 
-import { Link } from '@/lib/navigation';
+import { readLogContext, withLogContext } from '@/lib/log-context';
+import { Link, useSearchParams } from '@/lib/navigation';
 import { useAuth } from '@/components/providers/auth-provider';
 import { supabase } from '@/lib/supabase/client';
 import { useEffect, useState } from 'react';
@@ -8,6 +9,7 @@ import { formatPoints } from '@/lib/points';
 import { Plus, ScanLine, BookOpen, Clock, UtensilsCrossed } from 'lucide-react';
 
 export default function MatPage() {
+  const context = readLogContext(useSearchParams());
   const { user } = useAuth();
   const [recentEntries, setRecentEntries] = useState<FoodLogEntry[]>([]);
 
@@ -29,10 +31,10 @@ export default function MatPage() {
       {/* Quick actions */}
       <div className="grid grid-cols-2 gap-3 mb-6">
         <Link
-          href="/app/mat/sok"
+          href={withLogContext('/app/mat/sok', context)}
           className="flex items-center gap-3 p-4 rounded-2xl bg-card border border-border tap-scale"
         >
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary">
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary">
             <Plus className="h-6 w-6 text-white" />
           </div>
           <div>
@@ -41,11 +43,11 @@ export default function MatPage() {
           </div>
         </Link>
         <Link
-          href="/app/mat/skanna"
+          href={withLogContext('/app/mat/skanna', context)}
           className="flex items-center gap-3 p-4 rounded-2xl bg-card border border-border tap-scale"
         >
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-chart-2">
-            <ScanLine className="h-6 w-6 text-white" />
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-chart-2">
+            <ScanLine className="h-6 w-6 text-slate-950" />
           </div>
           <div>
             <p className="font-semibold">Skanna vara</p>
@@ -53,11 +55,11 @@ export default function MatPage() {
           </div>
         </Link>
         <Link
-          href="/app/mat/sparade"
+          href={withLogContext('/app/mat/sparade', context)}
           className="flex items-center gap-3 p-4 rounded-2xl bg-card border border-border tap-scale"
         >
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-chart-3">
-            <BookOpen className="h-6 w-6 text-white" />
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-chart-3">
+            <BookOpen className="h-6 w-6 text-slate-950" />
           </div>
           <div>
             <p className="font-semibold">Mina måltider</p>
@@ -65,11 +67,11 @@ export default function MatPage() {
           </div>
         </Link>
         <Link
-          href="/app/recept"
+          href={withLogContext('/app/recept', context)}
           className="flex items-center gap-3 p-4 rounded-2xl bg-card border border-border tap-scale"
         >
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-chart-4">
-            <UtensilsCrossed className="h-6 w-6 text-white" />
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-chart-4">
+            <UtensilsCrossed className="h-6 w-6 text-slate-950" />
           </div>
           <div>
             <p className="font-semibold">Recept</p>
@@ -91,7 +93,7 @@ export default function MatPage() {
                 <div>
                   <p className="text-sm font-medium">{entry.name}</p>
                   <p className="text-xs text-muted-foreground">
-                    {new Date(entry.logged_at).toLocaleDateString('sv-SE', { day: 'numeric', month: 'short' })}
+                    {new Date(`${entry.logged_at}T12:00:00`).toLocaleDateString('sv-SE', { day: 'numeric', month: 'short' })}
                     {' • '}{Math.round(entry.kcal)} kcal
                   </p>
                 </div>

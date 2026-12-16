@@ -1,5 +1,6 @@
 
-import { Link } from '@/lib/navigation';
+import { readLogContext, withLogContext } from '@/lib/log-context';
+import { Link, useSearchParams } from '@/lib/navigation';
 import { usePathname } from '@/lib/navigation';
 import { Home, UtensilsCrossed, BookOpen, Dumbbell, TrendingUp } from 'lucide-react';
 import { cn } from '@/lib/utils';
@@ -14,14 +15,15 @@ const NAV_ITEMS = [
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const context = readLogContext(useSearchParams());
 
   return (
     <div className="min-h-screen bg-background">
-      <div className="mx-auto max-w-md min-h-screen bg-background relative">
-        <main className="pb-24 min-h-screen">{children}</main>
+      <div className="relative mx-auto min-h-screen max-w-md bg-background [--app-nav-offset:calc(4.5rem+env(safe-area-inset-bottom))]">
+        <main className="min-h-screen pb-[var(--app-nav-offset)]">{children}</main>
 
         {/* Bottom Navigation */}
-        <nav className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 glass border-t border-border safe-bottom">
+        <nav aria-label="Huvudmeny" className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 glass border-t border-border safe-bottom">
           <div className="flex items-center justify-around px-2 py-2">
             {NAV_ITEMS.map((item) => {
               const isActive =
@@ -32,9 +34,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               return (
                 <Link
                   key={item.href}
-                  href={item.href}
+                  href={item.href === '/app' || item.href === '/app/mat' || item.href === '/app/recept'
+                    ? withLogContext(item.href, context)
+                    : item.href}
+                  aria-current={isActive ? 'page' : undefined}
                   className={cn(
-                    'flex flex-col items-center gap-1 px-3 py-2 rounded-xl transition-all tap-scale',
+                    'flex flex-col items-center gap-1 min-h-11 min-w-11 px-1 py-2 rounded-xl transition-all tap-scale',
                     isActive ? 'text-primary' : 'text-muted-foreground',
                   )}
                 >

@@ -1,7 +1,7 @@
 
 import { Link } from '@/lib/navigation';
 import { useState } from 'react';
-import type { FoodLogEntry } from '@/lib/types';
+import type { FoodLogEntry, MealType } from '@/lib/types';
 import { MEAL_LABELS } from '@/hooks/use-daily-data';
 import { formatPoints } from '@/lib/points';
 import { Trash2, Plus, Coffee, Sun, Moon, Apple, ChevronRight, Bookmark } from 'lucide-react';
@@ -11,7 +11,7 @@ import { supabase } from '@/lib/supabase/client';
 import { toast } from 'sonner';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
-import { toLocalDate } from '@/lib/dates';
+import { formatLogDate, withLogContext } from '@/lib/log-context';
 
 interface MealTimelineProps {
   meals: Record<string, FoodLogEntry[]>;
@@ -28,7 +28,7 @@ const MEAL_ICONS: Record<string, typeof Coffee> = {
 };
 
 export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineProps) {
-  const mealTypes = ['breakfast', 'lunch', 'dinner', 'snack'];
+  const mealTypes: MealType[] = ['breakfast', 'lunch', 'dinner', 'snack'];
   const [editingEntry, setEditingEntry] = useState<FoodLogEntry | null>(null);
   const [savingMealType, setSavingMealType] = useState<string | null>(null);
   const [mealName, setMealName] = useState('');
@@ -101,7 +101,6 @@ export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineP
         const entries = meals[mealType] || [];
         const mealPoints = entries.reduce((sum, e) => sum + e.points, 0);
         const Icon = MEAL_ICONS[mealType];
-        const isToday = date === toLocalDate();
 
         return (
           <div key={mealType} className="rounded-2xl bg-card border border-border overflow-hidden">
@@ -124,22 +123,23 @@ export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineP
                   >
                     <button
                       onClick={() => setEditingEntry(entry)}
-                      className="flex-1 min-w-0 text-left tap-scale"
+                      className="flex-1 min-h-11 min-w-0 text-left tap-scale"
                     >
                       <div className="flex items-center gap-1">
                         <p className="text-sm font-medium truncate">{entry.name}</p>
                         <ChevronRight className="h-3 w-3 text-muted-foreground shrink-0" />
                       </div>
                       <p className="text-xs text-muted-foreground">
-                        {entry.weight_g ? `${entry.weight_g}g • ` : ''}
-                        {Math.round(entry.kcal)} kcal • {Math.round(entry.protein_g)}g protein
+                        {entry.weight_g ? `${entry.weight_g} g • ` : entry.recipe_id ? `${entry.quantity.toLocaleString('sv-SE')} ${entry.quantity === 1 ? 'portion' : 'portioner'} • ` : ''}
+                        {Math.round(entry.kcal)} kcal • {Math.round(entry.protein_g)} g protein
                       </p>
                     </button>
                     <div className="flex items-center gap-2">
                       <span className="text-sm font-semibold">{formatPoints(entry.points)}</span>
                       <button
                         onClick={() => onDelete(entry.id)}
-                        className="p-1.5 rounded-lg text-muted-foreground hover:text-destructive hover:bg-destructive/10 transition-colors"
+                        aria-label={`Ta bort ${entry.name}`}
+                        className="grid h-11 w-11 place-items-center rounded-lg text-muted-foreground hover:text-destructive hover:bg-destructive/10 transition-colors"
                       >
                         <Trash2 className="h-4 w-4" />
                       </button>
@@ -149,7 +149,7 @@ export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineP
               </div>
             ) : (
               <div className="px-4 pb-3">
-                <p className="text-xs text-muted-foreground py-1">Inget loggat</p>
+                <p className="text-xs text-muted-foreground py-1">Inget loggat · {formatLogDate(date)}</p>
               </div>
             )}
 
@@ -183,23 +183,22 @@ export function MealTimeline({ meals, onDelete, date, onUpdated }: MealTimelineP
 
             {entries.length > 0 && savingMealType !== mealType && (
               <button
-                onClick={() => { setSavingMealType(mealType); setMealName(`${MEAL_LABELS[mealType]} ${new Date().toLocaleDateString('sv-SE')}`); }}
-                className="flex items-center gap-1 px-4 py-2 text-xs font-medium text-muted-foreground border-t border-border/50 hover:bg-muted/50 transition-colors w-full"
+                onClick={() => { setSavingMealType(mealType); setMealName(`${MEAL_LABELS[mealType]} ${new Date(`${date}T12:00:00`).toLocaleDateString('sv-SE')}`); }}
+                className="flex items-center gap-1 min-h-11 px-4 py-2 text-xs font-medium text-muted-foreground border-t border-border/50 hover:bg-muted/50 transition-colors w-full"
               >
                 <Bookmark className="h-3 w-3" />
                 Spara som favoritmåltid
               </button>
             )}
 
-            {isToday && (
-              <Link
-                href={`/app/mat/sok?meal=${mealType}`}
-                className="flex items-center gap-1 px-4 py-2 text-xs font-medium text-primary border-t border-border/50 hover:bg-primary-lighter/50 transition-colors"
-              >
-                <Plus className="h-3 w-3" />
-                Lägg till
-              </Link>
-            )}
+            <Link
+              href={withLogContext('/app/mat/sok', { date, meal: mealType })}
+              aria-label={`Lägg till mat · ${MEAL_LABELS[mealType]}`}
+              className="flex items-center gap-1 min-h-11 px-4 py-2 text-xs font-medium text-primary border-t border-border/50 hover:bg-primary-lighter/50 transition-colors"
+            >
+              <Plus className="h-3 w-3" />
+              Lägg till
+            </Link>
           </div>
         );
       })}

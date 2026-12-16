@@ -1,20 +1,21 @@
 
-import { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect, useMemo, useRef } from 'react';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
 import { usePointEngineConfig } from '@/hooks/use-daily-data';
 import { calculatePointsFromNutrition, formatPoints } from '@/lib/points';
 import type { FoodSearchResult, MealType } from '@/lib/types';
-import { X, Minus, Plus, Check, AlertTriangle } from 'lucide-react';
+import { Minus, Plus, Check, AlertTriangle } from 'lucide-react';
 import { toast } from 'sonner';
 import { cn } from '@/lib/utils';
-import { toLocalDate } from '@/lib/dates';
+import { MEALS, createLogWriteId, formatLogContext, type LogContext } from '@/lib/log-context';
+import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 
 interface FoodAddSheetProps {
   food: FoodSearchResult;
-  mealType: string;
+  context: LogContext;
   onClose: () => void;
-  onAdded: () => void;
+  onAdded: (context: LogContext) => void;
 }
 
 const UNITS = [
@@ -24,21 +25,18 @@ const UNITS = [
   { key: 'piece', label: 'styck', defaultAmount: 1 },
 ];
 
-const MEAL_OPTIONS: { value: MealType; label: string }[] = [
-  { value: 'breakfast', label: 'Frukost' },
-  { value: 'lunch', label: 'Lunch' },
-  { value: 'dinner', label: 'Middag' },
-  { value: 'snack', label: 'Mellanmål' },
-];
-
-export function FoodAddSheet({ food, mealType, onClose, onAdded }: FoodAddSheetProps) {
+export function FoodAddSheet({ food, context, onClose, onAdded }: FoodAddSheetProps) {
   const { user } = useAuth();
   const { config } = usePointEngineConfig();
   const [unit, setUnit] = useState('g');
   const [amount, setAmount] = useState(100);
-  const [selectedMeal, setSelectedMeal] = useState<MealType>(mealType as MealType);
+  const [selectedMeal, setSelectedMeal] = useState<MealType>(context.meal);
   const [saving, setSaving] = useState(false);
-  const [date, setDate] = useState(() => toLocalDate());
+  const [nutritionError, setNutritionError] = useState(false);
+  const destination = { date: context.date, meal: selectedMeal };
+  const returnFocus = useRef<HTMLElement | null>(null);
+  const importedIds = useRef<{ food: string; nutrition: string } | null>(null);
+  const diaryId = useRef<string | null>(null);
 
   // Fetch full nutrition for this food
   const [nutrition, setNutrition] = useState<{
@@ -52,14 +50,20 @@ export function FoodAddSheet({ food, mealType, onClose, onAdded }: FoodAddSheetP
       setNutrition(food.nutrition);
       return;
     }
+    let active = true;
     supabase
       .from('food_nutrition')
       .select('*')
       .eq('food_id', food.id)
+      .order('created_at', { ascending: false })
+      .limit(1)
       .maybeSingle()
-      .then(({ data }) => {
-        if (data) setNutrition(data as typeof nutrition);
+      .then(({ data, error }) => {
+        if (!active) return;
+        if (error || !data) setNutritionError(true);
+        else setNutrition(data as typeof nutrition);
       });
+    return () => { active = false; };
   }, [food.id, food.nutrition]);
 
   // When unit changes, set default amount
@@ -117,90 +121,74 @@ export function FoodAddSheet({ food, mealType, onClose, onAdded }: FoodAddSheetP
   }, [nutrition, weightG]);
 
   const handleAdd = async () => {
-    if (!user) return;
+    if (!user || !nutrition || !Number.isFinite(amount) || amount <= 0 || saving) return;
     setSaving(true);
-
-    let foodId = food.id;
-
-    // If this is an external food (Open Food Facts), save it to DB first
-    if (foodId.startsWith('off_') && nutrition) {
-      // Reuse a product that someone already saved from the same barcode.
-      const existing = food.barcode
-        ? (await supabase.from('foods').select('id').eq('barcode', food.barcode).limit(1).maybeSingle()).data
-        : null;
-      if (existing) {
-        foodId = existing.id;
-      } else {
-        const { data: newFood, error: foodError } = await supabase
-          .from('foods')
-          .insert({
+    try {
+      let foodId = food.id;
+      if (foodId.startsWith('off_')) {
+        const { data: existing, error: lookupError } = food.barcode
+          ? await supabase.from('foods').select('id, food_nutrition!inner(id)').eq('barcode', food.barcode).limit(1).maybeSingle()
+          : { data: null, error: null };
+        if (lookupError) throw new Error('Kunde inte kontrollera om varan redan finns');
+        if (existing) {
+          foodId = existing.id;
+        } else {
+          importedIds.current ??= { food: createLogWriteId(), nutrition: createLogWriteId() };
+          foodId = importedIds.current.food;
+          const { error: foodError } = await supabase.from('foods').upsert({
+            id: foodId,
             name: food.name,
-            brand: food.brand || null,
-            barcode: food.barcode || null,
-            package_size: food.package_size || null,
-            image_url: food.image_url || null,
+            brand: food.brand,
+            barcode: food.barcode,
+            package_size: food.package_size,
+            image_url: food.image_url,
             status: 'user_created',
             zero_point: false,
             created_by: user.id,
-          })
-          .select('id')
-          .single();
+          }, { ignoreDuplicates: true });
+          if (foodError) throw new Error('Kunde inte spara varan');
 
-        if (foodError || !newFood) {
-          toast.error('Kunde inte spara maten');
-          setSaving(false);
-          return;
+          const { error: nutritionError } = await supabase.from('food_nutrition').upsert({
+            ...nutrition,
+            id: importedIds.current.nutrition,
+            food_id: foodId,
+          }, { ignoreDuplicates: true });
+          if (nutritionError) throw new Error('Kunde inte spara varans näringsvärden. Försök igen.');
         }
-
-        foodId = newFood.id;
-
-        await supabase.from('food_nutrition').insert({
-          food_id: foodId,
-          kcal: nutrition.kcal,
-          protein_g: nutrition.protein_g,
-          carbohydrate_g: nutrition.carbohydrate_g,
-          sugar_g: nutrition.sugar_g,
-          fat_g: nutrition.fat_g,
-          saturated_fat_g: nutrition.saturated_fat_g,
-          fiber_g: nutrition.fiber_g,
-          sodium_mg: nutrition.sodium_mg,
-          salt_g: 0,
-          per_amount: nutrition.per_amount || 100,
-          unit: nutrition.unit || 'g',
-        });
       }
-    }
 
-    const { data: engineVersion } = await supabase
-      .from('point_engine_versions')
-      .select('id')
-      .eq('is_active', true)
-      .maybeSingle();
+      const { data: engineVersion } = await supabase
+        .from('point_engine_versions')
+        .select('id')
+        .eq('is_active', true)
+        .maybeSingle();
 
-    const { error } = await supabase.from('food_log').insert({
-      user_id: user.id,
-      food_id: foodId,
-      name: food.name,
-      meal_type: selectedMeal,
-      quantity: amount,
-      unit,
-      weight_g: weightG,
-      kcal: calculatedNutrition.kcal,
-      protein_g: calculatedNutrition.protein,
-      carbohydrate_g: calculatedNutrition.carbs,
-      fat_g: calculatedNutrition.fat,
-      fiber_g: nutrition ? Math.round(nutrition.fiber_g * (weightG / (nutrition.per_amount || 100))) : 0,
-      points: calculatedPoints,
-      engine_version_id: engineVersion?.id || null,
-      nutrition_snapshot: nutrition,
-      logged_at: date,
-    });
-
-    setSaving(false);
-    if (error) {
-      toast.error('Kunde inte lägga till: ' + error.message);
-    } else {
-      onAdded();
+      diaryId.current ??= createLogWriteId();
+      const { error } = await supabase.from('food_log').upsert({
+        id: diaryId.current,
+        user_id: user.id,
+        food_id: foodId,
+        name: food.name,
+        meal_type: destination.meal,
+        quantity: amount,
+        unit,
+        weight_g: weightG,
+        kcal: calculatedNutrition.kcal,
+        protein_g: calculatedNutrition.protein,
+        carbohydrate_g: calculatedNutrition.carbs,
+        fat_g: calculatedNutrition.fat,
+        fiber_g: Math.round(nutrition.fiber_g * (weightG / (nutrition.per_amount || 100))),
+        points: calculatedPoints,
+        engine_version_id: engineVersion?.id || null,
+        nutrition_snapshot: nutrition,
+        logged_at: destination.date,
+      }, { ignoreDuplicates: true });
+      if (error) throw new Error('Kunde inte lägga till varan i dagboken');
+      onAdded(destination);
+    } catch (error) {
+      toast.error(error instanceof Error ? error.message : 'Kunde inte lägga till varan i dagboken');
+    } finally {
+      setSaving(false);
     }
   };
 
@@ -209,50 +197,47 @@ export function FoodAddSheet({ food, mealType, onClose, onAdded }: FoodAddSheetP
   };
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-end justify-center">
-      <div className="absolute inset-0 bg-black/40 animate-fade-in" onClick={onClose} />
-      <div className="relative w-full max-w-md bg-background rounded-t-3xl animate-slide-up max-h-[90vh] overflow-y-auto no-scrollbar pb-28">
-        {/* Handle */}
-        <div className="flex justify-center pt-3 pb-1">
-          <div className="h-1.5 w-10 rounded-full bg-muted" />
-        </div>
-
-        {/* Header */}
-        <div className="px-5 pb-3 flex items-start justify-between">
-          <div className="flex-1">
-            <h2 className="text-lg font-bold">{food.name}</h2>
-            {food.brand && <p className="text-sm text-muted-foreground">{food.brand}</p>}
-            {food.package_size && <p className="text-xs text-muted-foreground">{food.package_size}</p>}
-          </div>
-          <button onClick={onClose} className="p-2 rounded-xl hover:bg-muted">
-            <X className="h-5 w-5" />
-          </button>
+    <Sheet open onOpenChange={(open) => { if (!open && !saving) onClose(); }}>
+      <SheetContent side="bottom" aria-describedby={undefined}
+        className="mx-auto max-h-[90dvh] max-w-md overflow-y-auto rounded-t-3xl px-0 pb-[max(1.5rem,env(safe-area-inset-bottom))]"
+        onOpenAutoFocus={() => {
+          returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+        }}
+        onCloseAutoFocus={(event) => {
+          event.preventDefault();
+          returnFocus.current?.focus();
+        }}>
+        <div className="px-5 pb-3 pr-16">
+          <SheetTitle>{food.name}</SheetTitle>
+          {food.brand && <p className="text-sm text-muted-foreground">{food.brand}</p>}
+          {food.package_size && <p className="text-xs text-muted-foreground">{food.package_size}</p>}
         </div>
 
         {food.zero_point && (
           <div className="mx-5 mb-3 rounded-xl bg-primary-lighter p-3 flex items-center gap-2">
             <Check className="h-4 w-4 text-primary" />
-            <span className="text-sm font-medium text-primary">Noll-points mat</span>
+            <span className="text-sm font-medium text-primary">Mat med nollpoäng</span>
           </div>
         )}
 
         {food.status === 'estimated' && (
           <div className="mx-5 mb-3 rounded-xl bg-warning/10 p-3 flex items-center gap-2">
             <AlertTriangle className="h-4 w-4 text-warning" />
-            <span className="text-sm text-warning">Points baseras delvis på uppskattade värden.</span>
+            <span className="text-sm text-warning">Poängen baseras delvis på uppskattade värden.</span>
           </div>
         )}
 
         {/* Unit selector */}
         <div className="px-5 mb-4">
           <p className="text-sm font-medium mb-2">Enhet</p>
-          <div className="grid grid-cols-4 gap-2">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
             {UNITS.map((u) => (
               <button
                 key={u.key}
+                aria-pressed={unit === u.key}
                 onClick={() => setUnit(u.key)}
                 className={cn(
-                  'py-2 rounded-xl text-sm font-medium border-2 transition-all',
+                  'min-h-11 py-2 rounded-xl text-sm font-medium border-2 transition-all',
                   unit === u.key
                     ? 'border-primary bg-primary text-white'
                     : 'border-border bg-card',
@@ -269,6 +254,7 @@ export function FoodAddSheet({ food, mealType, onClose, onAdded }: FoodAddSheetP
           <p className="text-sm font-medium mb-2">Mängd</p>
           <div className="flex items-center gap-3">
             <button
+              aria-label="Minska mängden"
               onClick={() => adjustAmount(unit === 'g' || unit === 'ml' ? -25 : -1)}
               className="flex h-12 w-12 items-center justify-center rounded-xl bg-muted tap-scale"
             >
@@ -276,16 +262,20 @@ export function FoodAddSheet({ food, mealType, onClose, onAdded }: FoodAddSheetP
             </button>
             <div className="flex-1 text-center">
               <input
+                aria-label="Mängd"
                 type="number"
+                step="any"
+                min="0"
                 value={amount}
                 onChange={(e) => setAmount(parseFloat(e.target.value) || 0)}
-                className="w-full text-center text-2xl font-bold bg-transparent outline-none"
+                className="min-h-11 w-full text-center text-2xl font-bold bg-transparent outline-none"
               />
               <p className="text-xs text-muted-foreground">
-                {unit === 'g' || unit === 'ml' ? `${weightG}g` : unit === 'serving' ? `${weightG}g` : `${weightG}g uppskattat`}
+                {unit === 'g' || unit === 'ml' ? `${weightG} g` : unit === 'serving' ? `${weightG} g` : `${weightG} g uppskattat`}
               </p>
             </div>
             <button
+              aria-label="Öka mängden"
               onClick={() => adjustAmount(unit === 'g' || unit === 'ml' ? 25 : 1)}
               className="flex h-12 w-12 items-center justify-center rounded-xl bg-muted tap-scale"
             >
@@ -297,19 +287,20 @@ export function FoodAddSheet({ food, mealType, onClose, onAdded }: FoodAddSheetP
         {/* Meal type */}
         <div className="px-5 mb-4">
           <p className="text-sm font-medium mb-2">Måltid</p>
-          <div className="grid grid-cols-4 gap-2">
-            {MEAL_OPTIONS.map((m) => (
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            {(Object.entries(MEALS) as [MealType, string][]).map(([value, label]) => (
               <button
-                key={m.value}
-                onClick={() => setSelectedMeal(m.value)}
+                key={value}
+                aria-pressed={selectedMeal === value}
+                onClick={() => setSelectedMeal(value)}
                 className={cn(
-                  'py-2 rounded-xl text-sm font-medium border-2 transition-all',
-                  selectedMeal === m.value
+                  'min-h-11 py-2 rounded-xl text-sm font-medium border-2 transition-all',
+                  selectedMeal === value
                     ? 'border-primary bg-primary text-white'
                     : 'border-border bg-card',
                 )}
               >
-                {m.label}
+                {label}
               </button>
             ))}
           </div>
@@ -319,7 +310,7 @@ export function FoodAddSheet({ food, mealType, onClose, onAdded }: FoodAddSheetP
         <div className="mx-5 mb-4 rounded-2xl bg-muted p-4">
           <div className="flex items-center justify-between mb-3">
             <span className="text-sm font-medium">Näringsvärden</span>
-            <span className="text-xs text-muted-foreground">per {weightG}g</span>
+            <span className="text-xs text-muted-foreground">per {weightG} g</span>
           </div>
           <div className="grid grid-cols-4 gap-2 text-center">
             <div>
@@ -328,28 +319,35 @@ export function FoodAddSheet({ food, mealType, onClose, onAdded }: FoodAddSheetP
             </div>
             <div>
               <p className="text-xs text-muted-foreground">protein</p>
-              <p className="font-bold">{calculatedNutrition.protein}g</p>
+              <p className="font-bold">{calculatedNutrition.protein} g</p>
             </div>
             <div>
               <p className="text-xs text-muted-foreground">kolh.</p>
-              <p className="font-bold">{calculatedNutrition.carbs}g</p>
+              <p className="font-bold">{calculatedNutrition.carbs} g</p>
             </div>
             <div>
               <p className="text-xs text-muted-foreground">fett</p>
-              <p className="font-bold">{calculatedNutrition.fat}g</p>
+              <p className="font-bold">{calculatedNutrition.fat} g</p>
             </div>
           </div>
         </div>
 
         {/* Points + Add button */}
-        <div className="px-5 pb-8 safe-bottom">
+        <div className="px-5">
           <div className="flex items-center justify-between mb-3">
-            <span className="text-base font-semibold">Points</span>
+            <span className="text-base font-semibold">Poäng</span>
             <span className="text-3xl font-bold text-primary">{formatPoints(calculatedPoints)}</span>
           </div>
+          <p className="mb-3 text-sm font-medium">{formatLogContext(destination)}</p>
+          {!nutrition && (
+            <p className="mb-3 text-sm text-muted-foreground" role="status">
+              {nutritionError ? 'Kunde inte läsa varans näringsvärden.' : 'Läser näringsvärden…'}
+            </p>
+          )}
           <button
             onClick={handleAdd}
-            disabled={saving}
+            disabled={saving || !nutrition || amount <= 0}
+            aria-label="Lägg till i dagboken"
             className="w-full h-14 rounded-2xl bg-primary text-white font-semibold text-base flex items-center justify-center gap-2 tap-scale disabled:opacity-50"
           >
             {saving ? (
@@ -362,7 +360,7 @@ export function FoodAddSheet({ food, mealType, onClose, onAdded }: FoodAddSheetP
             )}
           </button>
         </div>
-      </div>
-    </div>
+      </SheetContent>
+    </Sheet>
   );
 }

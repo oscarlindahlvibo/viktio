@@ -1,4 +1,6 @@
 
+import { formatLogDate, readLogContext } from '@/lib/log-context';
+import { useSearchParams } from '@/lib/navigation';
 import { formatPoints } from '@/lib/points';
 
 interface PointsRingProps {
@@ -8,6 +10,7 @@ interface PointsRingProps {
 }
 
 export function PointsRing({ used, budget, remaining }: PointsRingProps) {
+  const { date } = readLogContext(useSearchParams());
   const percentage = budget > 0 ? Math.min((used / budget) * 100, 100) : 0;
   const radius = 120;
   const circumference = 2 * Math.PI * radius;
@@ -41,7 +44,7 @@ export function PointsRing({ used, budget, remaining }: PointsRingProps) {
         />
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
-        <p className="text-sm text-muted-foreground font-medium">POINTS KVAR IDAG</p>
+        <p className="text-sm text-muted-foreground font-medium">Poäng kvar · {formatLogDate(date)}</p>
         <p className="text-6xl font-bold text-foreground mt-1">{formatPoints(remaining)}</p>
         <p className="text-base text-muted-foreground mt-1">
           av {formatPoints(budget)}
