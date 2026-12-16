@@ -28,6 +28,8 @@ export const PERSONAL_TABLES = [
   { table: 'training_sessions', owner: 'user_id' },
   { table: 'training_sets', owner: 'user_id' },
   { table: 'training_programs', owner: 'user_id', order: 'user_id' },
+  { table: 'food_favorites', owner: 'user_id', order: 'created_at' },
+  { table: 'food_log_copy_requests', owner: 'user_id', order: 'copied_at' },
   { table: 'app_admins', owner: 'user_id', order: 'user_id' },
   { table: 'foods', owner: 'created_by', exportKey: 'my_foods', children: ['food_nutrition', 'food_servings'] },
   { table: 'recipes', owner: 'created_by', exportKey: 'my_recipes', children: ['recipe_ingredients'] },

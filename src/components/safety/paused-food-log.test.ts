@@ -13,6 +13,13 @@ describe('food logged while points are paused', () => {
       kcal: 60, protein_g: 3, carbohydrate_g: 10, fat_g: 2, fiber_g: 1, points: 4,
       nutrition_snapshot: nutrition,
     });
-    expect(pausedFoodLogNutrition(nutrition, 40, true, null).points).toBe(0);
+    expect(pausedFoodLogNutrition(nutrition, 40, true, null)?.points).toBe(0);
+  });
+
+  it('refuses unknown energy and counts other missing nutrients as zero', () => {
+    expect(pausedFoodLogNutrition({ ...nutrition, kcal: null }, 40, false, null)).toBeNull();
+    expect(pausedFoodLogNutrition({ ...nutrition, protein_g: null, fiber_g: null }, 40, false, null)).toMatchObject({
+      kcal: 60, protein_g: 0, fiber_g: 0,
+    });
   });
 });

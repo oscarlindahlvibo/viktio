@@ -63,6 +63,11 @@ export function PausedFoodEntry({ meal, label, date, config, engineVersionId, on
     const weight = Number(grams);
     const nutrition = selected?.food_nutrition[0];
     if (!user || !selected || !nutrition || !positiveNumber(weight) || busy) return;
+    const logged = pausedFoodLogNutrition(nutrition, weight, selected.zero_point, selected.manual_points, config ?? undefined);
+    if (!logged) {
+      setError('Energin för den här varan är okänd, så den kan inte sparas.');
+      return;
+    }
     setBusy(true);
     setError('');
     try {
@@ -75,7 +80,7 @@ export function PausedFoodEntry({ meal, label, date, config, engineVersionId, on
         quantity: weight,
         unit: 'g',
         weight_g: weight,
-        ...pausedFoodLogNutrition(nutrition, weight, selected.zero_point, selected.manual_points, config ?? undefined),
+        ...logged,
         engine_version_id: engineVersionId,
       });
       if (saveError) throw saveError;
