@@ -17,23 +17,25 @@ export function RoutineSettings({ life, onClose }: { life: ReturnType<typeof use
     && draft.routine_sleep_start !== '' && draft.routine_sleep_end !== '';
 
   return (
-    <form className="space-y-3" onSubmit={async (event) => {
+    <form className="space-y-4" onSubmit={async (event) => {
       event.preventDefault();
       if (valid && await life.savePreferences(draft)) onClose();
     }}>
       <fieldset disabled={life.saving}>
-        <legend className="text-sm text-muted-foreground">Välj 1–5 dagliga rutiner.</legend>
-        {options.map(({ key, label }) => (
-          <label key={key} className="flex min-h-11 items-center gap-3 text-sm">
-            <input type="checkbox" className="size-5 accent-primary" checked={keys.includes(key)}
-              disabled={!keys.includes(key) && keys.length >= MAX_ROUTINES}
-              onChange={() => setDraft({ ...draft, routine_keys: keys.includes(key) ? keys.filter((item) => item !== key) : [...keys, key] })} />
-            {label}
-          </label>
-        ))}
+        <legend className="mb-2 text-sm text-muted-foreground">Välj 1–5 dagliga rutiner.</legend>
+        <div className="divide-y divide-border">
+          {options.map(({ key, label }) => (
+            <label key={key} className="flex min-h-11 items-center gap-3 text-sm">
+              <input type="checkbox" className="size-5 shrink-0 accent-primary" checked={keys.includes(key)}
+                disabled={!keys.includes(key) && keys.length >= MAX_ROUTINES}
+                onChange={() => setDraft({ ...draft, routine_keys: keys.includes(key) ? keys.filter((item) => item !== key) : [...keys, key] })} />
+              {label}
+            </label>
+          ))}
+        </div>
       </fieldset>
       {keys.includes('water') && (
-        <label className="block text-sm">Mitt vattenmål (glas à 2,5 dl)
+        <label className="block space-y-2 text-sm">Mitt vattenmål (glas à 2,5 dl)
           <Input type="number" min={1} max={14} required value={draft.routine_water_glasses || ''}
             onChange={(event) => setDraft({ ...draft, routine_water_glasses: Number(event.target.value) })} />
           <span className="text-muted-foreground">Var skulle ett glas eller en flaska vara lätt att komma ihåg?</span>

@@ -56,12 +56,12 @@ export function HistoryTab() {
     <div className="space-y-6">
       {records.length > 0 && (
         <section>
-          <h2 className="font-semibold mb-2 flex items-center gap-2"><Trophy className="h-4 w-4 text-primary" />Personliga rekord</h2>
+          <h2 className="font-semibold mb-2 flex items-center gap-2"><Trophy className="h-4 w-4 text-muted-foreground" />Personliga rekord</h2>
           <div className="grid grid-cols-2 gap-2">
             {records.slice(0, 8).map((r) => (
-              <div key={r.name} className="rounded-2xl bg-card border border-border p-3">
+              <div key={r.name} className="rounded-3xl bg-card text-card-foreground shadow-card p-3">
                 <p className="text-xs text-muted-foreground truncate">{r.name}</p>
-                <p className="font-bold">{r.weight} kg × {r.reps}</p>
+                <p className="text-xl font-light tabular-nums">{r.weight} kg × {r.reps}</p>
                 <p className="text-[11px] text-muted-foreground">≈ {r.e1rm} kg max</p>
               </div>
             ))}
@@ -77,7 +77,7 @@ export function HistoryTab() {
             const exercises = [...new Set(ss.map((x) => x.exercise_name))];
             const volume = ss.reduce((sum, x) => sum + (x.weight_kg ?? 0) * (x.reps ?? 0), 0);
             return (
-              <div key={s.id} className="rounded-2xl bg-card border border-border p-3">
+              <div key={s.id} className="rounded-3xl bg-card text-card-foreground shadow-card p-3">
                 <div className="flex justify-between items-center">
                   <p className="font-medium text-sm">{s.name}</p>
                   <p className="text-xs text-muted-foreground">{new Date(s.started_at).toLocaleDateString('sv-SE', { weekday: 'short', day: 'numeric', month: 'short' })}</p>

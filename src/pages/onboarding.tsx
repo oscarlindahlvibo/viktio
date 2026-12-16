@@ -165,36 +165,36 @@ export default function OnboardingPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-primary-lighter to-background">
-      <div className="max-w-md mx-auto px-6 py-8 min-h-screen flex flex-col">
+    <div className="min-h-screen bg-background text-foreground">
+      <div className="mx-auto flex min-h-screen max-w-lg flex-col px-4 py-8 sm:px-6">
         {/* Header */}
         <div className="flex items-center gap-2 mb-6">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary">
-            <Leaf className="h-5 w-5 text-white" />
+          <div className="grid size-10 place-items-center rounded-xl bg-surface text-brand shadow-card">
+            <Leaf className="size-5" aria-hidden />
           </div>
           <span className="text-xl font-bold">Viktio</span>
         </div>
 
         {/* Progress */}
-        <div className="mb-8">
+        <div className="mb-6">
           <div className="flex justify-between mb-2">
             <span className="text-sm font-medium text-muted-foreground">
               Steg {step + 1} av {STEPS.length}
             </span>
-            <span className="text-sm font-medium text-primary">{STEPS[step]}</span>
+            <span className="text-sm font-medium text-foreground">{STEPS[step]}</span>
           </div>
-          <Progress value={progress} className="h-2" />
+          <Progress value={progress} aria-label="Steg i introduktionen" className="h-1" />
         </div>
 
         {/* Step content */}
-        <div className="flex-1 animate-fade-in">
+        <div className="rounded-3xl bg-card p-4 text-card-foreground shadow-card animate-fade-in sm:p-6">
           {displayedReason && (
             <p className="mb-4 text-sm text-muted-foreground">{GOAL_BLOCK_TEXT[displayedReason]} {displayedReason === 'target_weight' && 'Du kan fortsätta i poängfritt läge utan att spara målvikten.'}</p>
           )}
           {step === 0 && (
             <div className="space-y-5">
               <div>
-                <h2 className="text-2xl font-bold mb-1">Berätta om dig</h2>
+                <h2 className="mb-2 text-2xl font-semibold tracking-tight">Berätta om dig</h2>
                 <p className="text-muted-foreground text-sm">Vi behöver lite grundinfo för att kunna hjälpa dig.</p>
               </div>
               <div className="space-y-2">
@@ -215,9 +215,10 @@ export default function OnboardingPage() {
                       key={s}
                       type="button"
                       onClick={() => setSex(s)}
-                      className={`h-12 rounded-xl border-2 font-medium transition-all ${
+                      aria-pressed={sex === s}
+                      className={`h-12 rounded-xl border font-medium transition-colors ${
                         sex === s
-                          ? 'border-primary bg-primary text-white'
+                          ? 'border-current bg-brand-soft text-foreground'
                           : 'border-border bg-card text-foreground'
                       }`}
                     >
@@ -244,7 +245,7 @@ export default function OnboardingPage() {
           {step === 1 && (
             <div className="space-y-5">
               <div>
-                <h2 className="text-2xl font-bold mb-1">Din längd och vikt</h2>
+                <h2 className="mb-2 text-2xl font-semibold tracking-tight">Din längd och vikt</h2>
                 <p className="text-muted-foreground text-sm">Används för att beräkna dina mål.</p>
               </div>
               <div className="space-y-2">
@@ -301,7 +302,7 @@ export default function OnboardingPage() {
           {step === 2 && (
             <div className="space-y-5">
               <div>
-                <h2 className="text-2xl font-bold mb-1">Aktivitet och tempo</h2>
+                <h2 className="mb-2 text-2xl font-semibold tracking-tight">Aktivitet och tempo</h2>
                 <p className="text-muted-foreground text-sm">Hur aktiv är du i vardagen?</p>
               </div>
               <div className="space-y-2">
@@ -312,9 +313,10 @@ export default function OnboardingPage() {
                       key={opt.value}
                       type="button"
                       onClick={() => setActivityLevel(opt.value)}
-                      className={`w-full text-left p-4 rounded-xl border-2 transition-all ${
+                      aria-pressed={activityLevel === opt.value}
+                      className={`w-full text-left p-4 rounded-xl border transition-colors ${
                         activityLevel === opt.value
-                          ? 'border-primary bg-primary-lighter'
+                          ? 'border-current bg-brand-soft text-foreground'
                           : 'border-border bg-card'
                       }`}
                     >
@@ -332,14 +334,15 @@ export default function OnboardingPage() {
                       key={opt.value}
                       type="button"
                       onClick={() => setPace(opt.value)}
-                      className={`p-3 rounded-xl border-2 text-center transition-all ${
+                      aria-pressed={pace === opt.value}
+                      className={`p-3 rounded-xl border text-center transition-colors ${
                         pace === opt.value
-                          ? 'border-primary bg-primary text-white'
+                          ? 'border-current bg-brand-soft text-foreground'
                           : 'border-border bg-card'
                       }`}
                     >
                       <div className="font-semibold text-sm">{opt.label}</div>
-                      <div className={`text-xs ${pace === opt.value ? 'text-white/80' : 'text-muted-foreground'}`}>
+                      <div className="text-xs text-muted-foreground">
                         {opt.desc}
                       </div>
                     </button>
@@ -360,7 +363,7 @@ export default function OnboardingPage() {
           {step === 3 && (
             <div className="space-y-5">
               <div>
-                <h2 className="text-2xl font-bold mb-1">Kostpreferenser</h2>
+                <h2 className="mb-2 text-2xl font-semibold tracking-tight">Kostpreferenser</h2>
                 <p className="text-muted-foreground text-sm">Hjälper oss att ge bättre rekommendationer.</p>
               </div>
               <div className="space-y-2">
@@ -371,9 +374,10 @@ export default function OnboardingPage() {
                       key={d}
                       type="button"
                       onClick={() => setDietPrefs((prev) => toggleArrayItem(prev, d))}
-                      className={`px-4 py-2 rounded-full text-sm font-medium border-2 transition-all ${
+                      aria-pressed={dietPrefs.includes(d)}
+                      className={`px-4 py-2 rounded-full text-sm font-medium border transition-colors ${
                         dietPrefs.includes(d)
-                          ? 'border-primary bg-primary text-white'
+                          ? 'border-current bg-brand-soft text-foreground'
                           : 'border-border bg-card'
                       }`}
                     >
@@ -390,9 +394,10 @@ export default function OnboardingPage() {
                       key={a}
                       type="button"
                       onClick={() => setAllergies((prev) => toggleArrayItem(prev, a))}
-                      className={`px-4 py-2 rounded-full text-sm font-medium border-2 transition-all ${
+                      aria-pressed={allergies.includes(a)}
+                      className={`px-4 py-2 rounded-full text-sm font-medium border transition-colors ${
                         allergies.includes(a)
-                          ? 'border-destructive bg-destructive text-white'
+                          ? 'border-current bg-brand-soft text-foreground'
                           : 'border-border bg-card'
                       }`}
                     >
@@ -421,6 +426,7 @@ export default function OnboardingPage() {
             <Button
               variant="outline"
               onClick={() => setStep((s) => s - 1)}
+              aria-label="Föregående steg"
               className="h-12 rounded-xl px-4"
             >
               <ChevronLeft className="h-5 w-5" />

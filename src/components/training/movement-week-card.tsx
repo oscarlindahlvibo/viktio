@@ -51,11 +51,24 @@ export function MovementWeekCard({ date = toLocalDate(), editable = false, revis
   };
 
   return (
-    <section className="rounded-2xl bg-card border border-border p-4 mb-4 space-y-2">
-      <h2 className="font-semibold">{start === movementWeek(toLocalDate()).start ? 'Veckans rörelse' : 'Rörelse den här veckan'}</h2>
+    <section className="mb-6 space-y-4 rounded-3xl bg-card p-6 text-card-foreground shadow-card">
+      <h2 className="text-lg font-semibold tracking-tight">{start === movementWeek(toLocalDate()).start ? 'Veckans rörelse' : 'Rörelse den här veckan'}</h2>
       {errorScope === scope ? <p className="text-sm text-muted-foreground">Veckans rörelse kunde inte hämtas.</p> :
         total?.scope === scope && (
-          <p className="text-sm">{total.minutes}{goal ? ` av ${goal}` : ''} min{total.kcal > 0 ? ` · cirka ${Math.round(total.kcal)} kcal` : ''}</p>
+          <div className="space-y-2">
+            <p className="flex flex-wrap items-baseline gap-x-2 tabular-nums">
+              <span className="text-4xl font-light tracking-tight">{total.minutes}</span>
+              <span className="text-sm text-muted-foreground">{goal ? `av ${goal} min` : 'min'}</span>
+            </p>
+            {goal != null && goal > 0 && (
+              <div role="progressbar" aria-label="Rörelse mot veckomålet" aria-valuemin={0} aria-valuemax={goal}
+                aria-valuenow={Math.min(total.minutes, goal)} aria-valuetext={`${total.minutes} av ${goal} minuter`}
+                className="h-1 overflow-hidden rounded-full bg-muted text-brand">
+                <div className="h-full rounded-full bg-current" style={{ width: `${Math.min(total.minutes / goal, 1) * 100}%` }} />
+              </div>
+            )}
+            {total.kcal > 0 && <p className="text-sm text-muted-foreground">Cirka {Math.round(total.kcal)} kcal</p>}
+          </div>
         )}
       {editable && (minutes === null ?
         <Button variant="outline" className="min-h-11" onClick={() => setMinutes(goal ? String(goal) : '')}>
@@ -67,7 +80,7 @@ export function MovementWeekCard({ date = toLocalDate(), editable = false, revis
           if (Number.isInteger(value) && value >= 1 && value <= 10080) void save(value);
         }}>
           <label className="block text-sm">Mitt veckomål i minuter
-            <Input required type="number" min={1} max={10080} value={minutes} onChange={(event) => setMinutes(event.target.value)} />
+            <Input required type="number" min={1} max={10080} className="mt-2 rounded-xl" value={minutes} onChange={(event) => setMinutes(event.target.value)} />
           </label>
           <div className="flex flex-wrap gap-2">
             <Button className="min-h-11" disabled={saving}>Spara mål</Button>

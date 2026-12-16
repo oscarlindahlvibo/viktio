@@ -94,7 +94,7 @@ export function PausedFoodEntry({ meal, label, date, config, engineVersionId, on
 
   return (
     <Dialog open onOpenChange={(open) => { if (!open && !busy) onClose(); }}>
-      <DialogContent className="max-h-[85dvh] w-[calc(100%_-_2rem)] overflow-y-auto rounded-2xl">
+      <DialogContent className="max-h-[85dvh] w-[calc(100%_-_2rem)] overflow-y-auto rounded-3xl border-0 shadow-card sm:rounded-3xl">
         <DialogTitle>Lägg till mat</DialogTitle>
         <DialogDescription>{label}</DialogDescription>
         {selected ? (
@@ -120,7 +120,7 @@ export function PausedFoodEntry({ meal, label, date, config, engineVersionId, on
               <ul>
                 {results.map((food) => (
                   <li key={food.id}>
-                    <button className="w-full border-t p-3 text-left" type="button" onClick={() => { setSelected(food); setGrams(''); setError(''); }} disabled={busy}>
+                    <button className="min-h-11 w-full border-t border-border px-2 py-3 text-left hover:bg-muted" type="button" onClick={() => { setSelected(food); setGrams(''); setError(''); }} disabled={busy}>
                       {food.name} {food.brand && <span className="text-sm text-muted-foreground">{food.brand}</span>}
                     </button>
                   </li>

@@ -72,18 +72,18 @@ export function CoachPlans({ userId }: { userId: string }) {
   }
 
   return (
-    <Card className="space-y-4 rounded-2xl p-4">
-      <div>
-        <h2 className="font-semibold">Mina om–så-planer</h2>
-        <p className="text-sm text-muted-foreground">Välj vad du vill prova när en situation dyker upp. Du kan spara upp till fem planer.</p>
+    <Card className="space-y-4 rounded-3xl border-0 p-6 shadow-card">
+      <div className="space-y-2">
+        <h2 className="text-lg font-semibold tracking-tight">Mina om–så-planer</h2>
+        <p className="text-sm leading-relaxed text-muted-foreground">Välj vad du vill prova när en situation dyker upp. Du kan spara upp till fem planer.</p>
       </div>
       {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
       {!plans && (error ? (
         <Button type="button" variant="outline" onClick={() => { setError(''); setRevision((value) => value + 1); }}>Försök igen</Button>
       ) : <p role="status" className="text-sm">Hämtar planer</p>)}
-      {!!plans?.length && <ul className="space-y-3">
+      {!!plans?.length && <ul className="divide-y divide-border">
         {plans.map((plan) => (
-          <li key={plan.id} className="space-y-2 break-words rounded-xl border p-3">
+          <li key={plan.id} className="space-y-2 break-words py-4">
             <p>{ifThenReminderText(plan)}</p>
             <label className="flex min-h-11 items-center gap-2 text-sm">
               <input type="checkbox" className="size-5 accent-primary" checked={plan.reminder_selected}
@@ -105,9 +105,9 @@ export function CoachPlans({ userId }: { userId: string }) {
       </ul>}
       {!!plans?.some(({ active }) => active) && <p className="text-sm text-muted-foreground">Påminnelsevalet sparas i planen. Leverans av notiser kräver stöd i påminnelseinställningarna.</p>}
       {plans && plans.length < MAX_COACH_PLANS && (
-        <form className="space-y-3" onSubmit={add}>
+        <form className="space-y-4" onSubmit={add}>
           <label className="block text-sm">Använd ett planförslag
-            <select className="mt-1 block min-h-11 w-full rounded-md border bg-background px-2" value="" disabled={saving}
+            <select className="mt-2 block min-h-11 w-full rounded-xl border border-current bg-background px-3 text-muted-foreground" value="" disabled={saving}
               onChange={(event) => {
                 if (!event.target.value) return;
                 const proposal = PLAN_SUGGESTIONS[Number(event.target.value)];

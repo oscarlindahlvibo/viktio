@@ -6,7 +6,7 @@ import { supabase } from '@/lib/supabase/client';
 import { updateWeightAndGoals } from '@/lib/goals';
 import { useAuth } from '@/components/providers/auth-provider';
 import type { WeightEntry, Profile, UserGoal } from '@/lib/types';
-import { Plus, TrendingDown, Target, Award, X, Scale } from 'lucide-react';
+import { Award, Check, Plus, Scale, Target, TrendingDown, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { toast } from 'sonner';
@@ -130,60 +130,62 @@ export default function DevelopmentPage() {
   }
 
   return (
-    <div className="px-4 pt-6 pb-4 min-h-screen">
-      <h1 className="text-2xl font-bold mb-4">Utveckling</h1>
+    <div className="mx-auto min-h-screen max-w-xl px-4 pb-8 pt-8">
+      <h1 className="mb-6 text-[2rem] font-semibold leading-tight tracking-tight">Utveckling</h1>
 
       {/* Tabs */}
-      <div className="flex gap-2 mb-4">
+      <nav aria-label="Utvecklingsvyer" className="mb-6 flex gap-1 rounded-2xl bg-muted p-1">
         <button
           onClick={() => setTab('weight')}
-          className={`flex-1 py-2.5 rounded-xl text-sm font-medium ${tab === 'weight' ? 'bg-primary text-white' : 'bg-muted'}`}
+          aria-pressed={tab === 'weight'}
+          className={`min-h-11 flex-1 rounded-xl text-sm ${tab === 'weight' ? 'bg-card font-semibold text-brand shadow-card' : 'font-medium text-muted-foreground'}`}
         >
           Vikt
         </button>
         <button
           onClick={() => setTab('progress')}
-          className={`flex-1 py-2.5 rounded-xl text-sm font-medium ${tab === 'progress' ? 'bg-primary text-white' : 'bg-muted'}`}
+          aria-pressed={tab === 'progress'}
+          className={`min-h-11 flex-1 rounded-xl text-sm ${tab === 'progress' ? 'bg-card font-semibold text-brand shadow-card' : 'font-medium text-muted-foreground'}`}
         >
           Veckorapport
         </button>
-      </div>
+      </nav>
 
       {tab === 'weight' && (
         <>
           {/* Weight summary cards */}
-          <div className={`grid ${showGoal ? 'grid-cols-3' : 'grid-cols-2'} gap-3 mb-4`}>
-            <div className="rounded-2xl bg-card border border-border p-3 text-center">
+          <div className={`mb-6 grid ${showGoal ? 'grid-cols-3' : 'grid-cols-2'} gap-2`}>
+            <div className="rounded-3xl bg-card text-card-foreground shadow-card p-3 text-center">
               <p className="text-xs text-muted-foreground mb-1">Startvikt</p>
-              <p className="text-lg font-bold">{startWeight}</p>
+              <p className="text-2xl font-light tabular-nums tracking-tight sm:text-3xl">{startWeight}</p>
               <p className="text-xs text-muted-foreground">kg</p>
             </div>
-            <div className="rounded-2xl bg-primary-lighter p-3 text-center">
-              <p className="text-xs text-primary mb-1">Idag</p>
-              <p className="text-lg font-bold text-primary">{currentWeight}</p>
-              <p className="text-xs text-primary">kg</p>
+            <div className="rounded-3xl bg-surface p-3 text-center text-foreground shadow-card">
+              <p className="text-xs text-muted-foreground mb-1">Idag</p>
+              <p className="text-2xl font-light tabular-nums tracking-tight sm:text-3xl">{currentWeight}</p>
+              <p className="text-xs text-muted-foreground">kg</p>
             </div>
-            {showGoal && <div className="rounded-2xl bg-card border border-border p-3 text-center">
+            {showGoal && <div className="rounded-3xl bg-card text-card-foreground shadow-card p-3 text-center">
               <p className="text-xs text-muted-foreground mb-1">Målvikt</p>
-              <p className="text-lg font-bold">{targetWeight}</p>
+              <p className="text-2xl font-light tabular-nums tracking-tight sm:text-3xl">{targetWeight}</p>
               <p className="text-xs text-muted-foreground">kg</p>
             </div>}
           </div>
 
           {showGoal && (
-            <div className="rounded-2xl bg-card border border-border p-4 mb-4">
+            <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4 mb-4">
               <div className="flex justify-between items-center mb-2">
                 <span className="text-sm font-medium flex items-center gap-1">
-                  <TrendingDown className="h-4 w-4 text-success" />
+                  <TrendingDown className="size-4 text-muted-foreground" aria-hidden />
                   {totalLost > 0 ? `−${totalLost} kg` : `${totalLost} kg`}
                 </span>
                 <span className="text-sm text-muted-foreground">
                   {toGoal > 0 ? `${toGoal} kg kvar` : 'Mål uppnått'}
                 </span>
               </div>
-              <div className="h-3 rounded-full bg-muted overflow-hidden">
+              <div className="h-1 overflow-hidden rounded-full bg-muted text-brand">
                 <div
-                  className="h-full rounded-full bg-primary transition-all duration-700"
+                  className="h-full rounded-full bg-current transition-all duration-700"
                   style={{
                     width: `${Math.min((totalLost / Math.max(startWeight - targetWeight, 0.1)) * 100, 100)}%`,
                   }}
@@ -194,16 +196,18 @@ export default function DevelopmentPage() {
 
           {/* Chart */}
           {chartData.length > 1 && (
-            <div className="rounded-2xl bg-card border border-border p-4 mb-4">
-              <h3 className="text-sm font-semibold mb-3">Viktkurva</h3>
+            <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4 mb-4">
+              <h2 className="mb-4 text-lg font-semibold">Viktkurva</h2>
               <ResponsiveContainer width="100%" height={200}>
-                <LineChart data={chartData} margin={{ top: 5, right: 5, bottom: 5, left: -20 }}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                  <XAxis dataKey="date" tick={{ fontSize: 11 }} stroke="hsl(var(--muted-foreground))" />
-                  <YAxis domain={['auto', 'auto']} tick={{ fontSize: 11 }} stroke="hsl(var(--muted-foreground))" />
+                <LineChart data={chartData} accessibilityLayer margin={{ top: 8, right: 16, bottom: 0, left: 0 }}>
+                  <CartesianGrid vertical={false} stroke="hsl(var(--border))" />
+                  <XAxis dataKey="date" tick={{ fontSize: 12, fill: 'hsl(var(--muted-foreground))' }} axisLine={false} tickLine={false} tickMargin={8} />
+                  <YAxis width={36} domain={['auto', 'auto']} tick={{ fontSize: 12, fill: 'hsl(var(--muted-foreground))' }} axisLine={false} tickLine={false} />
                   <Tooltip
+                    cursor={false}
                     contentStyle={{
                       backgroundColor: 'hsl(var(--card))',
+                      color: 'hsl(var(--card-foreground))',
                       border: '1px solid hsl(var(--border))',
                       borderRadius: '12px',
                       fontSize: '12px',
@@ -212,9 +216,10 @@ export default function DevelopmentPage() {
                   <Line
                     type="monotone"
                     dataKey="weight"
-                    stroke="hsl(var(--primary))"
-                    strokeWidth={3}
-                    dot={{ fill: 'hsl(var(--primary))', r: 4 }}
+                    name="Vikt"
+                    stroke="hsl(var(--brand, var(--primary)))"
+                    strokeWidth={2}
+                    dot={{ fill: 'hsl(var(--brand, var(--primary)))', r: 3 }}
                   />
                 </LineChart>
               </ResponsiveContainer>
@@ -223,10 +228,10 @@ export default function DevelopmentPage() {
 
           {/* BMI */}
           {!ageReason && bmi > 0 && (
-            <div className="rounded-2xl bg-card border border-border p-4 mb-4">
+            <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4 mb-4">
               <div className="flex justify-between items-center">
                 <span className="text-sm font-medium">BMI</span>
-                <span className={`text-sm font-bold ${bmiCat.color}`}>{bmi} – {bmiCat.label}</span>
+                <span className="text-sm font-medium tabular-nums">{bmi} – {bmiCat.label}</span>
               </div>
             </div>
           )}
@@ -234,40 +239,31 @@ export default function DevelopmentPage() {
           {!pointsPaused && (
             <div className="mb-4">
               <h3 className="text-sm font-semibold mb-3 flex items-center gap-2">
-                <Award className="h-4 w-4 text-primary" />
+                <Award className="h-4 w-4 text-muted-foreground" />
                 Milstolpar
               </h3>
-              <div className="space-y-2">
+              <ul className="divide-y divide-border rounded-3xl bg-card px-4 text-card-foreground shadow-card">
                 {milestones.map((m) => (
-                  <div
-                    key={m.label}
-                    className={`flex items-center gap-3 p-3 rounded-xl border ${
-                      m.achieved ? 'bg-primary-lighter border-primary/30' : 'bg-card border-border'
-                    }`}
-                  >
-                    <div className={`flex h-8 w-8 items-center justify-center rounded-full ${
-                      m.achieved ? 'bg-primary text-white' : 'bg-muted text-muted-foreground'
-                    }`}>
-                      {m.achieved ? '✓' : '○'}
-                    </div>
-                    <span className={`text-sm font-medium ${m.achieved ? 'text-primary' : 'text-muted-foreground'}`}>
-                      {m.label}
+                  <li key={m.label} className="flex min-h-11 items-center gap-3 py-2 text-sm">
+                    <span className="grid size-5 shrink-0 place-items-center" aria-hidden>
+                      {m.achieved ? <Check className="size-4 text-brand" /> : <span className="size-3 rounded-full border border-current text-muted-foreground" />}
                     </span>
-                  </div>
+                    <span>{m.label} <span className="sr-only">{m.achieved ? 'Uppnått' : 'Inte uppnått'}</span></span>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           )}
 
-          <Button onClick={() => setShowAdd(true)} className="w-full h-12 rounded-xl mb-4">
-            <Plus className="h-5 w-5 mr-2" />
+          <Button onClick={() => setShowAdd(true)} className="mb-4 min-h-11 gap-2">
+            <Plus className="size-4" aria-hidden />
             Logga vikt
           </Button>
 
           {/* Recent entries */}
           <div className="space-y-2">
             {weightEntries.slice(-5).reverse().map((e) => (
-              <div key={e.id} className="flex items-center justify-between p-3 rounded-xl bg-card border border-border">
+              <div key={e.id} className="flex items-center justify-between p-3 rounded-[20px] bg-card text-card-foreground shadow-card">
                 <div>
                   <p className="font-semibold text-sm">{e.weight_kg} kg</p>
                   <p className="text-xs text-muted-foreground">
@@ -278,7 +274,8 @@ export default function DevelopmentPage() {
                 </div>
                 <button
                   onClick={() => handleDeleteWeight(e.id)}
-                  className="p-1.5 rounded-lg text-muted-foreground hover:text-destructive"
+                  aria-label={`Ta bort viktregistreringen för ${new Date(e.logged_at).toLocaleDateString('sv-SE', { day: 'numeric', month: 'long' })}`}
+                  className="grid size-11 shrink-0 place-items-center rounded-xl text-muted-foreground hover:text-destructive"
                 >
                   <X className="h-4 w-4" />
                 </button>
@@ -288,14 +285,11 @@ export default function DevelopmentPage() {
 
           {/* Add weight sheet */}
           {showAdd && (
-            <div className="fixed inset-0 z-[60] bg-black/40 flex items-end justify-center animate-fade-in">
-              <div className="w-full max-w-md bg-background rounded-t-3xl p-5 animate-slide-up pb-28">
-                <div className="flex justify-center pt-1 pb-3">
-                  <div className="h-1.5 w-10 rounded-full bg-muted" />
-                </div>
+            <div className="fixed inset-0 z-[60] bg-background/80 backdrop-blur-sm flex items-end justify-center animate-fade-in">
+              <div className="max-h-[90dvh] w-full max-w-md overflow-y-auto rounded-t-3xl bg-card p-6 pb-28 text-card-foreground shadow-card animate-slide-up">
                 <div className="flex items-center justify-between mb-4">
                   <h2 className="text-lg font-bold">Logga vikt</h2>
-                  <button onClick={() => setShowAdd(false)} className="p-2 rounded-xl hover:bg-muted">
+                  <button onClick={() => setShowAdd(false)} aria-label="Stäng" className="grid size-11 place-items-center rounded-xl hover:bg-muted">
                     <X className="h-5 w-5" />
                   </button>
                 </div>
@@ -426,66 +420,68 @@ function WeeklyReport({ userId, goal, weeklyWeightChange, pointsPaused }: { user
       {/* Key stats */}
       <div className="grid grid-cols-2 gap-3">
         {!pointsPaused && <>
-        <div className="rounded-2xl bg-card border border-border p-4">
+        <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
           <p className="text-xs text-muted-foreground mb-1">Snitt poäng/dag</p>
-          <p className="text-2xl font-bold">{report.avgPoints}</p>
+          <p className="text-3xl font-light tabular-nums tracking-tight">{report.avgPoints}</p>
         </div>
-        <div className="rounded-2xl bg-card border border-border p-4">
+        <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
           <p className="text-xs text-muted-foreground mb-1">Dagar inom budget</p>
-          <p className="text-2xl font-bold text-primary">{report.daysInTarget}/7</p>
+          <p className="text-3xl font-light tabular-nums tracking-tight">{report.daysInTarget}/7</p>
         </div>
         </>}
-        <div className="rounded-2xl bg-card border border-border p-4">
+        <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
           <p className="text-xs text-muted-foreground mb-1">Snitt protein/dag</p>
-          <p className="text-2xl font-bold">{report.avgProtein}g</p>
+          <p className="text-3xl font-light tabular-nums tracking-tight">{report.avgProtein} <span className="text-sm font-normal text-muted-foreground">g</span></p>
         </div>
       </div>
 
       <MovementWeekCard />
 
       {/* Weight change */}
-      <div className="rounded-2xl bg-card border border-border p-4">
+      <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
         <div className="flex items-center gap-2">
-          <Scale className="h-5 w-5 text-primary" />
+          <Scale className="h-5 w-5 text-muted-foreground" />
           <span className="text-sm font-medium">Viktändring denna vecka</span>
         </div>
-        <p className="text-2xl font-bold mt-1">
+        <p className="mt-1 text-3xl font-light tabular-nums tracking-tight">
           {weeklyWeightChange > 0 ? '+' : ''}{weeklyWeightChange} kg
         </p>
       </div>
 
       {/* Points chart */}
       {!pointsPaused && chartData.length > 0 && (
-        <div className="rounded-2xl bg-card border border-border p-4">
+        <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
           <h3 className="text-sm font-semibold mb-3">Poäng per dag</h3>
           <ResponsiveContainer width="100%" height={180}>
-            <BarChart data={chartData} margin={{ top: 5, right: 5, bottom: 5, left: -20 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-              <XAxis dataKey="day" tick={{ fontSize: 11 }} stroke="hsl(var(--muted-foreground))" />
-              <YAxis tick={{ fontSize: 11 }} stroke="hsl(var(--muted-foreground))" />
+            <BarChart data={chartData} accessibilityLayer margin={{ top: 8, right: 8, bottom: 0, left: 0 }}>
+              <CartesianGrid vertical={false} stroke="hsl(var(--border))" />
+              <XAxis dataKey="day" tick={{ fontSize: 12, fill: 'hsl(var(--muted-foreground))' }} axisLine={false} tickLine={false} tickMargin={8} />
+              <YAxis width={32} tick={{ fontSize: 12, fill: 'hsl(var(--muted-foreground))' }} axisLine={false} tickLine={false} />
               <Tooltip
+                cursor={false}
                 contentStyle={{
                   backgroundColor: 'hsl(var(--card))',
+                  color: 'hsl(var(--card-foreground))',
                   border: '1px solid hsl(var(--border))',
                   borderRadius: '12px',
                   fontSize: '12px',
                 }}
               />
-              <Bar name="Poäng" dataKey="points" fill="hsl(var(--primary))" radius={[8, 8, 0, 0]} />
+              <Bar name="Poäng" dataKey="points" fill="hsl(var(--brand, var(--primary)))" maxBarSize={24} radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
       )}
 
       {/* Insights */}
-      {!pointsPaused && <div className="rounded-2xl bg-primary-lighter p-4">
-        <h3 className="text-sm font-semibold text-primary mb-2">Insikter</h3>
+      {!pointsPaused && <div className="rounded-3xl bg-surface p-4 text-foreground shadow-card">
+        <h3 className="mb-2 font-semibold">Insikter</h3>
         <div className="space-y-2">
-          <p className="text-sm text-primary/80">
+          <p className="text-sm text-muted-foreground">
             Du låg inom din poängbudget {report.daysInTarget} av 7 dagar.
           </p>
           {report.avgProtein < (goal?.protein_target_g || 100) && (
-            <p className="text-sm text-primary/80">
+            <p className="text-sm text-muted-foreground">
               Ditt proteinsnitt ({report.avgProtein}g) ligger under ditt mål ({Math.round(goal?.protein_target_g || 0)}g). Försök lägga till mer protein i frukosten.
             </p>
           )}

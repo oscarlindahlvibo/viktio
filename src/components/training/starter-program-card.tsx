@@ -42,9 +42,9 @@ export function StarterProgramCard({ plan, userId, reload }: {
   };
 
   return (
-    <section className="rounded-2xl bg-card border border-border p-4 mb-4 space-y-3">
-      <div>
-        <h2 className="text-lg font-bold">Kom igång · vecka {week + 1} av 4</h2>
+    <section className="mb-6 space-y-4 rounded-3xl bg-surface p-6 text-foreground shadow-card">
+      <div className="space-y-2">
+        <h2 className="text-xl font-semibold tracking-tight">Kom igång · vecka {week + 1} av 4</h2>
         <p className="text-sm text-muted-foreground">
           {extraWalk ? `${walks}–${walks + 1}` : walks} rörelsetillfällen à {walkMinutes[0] === walkMinutes[1] ? walkMinutes[0] : walkMinutes.join('–')} min
           {' · '}{optional.includes('strength') ? '1–2 styrketillfällen på olika dagar' : '1 styrketillfälle'}
@@ -63,10 +63,9 @@ export function StarterProgramCard({ plan, userId, reload }: {
           )}
           <div className="flex flex-wrap gap-2">
             {canStart && !saving && (
-              <Link className="inline-flex min-h-11 items-center rounded-xl bg-primary px-4 text-sm font-medium text-primary-foreground"
-                href={`/app/traning/pass?program=${STARTER_KEY}&day=${plan.next_day}`}>
-                Starta tillfället
-              </Link>
+              <Button asChild className="min-h-11">
+                <Link href={`/app/traning/pass?program=${STARTER_KEY}&day=${plan.next_day}`}>Starta tillfället</Link>
+              </Button>
             )}
             {!canStart && <Button variant="outline" className="min-h-11" disabled={saving}
               onClick={() => update({ starter_deferred_until: null, starter_deferred_day: null })}>Gör tillfället i dag</Button>}
