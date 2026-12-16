@@ -1,3 +1,4 @@
+import { usePointsPause } from '@/components/safety/use-points-pause';
 import { useState } from 'react';
 import { cn } from '@/lib/utils';
 import { ActivityTab } from '@/components/training/activity-tab';
@@ -15,6 +16,7 @@ const TABS = [
 type Tab = (typeof TABS)[number]['key'];
 
 export default function TrainingPage() {
+  const { pointsPaused } = usePointsPause();
   const [tab, setTab] = useState<Tab>('today');
   const { program, nextDay } = useActiveProgram();
 
@@ -44,7 +46,7 @@ export default function TrainingPage() {
               <p className="text-xs text-primary/70">Färdiga program för hemma och gym – med pass, vilotimer och viktförslag.</p>
             </button>
           )}
-          <ActivityTab />
+          <ActivityTab pointsPaused={pointsPaused} />
         </>
       )}
       {tab === 'program' && <ProgramTab />}

@@ -1,7 +1,10 @@
+import { usePointsPause } from '@/components/safety/use-points-pause';
+import { PointsPauseControl } from '@/components/safety/points-pause-control';
+import { PausedFoodDiary } from '@/components/safety/paused-food-diary';
 
 import { useState, useMemo, useEffect } from 'react';
 import { useAuth } from '@/components/providers/auth-provider';
-import { useDailyData, usePointEngineConfig, calculateMealTotals, groupByMeal, MEAL_LABELS } from '@/hooks/use-daily-data';
+import { useDailyData, usePointEngineConfig, calculateMealTotals, groupByMeal } from '@/hooks/use-daily-data';
 import { PointsRing } from '@/components/points-ring';
 import { QuickActions } from '@/components/quick-actions';
 import { MealTimeline } from '@/components/meal-timeline';
@@ -23,9 +26,11 @@ function mondayOf(date: string): string {
 
 export default function DashboardPage() {
   const { profile } = useAuth();
+  const pause = usePointsPause();
+  const { pointsPaused } = pause;
   const [date, setDate] = useState(() => toLocalDate());
   const { logEntries, activityEntries, goal, loading, reload } = useDailyData(date);
-  usePointEngineConfig();
+  const { config, engineVersionId } = usePointEngineConfig();
 
   const totals = useMemo(() => calculateMealTotals(logEntries), [logEntries]);
   const meals = useMemo(() => groupByMeal(logEntries), [logEntries]);
@@ -42,7 +47,8 @@ export default function DashboardPage() {
   // Weekly pool: points eaten above each day's budget (incl. earned activity points), Monday–Sunday.
   const [weeklyOverage, setWeeklyOverage] = useState(0);
   useEffect(() => {
-    if (!profile) return;
+    if (!profile || pointsPaused) return;
+    let cancelled = false;
     const weekStart = mondayOf(date);
     Promise.all([
       supabase.from('food_log').select('points, logged_at').eq('user_id', profile.id).gte('logged_at', weekStart).lte('logged_at', date),
@@ -60,9 +66,10 @@ export default function DashboardPage() {
         (sum, [day, points]) => sum + Math.max(points - baseBudget - earnedActivityPoints(earned[day] ?? []), 0),
         0,
       );
-      setWeeklyOverage(overage);
+      if (!cancelled) setWeeklyOverage(overage);
     });
-  }, [profile, date, baseBudget, logEntries, activityEntries]);
+    return () => { cancelled = true; };
+  }, [profile, date, baseBudget, logEntries, activityEntries, pointsPaused]);
 
   const greeting = useMemo(() => {
     const hour = new Date().getHours();
@@ -108,46 +115,56 @@ export default function DashboardPage() {
       {/* Date selector */}
       <DateSelector date={date} onChange={setDate} />
 
-      {/* Points Ring */}
-      <div className="flex justify-center mb-6 mt-4">
-        <PointsRing
-          used={usedPoints}
-          budget={dailyBudget}
-          remaining={remainingPoints}
-        />
-      </div>
+      <PointsPauseControl pause={pause} />
+      {profile && pause.ageReason === 'birth_date' && (
+        <Link href="/app/profil" className="text-sm font-medium text-primary underline">Ange födelsedatum i profilen</Link>
+      )}
 
-      {/* Stats row */}
-      <div className="grid grid-cols-3 gap-3 mb-6">
-        <div className="rounded-2xl bg-card border border-border p-3 text-center">
-          <p className="text-xs text-muted-foreground mb-1">Använda</p>
-          <p className="text-lg font-bold">{formatPoints(usedPoints)}</p>
-        </div>
-        <div className="rounded-2xl bg-card border border-border p-3 text-center">
-          <p className="text-xs text-muted-foreground mb-1">Kvar</p>
-          <p className="text-lg font-bold text-primary">{formatPoints(remainingPoints)}</p>
-        </div>
-        <div className="rounded-2xl bg-card border border-border p-3 text-center">
-          <p className="text-xs text-muted-foreground mb-1">Veckopool</p>
-          <p className="text-lg font-bold">{formatPoints(Math.max(weeklyPool - weeklyOverage, 0))}</p>
-        </div>
-      </div>
+      {!pointsPaused && (
+        <>
+          {/* Points Ring */}
+          <div className="flex justify-center mb-6 mt-4">
+            <PointsRing
+              used={usedPoints}
+              budget={dailyBudget}
+              remaining={remainingPoints}
+            />
+          </div>
 
-      {/* Protein progress */}
-      <div className="rounded-2xl bg-card border border-border p-4 mb-4">
-        <div className="flex justify-between items-center mb-2">
-          <span className="text-sm font-medium">Protein</span>
-          <span className="text-sm font-bold">
-            {Math.round(proteinUsed)} / {Math.round(proteinTarget)} g
-          </span>
-        </div>
-        <div className="h-2 rounded-full bg-muted overflow-hidden">
-          <div
-            className="h-full rounded-full bg-primary transition-all duration-500"
-            style={{ width: `${Math.min((proteinUsed / (proteinTarget || 1)) * 100, 100)}%` }}
-          />
-        </div>
-      </div>
+          {/* Stats row */}
+          <div className="grid grid-cols-3 gap-3 mb-6">
+            <div className="rounded-2xl bg-card border border-border p-3 text-center">
+              <p className="text-xs text-muted-foreground mb-1">Använda</p>
+              <p className="text-lg font-bold">{formatPoints(usedPoints)}</p>
+            </div>
+            <div className="rounded-2xl bg-card border border-border p-3 text-center">
+              <p className="text-xs text-muted-foreground mb-1">Kvar</p>
+              <p className="text-lg font-bold text-primary">{formatPoints(remainingPoints)}</p>
+            </div>
+            <div className="rounded-2xl bg-card border border-border p-3 text-center">
+              <p className="text-xs text-muted-foreground mb-1">Veckopool</p>
+              <p className="text-lg font-bold">{formatPoints(Math.max(weeklyPool - weeklyOverage, 0))}</p>
+            </div>
+          </div>
+
+          {/* Protein progress */}
+          <div className="rounded-2xl bg-card border border-border p-4 mb-4">
+            <div className="flex justify-between items-center mb-2">
+              <span className="text-sm font-medium">Protein</span>
+              <span className="text-sm font-bold">
+                {Math.round(proteinUsed)} / {Math.round(proteinTarget)} g
+              </span>
+            </div>
+            <div className="h-2 rounded-full bg-muted overflow-hidden">
+              <div
+                className="h-full rounded-full bg-primary transition-all duration-500"
+                style={{ width: `${Math.min((proteinUsed / (proteinTarget || 1)) * 100, 100)}%` }}
+              />
+            </div>
+          </div>
+
+        </>
+      )}
 
       {/* Activity summary */}
       {activityEntries.length > 0 && (
@@ -159,33 +176,39 @@ export default function DashboardPage() {
             <p className="text-sm font-semibold text-primary">Träning idag</p>
             <p className="text-xs text-primary/70">
               {activityEntries.length} aktivitet{activityEntries.length > 1 ? 'er' : ''} • {Math.round(activityKcal)} kcal
-              {activityPointsEarned > 0 && ` • +${formatPoints(activityPointsEarned)} points`}
+              {!pointsPaused && activityPointsEarned > 0 && ` • +${formatPoints(activityPointsEarned)} poäng`}
             </p>
           </div>
           <Flame className="h-5 w-5 text-primary/50" />
         </div>
       )}
 
-      <LifestyleCard
+      {!pointsPaused && <LifestyleCard
         date={date}
         pointsUsed={usedPoints}
         pointsBudget={dailyBudget}
         foodLogged={logEntries.length > 0}
         activeMinutes={activityEntries.reduce((sum, a) => sum + a.duration_min, 0)}
-      />
+      />}
 
       {/* Quick Actions */}
-      <QuickActions />
+      {!pointsPaused && <QuickActions />}
 
       {/* Meal Timeline */}
       <div className="mt-6">
         <h2 className="text-lg font-bold mb-3">Dagens måltider</h2>
-        <MealTimeline
-          meals={meals}
-          onDelete={handleDeleteEntry}
-          date={date}
-          onUpdated={reload}
-        />
+        {pointsPaused ? (
+          <PausedFoodDiary
+            meals={meals}
+            date={date}
+            config={config}
+            engineVersionId={engineVersionId}
+            onDelete={handleDeleteEntry}
+            onAdded={reload}
+          />
+        ) : (
+          <MealTimeline meals={meals} onDelete={handleDeleteEntry} date={date} onUpdated={reload} />
+        )}
       </div>
     </div>
   );

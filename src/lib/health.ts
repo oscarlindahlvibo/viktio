@@ -1,3 +1,4 @@
+import { ageOnLocalDate } from './safety';
 import type { Sex, ActivityLevel, WeightLossPace } from './types';
 
 const ACTIVITY_FACTORS: Record<ActivityLevel, number> = {
@@ -36,7 +37,7 @@ export function calculateTDEE(bmr: number, activity: ActivityLevel): number {
 }
 
 export function calculateCalorieTarget(tdee: number, pace: WeightLossPace): number {
-  return Math.max(tdee - PACE_DEFICITS[pace], 1200);
+  return Math.max(tdee - PACE_DEFICITS[pace], 1500);
 }
 
 // About 100 kcal of everyday food costs 3 points; zero-point foods (vegetables, fruit, lean protein)
@@ -60,12 +61,7 @@ export function calculateWeeklyPoints(dailyPoints: number): number {
 }
 
 export function calculateAge(dateOfBirth: string): number {
-  const today = new Date();
-  const birth = new Date(dateOfBirth);
-  let age = today.getFullYear() - birth.getFullYear();
-  const m = today.getMonth() - birth.getMonth();
-  if (m < 0 || (m === 0 && today.getDate() < birth.getDate())) age--;
-  return age;
+  return ageOnLocalDate(dateOfBirth, new Date()) ?? NaN;
 }
 
 export function estimateProgress(

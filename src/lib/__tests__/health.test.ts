@@ -21,7 +21,9 @@ describe('calculateDailyPoints', () => {
 });
 
 describe('calculateCalorieTarget', () => {
-  it('never goes below 1200 kcal', () => {
-    expect(calculateCalorieTarget(1300, 'fast')).toBe(1200);
+  it('never goes below 1500 kcal', () => {
+    expect(calculateCalorieTarget(1300, 'fast')).toBe(1500);
+    expect(calculateCalorieTarget(1900, 'moderate')).toBe(1500);
+    expect(calculateCalorieTarget(2100, 'moderate')).toBe(1600);
   });
 });
