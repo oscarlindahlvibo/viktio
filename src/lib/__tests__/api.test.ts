@@ -24,3 +24,21 @@ it('propagates RPC errors instead of presenting empty success', async () => {
     () => searchLocalFoods('mjölk'), () => getFoodSourceInfo('food')])
     await expect(action()).rejects.toBe(error);
 });
+
+import { getRecipePointsForUser, saveIngredientCorrection } from '../api';
+it('saves personal ingredient corrections and reads user-specific recipe totals', async () => {
+  rpc.mockResolvedValueOnce({ data: null, error: null });
+  await saveIngredientCorrection('ingredient', 'food', 125);
+  expect(rpc).toHaveBeenLastCalledWith('save_ingredient_correction', { p_ingredient_id: 'ingredient', p_food_id: 'food', p_weight_g: 125 });
+  const personal = { total_points: 10, engine_version_id: 'engine', ingredients: [] };
+  rpc.mockResolvedValueOnce({ data: personal, error: null });
+  expect(await getRecipePointsForUser('recipe')).toBe(personal);
+  expect(rpc).toHaveBeenLastCalledWith('recipe_points_for_user', { p_recipe_id: 'recipe' });
+});
+it('rejects invalid weights before RPC and propagates personal-recipe failures', async () => {
+  for (const weight of [0, -1, NaN, Infinity, 100001]) await expect(saveIngredientCorrection('i', 'f', weight)).rejects.toThrow();
+  expect(rpc).not.toHaveBeenCalled();
+  const error = new Error('RPC denied'); rpc.mockResolvedValue({ data: null, error });
+  await expect(saveIngredientCorrection('i', 'f', 100)).rejects.toBe(error);
+  await expect(getRecipePointsForUser('recipe')).rejects.toBe(error);
+});

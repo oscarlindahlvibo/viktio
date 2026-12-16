@@ -1,3 +1,4 @@
+import simulationReport from '../../docs/simulering-v2.md?raw';
 
 import { useState, useEffect } from 'react';
 import { useRouter } from '@/lib/navigation';
@@ -168,94 +169,58 @@ function FoodsAdmin() {
 }
 
 function EngineAdmin() {
-  const [versions, setVersions] = useState<
-    { id: string; version: string; label: string; is_active: boolean; created_at: string }[]
-  >([]);
-  const [rules, setRules] = useState<
-    { id: string; rule_key: string; rule_value: number }[]
-  >([]);
-
+  const ruleLabels: Record<string, string> = {
+    calorie_weight: 'Energi', protein_weight: 'Protein', sugar_weight: 'Totalt socker',
+    added_sugar_weight: 'Tillsatt socker', saturated_fat_weight: 'Mättat fett', fat_weight: 'Fett',
+    fiber_weight: 'Fiber', sodium_weight: 'Natrium', min_points: 'Lägsta poäng per 100 g',
+    round_precision: 'Antal decimaler', vegetables_only_zero: 'Nollpoäng enbart för grönsaker och svamp',
+    points_per_100g_divisor: 'Poängdivisor per 100 g', daily_budget_base: 'Grundbudget',
+    daily_budget_protein_adj: 'Budgetjustering för protein', daily_budget_activity_adj: 'Budgetjustering för aktivitet',
+  };
+  const [versions, setVersions] = useState<{ id: string; version: string; label: string; is_active: boolean }[]>([]);
+  const [rules, setRules] = useState<{ id: string; engine_version_id: string; rule_key: string; rule_value: number }[]>([]);
+  const [selected, setSelected] = useState('');
+  const [busy, setBusy] = useState(false);
   const load = async () => {
-    const { data: v } = await supabase
-      .from('point_engine_versions')
-      .select('*')
-      .order('created_at', { ascending: false });
-    setVersions(v || []);
-
-    if (v && v.length > 0) {
-      const active = v.find((ver) => ver.is_active) || v[0];
-      const { data: r } = await supabase
-        .from('point_engine_rules')
-        .select('id, rule_key, rule_value')
-        .eq('engine_version_id', active.id);
-      setRules(r || []);
-    }
+    const [v, r] = await Promise.all([
+      supabase.from('point_engine_versions').select('*').order('created_at', { ascending: false }),
+      supabase.from('point_engine_rules').select('*'),
+    ]);
+    if (v.error || r.error) { toast.error('Kunde inte läsa poängmotorerna'); return; }
+    setVersions(v.data ?? []);
+    setRules(r.data ?? []);
+    setSelected(current => current || v.data?.find(v => v.is_active)?.id || '');
   };
-
-  useEffect(() => {
-    load();
-  }, []);
-
-  const handleActivate = async (id: string) => {
-    // Deactivate all, then activate selected
-    await supabase
-      .from('point_engine_versions')
-      .update({ is_active: false })
-      .neq('id', id);
-    await supabase
-      .from('point_engine_versions')
-      .update({ is_active: true })
-      .eq('id', id);
-    toast.success('Motor aktiverad');
-    load();
+  useEffect(() => { void load(); }, []);
+  const handleActivate = async (version: string) => {
+    if (!window.confirm(`Aktivera ${version} för nya beräkningar? Beslut om nollpoäng, budget och granskning av simuleringen ska vara klart. Historiska dagboksrader behåller sina poäng.`)) return;
+    setBusy(true);
+    try {
+      const { error } = await supabase.rpc('activate_engine_version', { p_version: version });
+      if (error) throw error;
+      toast.success('Motor aktiverad. Läs in appen igen för nya beräkningar.');
+      await load();
+    } catch { toast.error('Kunde inte aktivera motorn'); }
+    finally { setBusy(false); }
   };
-
-  return (
-    <div className="space-y-6">
-      <div>
-        <h2 className="text-lg font-bold mb-3">Versioner av poängmotorn</h2>
-        <div className="space-y-2">
-          {versions.map((v) => (
-            <div key={v.id} className="flex items-center justify-between p-3 rounded-xl bg-card border border-border">
-              <div>
-                <p className="font-medium">{v.label}</p>
-                <p className="text-xs text-muted-foreground">{v.version}</p>
-              </div>
-              <div className="flex items-center gap-2">
-                {v.is_active ? (
-                  <span className="px-3 py-1 rounded-full bg-success/10 text-success text-xs font-bold">Aktiv</span>
-                ) : (
-                  <button
-                    onClick={() => handleActivate(v.id)}
-                    className="min-h-11 px-3 py-1 rounded-full bg-muted text-xs font-medium hover:bg-primary hover:text-white"
-                  >
-                    Aktivera
-                  </button>
-                )}
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <div>
-        <h2 className="text-lg font-bold mb-3">Aktiva regler</h2>
-        <div className="rounded-2xl bg-card border border-border p-4">
-          <div className="space-y-2">
-            {rules.map((r) => (
-              <div key={r.id} className="flex items-center justify-between text-sm">
-                <code className="text-muted-foreground">{r.rule_key}</code>
-                <span className="font-mono font-bold">{r.rule_value}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-        <p className="text-xs text-muted-foreground mt-2">
-          Ändra regler via SQL eller Supabase kontrollpanel. Varje motorversion behåller historiska beräkningar.
-        </p>
-      </div>
-    </div>
-  );
+  return <div className="space-y-6">
+    <h2 className="text-lg font-bold">Versioner av poängmotorn</h2>
+    <p className="text-sm text-muted-foreground">V2 är ett inaktivt förslag. Aktivering kräver Oscars beslut och granskning av budget, nollpoäng och klientintegration.</p>
+    {versions.map(v => <div key={v.id} className="flex items-center justify-between rounded-xl border p-3">
+      <button onClick={() => setSelected(v.id)} className="text-left"><span className="font-medium">{v.label.replace(/points engine/gi, 'Poängmotor').replace(/points?/gi, 'poäng')}</span><br />{v.version}</button>
+      {v.is_active ? <span>Aktiv</span> : <button disabled={busy} onClick={() => handleActivate(v.version)} className="min-h-11 rounded-xl bg-muted px-3">Aktivera</button>}
+    </div>)}
+    <label className="block">Visa regler för<select className="ml-2 rounded border p-2" value={selected} onChange={e => setSelected(e.target.value)}>
+      {versions.map(v => <option key={v.id} value={v.id}>{v.version}</option>)}
+    </select></label>
+    <dl className="space-y-2 rounded-xl border p-4">{rules.filter(r => r.engine_version_id === selected).map(r => <div key={r.id} className="flex justify-between gap-3 text-sm">
+      <dt>{ruleLabels[r.rule_key] ?? r.rule_key.replace(/points/gi, 'poäng').replace(/_/g, ' ')}</dt><dd>{r.rule_value}</dd>
+    </div>)}</dl>
+    <details className="rounded-xl border p-4"><summary className="cursor-pointer font-semibold">Simuleringsresultat v1 mot v2</summary>
+      <p className="my-2 text-sm text-muted-foreground">Versionsbundet lokalt seed- och golden-underlag. Ingen produktionsdata. Rapporten uppdateras med simuleringsskriptet före nytt bygge.</p>
+      <pre className="max-h-[70vh] overflow-auto whitespace-pre-wrap text-xs">{simulationReport}</pre>
+    </details>
+  </div>;
 }
 
 function ProvidersAdmin() {

@@ -44,6 +44,9 @@ export interface Food {
   brand: string | null;
   category_id: string | null;
   source_id: string | null;
+  name_en?: string | null;
+  original_name?: string | null;
+  canonical_food_id?: string | null;
   source_version?: string | null;
   source_fetched_at?: string | null;
   barcode: string | null;
@@ -60,6 +63,9 @@ export interface Food {
 }
 
 export interface FoodNutrition {
+  food_category?: string;
+  food_name?: string;
+  added_sugar_g?: number | null;
   id: string;
   food_id: string;
   kcal: number | null;
@@ -82,6 +88,7 @@ export interface FoodWithNutrition extends Food {
 }
 
 export interface Recipe {
+  visibility?: 'public' | 'private' | 'hidden';
   id: string;
   name: string;
   image_url: string | null;
@@ -109,6 +116,7 @@ export interface Recipe {
 }
 
 export interface RecipeIngredient {
+  food?: { name: string } | null;
   id: string;
   recipe_id: string;
   food_id: string | null;
@@ -371,4 +379,17 @@ export interface ExternalFoodSearchResult extends ExternalNutrition {
   source_version: string | null;
   source_fetched_at: string;
   salt_g: number | null;
+}
+
+export interface PersonalRecipePoints {
+  engine_version_id: string;
+  version: string;
+  total_points: number | null;
+  kcal_per_serving: number | null;
+  protein_per_serving: number | null;
+  carbs_per_serving: number | null;
+  fat_per_serving: number | null;
+  fiber_per_serving: number | null;
+  ingredients: { id: string; food_id: string | null; food_name: string | null;
+    weight_g: number | null; points: number | null; corrected: boolean }[];
 }

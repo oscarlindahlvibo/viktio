@@ -1,0 +1,549 @@
+{
+  "description": "Tio syntetiska poster enligt Finelis CSV-fältschema. Inte exporterade källvärden.",
+  "foods": [
+    {
+      "FOODID": "synthetic-1",
+      "FOODNAME": "Syntetisk originalpost 1"
+    },
+    {
+      "FOODID": "synthetic-2",
+      "FOODNAME": "Syntetisk originalpost 2"
+    },
+    {
+      "FOODID": "synthetic-3",
+      "FOODNAME": "Syntetisk originalpost 3"
+    },
+    {
+      "FOODID": "synthetic-4",
+      "FOODNAME": "Syntetisk originalpost 4"
+    },
+    {
+      "FOODID": "synthetic-5",
+      "FOODNAME": "Syntetisk originalpost 5"
+    },
+    {
+      "FOODID": "synthetic-6",
+      "FOODNAME": "Syntetisk originalpost 6"
+    },
+    {
+      "FOODID": "synthetic-7",
+      "FOODNAME": "Syntetisk originalpost 7"
+    },
+    {
+      "FOODID": "synthetic-8",
+      "FOODNAME": "Syntetisk originalpost 8"
+    },
+    {
+      "FOODID": "synthetic-9",
+      "FOODNAME": "Syntetisk originalpost 9"
+    },
+    {
+      "FOODID": "synthetic-10",
+      "FOODNAME": "Syntetisk originalpost 10"
+    }
+  ],
+  "names": [
+    {
+      "FOODID": "synthetic-1",
+      "LANG": "EN",
+      "FOODNAME": "Oats"
+    },
+    {
+      "FOODID": "synthetic-1",
+      "LANG": "SV",
+      "FOODNAME": "HAVREGRYN"
+    },
+    {
+      "FOODID": "synthetic-2",
+      "LANG": "EN",
+      "FOODNAME": "Apple"
+    },
+    {
+      "FOODID": "synthetic-2",
+      "LANG": "SV",
+      "FOODNAME": "ÄPPLE"
+    },
+    {
+      "FOODID": "synthetic-3",
+      "LANG": "EN",
+      "FOODNAME": "Banana"
+    },
+    {
+      "FOODID": "synthetic-3",
+      "LANG": "SV",
+      "FOODNAME": "BANAN"
+    },
+    {
+      "FOODID": "synthetic-4",
+      "LANG": "EN",
+      "FOODNAME": "Carrot"
+    },
+    {
+      "FOODID": "synthetic-4",
+      "LANG": "SV",
+      "FOODNAME": "MOROT"
+    },
+    {
+      "FOODID": "synthetic-5",
+      "LANG": "EN",
+      "FOODNAME": "Broccoli"
+    },
+    {
+      "FOODID": "synthetic-5",
+      "LANG": "SV",
+      "FOODNAME": "BROCCOLI"
+    },
+    {
+      "FOODID": "synthetic-6",
+      "LANG": "EN",
+      "FOODNAME": "Milk"
+    },
+    {
+      "FOODID": "synthetic-6",
+      "LANG": "SV",
+      "FOODNAME": "MJÖLK"
+    },
+    {
+      "FOODID": "synthetic-7",
+      "LANG": "EN",
+      "FOODNAME": "Egg"
+    },
+    {
+      "FOODID": "synthetic-7",
+      "LANG": "SV",
+      "FOODNAME": "ÄGG"
+    },
+    {
+      "FOODID": "synthetic-8",
+      "LANG": "EN",
+      "FOODNAME": "Salmon"
+    },
+    {
+      "FOODID": "synthetic-8",
+      "LANG": "SV",
+      "FOODNAME": "LAX"
+    },
+    {
+      "FOODID": "synthetic-9",
+      "LANG": "EN",
+      "FOODNAME": "Lentils"
+    },
+    {
+      "FOODID": "synthetic-9",
+      "LANG": "SV",
+      "FOODNAME": "LINSER"
+    },
+    {
+      "FOODID": "synthetic-10",
+      "LANG": "EN",
+      "FOODNAME": "Water"
+    },
+    {
+      "FOODID": "synthetic-10",
+      "LANG": "SV",
+      "FOODNAME": "VATTEN"
+    }
+  ],
+  "values": [
+    {
+      "FOODID": "synthetic-1",
+      "EUFDNAME": "ENERC",
+      "BESTLOC": "418,4"
+    },
+    {
+      "FOODID": "synthetic-1",
+      "EUFDNAME": "PROT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-1",
+      "EUFDNAME": "CHOAVL",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-1",
+      "EUFDNAME": "SUGAR",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-1",
+      "EUFDNAME": "FAT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-1",
+      "EUFDNAME": "FASAT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-1",
+      "EUFDNAME": "FIBC",
+      "BESTLOC": ""
+    },
+    {
+      "FOODID": "synthetic-1",
+      "EUFDNAME": "NA",
+      "BESTLOC": "0"
+    },
+    {
+      "FOODID": "synthetic-2",
+      "EUFDNAME": "ENERC",
+      "BESTLOC": "418,4"
+    },
+    {
+      "FOODID": "synthetic-2",
+      "EUFDNAME": "PROT",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-2",
+      "EUFDNAME": "CHOAVL",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-2",
+      "EUFDNAME": "SUGAR",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-2",
+      "EUFDNAME": "FAT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-2",
+      "EUFDNAME": "FASAT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-2",
+      "EUFDNAME": "FIBC",
+      "BESTLOC": ""
+    },
+    {
+      "FOODID": "synthetic-2",
+      "EUFDNAME": "NA",
+      "BESTLOC": "0"
+    },
+    {
+      "FOODID": "synthetic-3",
+      "EUFDNAME": "ENERC",
+      "BESTLOC": "418,4"
+    },
+    {
+      "FOODID": "synthetic-3",
+      "EUFDNAME": "PROT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-3",
+      "EUFDNAME": "CHOAVL",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-3",
+      "EUFDNAME": "SUGAR",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-3",
+      "EUFDNAME": "FAT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-3",
+      "EUFDNAME": "FASAT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-3",
+      "EUFDNAME": "FIBC",
+      "BESTLOC": ""
+    },
+    {
+      "FOODID": "synthetic-3",
+      "EUFDNAME": "NA",
+      "BESTLOC": "0"
+    },
+    {
+      "FOODID": "synthetic-4",
+      "EUFDNAME": "ENERC",
+      "BESTLOC": "418,4"
+    },
+    {
+      "FOODID": "synthetic-4",
+      "EUFDNAME": "PROT",
+      "BESTLOC": "4"
+    },
+    {
+      "FOODID": "synthetic-4",
+      "EUFDNAME": "CHOAVL",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-4",
+      "EUFDNAME": "SUGAR",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-4",
+      "EUFDNAME": "FAT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-4",
+      "EUFDNAME": "FASAT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-4",
+      "EUFDNAME": "FIBC",
+      "BESTLOC": ""
+    },
+    {
+      "FOODID": "synthetic-4",
+      "EUFDNAME": "NA",
+      "BESTLOC": "0"
+    },
+    {
+      "FOODID": "synthetic-5",
+      "EUFDNAME": "ENERC",
+      "BESTLOC": "418,4"
+    },
+    {
+      "FOODID": "synthetic-5",
+      "EUFDNAME": "PROT",
+      "BESTLOC": "5"
+    },
+    {
+      "FOODID": "synthetic-5",
+      "EUFDNAME": "CHOAVL",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-5",
+      "EUFDNAME": "SUGAR",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-5",
+      "EUFDNAME": "FAT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-5",
+      "EUFDNAME": "FASAT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-5",
+      "EUFDNAME": "FIBC",
+      "BESTLOC": ""
+    },
+    {
+      "FOODID": "synthetic-5",
+      "EUFDNAME": "NA",
+      "BESTLOC": "0"
+    },
+    {
+      "FOODID": "synthetic-6",
+      "EUFDNAME": "ENERC",
+      "BESTLOC": "418,4"
+    },
+    {
+      "FOODID": "synthetic-6",
+      "EUFDNAME": "PROT",
+      "BESTLOC": "6"
+    },
+    {
+      "FOODID": "synthetic-6",
+      "EUFDNAME": "CHOAVL",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-6",
+      "EUFDNAME": "SUGAR",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-6",
+      "EUFDNAME": "FAT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-6",
+      "EUFDNAME": "FASAT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-6",
+      "EUFDNAME": "FIBC",
+      "BESTLOC": ""
+    },
+    {
+      "FOODID": "synthetic-6",
+      "EUFDNAME": "NA",
+      "BESTLOC": "0"
+    },
+    {
+      "FOODID": "synthetic-7",
+      "EUFDNAME": "ENERC",
+      "BESTLOC": "418,4"
+    },
+    {
+      "FOODID": "synthetic-7",
+      "EUFDNAME": "PROT",
+      "BESTLOC": "7"
+    },
+    {
+      "FOODID": "synthetic-7",
+      "EUFDNAME": "CHOAVL",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-7",
+      "EUFDNAME": "SUGAR",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-7",
+      "EUFDNAME": "FAT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-7",
+      "EUFDNAME": "FASAT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-7",
+      "EUFDNAME": "FIBC",
+      "BESTLOC": ""
+    },
+    {
+      "FOODID": "synthetic-7",
+      "EUFDNAME": "NA",
+      "BESTLOC": "0"
+    },
+    {
+      "FOODID": "synthetic-8",
+      "EUFDNAME": "ENERC",
+      "BESTLOC": "418,4"
+    },
+    {
+      "FOODID": "synthetic-8",
+      "EUFDNAME": "PROT",
+      "BESTLOC": "8"
+    },
+    {
+      "FOODID": "synthetic-8",
+      "EUFDNAME": "CHOAVL",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-8",
+      "EUFDNAME": "SUGAR",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-8",
+      "EUFDNAME": "FAT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-8",
+      "EUFDNAME": "FASAT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-8",
+      "EUFDNAME": "FIBC",
+      "BESTLOC": ""
+    },
+    {
+      "FOODID": "synthetic-8",
+      "EUFDNAME": "NA",
+      "BESTLOC": "0"
+    },
+    {
+      "FOODID": "synthetic-9",
+      "EUFDNAME": "ENERC",
+      "BESTLOC": "418,4"
+    },
+    {
+      "FOODID": "synthetic-9",
+      "EUFDNAME": "PROT",
+      "BESTLOC": "9"
+    },
+    {
+      "FOODID": "synthetic-9",
+      "EUFDNAME": "CHOAVL",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-9",
+      "EUFDNAME": "SUGAR",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-9",
+      "EUFDNAME": "FAT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-9",
+      "EUFDNAME": "FASAT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-9",
+      "EUFDNAME": "FIBC",
+      "BESTLOC": ""
+    },
+    {
+      "FOODID": "synthetic-9",
+      "EUFDNAME": "NA",
+      "BESTLOC": "0"
+    },
+    {
+      "FOODID": "synthetic-10",
+      "EUFDNAME": "ENERC",
+      "BESTLOC": "418,4"
+    },
+    {
+      "FOODID": "synthetic-10",
+      "EUFDNAME": "PROT",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-10",
+      "EUFDNAME": "CHOAVL",
+      "BESTLOC": "10"
+    },
+    {
+      "FOODID": "synthetic-10",
+      "EUFDNAME": "SUGAR",
+      "BESTLOC": "2"
+    },
+    {
+      "FOODID": "synthetic-10",
+      "EUFDNAME": "FAT",
+      "BESTLOC": "3"
+    },
+    {
+      "FOODID": "synthetic-10",
+      "EUFDNAME": "FASAT",
+      "BESTLOC": "1"
+    },
+    {
+      "FOODID": "synthetic-10",
+      "EUFDNAME": "FIBC",
+      "BESTLOC": ""
+    },
+    {
+      "FOODID": "synthetic-10",
+      "EUFDNAME": "NA",
+      "BESTLOC": "0"
+    }
+  ]
+}

@@ -80,33 +80,11 @@ export function usePointEngineConfig() {
   useEffect(() => {
     (async () => {
       try {
-        const { data: version } = await supabase
-          .from('point_engine_versions')
-          .select('id, version, label')
-          .eq('is_active', true)
-          .maybeSingle();
-
-        if (!version) {
-          setLoading(false);
-          return;
-        }
-
-        const { data: rules } = await supabase
-          .from('point_engine_rules')
-          .select('rule_key, rule_value')
-          .eq('engine_version_id', version.id);
-
-        const ruleMap: Record<string, number> = {};
-        (rules || []).forEach((r: { rule_key: string; rule_value: number }) => {
-          ruleMap[r.rule_key] = r.rule_value;
-        });
-
-        const cfg: PointEngineConfig = {
-          version: version.version,
-          rules: ruleMap,
-        };
+        const { data: engine, error } = await supabase.rpc('active_engine_config');
+        if (error || !engine?.id || !engine?.rules) throw error ?? new Error('Poängmotor saknas');
+        const cfg: PointEngineConfig = { version: engine.version, rules: engine.rules };
         setConfig(cfg);
-        setEngineVersionId(version.id);
+        setEngineVersionId(engine.id);
         setPointEngineConfig(cfg);
       } catch {
         // Use default config

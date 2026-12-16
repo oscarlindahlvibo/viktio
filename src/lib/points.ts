@@ -1,6 +1,6 @@
 import type { PointEngineConfig, FoodNutrition } from './types';
 
-const DEFAULT_CONFIG: PointEngineConfig = {
+export const DEFAULT_CONFIG: PointEngineConfig = {
   version: 'v1',
   rules: {
     calorie_weight: 0.03,
@@ -18,6 +18,19 @@ const DEFAULT_CONFIG: PointEngineConfig = {
     daily_budget_activity_adj: 0,
   },
 };
+
+/** Inactive proposal. Unknown added sugar stays unknown in source data and contributes 0 here. */
+export const V2_CONFIG: PointEngineConfig = { version: 'v2', rules: {
+  ...DEFAULT_CONFIG.rules, protein_weight: -0.06, fiber_weight: -0.08,
+  added_sugar_weight: 0.08, saturated_fat_weight: 0.07, min_points: 0.1,
+  vegetables_only_zero: 1,
+} };
+export function isZeroPointForVersion(zeroPoint: boolean, config: PointEngineConfig,
+  category?: string, name = ''): boolean {
+  if (config.version === 'v1') return zeroPoint;
+  return zeroPoint && config.rules.vegetables_only_zero === 1 && ['gronsaker', 'svamp'].includes(category ?? '')
+    && !/(potatis|avokado|avocado|oliv)/i.test(name);
+}
 
 let cachedConfig: PointEngineConfig | null = null;
 
@@ -40,15 +53,17 @@ export function calculateFoodPoints(params: {
   sodium: number | null;
   servingSize?: number;
   category?: string;
+  name?: string;
+  addedSugar?: number | null;
   zeroPoint?: boolean;
   manualPoints?: number | null;
   config?: PointEngineConfig;
 }): number | null {
-  if (params.zeroPoint) return 0;
-  if (params.manualPoints != null && params.manualPoints >= 0) return params.manualPoints;
+  const config = params.config || getPointEngineConfig();
+  if (isZeroPointForVersion(params.zeroPoint ?? false, config, params.category, params.name)) return 0;
+  if (config.version === 'v1' && params.manualPoints != null && params.manualPoints >= 0) return params.manualPoints;
 
   if (params.calories == null) return null;
-  const config = params.config || getPointEngineConfig();
   const r = config.rules;
 
   const per100g = params.servingSize
@@ -72,6 +87,7 @@ export function calculateFoodPoints(params: {
       };
 
   const raw =
+    (params.addedSugar ?? 0) / (params.servingSize || 100) * 100 * (r.added_sugar_weight ?? 0) +
     per100g.calories * (r.calorie_weight ?? 0.03) +
     per100g.protein * (r.protein_weight ?? -0.012) +
     per100g.sugar * (r.sugar_weight ?? 0.04) +
@@ -87,7 +103,9 @@ export function calculateFoodPoints(params: {
   const points = pts * factor;
 
   const precision = r.round_precision ?? 1;
-  return Math.round(points * Math.pow(10, precision)) / Math.pow(10, precision);
+  // Match PostgreSQL numeric rounding at decimal ties despite binary floating-point noise.
+  const scaled = points * Math.pow(10, precision);
+  return Math.round(scaled + Number.EPSILON * Math.max(1, Math.abs(scaled)) * 4) / Math.pow(10, precision);
 }
 
 export function calculatePointsFromNutrition(
@@ -95,14 +113,15 @@ export function calculatePointsFromNutrition(
   weightG: number,
   zeroPoint: boolean = false,
   manualPoints?: number | null,
-  config?: PointEngineConfig,
+  config: PointEngineConfig = getPointEngineConfig(),
+  food?: { category?: string; name?: string },
 ): number | null {
-  if (zeroPoint) return 0;
-  if (manualPoints != null && manualPoints >= 0) return manualPoints;
+  if (isZeroPointForVersion(zeroPoint, config, food?.category ?? nutrition.food_category, food?.name ?? nutrition.food_name)) return 0;
+  if (config.version === 'v1' && manualPoints != null && manualPoints >= 0) return manualPoints;
 
   if (nutrition.kcal == null || nutrition.per_amount == null || nutrition.per_amount <= 0) return null;
-  const factor = weightG / nutrition.per_amount;
 
+  const factor = weightG / nutrition.per_amount;
   return calculateFoodPoints({
     calories: nutrition.kcal * factor,
     protein: (nutrition.protein_g ?? 0) * factor,
@@ -112,9 +131,14 @@ export function calculatePointsFromNutrition(
     saturatedFat: (nutrition.saturated_fat_g ?? 0) * factor,
     fiber: (nutrition.fiber_g ?? 0) * factor,
     sodium: (nutrition.sodium_mg ?? 0) * factor,
+    addedSugar: (nutrition.added_sugar_g ?? 0) * factor,
+    category: food?.category ?? nutrition.food_category,
+    name: food?.name ?? nutrition.food_name,
     zeroPoint,
     manualPoints,
-    config,
+    config: config.version === 'v1' ? config : { ...config, rules: {
+      ...config.rules, min_points: (config.rules.min_points ?? 0) * weightG / 100,
+    } },
   });
 }
 
@@ -122,12 +146,13 @@ export function calculatePointsPer100g(
   nutrition: FoodNutrition,
   zeroPoint: boolean = false,
   manualPoints?: number | null,
-  config?: PointEngineConfig,
+  config: PointEngineConfig = getPointEngineConfig(),
+  food?: { category?: string; name?: string },
 ): number | null {
-  if (zeroPoint) return 0;
-  if (manualPoints != null && manualPoints >= 0) return manualPoints;
+  if (isZeroPointForVersion(zeroPoint, config, food?.category ?? nutrition.food_category, food?.name ?? nutrition.food_name)) return 0;
+  if (config.version === 'v1' && manualPoints != null && manualPoints >= 0) return manualPoints;
 
-  return calculatePointsFromNutrition(nutrition, 100, zeroPoint, manualPoints, config);
+  return calculatePointsFromNutrition(nutrition, 100, zeroPoint, manualPoints, config, food);
 }
 
 export function formatPoints(points: number | null): string {

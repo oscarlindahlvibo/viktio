@@ -42,3 +42,17 @@ export async function copyFoodLog(from: string, to: string, meal: MealType | nul
   if (error) throw error;
   return data;
 }
+
+export async function getRecipePointsForUser(recipeId: string): Promise<import('./types').PersonalRecipePoints> {
+  const { data, error } = await supabase.rpc('recipe_points_for_user', { p_recipe_id: recipeId });
+  if (error) throw error;
+  if (!data) throw new Error('Receptet kunde inte läsas');
+  return data;
+}
+export async function saveIngredientCorrection(ingredientId: string, foodId: string, weightG: number): Promise<void> {
+  if (!Number.isFinite(weightG) || weightG <= 0 || weightG > 100000) throw new Error('Ange en giltig vikt i gram');
+  const { error } = await supabase.rpc('save_ingredient_correction', {
+    p_ingredient_id: ingredientId, p_food_id: foodId, p_weight_g: weightG,
+  });
+  if (error) throw error;
+}

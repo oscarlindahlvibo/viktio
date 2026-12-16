@@ -48,3 +48,27 @@ it('normalizes per_amount when calculating points per 100 g', () => {
   expect(calculatePointsPer100g(n)).toBe(6);
   expect(calculatePointsFromNutrition(n, 50)).toBe(3);
 });
+
+import { V2_CONFIG, DEFAULT_CONFIG, isZeroPointForVersion } from '../points';
+it('v2 rewards protein/fiber more and charges extra for known added sugar and saturated fat', () => {
+  const params = { ...base, calories: 200, protein: 20, fiber: 5 };
+  expect(calculateFoodPoints({ ...params, config: V2_CONFIG })).toBeLessThan(calculateFoodPoints({ ...params, config: DEFAULT_CONFIG })!);
+  expect(calculateFoodPoints({ ...params, addedSugar: 10, config: V2_CONFIG })).toBeCloseTo(calculateFoodPoints({ ...params, config: V2_CONFIG })! + .8);
+  expect(calculateFoodPoints({ ...params, saturatedFat: 10, config: V2_CONFIG })).toBeCloseTo(calculateFoodPoints({ ...params, config: V2_CONFIG })! + .7);
+});
+it('v2 does not reuse legacy manual/zero exemptions for fruit, eggs, fish or poultry', () => {
+  for (const category of ['frukt', 'agg', 'fisk', 'kycklingbrost', 'baljvaxter', 'mejeri_latt']) {
+    expect(isZeroPointForVersion(true, V2_CONFIG, category, 'Test')).toBe(false);
+    expect(calculateFoodPoints({ ...base, calories: 100, zeroPoint: true, manualPoints: 0, category, config: V2_CONFIG })).toBeGreaterThan(0);
+  }
+  expect(calculateFoodPoints({ ...base, calories: 30, zeroPoint: true, category: 'gronsaker', name: 'Broccoli', config: V2_CONFIG })).toBe(0);
+});
+it('v2 preserves missing energy and uses the per-100g floor before scaling', () => {
+  const n = { ...nutrition, kcal: 0, protein_g: 0, sugar_g: 0, fat_g: 0, saturated_fat_g: 0, fiber_g: 0, sodium_mg: 0 };
+  expect(calculatePointsPer100g({ ...n, kcal: null }, false, null, V2_CONFIG)).toBeNull();
+  expect(calculatePointsFromNutrition(n, 200, false, null, V2_CONFIG)).toBe(.2);
+});
+it('v1 keeps rounding only after scaling a portion', () => {
+  const n = { ...nutrition, kcal: 101, protein_g: 0, sugar_g: 0, fat_g: 0, saturated_fat_g: 0, fiber_g: 0, sodium_mg: 0 };
+  expect(calculatePointsFromNutrition(n, 200, false, null, DEFAULT_CONFIG)).toBe(6.1);
+});
