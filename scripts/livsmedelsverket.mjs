@@ -57,7 +57,7 @@ async function loadDetails(food) {
     if (key) nutrition[key] = nutrientNumber(n.varde);
   }
   const group = classes.find((c) => c.fasett?.startsWith('A '))?.namn ?? null;
-  return { nummer: food.nummer, name: food.namn, version: food.version, group, nutrition };
+  return { nummer: food.nummer, name: food.namn, version: food.version, fetched_at: new Date().toISOString(), group, nutrition };
 }
 
 // EuroFIR group → food_categories.slug.
@@ -177,12 +177,12 @@ export function toSql(foods) {
   const rows = foods.map((f) => {
     const { slug, zero } = categorize(f);
     const n = f.nutrition;
-    return `(${sqlText(f.nummer)}, ${sqlText(f.name)}, ${sqlText(slug)}, ${zero}, ${[
+    return `(${sqlText(f.nummer)}, ${sqlText(f.version)}, ${sqlText(f.fetched_at)}, ${sqlText(f.name)}, ${sqlText(slug)}, ${zero}, ${[
       n.kcal, n.protein_g, n.carbohydrate_g, n.sugar_g, n.fat_g, n.saturated_fat_g, n.fiber_g, n.sodium_mg, n.salt_g,
     ].map(sqlNum).join(', ')})`;
   });
   return `CREATE TEMP TABLE lmv (
-  external_id text, name text, category_slug text, zero_point boolean,
+  external_id text, source_version text, source_fetched_at timestamptz, name text, category_slug text, zero_point boolean,
   kcal numeric, protein_g numeric, carbohydrate_g numeric, sugar_g numeric, fat_g numeric,
   saturated_fat_g numeric, fiber_g numeric, sodium_mg numeric, salt_g numeric
 ) ON COMMIT DROP;
@@ -190,16 +190,22 @@ export function toSql(foods) {
 INSERT INTO lmv VALUES
 ${rows.join(',\n')};
 
-INSERT INTO foods (name, category_id, source_id, external_id, status, zero_point)
-SELECT l.name, c.id, s.id, l.external_id, 'verified', l.zero_point
+INSERT INTO foods (name, category_id, source_id, external_id, status, zero_point, source_version, source_fetched_at)
+SELECT l.name, c.id, s.id, l.external_id, 'verified', l.zero_point, l.source_version, l.source_fetched_at
 FROM lmv l
 CROSS JOIN (SELECT id FROM food_sources WHERE slug = 'livsmedelsverket') s
 LEFT JOIN food_categories c ON c.slug = l.category_slug
 ON CONFLICT (source_id, external_id) WHERE external_id IS NOT NULL DO UPDATE SET
   name = EXCLUDED.name,
+  source_version = EXCLUDED.source_version,
+  source_fetched_at = EXCLUDED.source_fetched_at,
   category_id = EXCLUDED.category_id,
   zero_point = EXCLUDED.zero_point,
   updated_at = now();
+
+UPDATE food_sources SET imported_at=now(),
+  version=(SELECT CASE WHEN count(DISTINCT source_version)=1 AND count(source_version)=count(*) THEN min(source_version) ELSE NULL END FROM lmv)
+WHERE slug='livsmedelsverket';
 
 -- Update only the selected source records. Preserve IDs and unrelated rows.
 UPDATE food_nutrition n SET

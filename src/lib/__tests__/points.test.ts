@@ -15,9 +15,9 @@ describe('calculateFoodPoints', () => {
 
   it('penalises sugar and saturated fat and rewards protein', () => {
     const plain = calculateFoodPoints({ ...base, calories: 200 });
-    expect(calculateFoodPoints({ ...base, calories: 200, sugar: 20 })).toBeGreaterThan(plain);
-    expect(calculateFoodPoints({ ...base, calories: 200, saturatedFat: 10 })).toBeGreaterThan(plain);
-    expect(calculateFoodPoints({ ...base, calories: 200, protein: 20 })).toBeLessThan(plain);
+    expect(calculateFoodPoints({ ...base, calories: 200, sugar: 20 })).toBeGreaterThan(plain!);
+    expect(calculateFoodPoints({ ...base, calories: 200, saturatedFat: 10 })).toBeGreaterThan(plain!);
+    expect(calculateFoodPoints({ ...base, calories: 200, protein: 20 })).toBeLessThan(plain!);
   });
 
   it('never goes negative', () => {
@@ -28,7 +28,7 @@ describe('calculateFoodPoints', () => {
 describe('calculatePointsFromNutrition', () => {
   it('scales linearly with weight', () => {
     const per100 = calculatePointsFromNutrition(nutrition, 100);
-    expect(calculatePointsFromNutrition(nutrition, 200)).toBeCloseTo(per100 * 2, 0);
+    expect(calculatePointsFromNutrition(nutrition, 200)).toBeCloseTo(per100! * 2, 0);
     expect(per100).toBeGreaterThan(9);
     expect(per100).toBeLessThan(13);
   });

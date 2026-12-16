@@ -112,6 +112,7 @@ dbTests('PGlite migrations 0001–0009, RLS and TS/SQL parity', () => {
     expect((await db.query('SELECT unmatched_count FROM recipes WHERE id=$1', [privateA])).rows[0].unmatched_count).toBe(3);
   });
   it('upserts SLV records twice, preserving row IDs, unknown values and unrelated nutrition', async () => {
+    await db.exec(await readFile(`${migrationDir}/20261217100000_0011_fas2_data.sql`, 'utf8'));
     const foods = [{ nummer: 999001, name: 'SLV test', group: null, nutrition: { kcal: 0, protein_g: null, sodium_mg: 'bad' } }];
     const query = `SELECT n.* FROM food_nutrition n JOIN foods f ON f.id=n.food_id WHERE f.external_id='999001'`;
     await db.exec(`BEGIN; ${toSql(foods)} COMMIT;`);
@@ -161,7 +162,7 @@ dbTests('PGlite migrations 0001–0009, RLS and TS/SQL parity', () => {
         const n = { id: A, food_id: food, kcal, protein_g, carbohydrate_g, sugar_g, fat_g, saturated_fat_g, fiber_g, sodium_mg, per_amount, unit: 'g', salt_g: 0 };
         const { rows } = await db.query(`WITH n AS (SELECT jsonb_populate_record(NULL::food_nutrition, $1::jsonb) AS row)
           SELECT round(food_points_100g(n.row), 1)::float8 AS points FROM n`, [JSON.stringify(n)]);
-        expect(Math.abs(rows[0].points - calculatePointsPer100g(n, false, undefined, { ...config, rules }))).toBeLessThanOrEqual(0.05);
+        expect(Math.abs(rows[0].points - calculatePointsPer100g(n, false, undefined, { ...config, rules })!)).toBeLessThanOrEqual(0.05);
       }
     }
     expect((await db.query('SELECT n_or(0, 1) AS zero, n_or(NULL, 1) AS missing')).rows[0]).toEqual({ zero: '0', missing: '1' });

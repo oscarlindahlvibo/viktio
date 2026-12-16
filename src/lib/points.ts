@@ -30,44 +30,45 @@ export function getPointEngineConfig(): PointEngineConfig {
 }
 
 export function calculateFoodPoints(params: {
-  calories: number;
-  protein: number;
-  carbohydrates: number;
-  sugar: number;
-  fat: number;
-  saturatedFat: number;
-  fiber: number;
-  sodium: number;
+  calories: number | null;
+  protein: number | null;
+  carbohydrates: number | null;
+  sugar: number | null;
+  fat: number | null;
+  saturatedFat: number | null;
+  fiber: number | null;
+  sodium: number | null;
   servingSize?: number;
   category?: string;
   zeroPoint?: boolean;
   manualPoints?: number | null;
   config?: PointEngineConfig;
-}): number {
+}): number | null {
   if (params.zeroPoint) return 0;
   if (params.manualPoints != null && params.manualPoints >= 0) return params.manualPoints;
 
+  if (params.calories == null) return null;
   const config = params.config || getPointEngineConfig();
   const r = config.rules;
 
   const per100g = params.servingSize
     ? {
         calories: (params.calories / params.servingSize) * 100,
-        protein: (params.protein / params.servingSize) * 100,
-        sugar: (params.sugar / params.servingSize) * 100,
-        fat: (params.fat / params.servingSize) * 100,
-        saturatedFat: (params.saturatedFat / params.servingSize) * 100,
-        fiber: (params.fiber / params.servingSize) * 100,
-        sodium: (params.sodium / params.servingSize) * 100,
+        protein: ((params.protein ?? 0) / params.servingSize) * 100,
+        sugar: ((params.sugar ?? 0) / params.servingSize) * 100,
+        fat: ((params.fat ?? 0) / params.servingSize) * 100,
+        saturatedFat: ((params.saturatedFat ?? 0) / params.servingSize) * 100,
+        fiber: ((params.fiber ?? 0) / params.servingSize) * 100,
+        sodium: ((params.sodium ?? 0) / params.servingSize) * 100,
       }
     : {
         calories: params.calories,
-        protein: params.protein,
-        sugar: params.sugar,
-        fat: params.fat,
-        saturatedFat: params.saturatedFat,
-        fiber: params.fiber,
-        sodium: params.sodium,
+        protein: params.protein ?? 0,
+        sugar: params.sugar ?? 0,
+        fat: params.fat ?? 0,
+        saturatedFat: params.saturatedFat ?? 0,
+        fiber: params.fiber ?? 0,
+        sodium: params.sodium ?? 0,
       };
 
   const raw =
@@ -95,21 +96,22 @@ export function calculatePointsFromNutrition(
   zeroPoint: boolean = false,
   manualPoints?: number | null,
   config?: PointEngineConfig,
-): number {
+): number | null {
   if (zeroPoint) return 0;
   if (manualPoints != null && manualPoints >= 0) return manualPoints;
 
-  const factor = weightG / (nutrition.per_amount || 100);
+  if (nutrition.kcal == null || nutrition.per_amount == null || nutrition.per_amount <= 0) return null;
+  const factor = weightG / nutrition.per_amount;
 
   return calculateFoodPoints({
     calories: nutrition.kcal * factor,
-    protein: nutrition.protein_g * factor,
-    carbohydrates: nutrition.carbohydrate_g * factor,
-    sugar: nutrition.sugar_g * factor,
-    fat: nutrition.fat_g * factor,
-    saturatedFat: nutrition.saturated_fat_g * factor,
-    fiber: nutrition.fiber_g * factor,
-    sodium: nutrition.sodium_mg * factor,
+    protein: (nutrition.protein_g ?? 0) * factor,
+    carbohydrates: (nutrition.carbohydrate_g ?? 0) * factor,
+    sugar: (nutrition.sugar_g ?? 0) * factor,
+    fat: (nutrition.fat_g ?? 0) * factor,
+    saturatedFat: (nutrition.saturated_fat_g ?? 0) * factor,
+    fiber: (nutrition.fiber_g ?? 0) * factor,
+    sodium: (nutrition.sodium_mg ?? 0) * factor,
     zeroPoint,
     manualPoints,
     config,
@@ -121,14 +123,15 @@ export function calculatePointsPer100g(
   zeroPoint: boolean = false,
   manualPoints?: number | null,
   config?: PointEngineConfig,
-): number {
+): number | null {
   if (zeroPoint) return 0;
   if (manualPoints != null && manualPoints >= 0) return manualPoints;
 
   return calculatePointsFromNutrition(nutrition, 100, zeroPoint, manualPoints, config);
 }
 
-export function formatPoints(points: number): string {
+export function formatPoints(points: number | null): string {
+  if (points == null) return 'Okänt';
   if (points === 0) return '0';
   const rounded = Math.round(points * 10) / 10;
   return rounded % 1 === 0 ? rounded.toFixed(0) : rounded.toFixed(1);

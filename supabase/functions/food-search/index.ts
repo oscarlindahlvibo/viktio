@@ -1,79 +1,12 @@
-import { mapOFFProduct } from '../_shared/off-product.ts';
-import { corsHeaders, json, readParams } from '../_shared/http.ts';
+import { createClient } from 'npm:@supabase/supabase-js@2';
+import { createFoodSearchHandler } from '../_shared/food-search-handler.ts';
 
-Deno.serve(async (req) => {
-  if (req.method === 'OPTIONS') return new Response('ok', { headers: corsHeaders });
-
-  const params = await readParams(req);
-  const query = params.q || '';
-  const barcode = params.barcode || '';
-
-  try {
-    if (barcode) {
-      return await searchByBarcode(barcode);
-    }
-    if (query) {
-      return await searchByName(query);
-    }
-    return json({ results: [] });
-  } catch (err) {
-    return json({ error: err instanceof Error ? err.message : 'Okänt fel' }, { status: 500 });
-  }
-});
-async function searchByBarcode(barcode: string) {
-  const url = `https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(barcode)}.json?fields=product_name,brands,image_url,image_front_small_url,quantity,nutriments,serving_size,serving_quantity`;
-  const response = await fetch(url, {
-    headers: { 'User-Agent': 'Viktio/1.0 (web app)' },
-    signal: AbortSignal.timeout(8000),
+Deno.serve(createFoodSearchHandler(async (query, authorization) => {
+  const client = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_ANON_KEY')!, {
+    auth: { persistSession: false, autoRefreshToken: false },
+    ...(authorization ? { global: { headers: { Authorization: authorization } } } : {}),
   });
-
-  if (!response.ok) {
-    return json({ results: [] });
-  }
-
-  const data = await response.json();
-  if (data.status !== 1 || !data.product) {
-    return json({ results: [] });
-  }
-
-  const p = data.product;
-  const result = mapOFFProduct(p, barcode);
-
-  return json({ results: result ? [result] : [] });
-}
-
-const SEARCH_FIELDS = 'code,product_name,brands,image_url,image_front_small_url,quantity,nutriments,serving_size';
-
-// Open Food Facts' search service (search-a-licious); the legacy cgi/search.pl endpoint is unreliable.
-async function searchOFF(q: string, pageSize: number): Promise<Record<string, unknown>[]> {
-  const params = new URLSearchParams({ q, page_size: String(pageSize), fields: SEARCH_FIELDS });
-  const response = await fetch(`https://search.openfoodfacts.org/search?${params}`, {
-    headers: { 'User-Agent': 'Viktio/1.0 (https://viktio.vibogruppen.se)' },
-    signal: AbortSignal.timeout(8000),
-  });
-  if (!response.ok) return [];
-  const data = await response.json();
-  return data.hits || [];
-}
-
-async function searchByName(query: string) {
-  if (query.length < 2) {
-    return json({ results: [] });
-  }
-
-  // Prefer products sold in Sweden; top up with global results when there are few.
-  let products = await searchOFF(`${query} countries_tags:"en:sweden"`, 30);
-  if (products.length < 10) {
-    const seen = new Set(products.map((p) => p.code));
-    const global = await searchOFF(query, 30);
-    products = products.concat(global.filter((p) => !seen.has(p.code)));
-  }
-
-  const results = products
-    .filter((p) => p.product_name)
-    .slice(0, 30)
-    .map((p) => mapOFFProduct(p, String(p.code || '')))
-    .filter(Boolean);
-
-  return json({ results });
-}
+  const { data, error } = await client.rpc('search_foods', { p_query: query, p_limit: 30 });
+  if (error) throw new Error('Kunde inte söka i livsmedelsdatabasen.');
+  return data || [];
+}));

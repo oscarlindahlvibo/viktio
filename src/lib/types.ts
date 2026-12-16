@@ -44,6 +44,8 @@ export interface Food {
   brand: string | null;
   category_id: string | null;
   source_id: string | null;
+  source_version?: string | null;
+  source_fetched_at?: string | null;
   barcode: string | null;
   package_size: string | null;
   serving_size_g: number | null;
@@ -60,15 +62,15 @@ export interface Food {
 export interface FoodNutrition {
   id: string;
   food_id: string;
-  kcal: number;
-  protein_g: number;
-  carbohydrate_g: number;
-  sugar_g: number;
-  fat_g: number;
-  saturated_fat_g: number;
-  fiber_g: number;
-  sodium_mg: number;
-  salt_g: number;
+  kcal: number | null;
+  protein_g: number | null;
+  carbohydrate_g: number | null;
+  sugar_g: number | null;
+  fat_g: number | null;
+  saturated_fat_g: number | null;
+  fiber_g: number | null;
+  sodium_mg: number | null;
+  salt_g: number | null;
   per_amount: number;
   unit: string;
 }
@@ -299,6 +301,10 @@ export interface PointEngineConfig {
 }
 
 export interface FoodSearchResult {
+  source?: string | null;
+  source_version?: string | null;
+  source_fetched_at?: string | null;
+  serving_size_g?: number | null;
   id: string;
   name: string;
   brand: string | null;
@@ -307,10 +313,10 @@ export interface FoodSearchResult {
   barcode: string | null;
   zero_point: boolean;
   status: FoodStatus;
-  kcal: number;
-  protein_g: number;
-  points_per_100g: number;
-  points_per_serving: number;
+  kcal: number | null;
+  protein_g: number | null;
+  points_per_100g: number | null;
+  points_per_serving: number | null;
   serving_description: string | null;
   category_name?: string;
   category_slug?: string;
@@ -319,7 +325,50 @@ export interface FoodSearchResult {
 }
 
 export interface ExternalNutrition {
-  kcal: number; protein_g: number; carbohydrate_g: number; sugar_g: number;
-  fat_g: number; saturated_fat_g: number; fiber_g: number; sodium_mg: number;
+  salt_g?: number | null;
+  kcal: number | null; protein_g: number | null; carbohydrate_g: number | null; sugar_g: number | null;
+  fat_g: number | null; saturated_fat_g: number | null; fiber_g: number | null; sodium_mg: number | null;
   per_amount: number; unit: string;
+}
+
+/** RPC food_source_info(uuid). Nulls are historical/unknown, never inferred. */
+export interface FoodSourceInfo {
+  food_id: string;
+  source_name: string | null;
+  license: string | null;
+  license_url: string | null;
+  attribution: string | null;
+  homepage_url: string | null;
+  source_version: string | null;
+  source_fetched_at: string | null;
+}
+
+export interface FoodFavorite {
+  user_id: string;
+  food_id: string | null;
+  recipe_id: string | null;
+  saved_meal_id: string | null;
+  created_at: string;
+}
+
+export interface LocalFoodSearchResult extends Omit<FoodSearchResult, 'nutrition'> {
+  nutrition: FoodNutrition | null;
+  source_version: string | null;
+  source_fetched_at: string | null;
+  serving_size_g: number;
+}
+
+/** Raw OFF branch of food-search's results; local rows instead have a database id. */
+export interface ExternalFoodSearchResult extends ExternalNutrition {
+  source: 'openfoodfacts';
+  status: 'imported';
+  name: string;
+  brand: string | null;
+  image_url: string | null;
+  package_size: string | null;
+  barcode: string;
+  serving_description: string | null;
+  source_version: string | null;
+  source_fetched_at: string;
+  salt_g: number | null;
 }
