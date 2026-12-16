@@ -1,3 +1,4 @@
+import { ProactiveCoach } from '@/components/coach/coach-card';
 import { useRef, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -99,6 +100,8 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
     <main className="px-4 py-8 space-y-4">
       <h1 className="text-xl font-bold">Passet är sparat.</h1>
       <p>{receipt.minutes} min{receipt.kcal == null ? '' : ` · cirka ${receipt.kcal} kcal`}</p>
+      {pending && <ProactiveCoach date={pending.logged_at} occurrence={pending.id}
+        event={{ kind: 'training', completed: pending.completed_as_planned, setsSaved: pending.sets.length > 0 }} />}
       <Button className="min-h-11" onClick={leave}>Klar</Button>
     </main>
   );

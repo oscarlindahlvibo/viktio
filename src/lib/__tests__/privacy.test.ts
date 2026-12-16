@@ -43,6 +43,25 @@ describe('data export', () => {
     expect(data.kom_igang).toEqual({ week: 2, completed_sessions_this_week: 2, completed_program: false, deferred_until: '2026-12-20' });
   });
 
+  it('exports plans, reflections, feedback and coach impressions for the requesting account', async () => {
+    const rows = {
+      coach_plans: [{ id: 'plan', situation: 'kväll', action: 'kvällsmål', reminder_selected: true }],
+      coach_reflections: [{ id: 'week', week_start: '2026-12-14', next_try: 'vila' }],
+      coach_feedback: [{ id: 'answer', message_id: 'S01', helped: 'lite' }],
+      coach_impressions: [{ id: 'seen', message_id: 'S01', local_day: '2026-12-16' }],
+    };
+    from.mockImplementation((table: keyof typeof rows) => ({
+      select: () => ({ eq: (owner: string, value: string) => {
+        if (table in rows) {
+          expect(owner).toBe('user_id');
+          expect(value).toBe('alice');
+        }
+        return { order: () => ({ range: () => ({ data: rows[table] ?? [] }) }) };
+      } }),
+    }));
+    expect(await collectMyData('alice')).toMatchObject(rows);
+  });
+
   it('propagates read failures to avoid silently downloading an incomplete export', async () => {
     const error = new Error('Offline');
     from.mockReturnValue({ select: () => ({ eq: () => ({ order: () => ({ range: () => ({ error }) }) }) }) });

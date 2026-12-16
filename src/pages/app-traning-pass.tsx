@@ -1,3 +1,4 @@
+import { ProactiveCoach } from '@/components/coach/coach-card';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Check, ChevronLeft, Info, Loader2, Plus, Timer, Trash2, Trophy, X } from 'lucide-react';
 import { toast } from 'sonner';
@@ -294,6 +295,10 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
             <p className="font-semibold text-primary flex items-center gap-2 mb-1"><Trophy className="h-4 w-4" />Nya personliga rekord</p>
             <p className="text-sm text-primary/80">{summary.records.join(', ')}</p>
           </div>
+        )}
+        {draft?.payload && (
+          <ProactiveCoach date={draft.payload.logged_at} occurrence={summary.id}
+            event={{ kind: 'training', completed: draft.payload.completed_as_planned, setsSaved: draft.payload.sets.length > 0 }} />
         )}
         <Button className="w-full h-12 rounded-xl" onClick={() => router.replace('/app/traning')}>Klar</Button>
       </div>

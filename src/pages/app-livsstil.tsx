@@ -14,6 +14,7 @@ import { GLASS_ML, HABIT_SUGGESTIONS, MOOD_EMOJI, STRESS_LABELS } from '@/lib/li
 import { RoutineList } from '@/components/routines/routine-list';
 import { RoutineSettings } from '@/components/routines/routine-settings';
 import { MovementWeekCard } from '@/components/training/movement-week-card';
+import { ProactiveCoach, useCoachClock } from '@/components/coach/coach-card';
 import { toLocalDate } from '@/lib/dates';
 
 const today = () => toLocalDate();
@@ -21,7 +22,9 @@ const today = () => toLocalDate();
 export default function LifestylePage() {
   const router = useRouter();
   const params = useSearchParams();
-  const date = params.get('date') || today();
+  const clock = useCoachClock();
+  const date = params.get('date') || toLocalDate(clock);
+  const [completedWalk, setCompletedWalk] = useState<{ date: string; occurrence: number }>();
   const life = useLifestyle(date);
   const daily = useDailyData(date);
   const [newHabit, setNewHabit] = useState('');
@@ -53,13 +56,18 @@ export default function LifestylePage() {
         </div>
       </div>
 
+      <ProactiveCoach date={date} occurrence={completedWalk?.date === date ? completedWalk.occurrence : undefined}
+        event={completedWalk?.date === date ? { kind: 'logged', domain: 'routine', routineKey: 'walk' } : undefined} />
+
       <Card className="p-5 rounded-2xl mb-4 space-y-2">
         <div className="flex items-center justify-between gap-2">
           <h2 className="font-semibold">Mina rutiner</h2>
           {!editing && <Button variant="outline" className="min-h-11" disabled={life.loading} onClick={() => setEditing(true)}>Välj rutiner</Button>}
         </div>
         {editing && !life.loading ? <RoutineSettings life={life} onClose={() => setEditing(false)} /> :
-          <RoutineList life={life} foodLogged={daily.logEntries.length > 0} editable />}
+          <RoutineList life={life} foodLogged={daily.logEntries.length > 0} editable onCompleted={(key) => {
+            if (key === 'walk') setCompletedWalk({ date, occurrence: Date.now() });
+          }} />}
       </Card>
 
       <MovementWeekCard date={date} />

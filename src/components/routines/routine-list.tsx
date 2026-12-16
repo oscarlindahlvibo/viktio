@@ -2,10 +2,11 @@ import { Check } from 'lucide-react';
 import { useLifestyle } from '@/hooks/use-lifestyle';
 import { ROUTINE_CHECKINS, routineStatuses, type ManualRoutine } from '@/lib/routines';
 
-export function RoutineList({ life, foodLogged, editable = false }: {
+export function RoutineList({ life, foodLogged, editable = false, onCompleted }: {
   life: ReturnType<typeof useLifestyle>;
   foodLogged: boolean;
   editable?: boolean;
+  onCompleted?: (key: string) => void;
 }) {
   if (life.failed) return <p className="text-sm text-muted-foreground">Rutinerna kunde inte hämtas.</p>;
   if (life.loading) return null;
@@ -22,7 +23,10 @@ export function RoutineList({ life, foodLogged, editable = false }: {
             {editable && (habit || field) ? (
               <label className="flex w-full min-h-11 items-center gap-3">
                 <input type="checkbox" className="size-5 accent-primary" checked={done} disabled={life.saving}
-                  onChange={() => habit ? life.toggleHabit(key.slice(6)) : life.updateCheckin({ [field!]: !done })} />
+                  onChange={async () => {
+                    const saved = await (habit ? life.toggleHabit(key.slice(6)) : life.updateCheckin({ [field!]: !done }));
+                    if (saved && !done) onCompleted?.(key);
+                  }} />
                 {label}
               </label>
             ) : (
