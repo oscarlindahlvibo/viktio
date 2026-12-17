@@ -1,19 +1,11 @@
 import { Capacitor } from '@capacitor/core';
-import { Health } from '@capgo/capacitor-health';
+import { Health, type HealthDataType, type HealthSample } from '@capgo/capacitor-health';
+import { shiftLocalDate, toLocalDate } from '@/lib/dates';
+import { importWeights, summarizeHealthActivity, type HealthWindow } from '@/lib/health/import';
+import { healthPreferences, markHealthSynced } from '@/lib/health/preferences';
 import { supabase } from '@/lib/supabase/client';
-import { NO_ACTIVITY_BONUS } from '@/lib/activity';
 
-const CONNECTED_KEY = 'viktio.health.connected';
-const LAST_SYNC_KEY = 'viktio.health.lastSync';
-const SYNC_DAYS = 7;
-
-// The legacy step energy estimate covers steps above this baseline.
-export const STEP_BASELINE = 6000;
-const KCAL_PER_STEP_AT_75KG = 0.04;
-
-export function stepKcal(steps: number, weightKg: number): number {
-  return Math.round(Math.max(steps - STEP_BASELINE, 0) * KCAL_PER_STEP_AT_75KG * ((weightKg || 75) / 75));
-}
+export { stepKcal, STEP_BASELINE } from '@/lib/health/import';
 
 export const healthPlatformName = () => (Capacitor.getPlatform() === 'android' ? 'Health Connect' : 'Apple Hälsa');
 
@@ -26,107 +18,64 @@ export async function isHealthAvailable(): Promise<boolean> {
   }
 }
 
-export function isHealthConnected(): boolean {
-  try {
-    return localStorage.getItem(CONNECTED_KEY) === '1';
-  } catch {
-    return false;
-  }
+async function read(dataType: HealthDataType, range: HealthWindow): Promise<HealthSample[]> {
+  const limit = 20_000;
+  const { samples } = await Health.readSamples({ dataType, startDate: range.start, endDate: range.end, limit });
+  if (samples.length >= limit) throw new Error('För många hälsomätningar för en synkronisering.');
+  return samples;
 }
 
-export function lastHealthSync(): string | null {
-  try {
-    return localStorage.getItem(LAST_SYNC_KEY);
-  } catch {
-    return null;
-  }
+type SyncResult = { days: number; weights: number; missingPermission: boolean };
+const pending = new Map<string, Promise<SyncResult>>();
+
+export function syncHealth(userId: string, weightKg: number): Promise<SyncResult> {
+  const current = pending.get(userId);
+  if (current) return current;
+  const sync = importHealth(userId, weightKg).finally(() => pending.delete(userId));
+  pending.set(userId, sync);
+  return sync;
 }
 
-export async function connectHealth(): Promise<boolean> {
-  const status = await Health.requestAuthorization({ read: ['steps', 'weight'] });
-  // iOS never reveals denied read access, so treat the request itself as consent there.
-  const ok = Capacitor.getPlatform() === 'ios' || status.readAuthorized.includes('steps');
-  try {
-    localStorage.setItem(CONNECTED_KEY, ok ? '1' : '0');
-  } catch {
-    // ignore
-  }
-  return ok;
-}
+async function importHealth(userId: string, weightKg: number): Promise<SyncResult> {
+  const prefs = healthPreferences(userId);
+  const empty = { days: 0, weights: 0, missingPermission: false };
+  const types: HealthDataType[] = [];
+  if (prefs.steps) types.push('steps');
+  if (prefs.weight) types.push('weight');
+  if (prefs.activity) types.push('calories');
+  if (!types.length || !(await isHealthAvailable())) return empty;
 
-export function disconnectHealth() {
-  try {
-    localStorage.removeItem(CONNECTED_KEY);
-  } catch {
-    // ignore
-  }
-}
+  const readTypes = Capacitor.getPlatform() === 'android'
+    ? (await Health.checkAuthorization({ read: types })).readAuthorized
+    : types;
+  if (!readTypes.length) return { ...empty, missingPermission: true };
 
-const localDate = (iso: string) => {
-  const d = new Date(iso);
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-};
-
-// Pulls steps and weight for the last week into daily check-ins, activity rows and weight entries.
-export async function syncHealth(userId: string, weightKg: number): Promise<{ days: number; weights: number }> {
-  if (!isHealthConnected() || !(await isHealthAvailable())) return { days: 0, weights: 0 };
-
-  const start = new Date();
-  start.setHours(0, 0, 0, 0);
-  start.setDate(start.getDate() - (SYNC_DAYS - 1));
-  const range = { startDate: start.toISOString(), endDate: new Date().toISOString(), limit: 20000 };
-
-  const { samples: stepSamples } = await Health.readSamples({ dataType: 'steps', ...range });
-  const stepsByDay: Record<string, number> = {};
-  for (const s of stepSamples) stepsByDay[localDate(s.startDate)] = (stepsByDay[localDate(s.startDate)] || 0) + s.value;
-
-  const days = Object.keys(stepsByDay);
-  if (days.length > 0) {
-    await supabase.from('daily_checkins').upsert(
-      days.map((date) => ({ user_id: userId, date, steps: Math.round(stepsByDay[date]), updated_at: new Date().toISOString() })),
-      { onConflict: 'user_id,date' },
-    );
-    await supabase.from('activity_log').delete().eq('user_id', userId).eq('source', 'health_steps').in('logged_at', days);
-    const rows = days
-      .map((date) => {
-        const kcal = stepKcal(stepsByDay[date], weightKg);
-        return {
-          user_id: userId,
-          activity: `${Math.round(stepsByDay[date]).toLocaleString('sv-SE')} steg`,
-          duration_min: 0,
-          estimated_kcal: kcal,
-          bonus_points: NO_ACTIVITY_BONUS,
-          source: 'health_steps',
-          logged_at: date,
-        };
-      })
-      .filter((r) => r.estimated_kcal > 0);
-    if (rows.length > 0) await supabase.from('activity_log').insert(rows);
+  const now = new Date();
+  const start = new Date(`${shiftLocalDate(toLocalDate(now), -6)}T00:00:00`);
+  const range = { start: start.toISOString(), end: now.toISOString() };
+  const [steps, weights, energy] = await Promise.all([
+    readTypes.includes('steps') ? read('steps', range) : [],
+    readTypes.includes('weight') ? read('weight', range) : [],
+    readTypes.includes('calories') ? read('calories', range) : [],
+  ]);
+  const sessionParams = { p_user: userId, p_start: range.start, p_end: range.end };
+  let sessions: HealthWindow[] = [];
+  if (steps.length || energy.length) {
+    const { data, error } = await supabase.rpc('health_session_windows', sessionParams);
+    if (error) throw error;
+    sessions = data;
   }
 
-  const { samples: weightSamples } = await Health.readSamples({ dataType: 'weight', ...range, limit: 50 });
-  let weights = 0;
-  if (weightSamples.length > 0) {
-    const { data: existing } = await supabase
-      .from('weight_entries')
-      .select('logged_at')
-      .eq('user_id', userId)
-      .eq('source', 'health')
-      .gte('logged_at', range.startDate);
-    const seen = new Set((existing ?? []).map((e) => new Date(e.logged_at).toISOString()));
-    const fresh = weightSamples.filter((w) => !seen.has(new Date(w.startDate).toISOString()));
-    if (fresh.length > 0) {
-      await supabase.from('weight_entries').insert(
-        fresh.map((w) => ({ user_id: userId, weight_kg: Math.round(w.value * 10) / 10, logged_at: w.startDate, source: 'health' })),
-      );
-      weights = fresh.length;
-    }
+  const current = healthPreferences(userId);
+  const days = summarizeHealthActivity(range, current.steps ? steps : [], current.activity ? energy : [], sessions, weightKg);
+  const weightEntries = importWeights(current.weight ? weights : []);
+  if (days.length || weightEntries.length) {
+    const { data, error: saveError } = await supabase.rpc('save_health_import', {
+      ...sessionParams, p_sessions: sessions, p_days: days, p_weights: weightEntries,
+    });
+    if (saveError) throw saveError;
+    markHealthSynced(userId);
+    return { days: days.length, weights: data, missingPermission: readTypes.length < types.length };
   }
-
-  try {
-    localStorage.setItem(LAST_SYNC_KEY, new Date().toISOString());
-  } catch {
-    // ignore
-  }
-  return { days: days.length, weights };
+  return { ...empty, missingPermission: readTypes.length < types.length };
 }
