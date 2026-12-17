@@ -1,0 +1,1402 @@
+[
+ {
+  "nr": 1,
+  "slug": "kottbullar-potatismos",
+  "name": "Köttbullar med potatismos och lingon",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 2,
+  "slug": "pannbiff-lok",
+  "name": "Pannbiff med stekt lök och kokt potatis",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 3,
+  "slug": "janssons-frestelse",
+  "name": "Janssons frestelse",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 4,
+  "slug": "pytt-i-panna",
+  "name": "Pytt i panna med stekt ägg och rödbetor",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 5,
+  "slug": "raggmunk-flask",
+  "name": "Raggmunk med fläsk och lingon",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 6,
+  "slug": "potatisbullar",
+  "name": "Potatisbullar med lingon",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 7,
+  "slug": "kalops",
+  "name": "Kalops med kokt potatis och rödbetor",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 8,
+  "slug": "dillkott",
+  "name": "Dillkött med kokt potatis",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 9,
+  "slug": "kalpudding",
+  "name": "Kålpudding med gräddsås och lingon",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 10,
+  "slug": "kaldolmar",
+  "name": "Kåldolmar med gräddsås",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 11,
+  "slug": "stekt-stromming",
+  "name": "Stekt strömming med potatismos",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 12,
+  "slug": "inlagd-sill-potatis",
+  "name": "Inlagd sill med färskpotatis och gräddfil",
+  "category": "husman",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 13,
+  "slug": "laxpudding",
+  "name": "Laxpudding med skirat smör",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 14,
+  "slug": "fiskgratang",
+  "name": "Fiskgratäng med potatismos",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 15,
+  "slug": "kokt-torsk-aggsas",
+  "name": "Kokt torsk med äggsås och potatis",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 16,
+  "slug": "kroppkakor",
+  "name": "Kroppkakor med lingon",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 17,
+  "slug": "palt",
+  "name": "Pitepalt med fläsk",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 18,
+  "slug": "artsoppa-flask",
+  "name": "Ärtsoppa med fläsk",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 19,
+  "slug": "pannkakor",
+  "name": "Pannkakor med sylt",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 20,
+  "slug": "ugnspannkaka-flask",
+  "name": "Ugnspannkaka med fläsk",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 21,
+  "slug": "flaskpannkaka",
+  "name": "Fläskpannkaka med lingon",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 22,
+  "slug": "falukorv-stuvade-makaroner",
+  "name": "Stekt falukorv med stuvade makaroner",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 23,
+  "slug": "korv-stroganoff",
+  "name": "Korv Stroganoff med ris",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 24,
+  "slug": "biff-stroganoff",
+  "name": "Biff Stroganoff med ris",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 25,
+  "slug": "flygande-jakob",
+  "name": "Flygande Jakob",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 26,
+  "slug": "wallenbergare",
+  "name": "Wallenbergare med potatismos och ärtor",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 27,
+  "slug": "biff-a-la-lindstrom",
+  "name": "Biff à la Lindström",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 28,
+  "slug": "sjomansbiff",
+  "name": "Sjömansbiff",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 29,
+  "slug": "flasklagg-rotmos",
+  "name": "Rotmos med fläsklägg",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 30,
+  "slug": "kokt-flaskkorv-rotmos",
+  "name": "Kokt fläskkorv med rotmos",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 31,
+  "slug": "leverbiff",
+  "name": "Leverbiff med lök och lingon",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 32,
+  "slug": "stekt-flask-loksas",
+  "name": "Stekt fläsk med löksås och potatis",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 33,
+  "slug": "skomakarlada",
+  "name": "Skomakarlåda",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 34,
+  "slug": "hackebiff",
+  "name": "Hackebiff med lök och gräddsås",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 35,
+  "slug": "lammstek-potatis",
+  "name": "Ugnsstekt lammstek med potatis och gräddsås",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 36,
+  "slug": "fiskbullar-hummersas",
+  "name": "Fiskbullar i hummersås med ris",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 37,
+  "slug": "lutfisk",
+  "name": "Lutfisk med vit sås, ärtor och potatis",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 38,
+  "slug": "gravad-lax-hovmastarsas",
+  "name": "Gravad lax med hovmästarsås och potatis",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 39,
+  "slug": "kokt-lax-dillsas",
+  "name": "Kokt lax med dillsås",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 40,
+  "slug": "ugnsbakad-lax-romsas",
+  "name": "Ugnsbakad lax med romsås",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 41,
+  "slug": "fiskpinnar-potatismos",
+  "name": "Fiskpinnar med potatismos",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 42,
+  "slug": "kycklinggryta-curry",
+  "name": "Kyckling i currysås med ris",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 43,
+  "slug": "kassler-ananas",
+  "name": "Ugnsbakad kassler med ananas och ris",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 44,
+  "slug": "oxjarpar",
+  "name": "Oxjärpar med gräddsås",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 45,
+  "slug": "kottfarslimpa",
+  "name": "Köttfärslimpa med gräddsås och potatis",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 46,
+  "slug": "slottsstek",
+  "name": "Slottsstek med gräddsås",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 47,
+  "slug": "renskav",
+  "name": "Renskav med potatismos och lingon",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 48,
+  "slug": "alggryta",
+  "name": "Älggryta med svamp",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 49,
+  "slug": "stuvad-spenat-agg",
+  "name": "Stuvad spenat med ägghalvor och potatis",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 50,
+  "slug": "kalsoppa-frikadeller",
+  "name": "Kålsoppa med frikadeller",
+  "category": "soppa",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 51,
+  "slug": "kottsoppa",
+  "name": "Köttsoppa med rotfrukter",
+  "category": "soppa",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 52,
+  "slug": "nasselsoppa",
+  "name": "Nässelsoppa med ägghalvor",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 53,
+  "slug": "spenatsoppa",
+  "name": "Spenatsoppa med ägg",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 54,
+  "slug": "gronsakssoppa",
+  "name": "Grönsakssoppa med bönor",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 55,
+  "slug": "potatis-purjolokssoppa",
+  "name": "Potatis- och purjolökssoppa",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 56,
+  "slug": "fisksoppa",
+  "name": "Fisksoppa med räkor och saffran",
+  "category": "soppa",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 57,
+  "slug": "kycklingsoppa",
+  "name": "Kycklingsoppa med grönsaker",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 58,
+  "slug": "tomatsoppa",
+  "name": "Tomatsoppa med vita bönor",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 59,
+  "slug": "morotssoppa-ingefara",
+  "name": "Morotssoppa med ingefära",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 60,
+  "slug": "svampsoppa",
+  "name": "Svampsoppa",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 61,
+  "slug": "blomkalssoppa",
+  "name": "Blomkålssoppa",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 62,
+  "slug": "gulasch-soppa",
+  "name": "Gulaschsoppa",
+  "category": "soppa",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 63,
+  "slug": "minestrone",
+  "name": "Minestrone",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 64,
+  "slug": "kikartsoppa",
+  "name": "Kikärtssoppa med spenat",
+  "category": "soppa",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 65,
+  "slug": "spaghetti-bolognese",
+  "name": "Spaghetti bolognese",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 66,
+  "slug": "lasagne",
+  "name": "Lasagne",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 67,
+  "slug": "tacos",
+  "name": "Tacos med köttfärs",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 68,
+  "slug": "kycklingtacos",
+  "name": "Tacos med kyckling och bönor",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 69,
+  "slug": "chili-con-carne",
+  "name": "Chili con carne med ris",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 70,
+  "slug": "pasta-carbonara",
+  "name": "Pasta carbonara",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 71,
+  "slug": "pasta-pesto-kyckling",
+  "name": "Pasta med kyckling och pesto",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 72,
+  "slug": "pasta-laxsas",
+  "name": "Pasta med laxsås",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 73,
+  "slug": "pasta-skagen",
+  "name": "Pasta med räksås",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 74,
+  "slug": "makaronilada",
+  "name": "Makaronilåda",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 75,
+  "slug": "ost-och-skinkpaj",
+  "name": "Ost- och skinkpaj",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 76,
+  "slug": "broccolipaj",
+  "name": "Broccolipaj",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 77,
+  "slug": "quiche-lorraine",
+  "name": "Quiche Lorraine",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 78,
+  "slug": "pizza-skinka",
+  "name": "Hemgjord pizza med skinka",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 79,
+  "slug": "pizza-margherita",
+  "name": "Pizza margherita",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 80,
+  "slug": "hamburgare",
+  "name": "Hamburgare med pommes",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 81,
+  "slug": "kycklingklubbor-ugn",
+  "name": "Ugnsstekta kycklingklubbor med rotfrukter",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 82,
+  "slug": "helstekt-kyckling",
+  "name": "Helstekt kyckling med potatis och sallad",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 83,
+  "slug": "kycklingfile-gratang",
+  "name": "Kycklingfilé i ugn med fetaost och tomat",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 84,
+  "slug": "kyckling-fajitas",
+  "name": "Kycklingfajitas",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 85,
+  "slug": "kyckling-wok",
+  "name": "Wok med kyckling och grönsaker",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 86,
+  "slug": "nudlar-biff",
+  "name": "Nudlar med biff och broccoli",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 87,
+  "slug": "pad-thai",
+  "name": "Pad thai med räkor",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 88,
+  "slug": "fried-rice",
+  "name": "Stekt ris med ägg och grönsaker",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 89,
+  "slug": "butter-chicken",
+  "name": "Butter chicken med ris",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 90,
+  "slug": "kyckling-tikka",
+  "name": "Kyckling tikka masala med ris",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 91,
+  "slug": "gron-curry",
+  "name": "Grön curry med kyckling",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 92,
+  "slug": "rod-curry-rakor",
+  "name": "Röd curry med räkor",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 93,
+  "slug": "kyckling-satay",
+  "name": "Kycklingspett med jordnötssås",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 94,
+  "slug": "gyros-tallrik",
+  "name": "Gyrostallrik med tzatziki",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 95,
+  "slug": "kebabtallrik",
+  "name": "Kebabtallrik med vitlökssås",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 96,
+  "slug": "falafel-tallrik",
+  "name": "Falafeltallrik med hummus",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 97,
+  "slug": "moussaka",
+  "name": "Moussaka",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 98,
+  "slug": "pulled-pork",
+  "name": "Pulled pork med coleslaw",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 99,
+  "slug": "flaskfile-gorgonzola",
+  "name": "Fläskfilé med gorgonzolasås",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 100,
+  "slug": "flaskfile-svampsas",
+  "name": "Fläskfilé med svampsås och potatis",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 101,
+  "slug": "flaskkotlett-apple",
+  "name": "Fläskkotlett med äpple och lök",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 102,
+  "slug": "entrecote-bearnaise",
+  "name": "Entrecôte med bearnaisesås och klyftpotatis",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 103,
+  "slug": "kottfarssas-pasta",
+  "name": "Pasta med köttfärssås och grönsaker",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 104,
+  "slug": "kottfarsgratang",
+  "name": "Köttfärsgratäng med potatis",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 105,
+  "slug": "fylld-paprika",
+  "name": "Fyllda paprikor med köttfärs och ris",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 106,
+  "slug": "shepherds-pie",
+  "name": "Köttfärspaj med potatismos",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 107,
+  "slug": "lax-ugn-citron",
+  "name": "Ugnsbakad lax med citron och potatis",
+  "category": "fisk",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 108,
+  "slug": "lax-teriyaki",
+  "name": "Teriyakilax med ris och broccoli",
+  "category": "fisk",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 109,
+  "slug": "torsk-ugn-tomat",
+  "name": "Torsk i ugn med tomat och oliver",
+  "category": "fisk",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 110,
+  "slug": "torskrygg-brynt-smor",
+  "name": "Torskrygg med brynt smör och pepparrot",
+  "category": "fisk",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 111,
+  "slug": "fiskgryta",
+  "name": "Fiskgryta med tomat och fänkål",
+  "category": "fisk",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 112,
+  "slug": "sej-panerad",
+  "name": "Panerad sej med remouladsås",
+  "category": "fisk",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 113,
+  "slug": "rakor-vitlok",
+  "name": "Vitlöksräkor med ris",
+  "category": "fisk",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 114,
+  "slug": "musslor-vitt-vin",
+  "name": "Musslor i vitt vin",
+  "category": "fisk",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 115,
+  "slug": "tonfisksallad",
+  "name": "Tonfisksallad",
+  "category": "sallad",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 116,
+  "slug": "laxsallad",
+  "name": "Sallad med varmrökt lax",
+  "category": "sallad",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 117,
+  "slug": "kycklingsallad",
+  "name": "Kycklingsallad med caesardressing",
+  "category": "sallad",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 118,
+  "slug": "grekisk-sallad",
+  "name": "Grekisk sallad",
+  "category": "sallad",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 119,
+  "slug": "pastasallad",
+  "name": "Pastasallad med kyckling",
+  "category": "sallad",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 120,
+  "slug": "quinoasallad",
+  "name": "Quinoasallad med halloumi",
+  "category": "sallad",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 121,
+  "slug": "linssallad",
+  "name": "Linssallad med fetaost",
+  "category": "sallad",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 122,
+  "slug": "rakmacka",
+  "name": "Räksmörgås",
+  "category": "husman",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 123,
+  "slug": "skagenrora-toast",
+  "name": "Toast Skagen",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 124,
+  "slug": "smorgastarta",
+  "name": "Smörgåstårta",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 125,
+  "slug": "gubbrora",
+  "name": "Gubbröra på knäckebröd",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 126,
+  "slug": "sillsallad",
+  "name": "Sillsallad",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 127,
+  "slug": "rodbetssallad",
+  "name": "Rödbetssallad",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 128,
+  "slug": "potatissallad",
+  "name": "Potatissallad",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 129,
+  "slug": "coleslaw",
+  "name": "Coleslaw",
+  "category": "sallad",
+  "meal_type": "any"
+ },
+ {
+  "nr": 130,
+  "slug": "vegetarisk-chili",
+  "name": "Vegetarisk chili",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 131,
+  "slug": "linsgryta",
+  "name": "Linsgryta med kokosmjölk",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 132,
+  "slug": "rod-linssoppa",
+  "name": "Röd linssoppa",
+  "category": "vegetariskt",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 133,
+  "slug": "kikartscurry",
+  "name": "Kikärtscurry med spenat",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 134,
+  "slug": "vegetarisk-lasagne",
+  "name": "Vegetarisk lasagne",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 135,
+  "slug": "halloumi-tallrik",
+  "name": "Halloumi med bulgur och grönsaker",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 136,
+  "slug": "svamprisotto",
+  "name": "Svamprisotto",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 137,
+  "slug": "gronsaksbiffar",
+  "name": "Grönsaksbiffar med yoghurtsås",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 138,
+  "slug": "bonbiffar",
+  "name": "Bönbiffar med potatisklyftor",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 139,
+  "slug": "shakshuka",
+  "name": "Shakshuka",
+  "category": "vegetariskt",
+  "meal_type": "any"
+ },
+ {
+  "nr": 140,
+  "slug": "omelett",
+  "name": "Omelett med grönsaker",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 141,
+  "slug": "aggrora-toast",
+  "name": "Äggröra på rågbröd",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 142,
+  "slug": "havregrynsgrot",
+  "name": "Havregrynsgröt med bär",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 143,
+  "slug": "risgrynsgrot",
+  "name": "Risgrynsgröt",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 144,
+  "slug": "mannagrynsgrot",
+  "name": "Mannagrynsgröt",
+  "category": "husman",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 145,
+  "slug": "overnight-oats",
+  "name": "Overnight oats",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 146,
+  "slug": "yoghurt-musli",
+  "name": "Yoghurt med müsli och bär",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 147,
+  "slug": "kvarg-bar",
+  "name": "Kvarg med bär och nötter",
+  "category": "frukost",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 148,
+  "slug": "smoothie-bar",
+  "name": "Bärsmoothie",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 149,
+  "slug": "fullkornsmacka-ost",
+  "name": "Fullkornsmacka med ost och grönsaker",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 150,
+  "slug": "avokadomacka",
+  "name": "Avokadomacka med ägg",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 151,
+  "slug": "amerikanska-pannkakor",
+  "name": "Amerikanska pannkakor med bär",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 152,
+  "slug": "fil-flingor",
+  "name": "Filmjölk med flingor",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 153,
+  "slug": "chiapudding",
+  "name": "Chiapudding",
+  "category": "frukost",
+  "meal_type": "breakfast"
+ },
+ {
+  "nr": 154,
+  "slug": "kesomacka",
+  "name": "Knäckebröd med keso och tomat",
+  "category": "mellanmal",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 155,
+  "slug": "hummus-gronsaker",
+  "name": "Hummus med grönsaksstavar",
+  "category": "mellanmal",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 156,
+  "slug": "dadelbollar",
+  "name": "Dadelbollar",
+  "category": "mellanmal",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 157,
+  "slug": "banan-jordnotssmor",
+  "name": "Banan med jordnötssmör",
+  "category": "mellanmal",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 158,
+  "slug": "kanelbulle",
+  "name": "Kanelbullar",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 159,
+  "slug": "kardemummabulle",
+  "name": "Kardemummabullar",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 160,
+  "slug": "sockerkaka",
+  "name": "Sockerkaka",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 161,
+  "slug": "kladdkaka",
+  "name": "Kladdkaka",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 162,
+  "slug": "appelkaka",
+  "name": "Äppelkaka med vaniljsås",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 163,
+  "slug": "appelpaj",
+  "name": "Äppelpaj",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 164,
+  "slug": "blabarspaj",
+  "name": "Blåbärspaj",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 165,
+  "slug": "rabarberpaj",
+  "name": "Rabarberpaj",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 166,
+  "slug": "chokladbollar",
+  "name": "Chokladbollar",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 167,
+  "slug": "semla",
+  "name": "Semla",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 168,
+  "slug": "prinsesstarta",
+  "name": "Prinsesstårta",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 169,
+  "slug": "morotskaka",
+  "name": "Morotskaka",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 170,
+  "slug": "vafflor",
+  "name": "Våfflor med sylt och grädde",
+  "category": "husman",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 171,
+  "slug": "skorpor",
+  "name": "Skorpor",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 172,
+  "slug": "lussekatter",
+  "name": "Lussekatter",
+  "category": "bakat",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 173,
+  "slug": "julskinka",
+  "name": "Julskinka med senap",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 174,
+  "slug": "prinskorv",
+  "name": "Prinskorv",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 175,
+  "slug": "revbensspjall",
+  "name": "Revbensspjäll",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 176,
+  "slug": "rodkal",
+  "name": "Rödkål",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 177,
+  "slug": "brunkal",
+  "name": "Brunkål",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 178,
+  "slug": "gronkal",
+  "name": "Långkål",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 179,
+  "slug": "agghalvor-rakor",
+  "name": "Ägghalvor med räkor",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 180,
+  "slug": "gravlax",
+  "name": "Gravlax",
+  "category": "husman",
+  "meal_type": "any"
+ },
+ {
+  "nr": 181,
+  "slug": "ostkaka",
+  "name": "Småländsk ostkaka med sylt",
+  "category": "husman",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 182,
+  "slug": "pannkakstarta",
+  "name": "Pannkakstårta",
+  "category": "husman",
+  "meal_type": "snack"
+ },
+ {
+  "nr": 183,
+  "slug": "tunnbrodsrulle",
+  "name": "Tunnbrödsrulle",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 184,
+  "slug": "polsa",
+  "name": "Pölsa med rödbetor",
+  "category": "husman",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 185,
+  "slug": "kycklingpytt",
+  "name": "Kycklingpytt",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 186,
+  "slug": "laxpasta-spenat",
+  "name": "Pasta med lax och spenat",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 187,
+  "slug": "fiskburgare",
+  "name": "Fiskburgare",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 188,
+  "slug": "kycklingburgare",
+  "name": "Kycklingburgare",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 189,
+  "slug": "halloumiburgare",
+  "name": "Halloumiburgare",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 190,
+  "slug": "kyckling-ris-gryta",
+  "name": "Kycklinggryta med paprika och ris",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 191,
+  "slug": "kycklingnuggets",
+  "name": "Kycklingnuggets med klyftpotatis",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 192,
+  "slug": "torsk-spenat-ugn",
+  "name": "Torsk med spenat och ägg i ugn",
+  "category": "fisk",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 193,
+  "slug": "risotto-kyckling",
+  "name": "Kycklingrisotto",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 194,
+  "slug": "gnocchi-tomat",
+  "name": "Gnocchi med tomatsås och mozzarella",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 195,
+  "slug": "tortellini-gratang",
+  "name": "Tortellinigratäng",
+  "category": "vegetariskt",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 196,
+  "slug": "sushi-bowl",
+  "name": "Pokébowl med lax",
+  "category": "fisk",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 197,
+  "slug": "burrito-bowl",
+  "name": "Burritobowl med kyckling",
+  "category": "vardag",
+  "meal_type": "lunch"
+ },
+ {
+  "nr": 198,
+  "slug": "nasi-goreng",
+  "name": "Nasi goreng",
+  "category": "vardag",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 199,
+  "slug": "pho",
+  "name": "Pho med nötkött",
+  "category": "soppa",
+  "meal_type": "dinner"
+ },
+ {
+  "nr": 200,
+  "slug": "ramen",
+  "name": "Ramen med kyckling och ägg",
+  "category": "soppa",
+  "meal_type": "dinner"
+ }
+]
