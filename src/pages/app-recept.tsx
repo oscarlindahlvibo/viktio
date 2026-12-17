@@ -19,14 +19,26 @@ const FILTERS = [
   { key: 'all', label: 'Alla' },
   { key: 'husman', label: 'Husman' },
   { key: 'vardag', label: 'Vardag' },
-  { key: 'soppa', label: 'Soppa' },
   { key: 'fisk', label: 'Fisk' },
   { key: 'vegetariskt', label: 'Vegetariskt' },
+  { key: 'soppa', label: 'Soppa' },
   { key: 'sallad', label: 'Sallad' },
-  { key: 'frukost', label: 'Frukost' },
+  { key: 'frukost', label: 'Frukost & gröt' },
+  { key: 'buffe', label: 'Buffé & smått' },
   { key: 'mellanmal', label: 'Mellanmål' },
-  { key: 'bakat', label: 'Bakat' },
+  { key: 'bakat', label: 'Bakat & dessert' },
 ];
+
+/** Meals first, then breakfast, buffet dishes, snacks and baking, so one cookie never outranks a dinner. */
+function mealRank(recipe: CatalogRecipe, classic?: CatalogRecipe) {
+  const category = recipe.category ?? classic?.category;
+  if (category === 'bakat') return 4;
+  if (category === 'mellanmal') return 3;
+  if (category === 'buffe') return 2;
+  if (category === 'frukost') return 1;
+  if (category) return 0;
+  return recipe.meal_type === 'snack' ? 3 : recipe.meal_type === 'breakfast' ? 1 : 0;
+}
 
 const SORTS = [
   { key: 'points_asc', label: 'Lägst poäng' },
@@ -58,6 +70,7 @@ export default function RecipesPage() {
     supabase
       .from('recipes')
       .select('*')
+      .neq('visibility', 'hidden')
       .order('created_at', { ascending: false })
       .order('id')
       .then(({ data, error }) => {
@@ -78,7 +91,9 @@ export default function RecipesPage() {
       && (!term || [recipe.name, classic?.name].some((name) => name?.toLocaleLowerCase('sv-SE').includes(term)))
     ));
 
-    result.sort(({ recipe: a }, { recipe: b }) => {
+    result.sort(({ recipe: a, classic: ac }, { recipe: b, classic: bc }) => {
+      const byMeal = sort === 'name_asc' ? 0 : mealRank(a, ac) - mealRank(b, bc);
+      if (byMeal) return byMeal;
       switch (sort) {
         case 'points_asc':
           return (pointsPerPortion(a) ?? Infinity) - (pointsPerPortion(b) ?? Infinity)
@@ -203,6 +218,7 @@ export default function RecipesPage() {
           <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
             {filtered.map(({ recipe, classic }) => {
               const points = pointsPerPortion(recipe);
+              const classicPoints = classic ? pointsPerPortion(classic) : null;
               const totalTime = (recipe.prep_time_min ?? 0) + (recipe.cook_time_min ?? 0);
               return (
                 <article key={recipe.id} className="relative min-w-0 rounded-3xl bg-card shadow-card">
@@ -215,9 +231,20 @@ export default function RecipesPage() {
                       <h2 className="break-words font-semibold leading-snug">{recipe.name}</h2>
                       <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
                         {!pointsPaused && (
-                          <span className="rounded-full bg-brand-soft px-2 py-0.5 font-medium text-foreground">
-                            {points === null ? 'Okända poäng' : `${formatPoints(points)} poäng per portion`}
-                          </span>
+                          classic ? (
+                            <span className="flex items-center gap-1.5">
+                              <span className="rounded-full bg-brand-soft px-2 py-0.5 font-medium text-foreground">
+                                Nyttigare {points === null ? '–' : formatPoints(points)} p
+                              </span>
+                              <span className="rounded-full bg-muted px-2 py-0.5 font-medium">
+                                Original {classicPoints === null ? '–' : formatPoints(classicPoints)} p
+                              </span>
+                            </span>
+                          ) : (
+                            <span className="rounded-full bg-brand-soft px-2 py-0.5 font-medium text-foreground">
+                              {points === null ? 'Okända poäng' : `${formatPoints(points)} poäng per portion`}
+                            </span>
+                          )
                         )}
                         <span className="flex items-center gap-1">
                           <Clock className="h-3.5 w-3.5" aria-hidden="true" />

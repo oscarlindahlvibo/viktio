@@ -10,7 +10,9 @@ import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
 import type { RecipeIngredient } from '@/lib/types';
 import { RecipeImage } from '@/components/recipe/recipe-image';
-import { isLighterVariant, pointsPerPortion, variantComparison, type CatalogRecipe } from '@/components/recipe/recipe-variants';
+import { isLighterVariant, pointsPerPortion, type CatalogRecipe } from '@/components/recipe/recipe-variants';
+import { VariantSwitch, variantLabel } from '@/components/recipe/variant-switch';
+import { householdMeasure } from '@/lib/household-measures';
 import { formatPoints } from '@/lib/points';
 import { ChevronLeft, Clock, Users, Flame, AlertTriangle, ExternalLink, Plus, Minus } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -150,7 +152,6 @@ function RecipeDetail({ recipeId }: { recipeId: string }) {
   const selectedKind = recipe.variant_kind === 'lighter' ? 'lighter' : 'classic';
   const classic = selectedKind === 'classic' ? recipe : counterpart;
   const lighter = selectedKind === 'lighter' ? recipe : counterpart;
-  const comparison = !pointsPaused && classic && lighter ? variantComparison(classic, lighter) : null;
   const lighterSummary = lighter?.lighter_summary?.trim() || classic?.lighter_summary?.trim();
   const steps = recipe.steps?.filter((step) => step.trim()) ?? [];
 
@@ -175,31 +176,27 @@ function RecipeDetail({ recipeId }: { recipeId: string }) {
 
         <div className="px-4 pt-6 md:px-6">
           <h1 className="mb-3 text-title font-semibold tracking-tight">{recipe.name}</h1>
+          {classic && lighter && (
+            <section aria-label="Receptversioner" className="mb-4 space-y-3">
+              <VariantSwitch classic={classic} lighter={lighter} selected={selectedKind}
+                pointsPaused={pointsPaused} disabled={adding}
+                onSelect={(variant) => router.replace(withLogContext(`/app/recept/${variant.id}`, context))} />
+              {lighterSummary && (
+                <p className={`rounded-2xl p-3 text-sm ${selectedKind === 'lighter' ? 'bg-brand-soft text-foreground' : 'bg-muted text-muted-foreground'}`}>
+                  <span className="font-semibold text-foreground">
+                    {selectedKind === 'lighter' ? 'Så har den gjorts nyttigare: ' : 'I den nyttigare versionen: '}
+                  </span>
+                  {lighterSummary}
+                </p>
+              )}
+              {user && !pointsPaused && <p className="text-xs text-muted-foreground">Poängen på knapparna är receptens grundvärden.</p>}
+            </section>
+          )}
           {!pointsPaused && (
             <p className="mb-3 inline-block rounded-full bg-brand-soft px-3 py-1 text-sm font-semibold text-foreground">
+              {classic && lighter && <span className="font-normal">{variantLabel(recipe)}: </span>}
               {pointsUnknown ? 'Okända poäng' : `${formatPoints(displayedPoints)} poäng per portion`}
             </p>
-          )}
-          {((classic && lighter) || lighterSummary) && (
-            <section aria-label="Receptvarianter" className="mb-4 space-y-3 rounded-3xl bg-card p-4 shadow-card">
-              {classic && lighter && <div role="group" aria-label="Välj variant" className="flex gap-1 rounded-xl bg-muted p-1">
-                {([
-                  { kind: 'lighter', label: 'Lättare', variant: lighter },
-                  { kind: 'classic', label: 'Klassisk', variant: classic },
-                ] as const).map(({ kind, label, variant }) => (
-                  <button key={kind} type="button" aria-pressed={kind === selectedKind} disabled={adding}
-                    className={`min-h-11 flex-1 rounded-lg px-3 text-sm font-medium ${kind === selectedKind
-                      ? 'bg-surface text-brand shadow-sm' : 'text-muted-foreground'}`}
-                    onClick={() => {
-                      if (variant.id !== recipeId) router.replace(withLogContext(`/app/recept/${variant.id}`, context));
-                    }}>
-                    {label}
-                  </button>
-                ))}
-              </div>}
-              {comparison && <p className="text-sm font-medium">{comparison}{user && <span className="block text-xs font-normal text-muted-foreground">Receptens grundvärden</span>}</p>}
-              {lighterSummary && <p className="text-sm text-muted-foreground">{lighterSummary}</p>}
-            </section>
           )}
           {/* Meta info */}
           <div className="mb-4 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
@@ -219,7 +216,7 @@ function RecipeDetail({ recipeId }: { recipeId: string }) {
           </div>
 
           {/* Tags */}
-          {recipe.tags && recipe.tags.length > 0 && (
+          {!recipe.slug && recipe.tags && recipe.tags.length > 0 && (
             <div className="flex flex-wrap gap-2 mb-4">
               {recipe.tags.map((tag) => (
                 <span key={tag} className="px-2 py-1 rounded-full bg-muted text-xs font-medium">
@@ -277,6 +274,7 @@ function RecipeDetail({ recipeId }: { recipeId: string }) {
                 const chosen = personal?.ingredients.find(i => i.id === ing.id);
                 const scaledWeight = (chosen?.weight_g ?? ing.weight_g ?? 0) * scalingFactor;
                 const scaledPoints = chosen ? chosen.points == null ? null : chosen.points * scalingFactor : ing.points * scalingFactor;
+                const measure = recipe.slug ? householdMeasure(ing.raw_text ?? '', scalingFactor) : null;
                 if (!(chosen?.food_id ?? ing.food_id) && isSectionHeading(ing.raw_text ?? '')) {
                   return (
                     <h3 key={ing.id} className="pt-3 text-sm font-semibold text-muted-foreground">
@@ -290,7 +288,9 @@ function RecipeDetail({ recipeId }: { recipeId: string }) {
                     className="flex flex-wrap items-center justify-between p-3 rounded-xl bg-card border border-border"
                   >
                     <div className="flex-1">
-                      <p className="text-sm font-medium">{ing.raw_text || 'Okänd ingrediens'}</p>
+                      <p className="text-sm font-medium">{measure
+                        ? <><span className="font-semibold">{measure.amount}</span> {measure.name}</>
+                        : ing.raw_text || 'Okänd ingrediens'}</p>
                       <p className="text-xs text-muted-foreground">Vald vara: {chosen?.food_name ?? ing.food?.name ?? 'Ingen matchning'}{chosen?.corrected ? ' • Din rättning' : ''}</p>
                       <p className="text-xs text-muted-foreground">
                         {scaledWeight > 0 ? `${Math.round(scaledWeight)} g` : 'Räknas inte'}
