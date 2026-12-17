@@ -1,0 +1,37 @@
+{
+  "slug": "militarpress",
+  "name": "Militärpress",
+  "category": "strength",
+  "muscle_group": "Axlar",
+  "primary_muscles": [
+    "Främre axlar",
+    "Mellersta axlar"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Kappmuskeln"
+  ],
+  "equipment": [
+    "Skivstång"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En skivstång pressas från främre axlarna till rakt över kroppen.",
+  "instructions": [
+    "Greppa något bredare än axlarna och ställ fötterna under höfterna.",
+    "För huvudet lätt bakåt när stången passerar ansiktet.",
+    "Avsluta med stången över mitten av foten och sänk till axlarna."
+  ],
+  "common_mistakes": [
+    "Knäna skjuter ifrån under en strikt press.",
+    "Revbenen lyfts så att ländryggen svankar."
+  ],
+  "easier_variant": "slug:axelpress",
+  "harder_variant": "Pausa lätt vid axlarna mellan repetitionerna.",
+  "source_exercise_id": "Standing_Military_Press",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

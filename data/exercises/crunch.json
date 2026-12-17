@@ -1,0 +1,36 @@
+{
+  "slug": "crunch",
+  "name": "Crunch",
+  "category": "core",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Raka magmuskeln",
+    "Djupa magmuskler"
+  ],
+  "secondary_muscles": [
+    "Sneda magmuskler"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 2.8,
+  "met_code": "02024",
+  "description": "Magmusklerna rullar upp bröstkorgen en liten bit från golvet.",
+  "instructions": [
+    "Ligg på rygg med böjda knän och huvudet vilande.",
+    "Andas ut och lyft skulderbladen genom att föra revbenen mot bäckenet.",
+    "Sänk långsamt tills skuldrorna vilar."
+  ],
+  "common_mistakes": [
+    "Händerna drar upp huvudet.",
+    "Hela överkroppen svingas upp från golvet."
+  ],
+  "easier_variant": "Lyft bara huvudet och övre skuldrorna med stöd för nacken.",
+  "harder_variant": "slug:crunch-kabel",
+  "source_exercise_id": "Crunches",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

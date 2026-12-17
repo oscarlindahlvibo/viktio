@@ -1,0 +1,36 @@
+{
+  "slug": "triceps-pushdown",
+  "name": "Triceps pushdown",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Främre axlar",
+    "Bröst"
+  ],
+  "equipment": [
+    "Kabelmaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Triceps sträcker armbågarna mot ett motstånd uppifrån.",
+  "instructions": [
+    "Greppa en stång eller ett rep i kabelns övre fäste.",
+    "Håll överarmarna stilla vid sidorna och pressa ned händerna.",
+    "Låt armbågarna böjas tillbaka utan att tappa skuldrornas läge."
+  ],
+  "common_mistakes": [
+    "Armbågarna vandrar fram för varje repetition.",
+    "Överkroppen faller ned över handtaget."
+  ],
+  "easier_variant": "Välj lägre motstånd och en rak stång.",
+  "harder_variant": "slug:triceps-enarm-kabel",
+  "source_exercise_id": "Triceps_Pushdown",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "kettlebell-clean",
+  "name": "Kettlebell clean",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Baksida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Ryggsträckare",
+    "Bål"
+  ],
+  "equipment": [
+    "Kettlebell"
+  ],
+  "location": "both",
+  "level": "advanced",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Kettlebellen förs från mellan benen till ett viloläge mot underarmen.",
+  "instructions": [
+    "Starta med vikten framför dig och dra in den nära mellan låren.",
+    "Sträck höften och för armbågen nära kroppen.",
+    "Låt handen glida runt handtaget så vikten fångas mjukt mot underarmen."
+  ],
+  "common_mistakes": [
+    "Vikten rundar en stor båge och slår mot armen.",
+    "Handleden viker bak i fångsten."
+  ],
+  "easier_variant": "Öva att sätta vikten i viloläget med hjälp av båda händerna.",
+  "harder_variant": "slug:kettlebell-clean-press",
+  "source_exercise_id": "One-Arm_Kettlebell_Clean",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

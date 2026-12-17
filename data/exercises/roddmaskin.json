@@ -1,0 +1,39 @@
+{
+  "slug": "roddmaskin",
+  "name": "Roddmaskin",
+  "category": "cardio",
+  "muscle_group": "Helkropp",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte",
+    "Breda ryggmuskeln"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Bål",
+    "Baksida lår"
+  ],
+  "equipment": [
+    "Roddmaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 5,
+  "met_code": "02071",
+  "description": "Roddmaskinen kombinerar en benpress med ett drag från bål och armar.",
+  "instructions": [
+    "Spänn fast fötterna och börja med böjda knän och långa armar.",
+    "Tryck ifrån med benen, fäll lätt bakåt och dra handtaget till nedre revbenen.",
+    "Sträck armarna, fäll fram och böj därefter knäna på vägen in."
+  ],
+  "common_mistakes": [
+    "Knäna böjs innan handtaget passerat dem.",
+    "Armarna rycker innan benen hunnit sträckas."
+  ],
+  "easier_variant": "Sänk tempot och öva ordningen i varje drag.",
+  "harder_variant": "Öka motståndet lite medan rytmen hålls jämn.",
+  "source_exercise_id": "Rowing_Stationary",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

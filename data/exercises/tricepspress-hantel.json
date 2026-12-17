@@ -1,0 +1,36 @@
+{
+  "slug": "tricepspress-hantel",
+  "name": "Tricepspress över huvudet",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Främre axlar",
+    "Bröst"
+  ],
+  "equipment": [
+    "Hantlar"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En hantel sänks bakom huvudet och lyfts genom att armbågarna sträcks.",
+  "instructions": [
+    "Greppa en hantel med båda händerna och håll den över huvudet.",
+    "Böj armbågarna tills hanteln är bakom huvudet inom bekvämt axelläge.",
+    "Sträck armarna medan överarmarna stannar kvar."
+  ],
+  "common_mistakes": [
+    "Ländryggen får en stor svank.",
+    "Armbågarna glider ut åt sidorna när vikten sänks."
+  ],
+  "easier_variant": "slug:triceps-pushdown",
+  "harder_variant": "Gör övningen med en lätt hantel i en hand.",
+  "source_exercise_id": "Standing_Dumbbell_Triceps_Extension",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

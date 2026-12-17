@@ -1,0 +1,36 @@
+{
+  "slug": "hoftabduktion-maskin",
+  "name": "Höftabduktion i maskin",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Mellersta sätesmuskeln",
+    "Lilla sätesmuskeln"
+  ],
+  "secondary_muscles": [
+    "Stora sätesmuskeln"
+  ],
+  "equipment": [
+    "Styrkemaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Utsidan av höften arbetar när knäna förs isär mot dynorna.",
+  "instructions": [
+    "Sitt med bäckenet stadigt och placera utsidan av låren mot stöden.",
+    "För knäna åt sidorna i ett jämnt tempo.",
+    "Bromsa vikten när knäna återvänder mot mitten."
+  ],
+  "common_mistakes": [
+    "Överkroppen tar sats framåt.",
+    "Viktplattorna slår ihop mellan repetitionerna."
+  ],
+  "easier_variant": "slug:musslan",
+  "harder_variant": "Pausa kort med knäna isär.",
+  "source_exercise_id": "Thigh_Abductor",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

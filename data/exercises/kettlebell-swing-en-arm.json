@@ -1,0 +1,37 @@
+{
+  "slug": "kettlebell-swing-en-arm",
+  "name": "Enarmssving med kettlebell",
+  "category": "hiit",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Baksida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Ryggsträckare",
+    "Bål"
+  ],
+  "equipment": [
+    "Kettlebell"
+  ],
+  "location": "both",
+  "level": "advanced",
+  "met": 9.8,
+  "met_code": "02058",
+  "description": "En hand håller kettlebellen medan höften driver svingen och bålen bromsar rotation.",
+  "instructions": [
+    "Ställ vikten framför dig och dra in den mellan låren med en hand.",
+    "Sträck höften snabbt så armen följer med framåt.",
+    "Låt armen komma tillbaka nära bålen och sätt ner vikten kontrollerat innan du byter hand."
+  ],
+  "common_mistakes": [
+    "Kroppen vrids med vikten i varje sväng.",
+    "Axeln drar upp vikten när höften tappat farten."
+  ],
+  "easier_variant": "slug:kettlebell-swing",
+  "harder_variant": "Behåll samma lätta last och förläng setet först när greppet håller.",
+  "source_exercise_id": "One-Arm_Kettlebell_Swings",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

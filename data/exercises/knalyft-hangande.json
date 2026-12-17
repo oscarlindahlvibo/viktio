@@ -1,0 +1,36 @@
+{
+  "slug": "knalyft-hangande",
+  "name": "Hängande knälyft",
+  "category": "core",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Raka magmuskeln",
+    "Djupa magmuskler"
+  ],
+  "secondary_muscles": [
+    "Sneda magmuskler"
+  ],
+  "equipment": [
+    "Räcke"
+  ],
+  "location": "both",
+  "level": "advanced",
+  "met": 2.8,
+  "met_code": "02024",
+  "description": "Bålen tippar bäckenet när böjda ben lyfts under ett räcke.",
+  "instructions": [
+    "Greppa räcket och hitta ett stilla häng.",
+    "För knäna uppåt och rulla bäckenet lätt mot bröstet.",
+    "Sänk tills benen hänger stilla inför nästa lyft."
+  ],
+  "common_mistakes": [
+    "Hänget blir en gunga.",
+    "Knäna höjs utan att bäckenet följer rörelsen."
+  ],
+  "easier_variant": "slug:omvand-crunch",
+  "harder_variant": "Sträck ut benen något och behåll samma lugna sänkning.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

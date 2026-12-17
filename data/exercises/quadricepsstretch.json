@@ -1,0 +1,33 @@
+{
+  "slug": "quadricepsstretch",
+  "name": "Stående lårstretch",
+  "category": "mobility",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår"
+  ],
+  "secondary_muscles": [],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 2.3,
+  "met_code": "02101",
+  "description": "Ett böjt knä i stående ger en sträckning på lårets framsida.",
+  "instructions": [
+    "Stå vid ett stadigt stöd och böj ena knät.",
+    "Håll runt fotleden och för knäna nära varandra.",
+    "För höften lite framåt tills lårets framsida stramar lätt, därefter byter du sida."
+  ],
+  "common_mistakes": [
+    "Ländryggen svankar för att öka sträckningen.",
+    "Knät pekar ut åt sidan."
+  ],
+  "easier_variant": "Gör övningen liggande på sidan.",
+  "harder_variant": "Håll positionen utan handstöd om balansen känns stadig.",
+  "source_exercise_id": "Quad_Stretch",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

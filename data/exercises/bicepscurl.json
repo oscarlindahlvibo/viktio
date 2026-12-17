@@ -1,0 +1,36 @@
+{
+  "slug": "bicepscurl",
+  "name": "Bicepscurl med hantlar",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Biceps",
+    "Överarmsmuskeln"
+  ],
+  "secondary_muscles": [
+    "Underarmens böjmuskler"
+  ],
+  "equipment": [
+    "Hantlar"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Hantlarna lyfts genom att böja armbågarna med handflatorna framåt.",
+  "instructions": [
+    "Stå stadigt med överarmarna längs kroppen.",
+    "Böj armbågarna och för hantlarna upp mot axlarna.",
+    "Sänk hela vägen lugnt."
+  ],
+  "common_mistakes": [
+    "Överkroppen gungar bak för att starta lyftet.",
+    "Handlederna böjs bak under belastning."
+  ],
+  "easier_variant": "Sitt ned med ryggstöd och använd lättare hantlar.",
+  "harder_variant": "slug:bicepscurl-lutande",
+  "source_exercise_id": "Dumbbell_Bicep_Curl",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

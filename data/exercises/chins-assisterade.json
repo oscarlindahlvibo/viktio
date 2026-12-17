@@ -1,0 +1,37 @@
+{
+  "slug": "chins-assisterade",
+  "name": "Assisterade chins",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Breda ryggmuskeln"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Rombmusklerna"
+  ],
+  "equipment": [
+    "Styrkemaskin",
+    "Räcke"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En motvikt avlastar en del av kroppsvikten i chins.",
+  "instructions": [
+    "Ställ in hjälpvikten och kliv upp till maskinens grepp.",
+    "Greppa med handflatorna mot dig och lägg knäna på stödet.",
+    "Dra dig upp och sänk tills armarna är långa."
+  ],
+  "common_mistakes": [
+    "Hjälpvikten ändras medan stödet är belastat.",
+    "Nedsänkningen släpps så kroppen faller snabbt."
+  ],
+  "easier_variant": "slug:latsdrag",
+  "harder_variant": "slug:chins",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

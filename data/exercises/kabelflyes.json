@@ -1,0 +1,36 @@
+{
+  "slug": "kabelflyes",
+  "name": "Kabelflyes",
+  "category": "strength",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Bröst"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Kabelmaskin"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Kabelmotståndet följer armarnas båge när händerna förs mot varandra.",
+  "instructions": [
+    "Sätt handtagen nära axelhöjd och kliv fram mellan fästena.",
+    "För händerna ihop framför bröstet med mjuka armbågar.",
+    "Öppna armarna till mild sträckning utan att byta hållning."
+  ],
+  "common_mistakes": [
+    "Armbågarna böjs så att rörelsen blir en press.",
+    "Kabeln drar händerna långt bakom axlarna."
+  ],
+  "easier_variant": "slug:pec-deck",
+  "harder_variant": "Gör flyes med en arm i taget och håll bröstet framåt.",
+  "source_exercise_id": "Cable_Crossover",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

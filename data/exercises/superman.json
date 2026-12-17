@@ -1,0 +1,36 @@
+{
+  "slug": "superman",
+  "name": "Superman",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Ryggsträckare"
+  ],
+  "secondary_muscles": [
+    "Säte",
+    "Baksida lår"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "I magläge lyfts bröstet och benen en liten bit med kroppens baksida.",
+  "instructions": [
+    "Ligg på mage och sträck armarna framåt.",
+    "Förläng kroppen och lyft bröst och ben några centimeter.",
+    "Sänk mjukt med blicken mot golvet."
+  ],
+  "common_mistakes": [
+    "Blicken riktas långt fram så nacken böjs bakåt.",
+    "Lyftet dras upp så högt att ländryggen kläms."
+  ],
+  "easier_variant": "Lyft en arm och motsatt ben åt gången.",
+  "harder_variant": "Håll lyftet ett par lugna andetag.",
+  "source_exercise_id": "Superman",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

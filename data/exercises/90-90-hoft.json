@@ -1,0 +1,36 @@
+{
+  "slug": "90-90-hoft",
+  "name": "90/90 för höften",
+  "category": "mobility",
+  "muscle_group": "Höft",
+  "primary_muscles": [
+    "Djupa höftrotatorer",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Insida lår"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": null,
+  "met_code": null,
+  "description": "Sittande rotation växlar mellan inåt- och utåtvridning i höfterna.",
+  "instructions": [
+    "Sitt med knäna böjda och fötterna lite bredare än höften.",
+    "Låt båda knäna sjunka åt samma sida så långt höfterna kan följa bekvämt.",
+    "För knäna lugnt över mitten och byt sida."
+  ],
+  "common_mistakes": [
+    "Knäna trycks ner när höfterna tagit stopp.",
+    "Benens tempo döljer hur mycket rotation du har."
+  ],
+  "easier_variant": "Stöd händerna bakom dig och gör en mindre rörelse.",
+  "harder_variant": "Gör bytet utan handstöd.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

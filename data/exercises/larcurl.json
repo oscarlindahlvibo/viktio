@@ -1,0 +1,35 @@
+{
+  "slug": "larcurl",
+  "name": "Liggande lårcurl",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Baksida lår"
+  ],
+  "secondary_muscles": [
+    "Vader"
+  ],
+  "equipment": [
+    "Styrkemaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Baksida lår böjer knäna mot maskinens rulle.",
+  "instructions": [
+    "Lägg dig så att knäna ligger i höjd med maskinens vridpunkt.",
+    "Placera rullen ovanför hälarna och böj knäna.",
+    "Sänk rullen till start medan höften vilar kvar."
+  ],
+  "common_mistakes": [
+    "Höften lyfts från dynan vid varje repetition.",
+    "Vikten faller sista biten på vägen tillbaka."
+  ],
+  "easier_variant": "slug:larcurl-sittande",
+  "harder_variant": "Böj ett ben i taget med anpassad last.",
+  "source_exercise_id": "Lying_Leg_Curls",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "sidoutfall",
+  "name": "Sidoutfall",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Insida lår"
+  ],
+  "secondary_muscles": [
+    "Säte",
+    "Framsida lår"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Ett steg utåt belastar benet på stegsidan och sträcker insidan av det andra låret.",
+  "instructions": [
+    "Kliv åt sidan med tårna riktade framåt.",
+    "För höften bak över foten på stegsidan och håll andra benet långt.",
+    "Pressa ifrån med det böjda benet för att komma tillbaka."
+  ],
+  "common_mistakes": [
+    "Foten rullar in när du för över tyngden.",
+    "Överkroppen vrider sig mot det raka benet."
+  ],
+  "easier_variant": "Flytta tyngden i ett brett fotläge utan att kliva.",
+  "harder_variant": "Håll en lätt hantel framför bröstet.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

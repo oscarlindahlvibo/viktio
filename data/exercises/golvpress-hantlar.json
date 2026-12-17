@@ -1,0 +1,36 @@
+{
+  "slug": "golvpress-hantlar",
+  "name": "Golvpress med hantlar",
+  "category": "strength",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Bröst"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Hantlar"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Golvet begränsar djupet i en bröstpress med hantlar.",
+  "instructions": [
+    "Ligg på rygg med fötterna i golvet och håll hantlarna över armbågarna.",
+    "Pressa hantlarna upp tills händerna är över axlarna.",
+    "Sänk tills överarmarna vilar lätt mot golvet."
+  ],
+  "common_mistakes": [
+    "Armbågarna studsar mot golvet.",
+    "Händerna vandrar upp mot huvudet vid pressen."
+  ],
+  "easier_variant": "Använd lättare hantlar och neutralt grepp.",
+  "harder_variant": "slug:hantelpress",
+  "source_exercise_id": "Dumbbell_Floor_Press",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

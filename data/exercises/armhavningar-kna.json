@@ -1,0 +1,36 @@
+{
+  "slug": "armhavningar-kna",
+  "name": "Armhävningar på knä",
+  "category": "strength",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Bröst"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Knästödet kortar hävarmen i en armhävning.",
+  "instructions": [
+    "Placera knän och händer i golvet och flytta fram höften.",
+    "Sänk bröstet mellan händerna med armbågarna snett bakåt.",
+    "Pressa upp med rak linje mellan knä och axel."
+  ],
+  "common_mistakes": [
+    "Bäckenet stannar rakt ovanför knäna.",
+    "Huvudet skjuts nedåt först."
+  ],
+  "easier_variant": "slug:armhavningar-mot-bank",
+  "harder_variant": "slug:armhavningar",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

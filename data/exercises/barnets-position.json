@@ -1,0 +1,36 @@
+{
+  "slug": "barnets-position",
+  "name": "Barnets position",
+  "category": "mobility",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Ryggsträckare",
+    "Breda ryggmuskeln"
+  ],
+  "secondary_muscles": [
+    "Säte"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 2.3,
+  "met_code": "02101",
+  "description": "Med höften nära hälarna vilar överkroppen framåt för en mjuk rygg- och höftstretch.",
+  "instructions": [
+    "Börja på knä och välj ett bekvämt avstånd mellan dem.",
+    "Sänk sätet mot hälarna med händerna framför dig.",
+    "Vila pannan mot ett stöd eller golvet och andas lugnt."
+  ],
+  "common_mistakes": [
+    "Sätet pressas ned trots att knäna stramar kraftigt.",
+    "Axlarna spänns för att nå längre fram."
+  ],
+  "easier_variant": "Lägg en kudde mellan sätet och hälarna.",
+  "harder_variant": "För båda händerna åt ena sidan och byt efter några andetag.",
+  "source_exercise_id": "Childs_Pose",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

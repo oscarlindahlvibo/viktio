@@ -1,0 +1,37 @@
+{
+  "slug": "bankpress-smalt",
+  "name": "Smal bänkpress",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Främre axlar",
+    "Bröst"
+  ],
+  "equipment": [
+    "Skivstång",
+    "Bänk"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Ett grepp ungefär i axelbredd ger triceps mer arbete i bänkpressen.",
+  "instructions": [
+    "Ställ in säkerhetsarmar eller be en person passa.",
+    "Greppa ungefär axelbrett och sänk stången kontrollerat mot nedre bröstet.",
+    "Pressa upp med armbågarna snett nära kroppen."
+  ],
+  "common_mistakes": [
+    "Händerna hamnar så tätt att handlederna vinklas kraftigt.",
+    "Axlarna tappar kontakten med bänken."
+  ],
+  "easier_variant": "slug:armhavningar-smala",
+  "harder_variant": "Pausa kort strax ovanför bröstet med lägre vikt.",
+  "source_exercise_id": "Close-Grip_Barbell_Bench_Press",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

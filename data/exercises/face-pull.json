@@ -1,0 +1,36 @@
+{
+  "slug": "face-pull",
+  "name": "Face pull",
+  "category": "strength",
+  "muscle_group": "Axlar",
+  "primary_muscles": [
+    "Bakre axlar"
+  ],
+  "secondary_muscles": [
+    "Kappmuskeln",
+    "Rombmusklerna"
+  ],
+  "equipment": [
+    "Kabelmaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Ett rep dras mot ansiktshöjd för att belasta bakre axlar och övre rygg.",
+  "instructions": [
+    "Sätt repet nära ögonhöjd och backa till lätt sträckta armar.",
+    "Dra isär repändarna mot var sin sida av huvudet.",
+    "För fram händerna kontrollerat utan att tappa ställningen."
+  ],
+  "common_mistakes": [
+    "Överkroppen gungar bak när draget startar.",
+    "Repet dras ned mot bröstet."
+  ],
+  "easier_variant": "Sänk vikten och stå med ena foten framför den andra.",
+  "harder_variant": "Pausa med repändarna vid öronen.",
+  "source_exercise_id": "Face_Pull",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

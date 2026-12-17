@@ -1,0 +1,37 @@
+{
+  "slug": "sittande-rodd",
+  "name": "Sittande kabelrodd",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Breda ryggmuskeln",
+    "Rombmusklerna"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Bakre axlar"
+  ],
+  "equipment": [
+    "Kabelmaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "I sittande rodd dras handtaget rakt bak med ryggen och armarna.",
+  "instructions": [
+    "Sätt fötterna mot stödet och håll knäna lätt böjda.",
+    "Dra handtaget mot magen utan att ändra höftvinkeln.",
+    "Släpp fram armar och skulderblad i lugn takt."
+  ],
+  "common_mistakes": [
+    "Rörelsen startar med ett ryck från ländryggen.",
+    "Axlarna åker uppåt när du drar."
+  ],
+  "easier_variant": "slug:rodd-broststod",
+  "harder_variant": "slug:rodd-kabel-en-arm",
+  "source_exercise_id": "Seated_Cable_Rows",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

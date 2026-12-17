@@ -1,0 +1,36 @@
+{
+  "slug": "pallof-press",
+  "name": "Pallofpress",
+  "category": "core",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Sneda magmuskler"
+  ],
+  "secondary_muscles": [
+    "Djupa magmuskler",
+    "Säte"
+  ],
+  "equipment": [
+    "Kabelmaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Bålen håller emot en rotation när händerna pressas framåt från bröstet.",
+  "instructions": [
+    "Stå med sidan mot en kabel i brösthöjd och håll handtaget med båda händerna.",
+    "Pressa händerna rakt fram medan höfterna pekar framåt.",
+    "För in händerna lugnt och vänd till andra sidan."
+  ],
+  "common_mistakes": [
+    "Bröstet vrider sig mot kabeln.",
+    "Du lutar långt från draget för att hålla emot."
+  ],
+  "easier_variant": "Stå närmare maskinen med lägre last.",
+  "harder_variant": "Stå med fötterna smalare och håll slutpositionen en stund.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

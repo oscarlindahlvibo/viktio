@@ -1,0 +1,35 @@
+{
+  "slug": "vadpress-sittande",
+  "name": "Sittande vadpress",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Djupa vadmuskeln"
+  ],
+  "secondary_muscles": [
+    "Ytliga vadmuskeln"
+  ],
+  "equipment": [
+    "Styrkemaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Böjda knän lägger mer av arbetet på den djupare vadmuskeln.",
+  "instructions": [
+    "Sätt framfötterna på plattan och ställ in stödet strax ovanför knäna.",
+    "Öppna spärren och lyft hälarna kontrollerat.",
+    "Sänk långsamt och stäng spärren efter setet."
+  ],
+  "common_mistakes": [
+    "Framfoten halkar från kanten.",
+    "Dynan studsar mot låren när hälarna vänder."
+  ],
+  "easier_variant": "slug:tahavningar",
+  "harder_variant": "Håll hälarna kort i toppläget med jämnt tryck över fötterna.",
+  "source_exercise_id": "Seated_Calf_Raise",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

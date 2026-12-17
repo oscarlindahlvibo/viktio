@@ -1,0 +1,35 @@
+{
+  "slug": "tahavningar",
+  "name": "Tåhävningar",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Vader"
+  ],
+  "secondary_muscles": [
+    "Fotens små muskler"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Vaderna lyfter hälarna när du reser dig upp på tå.",
+  "instructions": [
+    "Stå höftbrett och håll i något stadigt vid behov.",
+    "Lyft hälarna tills vikten vilar över framfoten.",
+    "Sänk långsamt tillbaka med jämnt tryck över framfoten."
+  ],
+  "common_mistakes": [
+    "Fötterna rullar ut mot lilltårna.",
+    "Hälarna studsar i botten."
+  ],
+  "easier_variant": "Gör rörelsen på plant golv med händerna mot en vägg.",
+  "harder_variant": "slug:tahavningar-ett-ben",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

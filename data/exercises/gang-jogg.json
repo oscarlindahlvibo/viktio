@@ -1,0 +1,38 @@
+{
+  "slug": "gang-jogg",
+  "name": "Gång och jogg",
+  "category": "cardio",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte",
+    "Vader"
+  ],
+  "secondary_muscles": [
+    "Baksida lår",
+    "Höftböjare"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "outdoors",
+  "level": "beginner",
+  "met": 6,
+  "met_code": "12010",
+  "description": "Korta joggsträckor växlar med gång i ett tempo du väljer.",
+  "instructions": [
+    "Gå en stund så att steget känns ledigt.",
+    "Jogga kort med mjuka steg och gå igen innan rytmen blir ansträngd.",
+    "Upprepa om det känns bra och avsluta i gångtempo."
+  ],
+  "common_mistakes": [
+    "Joggsträckorna blir sprinter.",
+    "Nästa joggdel börjar innan du återfått ett bekvämt tempo."
+  ],
+  "easier_variant": "slug:promenad",
+  "harder_variant": "slug:lopning",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "rodd-broststod",
+  "name": "Bröststödd hantelrodd",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Breda ryggmuskeln",
+    "Rombmusklerna"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Bakre axlar"
+  ],
+  "equipment": [
+    "Hantlar",
+    "Bänk"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Ett bröststöd håller överkroppen stilla under hantelrodden.",
+  "instructions": [
+    "Luta bröstet mot en uppfälld bänk och låt hantlarna hänga.",
+    "Dra armbågarna förbi sidorna medan bröstet ligger kvar.",
+    "Sänk hantlarna tills armarna är långa."
+  ],
+  "common_mistakes": [
+    "Huvudet lyfts från linjen med ryggen.",
+    "Bröstet tar sats bort från bänken."
+  ],
+  "easier_variant": "Använd lätta hantlar och korta ned draget något.",
+  "harder_variant": "slug:skivstangsrodd",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

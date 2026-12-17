@@ -1,0 +1,38 @@
+{
+  "slug": "burpees",
+  "name": "Burpees",
+  "category": "hiit",
+  "muscle_group": "Helkropp",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Bröst",
+    "Vader",
+    "Triceps"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 11,
+  "met_code": "02214",
+  "description": "En burpee växlar mellan stående, huk och hög planka.",
+  "instructions": [
+    "Böj höfter och knän och sätt händerna i golvet.",
+    "Kliv eller hoppa bak till hög planka.",
+    "För in fötterna, res dig och lägg till ett litet hopp om det känns stabilt."
+  ],
+  "common_mistakes": [
+    "Höften sjunker plötsligt i plankläget.",
+    "Landningen sker med stela knän."
+  ],
+  "easier_variant": "Kliv bak ett ben i taget och res dig utan hopp.",
+  "harder_variant": "Gör en armhävning i plankläget.",
+  "source_exercise_id": "Burpees",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

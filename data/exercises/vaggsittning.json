@@ -1,0 +1,36 @@
+{
+  "slug": "vaggsittning",
+  "name": "Väggsittning",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår"
+  ],
+  "secondary_muscles": [
+    "Säte",
+    "Vader"
+  ],
+  "equipment": [
+    "Vägg"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Låren håller knäna böjda under ett stilla stöd mot väggen.",
+  "instructions": [
+    "Luta ryggen mot väggen och placera fötterna en bit framför dig.",
+    "Glid ned till en bekväm knävinkel.",
+    "Håll vikten jämnt på fötterna och res dig när du vill avsluta."
+  ],
+  "common_mistakes": [
+    "Fötterna hamnar tätt intill väggen.",
+    "Händerna tar över belastningen genom att pressa mot låren."
+  ],
+  "easier_variant": "Stanna högre upp på väggen.",
+  "harder_variant": "Håll en lätt vikt nära bröstet.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

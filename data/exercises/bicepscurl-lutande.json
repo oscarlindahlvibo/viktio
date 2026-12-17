@@ -1,0 +1,37 @@
+{
+  "slug": "bicepscurl-lutande",
+  "name": "Lutande bicepscurl",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Biceps",
+    "Överarmsmuskeln"
+  ],
+  "secondary_muscles": [
+    "Underarmens böjmuskler"
+  ],
+  "equipment": [
+    "Hantlar",
+    "Bänk"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Det lutande stödet placerar överarmarna lite bakom bålen i bottenläget.",
+  "instructions": [
+    "Sitt med ryggen mot en lutad bänk och låt hantlarna hänga.",
+    "Böj armbågarna med handflatorna framåt.",
+    "Sänk till en bekväm sträckning utan att flytta överarmarna."
+  ],
+  "common_mistakes": [
+    "Skuldrorna glider fram för att få upp hanteln.",
+    "Hanteln släpps snabbt ned till sträckt arm."
+  ],
+  "easier_variant": "slug:bicepscurl",
+  "harder_variant": "Sänk på tre lugna räkningar.",
+  "source_exercise_id": "Incline_Dumbbell_Curl",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

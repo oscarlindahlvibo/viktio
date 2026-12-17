@@ -1,0 +1,36 @@
+{
+  "slug": "dips",
+  "name": "Dips i räcke",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Främre axlar",
+    "Bröst"
+  ],
+  "equipment": [
+    "Räcke"
+  ],
+  "location": "gym",
+  "level": "advanced",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Dips i parallella räcken låter armarna pressa upp kroppsvikten.",
+  "instructions": [
+    "Stöd på räckena med långa armar och stabila skuldror.",
+    "Böj armbågarna bakåt till ett bekvämt djup.",
+    "Tryck räckena nedåt för att komma tillbaka till toppen."
+  ],
+  "common_mistakes": [
+    "Axlarna faller långt fram i botten.",
+    "Benen svänger för att driva pressen."
+  ],
+  "easier_variant": "slug:dips-stol",
+  "harder_variant": "Gör sänkningen långsammare med stabila axlar.",
+  "source_exercise_id": "Dips_-_Triceps_Version",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

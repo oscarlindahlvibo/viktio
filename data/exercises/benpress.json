@@ -1,0 +1,37 @@
+{
+  "slug": "benpress",
+  "name": "Benpress",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Insida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Styrkemaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Lår och säte sträcker höfter och knän mot en platta medan ryggen får stöd.",
+  "instructions": [
+    "Ställ in ryggstödet och sätt fötterna höftbrett mot plattan.",
+    "Lås upp släden och böj benen tills bäckenet fortfarande ligger stadigt.",
+    "Pressa genom hela fötterna och lås maskinen efter setet."
+  ],
+  "common_mistakes": [
+    "Bäckenet rullar upp från sätet i botten.",
+    "Knäna faller inåt när plattan pressas upp."
+  ],
+  "easier_variant": "Minska lasten och välj ett kortare rörelseutslag.",
+  "harder_variant": "slug:benpress-enben",
+  "source_exercise_id": "Leg_Press",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

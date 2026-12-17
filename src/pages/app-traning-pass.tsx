@@ -11,7 +11,8 @@ import { cn } from '@/lib/utils';
 import { estimateKcal, NO_ACTIVITY_BONUS } from '@/lib/activity';
 import { advanceTrainingClock, programByKey, sessionMet, suggestWeight, type ProgramExercise, type SessionPayload, type TrainingClock } from '@/lib/training';
 import { ExerciseDetail, ExerciseLibrary, useExercises } from '@/components/training/exercise-library';
-import type { Exercise, TrainingSet } from '@/lib/types';
+import type { TrainingSet } from '@/lib/types';
+import { exerciseDefaults, type CatalogExercise } from '@/lib/exercises';
 import { toLocalDate } from '@/lib/dates';
 import { STARTER_KEY } from '@/lib/starter-program';
 import { StarterSession } from '@/components/training/starter-session';
@@ -88,7 +89,8 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
   const { profile } = useAuth();
   const router = useRouter();
   const day = program?.days[dayIndex];
-  const library = useExercises();
+  const catalog = useExercises();
+  const library = catalog.exercises;
   const [history, setHistory] = useState<HistorySession[] | null>(null);
   const [draft, setDraft] = useState(() => {
     const saved = readDraft(draftKey);
@@ -98,7 +100,7 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
   });
   const [now, setNow] = useState(Date.now);
   const [picking, setPicking] = useState(false);
-  const [info, setInfo] = useState<Exercise | null>(null);
+  const [info, setInfo] = useState<CatalogExercise | null>(null);
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState(false);
   const [summary, setSummary] = useState<SavedSummary | null>(null);
@@ -106,7 +108,7 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
 
   const bySlug = useMemo(() => Object.fromEntries((library ?? []).map((e) => [e.slug, e])), [library]);
 
-  const buildExercise = (pe: ProgramExercise, ex: Exercise | undefined): SessionExercise => {
+  const buildExercise = (pe: ProgramExercise, ex: CatalogExercise | undefined): SessionExercise => {
     const previous = (history ?? [])
       .map((session) => ({
         completedAsPlanned: session.completed_as_planned,
@@ -214,9 +216,9 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
     if (!set.done) changeRest({ endsAt: Date.now() + ex.restSec * 1000, total: ex.restSec });
   };
 
-  const addExercise = (ex: Exercise) => {
+  const addExercise = (ex: CatalogExercise) => {
     setPicking(false);
-    const pe: ProgramExercise = { slug: ex.slug!, sets: 3, reps: ex.category === 'core' || ex.category === 'hiit' ? '30' : '8–12', restSec: 75, timed: ex.category === 'core' || ex.category === 'hiit' };
+    const pe: ProgramExercise = { slug: ex.slug, ...exerciseDefaults(ex.category), restSec: 75 };
     setExercises((list) => [...(list ?? []), buildExercise(pe, ex)]);
   };
 
@@ -354,7 +356,7 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
                 </p>
               </div>
               {bySlug[e.slug] && (
-                <button onClick={() => setInfo(bySlug[e.slug])} className="p-1.5 rounded-lg text-muted-foreground hover:bg-muted" aria-label="Instruktioner">
+                <button onClick={() => setInfo(bySlug[e.slug])} className="grid size-11 shrink-0 place-items-center rounded-lg text-brand hover:bg-muted" aria-label={`Instruktioner för ${e.name}`}>
                   <Info className="h-4 w-4" />
                 </button>
               )}
@@ -455,11 +457,11 @@ function TrainingSession({ userId, draftKey, program, dayIndex }: {
               <h2 className="text-lg font-bold">Lägg till övning</h2>
               <button onClick={() => setPicking(false)} aria-label="Stäng" className="grid size-11 place-items-center rounded-xl hover:bg-muted"><X className="h-5 w-5" /></button>
             </div>
-            <ExerciseLibrary onPick={addExercise} />
+            <ExerciseLibrary catalog={catalog} onPick={addExercise} />
           </div>
         </div>
       )}
-      {info && <ExerciseDetail exercise={info} onClose={() => setInfo(null)} />}
+      {info && <ExerciseDetail exercise={info} exercises={library ?? []} onClose={() => setInfo(null)} />}
     </div>
   );
 }

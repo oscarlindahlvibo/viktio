@@ -1,0 +1,36 @@
+{
+  "slug": "omvand-pec-deck",
+  "name": "Omvänd pec deck",
+  "category": "strength",
+  "muscle_group": "Axlar",
+  "primary_muscles": [
+    "Bakre axlar"
+  ],
+  "secondary_muscles": [
+    "Kappmuskeln",
+    "Rombmusklerna"
+  ],
+  "equipment": [
+    "Styrkemaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Bakre axlarna för handtagen bakåt medan bröstet vilar mot dynan.",
+  "instructions": [
+    "Ställ sätet så att greppet ligger nära axelhöjd.",
+    "För armarna ut och bak med lätt böjda armbågar.",
+    "Låt handtagen gå fram kontrollerat medan bröstet ligger kvar."
+  ],
+  "common_mistakes": [
+    "Armbågarna böjs mer under draget.",
+    "Överkroppen lyfts från stödet."
+  ],
+  "easier_variant": "Minska vikten och stanna något tidigare.",
+  "harder_variant": "slug:omvanda-flyes",
+  "source_exercise_id": "Reverse_Machine_Flyes",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

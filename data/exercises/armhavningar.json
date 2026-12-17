@@ -1,0 +1,36 @@
+{
+  "slug": "armhavningar",
+  "name": "Armhävningar",
+  "category": "strength",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Bröst"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 3,
+  "met_code": "02056",
+  "description": "En bröstpress där du flyttar kroppen som en enhet.",
+  "instructions": [
+    "Placera händerna strax utanför axelbredd och sträck ut benen.",
+    "Böj armbågarna snett bakåt och sänk bröstet.",
+    "Pressa upp medan mage och säte håller kroppen i linje."
+  ],
+  "common_mistakes": [
+    "Höften sjunker före bröstet.",
+    "Armbågarna pekar rakt ut åt sidorna."
+  ],
+  "easier_variant": "slug:armhavningar-kna",
+  "harder_variant": "slug:armhavningar-fotter-hojt",
+  "source_exercise_id": "Pushups",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "musslan",
+  "name": "Musslan",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Mellersta sätesmuskeln",
+    "Lilla sätesmuskeln"
+  ],
+  "secondary_muscles": [
+    "Stora sätesmuskeln"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Med fötterna ihop öppnar höftens utsida det övre knät i sidoläge.",
+  "instructions": [
+    "Ligg på sidan med böjda knän och raka höfter ovanpå varandra.",
+    "Håll fötterna ihop och lyft övre knät en kort bit.",
+    "Stäng långsamt och byt sida efter setet."
+  ],
+  "common_mistakes": [
+    "Hela bäckenet rullar bakåt.",
+    "Fötterna delar sig när knät lyfts."
+  ],
+  "easier_variant": "Minska rörelsen och stöd ryggen mot en vägg.",
+  "harder_variant": "Lägg ett lätt miniband ovanför knäna.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

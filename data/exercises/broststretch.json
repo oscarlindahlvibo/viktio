@@ -1,0 +1,35 @@
+{
+  "slug": "broststretch",
+  "name": "Bröststretch i dörröppning",
+  "category": "mobility",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Bröst"
+  ],
+  "secondary_muscles": [
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Vägg"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 2.3,
+  "met_code": "02101",
+  "description": "Dörrkarmen ger stöd när du låter bröstet rotera bort från armen.",
+  "instructions": [
+    "Lägg underarmen på en stadig dörrkarm med armbågen strax under axeln.",
+    "Ta ett litet steg fram och vrid bröstet något bort från armen.",
+    "Håll en mild sträckning innan du går tillbaka och byter sida."
+  ],
+  "common_mistakes": [
+    "Axeln skjuts långt fram i stället för att kroppen vrids.",
+    "Armbågen placeras högt så axeln blir obekväm."
+  ],
+  "easier_variant": "Sätt armbågen lägre och vrid mindre.",
+  "harder_variant": "Byt till en något högre armvinkel om axeln känns bekväm.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

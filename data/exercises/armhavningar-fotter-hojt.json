@@ -1,0 +1,36 @@
+{
+  "slug": "armhavningar-fotter-hojt",
+  "name": "Armhävningar med fötterna högt",
+  "category": "strength",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Bröst"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Bänk eller stol"
+  ],
+  "location": "both",
+  "level": "advanced",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Upphöjda fötter flyttar mer av kroppsvikten mot händerna.",
+  "instructions": [
+    "Lägg tårna på en stadig låg bänk och placera händerna under axlarna.",
+    "Spänn bålen och för bröstet mot golvet.",
+    "Pressa tillbaka utan att förändra bäckenets läge."
+  ],
+  "common_mistakes": [
+    "Bänken är så hög att ländryggen tappar positionen.",
+    "Huvudet sänks före bröstet."
+  ],
+  "easier_variant": "slug:armhavningar",
+  "harder_variant": "Pausa en kort stund med bröstet strax ovanför golvet.",
+  "source_exercise_id": "Push-Ups_With_Feet_Elevated",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

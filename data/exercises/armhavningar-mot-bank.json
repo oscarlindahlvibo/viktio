@@ -1,0 +1,36 @@
+{
+  "slug": "armhavningar-mot-bank",
+  "name": "Armhävningar mot bänk",
+  "category": "strength",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Bröst"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Bänk eller stol"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Ett upphöjt handstöd minskar belastningen i armhävningen.",
+  "instructions": [
+    "Sätt händerna på en stadig bänk och kliv bak tills kroppen ligger i en linje.",
+    "Böj armbågarna snett bakåt och sänk bröstet mot stödet.",
+    "Pressa upp och behåll höften i linje med axlarna."
+  ],
+  "common_mistakes": [
+    "Bänken står löst och flyttar sig.",
+    "Höften blir kvar medan bröstet pressas upp."
+  ],
+  "easier_variant": "slug:vaggpress",
+  "harder_variant": "slug:armhavningar",
+  "source_exercise_id": "Incline_Push-Up",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

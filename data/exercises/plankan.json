@@ -1,0 +1,36 @@
+{
+  "slug": "plankan",
+  "name": "Plankan",
+  "category": "core",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Raka magmuskeln",
+    "Djupa magmuskler"
+  ],
+  "secondary_muscles": [
+    "Sneda magmuskler"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 2.8,
+  "met_code": "02024",
+  "description": "Håll kroppen stilla med stöd på underarmar och tår.",
+  "instructions": [
+    "Placera armbågarna under axlarna.",
+    "Sträck ut benen och spänn sätet lätt.",
+    "Håll bröstkorgen över bäckenet och fortsätt andas."
+  ],
+  "common_mistakes": [
+    "Ländryggen sjunker mot golvet.",
+    "Andan hålls under hela övningen."
+  ],
+  "easier_variant": "Vila på knäna och håll linjen från knä till axlar.",
+  "harder_variant": "slug:planka-axelklapp",
+  "source_exercise_id": "Plank",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

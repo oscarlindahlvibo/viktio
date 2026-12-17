@@ -1,0 +1,38 @@
+{
+  "slug": "lopning",
+  "name": "Löpning",
+  "category": "cardio",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte",
+    "Vader"
+  ],
+  "secondary_muscles": [
+    "Baksida lår",
+    "Höftböjare"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "outdoors",
+  "level": "intermediate",
+  "met": 7.5,
+  "met_code": "12020",
+  "description": "Löpning är ett rytmiskt steg där båda fötterna kort lämnar marken.",
+  "instructions": [
+    "Börja med gång och övergå till lugn löpning.",
+    "Ta lätta steg nära under kroppen och låt armarna pendla.",
+    "Sänk farten om steget blir spänt och varva med gång vid behov."
+  ],
+  "common_mistakes": [
+    "Farten ökar snabbt innan du hittat rytmen.",
+    "Foten sätts långt framför kroppen."
+  ],
+  "easier_variant": "slug:gang-jogg",
+  "harder_variant": "Prova ett kuperat underlag i bekvämt tempo.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

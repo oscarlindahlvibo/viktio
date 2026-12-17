@@ -1,0 +1,36 @@
+{
+  "slug": "pullups",
+  "name": "Pull-ups",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Breda ryggmuskeln"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Rombmusklerna"
+  ],
+  "equipment": [
+    "Räcke"
+  ],
+  "location": "both",
+  "level": "advanced",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Ett drag i räcke med handflatorna framåt belastar rygg och armar.",
+  "instructions": [
+    "Greppa något bredare än axlarna med handflatorna vända bort.",
+    "Dra armbågarna ned mot sidorna tills hakan närmar sig räcket.",
+    "Bromsa sänkningen till långa armar."
+  ],
+  "common_mistakes": [
+    "Kroppen börjar pendla före draget.",
+    "Halva nedsänkningen hoppas över."
+  ],
+  "easier_variant": "slug:latsdrag",
+  "harder_variant": "Lägg till en kort paus i toppläget.",
+  "source_exercise_id": "Pullups",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "kettlebell-swing",
+  "name": "Kettlebell swing",
+  "category": "hiit",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Baksida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Ryggsträckare",
+    "Bål"
+  ],
+  "equipment": [
+    "Kettlebell"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 9.8,
+  "met_code": "02058",
+  "description": "En snabb höftsträckning ger kettlebellen fart i svingens uppväg.",
+  "instructions": [
+    "Ställ vikten en bit framför dig och greppa den med båda händerna.",
+    "Dra in vikten mellan låren med höften bakåt.",
+    "Sträck höften så vikten flyter fram och fäll höften när den återvänder.",
+    "Sätt ner vikten kontrollerat framför dig efter sista svingen."
+  ],
+  "common_mistakes": [
+    "Armarna lyfter vikten i stället för att följa svingen.",
+    "Vikten hänger så lågt i vändningen att ryggen rundas."
+  ],
+  "easier_variant": "slug:kettlebell-marklyft",
+  "harder_variant": "slug:kettlebell-swing-en-arm",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "knaboj-skivstang",
+  "name": "Knäböj med skivstång",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Insida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Skivstång",
+    "Skivstångsställning"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 5,
+  "met_code": "02052",
+  "description": "Skivstången vilar på övre ryggen medan lår och säte arbetar i knäböjen.",
+  "instructions": [
+    "Ställ in ställningens säkerhetsarmar och placera stången på övre ryggen.",
+    "Stå stadigt och böj knän och höfter med tryck genom foten.",
+    "Vänd där du kan behålla balansen och res dig."
+  ],
+  "common_mistakes": [
+    "Stången vilar direkt på nacken.",
+    "Tyngden flyttas upp på tårna."
+  ],
+  "easier_variant": "slug:goblet-squat",
+  "harder_variant": "Lägg in en kort paus i botten med lättare last.",
+  "source_exercise_id": "Barbell_Squat",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

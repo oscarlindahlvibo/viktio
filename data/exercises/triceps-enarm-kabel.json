@@ -1,0 +1,36 @@
+{
+  "slug": "triceps-enarm-kabel",
+  "name": "Enarms triceps pushdown",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Främre axlar",
+    "Bröst"
+  ],
+  "equipment": [
+    "Kabelmaskin"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En arm i taget sträcker armbågen mot en hög kabel.",
+  "instructions": [
+    "Stå nära ett högt fäste och håll handtaget framför kroppen.",
+    "Håll överarmen intill sidan och sträck armbågen nedåt.",
+    "Böj armen kontrollerat och byt hand efter setet."
+  ],
+  "common_mistakes": [
+    "Axeln roterar in för att hjälpa armen.",
+    "Handleden kollapsar under pressen."
+  ],
+  "easier_variant": "slug:triceps-pushdown",
+  "harder_variant": "Stanna kort med sträckt arm före återgången.",
+  "source_exercise_id": "Cable_One_Arm_Tricep_Extension",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

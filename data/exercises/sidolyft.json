@@ -1,0 +1,36 @@
+{
+  "slug": "sidolyft",
+  "name": "Sidolyft",
+  "category": "strength",
+  "muscle_group": "Axlar",
+  "primary_muscles": [
+    "Mellersta axlar"
+  ],
+  "secondary_muscles": [
+    "Kappmuskeln",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Hantlar"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Utsidan av axeln lyfter armen bort från kroppen.",
+  "instructions": [
+    "Stå med hantlarna längs sidorna och mjuka armbågar.",
+    "Lyft ut åt sidan och lite framåt till ungefär axelhöjd.",
+    "Sänk tills armarna hänger längs sidorna igen."
+  ],
+  "common_mistakes": [
+    "Hantlarna kastas upp med höften.",
+    "Axlarna dras upp till öronen."
+  ],
+  "easier_variant": "Minska vikten och böj armbågarna något mer.",
+  "harder_variant": "slug:sidolyft-kabel",
+  "source_exercise_id": "Side_Lateral_Raise",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

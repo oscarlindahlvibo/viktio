@@ -1,0 +1,36 @@
+{
+  "slug": "vaggpress",
+  "name": "Väggpress",
+  "category": "strength",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Bröst"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Vägg"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "En armhävning mot vägg låter dig anpassa belastningen med avståndet till väggen.",
+  "instructions": [
+    "Sätt händerna mot väggen ungefär i brösthöjd.",
+    "Kliv bak lite och böj armbågarna så att bröstet närmar sig väggen.",
+    "Pressa ut kroppen med fötterna kvar i golvet."
+  ],
+  "common_mistakes": [
+    "Höften lämnas bakom när axlarna rör sig framåt.",
+    "Händerna hamnar så högt att axlarna åker uppåt."
+  ],
+  "easier_variant": "Stå närmare väggen och gör en mindre rörelse.",
+  "harder_variant": "slug:armhavningar-mot-bank",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

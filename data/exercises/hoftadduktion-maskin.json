@@ -1,0 +1,33 @@
+{
+  "slug": "hoftadduktion-maskin",
+  "name": "Höftadduktion i maskin",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Insida lår"
+  ],
+  "secondary_muscles": [],
+  "equipment": [
+    "Styrkemaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Insidan av låren drar ihop benen från ett brett sittande läge.",
+  "instructions": [
+    "Ställ startvinkeln så att låren får en mild sträckning.",
+    "För låren ihop mot dynorna med fötterna kvar på stöden.",
+    "Låt benen öppna sig långsamt till startvinkeln."
+  ],
+  "common_mistakes": [
+    "Startvinkeln ställs bredare än höften klarar bekvämt.",
+    "Knäna släpps snabbt ut på återvägen."
+  ],
+  "easier_variant": "Minska startbredden och välj lättare last.",
+  "harder_variant": "Bromsa öppningen i tre långsamma räkningar.",
+  "source_exercise_id": "Thigh_Adductor",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

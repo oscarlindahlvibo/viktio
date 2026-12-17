@@ -1,0 +1,37 @@
+{
+  "slug": "kettlebell-clean-press",
+  "name": "Kettlebell clean och press",
+  "category": "strength",
+  "muscle_group": "Axlar",
+  "primary_muscles": [
+    "Främre axlar",
+    "Mellersta axlar"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Kappmuskeln"
+  ],
+  "equipment": [
+    "Kettlebell"
+  ],
+  "location": "both",
+  "level": "advanced",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Ett clean till axeln följs av en press över huvudet med samma hand.",
+  "instructions": [
+    "Gör ett kontrollerat clean till viloläget intill bröstet.",
+    "Stabilisera bröstkorg och höft och pressa vikten över axeln.",
+    "Sänk först till axeln och för sedan tillbaka vikten ned med kontroll."
+  ],
+  "common_mistakes": [
+    "Du börjar pressa innan vikten har landat stabilt.",
+    "Överkroppen böjs åt sidan för att få upp vikten."
+  ],
+  "easier_variant": "slug:kettlebell-clean",
+  "harder_variant": "Pausa separat i viloläget och över huvudet med lätt last.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}
