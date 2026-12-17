@@ -47,6 +47,15 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Viktio använder din plats för att mäta distans och visa rutten under utepass.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Viktio använder din plats under pågående utepass även när du låser skärmen.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+		<string>audio</string>
+	</array>
 	<key>NSCameraUsageDescription</key>
 	<string>Viktio använder kameran för att skanna streckkoder på livsmedel.</string>
 	<key>NSHealthShareUsageDescription</key>

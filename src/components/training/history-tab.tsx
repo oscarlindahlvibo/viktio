@@ -3,6 +3,7 @@ import { Clock, Trophy } from 'lucide-react';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
 import { estimatedOneRepMax } from '@/lib/training';
+import { OutdoorHistory } from './outdoor/history';
 import type { TrainingSession, TrainingSet } from '@/lib/types';
 
 export function HistoryTab() {
@@ -48,12 +49,10 @@ export function HistoryTab() {
     return map;
   }, [sets]);
 
-  if (sessions.length === 0) {
-    return <p className="text-center text-sm text-muted-foreground py-12">Inga pass ännu. Starta ett pass under Program.</p>;
-  }
-
   return (
     <div className="space-y-6">
+      {user && <OutdoorHistory key={user.id} userId={user.id} />}
+      {!sessions.length && <p className="text-sm text-muted-foreground">Inga programpass ännu. Starta ett pass under Program.</p>}
       {records.length > 0 && (
         <section>
           <h2 className="font-semibold mb-2 flex items-center gap-2"><Trophy className="h-4 w-4 text-muted-foreground" />Personliga rekord</h2>
@@ -69,8 +68,8 @@ export function HistoryTab() {
         </section>
       )}
 
-      <section>
-        <h2 className="font-semibold mb-2">Senaste passen</h2>
+      {sessions.length > 0 && <section>
+        <h2 className="font-semibold mb-2">Senaste programpassen</h2>
         <div className="space-y-2">
           {sessions.map((s) => {
             const ss = setsBySession[s.id] ?? [];
@@ -92,7 +91,7 @@ export function HistoryTab() {
             );
           })}
         </div>
-      </section>
+      </section>}
     </div>
   );
 }
