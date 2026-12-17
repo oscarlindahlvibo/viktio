@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "nr": 34,
+  "slug": "hackebiff",
+  "name": "Hackebiff med lök och gräddsås",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt ströbrödet svälla i mjölken; blanda med färs, ägg och 150 g finhackad lök och krydda.",
+      "Forma fyra stora biffar och stek i hälften av smöret tills de är genomstekta.",
+      "Koka potatisen och stek resterande skivad lök i resten av smöret.",
+      "Vispa grädde, vatten, mjöl och soja i en kastrull och sjud 5 minuter; servera med biffar, lök och potatis."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 170,
+        "unit": "g",
+        "weight_g": 170
+      },
+      {
+        "name": "vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Låt ströbrödet svälla i mjölken; blanda med färs, ägg och 150 g finhackad lök och krydda.",
+      "Forma fyra stora biffar och stek i hälften av smöret tills de är genomstekta.",
+      "Koka potatisen och stek resterande skivad lök i resten av smöret.",
+      "Vispa mini fraiche, vatten, mjöl och soja i en kastrull och sjud 5 minuter; servera med biffar, lök och potatis. Servera även med rivna morötter."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 %, standardmjölk mot lättmjölk och blandfärs mot nötfärs 10 %. Komplettera med morot med samma antal portioner."
+  }
+}

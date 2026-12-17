@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "nr": 18,
+  "slug": "artsoppa-flask",
+  "name": "Ärtsoppa med fläsk",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gula ärtor kokta m. salt",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Gris skinka innanlår rå",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Hacka löken och skär köttet i små tärningar.",
+      "Lägg kött, lök, vatten, timjan och salt i en kastrull och sjud 20 minuter.",
+      "Tillsätt de redan kokta gula ärtorna och sjud ytterligare 10 minuter tills köttet är mört.",
+      "Späd vid behov med vatten till önskad konsistens och servera med senap."
+    ]
+  },
+  "lighter": null
+}

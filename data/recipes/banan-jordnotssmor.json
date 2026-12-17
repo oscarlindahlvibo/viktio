@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "nr": 157,
+  "slug": "banan-jordnotssmor",
+  "name": "Banan med jordnötssmör",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Banan",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skala bananerna och dela dem på längden.",
+      "Fördela bananhalvorna på fyra tallrikar.",
+      "Bred jordnötssmöret jämnt över snittytorna.",
+      "Pudra lätt med kanel och servera direkt."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Banan",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Skala bananerna och dela dem på längden.",
+      "Fördela bananhalvorna på fyra tallrikar.",
+      "Bred jordnötssmöret jämnt över snittytorna.",
+      "Pudra lätt med kanel och servera direkt. Servera kvargen till."
+    ],
+    "summary": "En mindre mängd jordnötssmör kompletteras med kvarg för en krämig servering med mer protein. Bananmängden och antalet portioner är oförändrade."
+  }
+}

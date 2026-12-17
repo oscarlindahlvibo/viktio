@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "nr": 197,
+  "slug": "burrito-bowl",
+  "name": "Burritobowl med kyckling",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Koka riset enligt förpackningen.",
+      "Stek kycklingstrimlor och hackad lök i oljan med spiskummin, paprika och salt tills kycklingen är helt genomlagad.",
+      "Värm avrunna bönor och majs och skär tomat och avokado.",
+      "Fördela ris, kyckling, bönor och grönsaker i skålar; toppa med ost, crème fraiche och lime."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 78,
+        "unit": "g",
+        "weight_g": 78
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Koka riset enligt förpackningen.",
+      "Stek kycklingstrimlor och hackad lök i oljan med spiskummin, paprika och salt tills kycklingen är helt genomlagad.",
+      "Värm avrunna bönor och majs och skär tomat och avokado.",
+      "Fördela ris, kyckling, bönor och grönsaker i skålar; toppa med ost, mini fraiche och lime."
+    ],
+    "summary": "Byt crème fraiche mot mini fraiche 5 % och ost mot en mindre mängd ost 17 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

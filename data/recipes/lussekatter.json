@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "nr": 172,
+  "slug": "lussekatter",
+  "name": "Lussekatter",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 24,
+    "yield_unit": "bitar",
+    "prep_time_min": 110,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Socker",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Jäst färsk",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "saffran",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Russin",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      }
+    ],
+    "steps": [
+      "Lös jästen i fingervarm mjölk och arbeta in mjöl, socker, saffran, salt och mjukt smör; knåda smidigt.",
+      "Låt jäsa under duk 45 minuter och dela i 24 bitar.",
+      "Rulla längder och forma lussekatter; tryck fast russin och jäs 30 minuter.",
+      "Pensla med ägg och grädda vid 225 °C i 8–10 minuter; svalna under duk."
+    ]
+  },
+  "lighter": {
+    "servings": 24,
+    "yield_unit": "bitar",
+    "prep_time_min": 110,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Socker",
+        "amount": 96,
+        "unit": "g",
+        "weight_g": 96
+      },
+      {
+        "name": "Jäst färsk",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "saffran",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Russin",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      }
+    ],
+    "steps": [
+      "Lös jästen i fingervarm mjölk och arbeta in mjöl, socker, saffran, salt och mjukt smör; knåda smidigt.",
+      "Låt jäsa under duk 45 minuter och dela i 24 bitar.",
+      "Rulla längder och forma lussekatter; tryck fast russin och jäs 30 minuter.",
+      "Pensla med ägg och grädda vid 225 °C i 8–10 minuter; svalna under duk."
+    ],
+    "summary": "Mängden smör och socker minskas i samma deg och satsen ger fortfarande 24 lussekatter. Russin används som garnering i båda varianterna."
+  }
+}

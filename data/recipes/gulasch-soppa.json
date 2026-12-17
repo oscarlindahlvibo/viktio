@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "nr": 62,
+  "slug": "gulasch-soppa",
+  "name": "Gulaschsoppa",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 105,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Tärna köttet och bryn med hackad lök i oljan.",
+      "Rör ner paprika, spiskummin och tomatpuré; tillsätt vatten, buljong och krossad tomat.",
+      "Sjud under lock cirka 80 minuter tills köttet börjar bli mört.",
+      "Tillsätt tärnad potatis och paprika och koka 25 minuter till; smaka av."
+    ]
+  },
+  "lighter": null
+}

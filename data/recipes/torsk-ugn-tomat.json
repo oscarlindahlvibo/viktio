@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "nr": 109,
+  "slug": "torsk-ugn-tomat",
+  "name": "Torsk i ugn med tomat och oliver",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Olivolja",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen och värm ugnen till 200 °C.",
+      "Fräs hackad lök och vitlök i oljan och tillsätt krossad tomat och kryddor; sjud 10 minuter.",
+      "Lägg fisken i en form, häll på tomatsåsen och fördela avrunna oliver över.",
+      "Baka 18–22 minuter tills fisken är genomlagad och servera med potatis och basilika."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Olivolja",
+        "amount": 36,
+        "unit": "g",
+        "weight_g": 36
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen och värm ugnen till 200 °C.",
+      "Fräs hackad lök och vitlök i oljan och tillsätt krossad tomat och kryddor; sjud 10 minuter.",
+      "Lägg fisken i en form, häll på tomatsåsen och fördela avrunna oliver över.",
+      "Baka 18–22 minuter tills fisken är genomlagad och servera med potatis och basilika."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

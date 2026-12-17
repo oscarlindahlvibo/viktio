@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "nr": 116,
+  "slug": "laxsallad",
+  "name": "Sallad med varmrökt lax",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Lax varmrökt urtagen",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg kokt",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen och skär i bitar.",
+      "Plocka laxen fri från ben och dela i större bitar.",
+      "Skär grönsakerna och halvera de kokta äggen och lägg upp med potatis och lax.",
+      "Blanda crème fraiche, dill, citron och kryddor och servera till."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Lax varmrökt urtagen",
+        "amount": 455,
+        "unit": "g",
+        "weight_g": 455
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg kokt",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen och skär i bitar.",
+      "Plocka laxen fri från ben och dela i större bitar.",
+      "Skär grönsakerna och halvera de kokta äggen och lägg upp med potatis och lax.",
+      "Blanda mini fraiche, dill, citron och kryddor och servera till."
+    ],
+    "summary": "Byt crème fraiche mot mini fraiche 5 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

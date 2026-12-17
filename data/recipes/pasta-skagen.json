@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "nr": 73,
+  "slug": "pasta-skagen",
+  "name": "Pasta med räksås",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka pastan enligt förpackningen.",
+      "Fräs finhackad lök och vitlök i smöret tills löken är mjuk.",
+      "Häll i grädde och sjud 5 minuter; tillsätt citron, dill, salt och peppar.",
+      "Vänd ner pastan och räkorna och värm försiktigt utan att koka räkorna."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Pasta fullkorn okokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 340,
+        "unit": "g",
+        "weight_g": 340
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka pastan enligt förpackningen.",
+      "Fräs finhackad lök och vitlök i smöret tills löken är mjuk.",
+      "Häll i mini fraiche och sjud 5 minuter; tillsätt citron, dill, salt och peppar.",
+      "Vänd ner pastan och räkorna och värm försiktigt utan att koka räkorna. Låt spenaten sjuda med i såsen tills den är genomvarm."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 % och pasta mot fullkornspasta. Komplettera med spenat frysvara med samma antal portioner."
+  }
+}

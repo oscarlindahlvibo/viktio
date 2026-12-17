@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "nr": 155,
+  "slug": "hummus-gronsaker",
+  "name": "Hummus med grönsaksstavar",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Gurka",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Skölj de kokta kikärtorna och låt rinna av.",
+      "Mixa kikärtor, sesam, olja, citron, vitlök, vatten, salt och spiskummin till en slät hummus.",
+      "Skala morötterna och skär alla grönsaker i stavar.",
+      "Fördela hummus och grönsaker på fyra tallrikar."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Gurka",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Skölj de kokta kikärtorna och låt rinna av.",
+      "Mixa kikärtor, sesam, olja, citron, vitlök, vatten, salt och spiskummin till en slät hummus.",
+      "Skala morötterna och skär alla grönsaker i stavar.",
+      "Fördela hummus och grönsaker på fyra tallrikar."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

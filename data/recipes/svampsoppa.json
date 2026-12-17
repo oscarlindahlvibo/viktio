@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "nr": 60,
+  "slug": "svampsoppa",
+  "name": "Svampsoppa",
+  "category": "soppa",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "grönsaksbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skiva svampen och hacka löken; fräs i smör tills svampens vätska kokat in.",
+      "Strö över mjölet och rör om.",
+      "Tillsätt tärnad potatis, vatten, buljong, timjan och grädde; sjud 20 minuter.",
+      "Mixa lätt så att några svampbitar finns kvar och smaka av med salt och peppar."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 340,
+        "unit": "g",
+        "weight_g": 340
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 28,
+        "unit": "g",
+        "weight_g": 28
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "grönsaksbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skiva svampen och hacka löken; fräs i smör tills svampens vätska kokat in.",
+      "Strö över mjölet och rör om.",
+      "Tillsätt tärnad potatis, vatten, buljong, timjan och mini fraiche; sjud 20 minuter.",
+      "Mixa lätt så att några svampbitar finns kvar och smaka av med salt och peppar."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

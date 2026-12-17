@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "nr": 162,
+  "slug": "appelkaka",
+  "name": "Äppelkaka med vaniljsås",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Socker",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "till kaka"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Kanel",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 36,
+        "unit": "g",
+        "weight_g": 36
+      },
+      {
+        "name": "Socker",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50,
+        "note": "till vaniljsås"
+      },
+      {
+        "name": "Potatismjöl",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 175 °C; rör smör och 220 g socker mjukt och blanda i hela äggen ett i taget.",
+      "Vänd ner mjöl, bakpulver och mjölk; bred i en smord form och tryck ner tunna äppelklyftor med kanel.",
+      "Grädda 35–40 minuter tills en provsticka är torr.",
+      "Vispa grädde, äggulor, resterande socker och potatismjöl i en kastrull; värm under omrörning tills såsen tjocknar utan att koka och rör i vaniljsockret."
+    ]
+  },
+  "lighter": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Socker",
+        "amount": 132,
+        "unit": "g",
+        "weight_g": 132,
+        "note": "till kaka"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Kanel",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 255,
+        "unit": "g",
+        "weight_g": 255
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 36,
+        "unit": "g",
+        "weight_g": 36
+      },
+      {
+        "name": "Socker",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30,
+        "note": "till vaniljsås"
+      },
+      {
+        "name": "Potatismjöl",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 175 °C och rör smör med två tredjedelar av sockret; blanda i de hela äggen.",
+      "Vänd ner mjöl, bakpulver och mjölk; lägg i form och tryck ner äppelklyftor och kanel.",
+      "Grädda 35–40 minuter tills en provsticka är torr.",
+      "Vispa mini fraiche med äggulor, resten av sockret, potatismjöl och vaniljsocker; värm försiktigt under vispning utan kokning och servera till kakan."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 % och standardmjölk mot lättmjölk. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

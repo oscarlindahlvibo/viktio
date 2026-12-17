@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "nr": 86,
+  "slug": "nudlar-biff",
+  "name": "Nudlar med biff och broccoli",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Broccoli",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Nudlar äggnudlar okokta",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Socker",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Koka nudlarna och skär köttet tunt tvärs fibrerna.",
+      "Dela broccoli i små buketter och strimla stammen; riv ingefära och vitlök.",
+      "Woka köttet hastigt i hälften av oljan och ta upp; woka broccolin i resten med en skvätt vatten tills den är mjuk med tuggmotstånd.",
+      "Blanda med kött, nudlar, soja, socker, ingefära, vitlök och lime och hetta upp."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Broccoli",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Nudlar äggnudlar okokta",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Socker",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Koka nudlarna och skär köttet tunt tvärs fibrerna.",
+      "Dela broccoli i små buketter och strimla stammen; riv ingefära och vitlök.",
+      "Woka köttet hastigt i hälften av oljan och ta upp; woka broccolin i resten med en skvätt vatten tills den är mjuk med tuggmotstånd.",
+      "Blanda med kött, nudlar, soja, socker, ingefära, vitlök och lime och hetta upp."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

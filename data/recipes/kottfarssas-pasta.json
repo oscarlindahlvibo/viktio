@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "nr": 103,
+  "slug": "kottfarssas-pasta",
+  "name": "Pasta med köttfärssås och grönsaker",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Squash",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Fräs hackad lök, vitlök, riven morot och tärnad zucchini i oljan.",
+      "Bryn färsen med grönsakerna och tillsätt tomatpuré, krossad tomat och oregano.",
+      "Sjud såsen i 25 minuter och smaka av med salt och peppar.",
+      "Koka pastan och servera med såsen och riven ost."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Röda linser konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Pasta fullkorn okokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Squash",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 98,
+        "unit": "g",
+        "weight_g": 98
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Fräs hackad lök, vitlök, riven morot och tärnad zucchini i oljan.",
+      "Bryn färsen med grönsakerna och tillsätt tomatpuré, krossad tomat och oregano.",
+      "Sjud såsen i 25 minuter och smaka av med salt och peppar. Rör ner de kokta linserna eller bönorna och värm i såsen de sista 5 minuterna.",
+      "Koka pastan och servera med såsen och riven ost."
+    ],
+    "summary": "Byt ost mot en mindre mängd ost 17 %, blandfärs mot nötfärs 10 % och pasta mot fullkornspasta. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "nr": 154,
+  "slug": "kesomacka",
+  "name": "Knäckebröd med keso och tomat",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Hårt bröd fullkorn råg fibrer ca 16% typ sport",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Färskost cottage cheese naturell fett 4%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Dela knäckebröden till åtta bitar.",
+      "Fördela keson på brödet.",
+      "Skiva tomater och gurka tunt och lägg ovanpå.",
+      "Peppra och servera direkt medan brödet är sprött."
+    ]
+  },
+  "lighter": null
+}

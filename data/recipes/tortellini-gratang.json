@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "nr": 195,
+  "slug": "tortellini-gratang",
+  "name": "Tortellinigratäng",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Tortellini m. ostfyllning kokt",
+        "amount": 1100,
+        "unit": "g",
+        "weight_g": 1100
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C; vikten avser färdigkokt tortellini med ostfyllning.",
+      "Fräs hackad lök och vitlök i smöret och tillsätt tomat, grädde och spenat; sjud 5 minuter och krydda.",
+      "Lägg tortellinin i en form, häll över såsen och toppa med riven ost.",
+      "Gratinera i cirka 20 minuter tills allt är genomvarmt och ytan fått färg."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Tortellini m. ostfyllning kokt",
+        "amount": 1100,
+        "unit": "g",
+        "weight_g": 1100
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 213,
+        "unit": "g",
+        "weight_g": 213
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 91,
+        "unit": "g",
+        "weight_g": 91
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C; vikten avser färdigkokt tortellini med ostfyllning.",
+      "Fräs hackad lök och vitlök i smöret och tillsätt tomat, mini fraiche och spenat; sjud 5 minuter och krydda.",
+      "Lägg tortellinin i en form, häll över såsen och toppa med riven ost.",
+      "Gratinera i cirka 20 minuter tills allt är genomvarmt och ytan fått färg."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 % och ost mot en mindre mängd ost 17 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

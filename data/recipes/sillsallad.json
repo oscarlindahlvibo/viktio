@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "nr": 126,
+  "slug": "sillsallad",
+  "name": "Sillsallad",
+  "category": "husman",
+  "meal_type": "any",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 45,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Sill inlagd u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Rödbeta kokt u. salt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen och låt svalna; rödbetsvikten avser redan kokta rödbetor.",
+      "Tärna sill, potatis, rödbetor och äpple smått och hacka löken.",
+      "Blanda crème fraiche, majonnäs, vinäger och peppar.",
+      "Vänd ner alla tärningar och låt stå kallt 30 minuter före servering."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 45,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Sill inlagd u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Rödbeta kokt u. salt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 105,
+        "unit": "g",
+        "weight_g": 105
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen och låt svalna; rödbetsvikten avser redan kokta rödbetor.",
+      "Tärna sill, potatis, rödbetor och äpple smått och hacka löken.",
+      "Blanda mini fraiche, lättmajonnäs, vinäger och peppar.",
+      "Vänd ner alla tärningar och låt stå kallt 30 minuter före servering."
+    ],
+    "summary": "Byt crème fraiche mot mini fraiche 5 % och majonnäs mot lättmajonnäs. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

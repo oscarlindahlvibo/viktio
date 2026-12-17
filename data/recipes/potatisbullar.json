@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "nr": 6,
+  "slug": "potatisbullar",
+  "name": "Potatisbullar med lingon",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Lingonsylt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Skala och koka potatisen mjuk i cirka 20 minuter och häll av väl.",
+      "Mosa och låt svalna något innan ägg, mjöl och salt arbetas in.",
+      "Forma tolv platta bullar med mjölade händer.",
+      "Stek i smör på medelvärme cirka 4 minuter per sida; servera med lingon."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 28,
+        "unit": "g",
+        "weight_g": 28
+      },
+      {
+        "name": "Lingonsylt",
+        "amount": 104,
+        "unit": "g",
+        "weight_g": 104
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Skala och koka potatisen mjuk i cirka 20 minuter och häll av väl.",
+      "Mosa och låt svalna något innan ägg, mjöl och salt arbetas in.",
+      "Forma tolv platta bullar med mjölade händer.",
+      "Stek i smör på medelvärme cirka 4 minuter per sida; servera med lingon. Servera även med rivna morötter."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Komplettera med morot med samma antal portioner."
+  }
+}

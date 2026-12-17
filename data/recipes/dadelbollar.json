@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "nr": 156,
+  "slug": "dadelbollar",
+  "name": "Dadelbollar",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 16,
+    "yield_unit": "bitar",
+    "prep_time_min": 50,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Dadlar torkade",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "vatten",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Kärna ur dadlarna och blötlägg 10 minuter om de är torra.",
+      "Mixa mandeln grovt och tillsätt dadlar, havregryn, kakao och vatten.",
+      "Mixa tills massan går att forma och rulla 16 jämnstora bollar.",
+      "Rulla i kokos och kyl minst 30 minuter."
+    ]
+  },
+  "lighter": {
+    "servings": 16,
+    "yield_unit": "bitar",
+    "prep_time_min": 50,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Dadlar torkade",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "vatten",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Kärna ur dadlarna och blötlägg 10 minuter om de är torra.",
+      "Mixa mandeln med dadlar, havregryn, kakao, kvarg och vatten till en formbar massa.",
+      "Rulla 16 jämnstora bollar och vänd i kokos och resten av havregrynen.",
+      "Kyl minst 30 minuter och förvara i kylskåp."
+    ],
+    "summary": "En del mandel och kokos byts mot havregryn. Antalet bollar är detsamma och dadlarna ger fortsatt sötma."
+  }
+}

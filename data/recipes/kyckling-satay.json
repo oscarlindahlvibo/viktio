@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "nr": 93,
+  "slug": "kyckling-satay",
+  "name": "Kycklingspett med jordnötssås",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Honung",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Koka riset och trä kycklingstrimlor på blötlagda grillspett.",
+      "Blanda hälften av sojan med olja, vitlök och ingefära och pensla kycklingen.",
+      "Grilla eller ugnsbaka vid 225 °C cirka 15–20 minuter tills kycklingen når minst 72 °C.",
+      "Sjud jordnötssmör, kokosmjölk, resterande soja, lime och honung 5 minuter; servera med kyckling, ris och gurka."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Kokosmjölk fett ca 6%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Honung",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Koka riset och trä kycklingstrimlor på blötlagda grillspett.",
+      "Blanda hälften av sojan med olja, vitlök och ingefära och pensla kycklingen.",
+      "Grilla eller ugnsbaka vid 225 °C cirka 15–20 minuter tills kycklingen når minst 72 °C.",
+      "Sjud jordnötssmör, kokosmjölk, resterande soja, lime och honung 5 minuter; servera med kyckling, ris och gurka."
+    ],
+    "summary": "Byt kokosmjölk mot kokosmjölk 6 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

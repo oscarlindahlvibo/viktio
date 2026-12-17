@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "nr": 147,
+  "slug": "kvarg-bar",
+  "name": "Kvarg med bär och nötter",
+  "category": "frukost",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Hallon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Valnötter",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Honung",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Fördela kvargen i fyra skålar.",
+      "Skölj färska bär och låt rinna av.",
+      "Hacka nötterna grovt och strö över kvargen.",
+      "Lägg på bären och ringla över honung; upphetta importerade frysta hallon enligt förpackningen före användning."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Hallon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Valnötter",
+        "amount": 72,
+        "unit": "g",
+        "weight_g": 72
+      },
+      {
+        "name": "Honung",
+        "amount": 48,
+        "unit": "g",
+        "weight_g": 48
+      }
+    ],
+    "steps": [
+      "Fördela kvargen i fyra skålar.",
+      "Skölj färska bär och låt rinna av.",
+      "Hacka nötterna grovt och strö över kvargen.",
+      "Lägg på bären och ringla över honung; upphetta importerade frysta hallon enligt förpackningen före användning."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

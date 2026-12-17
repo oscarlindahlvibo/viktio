@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "nr": 130,
+  "slug": "vegetarisk-chili",
+  "name": "Vegetarisk chili",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kidneybönor röda bönor konserv. u. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Hacka lök, vitlök och chili och fräs i oljan med spiskummin.",
+      "Tillsätt tärnad paprika och krossad tomat och sjud 20 minuter.",
+      "Rör ner avrunna bönor och majs och sjud 10 minuter till.",
+      "Smaka av med salt och servera i djupa skålar."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "nr": 74,
+  "slug": "makaronilada",
+  "name": "Makaronilåda",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Purjolök",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka makaronerna två minuter kortare än förpackningens tid och värm ugnen till 200 °C.",
+      "Fräs skivad purjo i smöret och blanda med pasta och strimlad skinka i en form.",
+      "Vispa mjölk, grädde, ägg, salt och peppar och häll över; toppa med ost.",
+      "Grädda cirka 35 minuter tills äggstanningen har stannat."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Pasta fullkorn okokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 98,
+        "unit": "g",
+        "weight_g": 98
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 170,
+        "unit": "g",
+        "weight_g": 170
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      },
+      {
+        "name": "Purjolök",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Broccoli",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka makaronerna två minuter kortare än förpackningens tid och värm ugnen till 200 °C.",
+      "Fräs skivad purjo i smöret och blanda med pasta och strimlad skinka i en form.",
+      "Vispa mjölk, mini fraiche, ägg, salt och peppar och häll över; toppa med ost.",
+      "Grädda cirka 35 minuter tills äggstanningen har stannat. Koka broccolin i 4–5 minuter och servera till."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 %, standardmjölk mot lättmjölk och ost mot en mindre mängd ost 17 %. Komplettera med broccoli med samma antal portioner."
+  }
+}

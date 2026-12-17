@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "nr": 3,
+  "slug": "janssons-frestelse",
+  "name": "Janssons frestelse",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ansjovis skarpsill konserv.",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C och strimla skalad potatis tunt; skiva löken.",
+      "Mjukstek löken i hälften av smöret och dela ansjovisen.",
+      "Varva potatis, lök och ansjovis i en form; häll på grädden och peppra.",
+      "Strö över ströbröd och resterande smör; grädda i 50–55 minuter tills potatisen är mjuk."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ansjovis skarpsill konserv.",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 340,
+        "unit": "g",
+        "weight_g": 340
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C; strimla potatis, skiva lök och riv morötter.",
+      "Mjukstek löken i hälften av smöret och dela ansjovisen.",
+      "Varva potatis, lök och ansjovis; vispa mini fraiche med 200 g vatten och häll över.",
+      "Täck med ströbröd och smör; grädda 50–55 minuter till mjuk potatis och servera med morötterna."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 %. Komplettera med morot med samma antal portioner."
+  }
+}

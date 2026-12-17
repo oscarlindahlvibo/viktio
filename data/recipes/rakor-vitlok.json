@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "nr": 113,
+  "slug": "rakor-vitlok",
+  "name": "Vitlöksräkor med ris",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Olivolja",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vitlök",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Koka riset enligt förpackningen.",
+      "Skiva vitlöken tunt och finhacka chilin.",
+      "Värm smör och olja på medelvärme och fräs vitlök och chili kort utan att vitlöken bränns.",
+      "Vänd ner räkor, citron och persilja och värm hastigt utan att koka; salta och servera med ris."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Olivolja",
+        "amount": 23,
+        "unit": "g",
+        "weight_g": 23
+      },
+      {
+        "name": "Vitlök",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Broccoli",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      }
+    ],
+    "steps": [
+      "Koka riset enligt förpackningen.",
+      "Skiva vitlöken tunt och finhacka chilin.",
+      "Värm smör och olja på medelvärme och fräs vitlök och chili kort utan att vitlöken bränns.",
+      "Vänd ner räkor, citron och persilja och värm hastigt utan att koka; salta och servera med ris. Koka broccolin i 4–5 minuter och servera till."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Komplettera med broccoli med samma antal portioner."
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "nr": 123,
+  "slug": "skagenrora-toast",
+  "name": "Toast Skagen",
+  "category": "husman",
+  "meal_type": "any",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt räkorna rinna av väl och grovhacka hälften.",
+      "Blanda räkor, majonnäs, crème fraiche, dill, citron och peppar; ställ kallt.",
+      "Stek brödskivorna gyllene på båda sidor i smöret.",
+      "Lägg räkröran på brödet och toppa med rom strax före servering."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 175,
+        "unit": "g",
+        "weight_g": 175
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 28,
+        "unit": "g",
+        "weight_g": 28
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt räkorna rinna av väl och grovhacka hälften.",
+      "Blanda räkor, lättmajonnäs, mini fraiche, dill, citron och peppar; ställ kallt.",
+      "Stek brödskivorna gyllene på båda sidor i smöret.",
+      "Lägg räkröran på brödet och toppa med rom strax före servering."
+    ],
+    "summary": "Byt crème fraiche mot mini fraiche 5 % och majonnäs mot lättmajonnäs. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

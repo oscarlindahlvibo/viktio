@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "nr": 30,
+  "slug": "kokt-flaskkorv-rotmos",
+  "name": "Kokt fläskkorv med rotmos",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Korv fläskkorv kokt kött 48%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Kålrot",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Skala och tärna kålrot, morot och potatis.",
+      "Koka kålrot och morot i lättsaltat vatten i 15 minuter; lägg i potatisen och koka 20 minuter till.",
+      "Värm den färdigkokta korven försiktigt i sjudande vatten cirka 10 minuter.",
+      "Mosa rötterna med smöret och lite kokvatten och servera med korv och senap."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Korv fläskkorv kokt kött 48%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Kålrot",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Skala och tärna kålrot, morot och potatis.",
+      "Koka kålrot och morot i lättsaltat vatten i 15 minuter; lägg i potatisen och koka 20 minuter till.",
+      "Värm den färdigkokta korven försiktigt i sjudande vatten cirka 10 minuter. Värm de kokta vita bönorna separat i lite vatten och servera till korv och rotmos.",
+      "Mosa rötterna med smöret och lite kokvatten och servera med korv och senap."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

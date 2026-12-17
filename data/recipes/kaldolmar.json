@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "nr": 10,
+  "slug": "kaldolmar",
+  "name": "Kåldolmar med gräddsås",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Vitkål",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ris långkornigt parboiled kokt m. salt",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ljus sirap",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lossa 12 stora kålblad och förväll i kokande vatten tills de är böjliga; skär bort den grövsta nerven.",
+      "Blanda färs, kokt ris, finhackad lök, ägg, salt och peppar och fördela på bladen.",
+      "Vik in kanterna och rulla ihop; lägg tätt i en form, klicka över smör och sirap och grädda vid 200 °C i 45 minuter.",
+      "Vispa ihop grädde, vatten, mjöl och soja och sjud till sås i 5 minuter; servera till dolmarna."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Vitkål",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ris långkornigt parboiled kokt m. salt",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ljus sirap",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 170,
+        "unit": "g",
+        "weight_g": 170
+      },
+      {
+        "name": "vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lossa 12 stora kålblad och förväll i kokande vatten tills de är böjliga; skär bort den grövsta nerven.",
+      "Blanda färs, kokt ris, finhackad lök, ägg, salt och peppar och fördela på bladen.",
+      "Vik in kanterna och rulla ihop; lägg tätt i en form, klicka över smör och sirap och grädda vid 200 °C i 45 minuter.",
+      "Vispa ihop mini fraiche, vatten, mjöl och soja och sjud till sås i 5 minuter; servera till dolmarna."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 % och blandfärs mot nötfärs 10 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

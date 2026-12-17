@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "nr": 8,
+  "slug": "dillkott",
+  "name": "Dillkött med kokt potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 100,
+    "ingredients": [
+      {
+        "name": "Kalv bog rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "vatten",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Socker",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Skär köttet i bitar, täck med vattnet och koka upp; skumma av.",
+      "Tillsätt lök, morot och salt och sjud 1–1½ timme tills köttet är mört.",
+      "Vispa mjölet med grädden, rör ner och sjud 5 minuter; tillsätt vinäger, socker och hackad dill.",
+      "Koka potatisen och servera med köttet och såsen."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 100,
+    "ingredients": [
+      {
+        "name": "Kalv bog rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "vatten",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 213,
+        "unit": "g",
+        "weight_g": 213
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Socker",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Skär köttet i bitar, täck med vattnet och koka upp; skumma av.",
+      "Tillsätt lök, morot och salt och sjud 1–1½ timme tills köttet är mört.",
+      "Vispa mjölet med mini fraichen, rör ner och sjud 5 minuter; tillsätt vinäger, socker och hackad dill.",
+      "Koka potatisen och servera med köttet och såsen."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 %. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

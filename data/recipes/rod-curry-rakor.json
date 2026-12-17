@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "nr": 92,
+  "slug": "rod-curry-rakor",
+  "name": "Röd curry med räkor",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Broccoli",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vitlök",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Fisksås",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      }
+    ],
+    "steps": [
+      "Koka riset enligt förpackningen.",
+      "Fräs finhackad röd chili, ingefära, vitlök och paprikapulver i oljan.",
+      "Tillsätt kokosmjölk, strimlad paprika och broccoli och sjud 10 minuter tills grönsakerna är mjuka med tuggmotstånd.",
+      "Vänd ner räkor, fisksås och lime och värm försiktigt utan att koka; servera med ris."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Kokosmjölk fett ca 6%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Broccoli",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vitlök",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Fisksås",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      }
+    ],
+    "steps": [
+      "Koka riset enligt förpackningen.",
+      "Fräs finhackad röd chili, ingefära, vitlök och paprikapulver i oljan.",
+      "Tillsätt kokosmjölk, strimlad paprika och broccoli och sjud 10 minuter tills grönsakerna är mjuka med tuggmotstånd.",
+      "Vänd ner räkor, fisksås och lime och värm försiktigt utan att koka; servera med ris."
+    ],
+    "summary": "Byt kokosmjölk mot kokosmjölk 6 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

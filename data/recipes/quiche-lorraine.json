@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "nr": 77,
+  "slug": "quiche-lorraine",
+  "name": "Quiche Lorraine",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 125,
+        "unit": "g",
+        "weight_g": 125
+      },
+      {
+        "name": "vatten",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Nyp ihop mjöl och smör, bind med vattnet och tryck ut i en pajform; kyl 20 minuter.",
+      "Förgrädda vid 200 °C i 10 minuter; stek tärnat bacon och skivad lök i baconets fett.",
+      "Lägg bacon, lök och ost i skalet och häll över uppvispade ägg, mjölk, grädde och kryddor.",
+      "Grädda 30–35 minuter tills fyllningen stannat."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Vetemjöl fullkorn grahamsmjöl",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 75,
+        "unit": "g",
+        "weight_g": 75
+      },
+      {
+        "name": "vatten",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 128,
+        "unit": "g",
+        "weight_g": 128
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 98,
+        "unit": "g",
+        "weight_g": 98
+      },
+      {
+        "name": "Gris bacon rå mager",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Nyp ihop vetemjöl, grahamsmjöl och smör; blanda i kvarg och vattnet och tryck ut i en pajform. Kyl i 20 minuter.",
+      "Förgrädda vid 200 °C i 10 minuter; stek tärnat bacon och skivad lök i baconets fett.",
+      "Lägg bacon, lök och ost i skalet och häll över uppvispade ägg, mjölk, mini fraiche och kryddor.",
+      "Grädda 30–35 minuter tills fyllningen stannat."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 %, standardmjölk mot lättmjölk och ost mot en mindre mängd ost 17 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

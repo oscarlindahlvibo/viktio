@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "nr": 137,
+  "slug": "gronsaksbiffar",
+  "name": "Grönsaksbiffar med yoghurtsås",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Squash",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Riv morot, zucchini och skalad potatis fint och krama ur vätskan ordentligt.",
+      "Blanda med ägg, mjöl, riven ost, salt och peppar och forma tolv platta biffar.",
+      "Stek i oljan på medelvärme 5–6 minuter per sida tills potatisen är mjuk och äggen stannat.",
+      "Blanda yoghurt, vitlök och citron och servera till biffarna."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Squash",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 130,
+        "unit": "g",
+        "weight_g": 130
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Yoghurt naturell lätt fett 0,5% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Riv morot, zucchini och skalad potatis fint och krama ur vätskan ordentligt.",
+      "Blanda med ägg, mjöl, riven ost, salt och peppar och forma tolv platta biffar.",
+      "Stek i oljan på medelvärme 5–6 minuter per sida tills potatisen är mjuk och äggen stannat.",
+      "Blanda yoghurt, vitlök och citron och servera till biffarna."
+    ],
+    "summary": "Byt fet yoghurt mot lätt naturell yoghurt och ost mot en mindre mängd ost 17 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "nr": 193,
+  "slug": "risotto-kyckling",
+  "name": "Kycklingrisotto",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "vatten",
+        "amount": 1400,
+        "unit": "g",
+        "weight_g": 1400
+      },
+      {
+        "name": "hönsbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm vatten och buljong; stek kycklingbitar och skivad svamp i oljan tills kycklingen är genomlagad.",
+      "Fräs hackad lök och ris i hälften av smöret i en vid kastrull och tillsätt vinet.",
+      "Rör ner varm buljong en slev i taget och sjud under omrörning i 18–22 minuter tills riset är mjukt med liten kärna.",
+      "Vänd ner kyckling, svamp, parmesan och resten av smöret; smaka av och låt vila 2 minuter."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "vatten",
+        "amount": 1400,
+        "unit": "g",
+        "weight_g": 1400
+      },
+      {
+        "name": "hönsbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Värm vatten och buljong; stek kycklingbitar och skivad svamp i oljan tills kycklingen är genomlagad.",
+      "Fräs hackad lök och ris i hälften av smöret i en vid kastrull och tillsätt vinet.",
+      "Rör ner varm buljong en slev i taget och sjud under omrörning i 18–22 minuter tills riset är mjukt med liten kärna.",
+      "Vänd ner kyckling, svamp, parmesan och resten av smöret; smaka av och låt vila 2 minuter. Värm ärtorna och servera till."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Komplettera med gröna ärtor frysvara med samma antal portioner."
+  }
+}

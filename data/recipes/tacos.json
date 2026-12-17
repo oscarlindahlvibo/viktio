@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "nr": 67,
+  "slug": "tacos",
+  "name": "Tacos med köttfärs",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Hacka lök och chili och fräs med färsen i oljan tills färsen är genomstekt.",
+      "Krydda med spiskummin, paprika och salt och tillsätt lite vatten; sjud 3 minuter.",
+      "Strimla sallad, skär tomat och gurka och riv osten; häll av majsen.",
+      "Värm tortillabröden och fyll vid bordet med färs, grönsaker, ost och crème fraiche."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 117,
+        "unit": "g",
+        "weight_g": 117
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 14,
+        "unit": "g",
+        "weight_g": 14
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Hacka lök och chili och fräs med färsen i oljan tills färsen är genomstekt. Vänd ner de kokta svarta bönorna och låt bli genomvarma.",
+      "Krydda med spiskummin, paprika och salt och tillsätt lite vatten; sjud 3 minuter.",
+      "Strimla sallad, skär tomat och gurka och riv osten; häll av majsen.",
+      "Värm tortillabröden och fyll vid bordet med färs, grönsaker, ost och mini fraiche."
+    ],
+    "summary": "Byt crème fraiche mot mini fraiche 5 %, ost mot en mindre mängd ost 17 % och blandfärs mot nötfärs 10 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

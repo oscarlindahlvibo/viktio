@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "nr": 122,
+  "slug": "rakmacka",
+  "name": "Räksmörgås",
+  "category": "husman",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Ägg kokt",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Bred smör och majonnäs på brödskivorna.",
+      "Lägg på salladsblad och skivade kokta ägg.",
+      "Fördela väl avrunna räkor ovanpå och lägg gurka vid sidan.",
+      "Avsluta med citron och dill och servera direkt."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Ägg kokt",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Bred smör och lättmajonnäs på brödskivorna.",
+      "Lägg på salladsblad och skivade kokta ägg.",
+      "Fördela väl avrunna räkor ovanpå och lägg gurka vid sidan.",
+      "Avsluta med citron och dill och servera direkt."
+    ],
+    "summary": "Byt majonnäs mot lättmajonnäs. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

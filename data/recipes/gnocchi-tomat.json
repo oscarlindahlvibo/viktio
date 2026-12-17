@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "nr": 194,
+  "slug": "gnocchi-tomat",
+  "name": "Gnocchi med tomatsås och mozzarella",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Olivolja",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka skalad potatis mjuk, pressa den och låt ånga av; arbeta försiktigt ihop med mjöl, ägg och hälften av saltet.",
+      "Rulla degen till tumtjocka längder och skär i små gnocchi; sjud i omgångar tills de flyter upp och sedan 1 minut till.",
+      "Fräs hackad lök och vitlök i oljan, tillsätt tomat och kryddor och sjud 15 minuter.",
+      "Vänd ner gnocchi i såsen och toppa med mozzarella och basilika; lägg på lock tills osten mjuknat."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka skalad potatis mjuk, pressa den och låt ånga av; arbeta försiktigt ihop med mjöl, ägg och hälften av saltet.",
+      "Rulla degen till tumtjocka längder och skär i små gnocchi; sjud i omgångar tills de flyter upp och sedan 1 minut till.",
+      "Fräs hackad lök och vitlök i oljan, tillsätt tomat och kryddor och sjud 15 minuter.",
+      "Värm de kokta vita bönorna i tomatsåsen, vänd ner gnocchi och toppa med mozzarella och basilika; lägg på lock tills osten mjuknat."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

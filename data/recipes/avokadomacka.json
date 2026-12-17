@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "nr": 150,
+  "slug": "avokadomacka",
+  "name": "Avokadomacka med ägg",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Avokado",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka äggen 8–9 minuter, kyl, skala och skiva.",
+      "Rosta brödet och mosa avokadon med citron, olja, salt och peppar.",
+      "Bred avokadoröran på brödet.",
+      "Toppa med ägg och skivad tomat och servera direkt."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "nr": 186,
+  "slug": "laxpasta-spenat",
+  "name": "Pasta med lax och spenat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka pastan enligt förpackningen.",
+      "Fräs hackad lök i smöret och tillsätt spenat och grädde; sjud 5 minuter.",
+      "Lägg i lax i kuber och sjud försiktigt ytterligare 6–8 minuter tills fisken är genomlagad.",
+      "Vänd ner pasta, citron och dill och smaka av."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Pasta fullkorn okokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 255,
+        "unit": "g",
+        "weight_g": 255
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka pastan enligt förpackningen.",
+      "Fräs hackad lök i smöret och tillsätt spenat och mini fraiche; sjud 5 minuter.",
+      "Lägg i lax i kuber och sjud försiktigt ytterligare 6–8 minuter tills fisken är genomlagad.",
+      "Vänd ner pasta, citron och dill och smaka av."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 % och pasta mot fullkornspasta. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

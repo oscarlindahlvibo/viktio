@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "nr": 29,
+  "slug": "flasklagg-rotmos",
+  "name": "Rotmos med fläsklägg",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 150,
+    "ingredients": [
+      {
+        "name": "Gris lägg putsad rå u. svål",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Kålrot",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "kryddpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "lagerblad",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg läggen i en gryta, täck med vatten och tillsätt lagerblad, kryddpeppar och salt.",
+      "Sjud i cirka 2½ timme tills köttet är mycket mört; spara kokspadet.",
+      "Koka tärnad kålrot och morot i lite spad i 15 minuter; lägg i potatis och koka ytterligare 20 minuter.",
+      "Häll av och mosa rötterna med smöret och lite spad; servera med kött och senap."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 150,
+    "ingredients": [
+      {
+        "name": "Gris lägg putsad rå u. svål",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Kålrot",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "kryddpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "lagerblad",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg läggen i en gryta, täck med vatten och tillsätt lagerblad, kryddpeppar och salt.",
+      "Sjud i cirka 2½ timme tills köttet är mycket mört; spara kokspadet.",
+      "Koka tärnad kålrot och morot i lite spad i 15 minuter; lägg i potatis och koka ytterligare 20 minuter.",
+      "Häll av och mosa rötterna med smöret och lite spad; servera med kött och senap."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

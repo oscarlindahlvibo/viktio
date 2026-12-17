@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "nr": 170,
+  "slug": "vafflor",
+  "name": "Våfflor med sylt och grädde",
+  "category": "husman",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Jordgubbssylt",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Smält smöret och låt svalna något.",
+      "Vispa mjöl, bakpulver, salt, mjölk och ägg klumpfritt och rör ner nästan allt smör.",
+      "Hetta upp våffeljärnet, smörj med resten av smöret och grädda smeten i omgångar till gyllene våfflor.",
+      "Vispa grädden och servera med våfflor och sylt."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 72,
+        "unit": "g",
+        "weight_g": 72
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Jordgubbssylt",
+        "amount": 117,
+        "unit": "g",
+        "weight_g": 117
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      }
+    ],
+    "steps": [
+      "Smält smöret och låt svalna.",
+      "Vispa mjöl, bakpulver, salt, mjölk och ägg klumpfritt och rör ner nästan allt smör.",
+      "Grädda i hett våffeljärn och smörj med resten av smöret vid behov.",
+      "Vispa grädden och vänd ihop med kvargen och servera med sylt."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

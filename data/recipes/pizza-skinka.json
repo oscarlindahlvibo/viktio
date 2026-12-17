@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "nr": 78,
+  "slug": "pizza-skinka",
+  "name": "Hemgjord pizza med skinka",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 65,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Jäst färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Lös jästen i fingervarmt vatten och arbeta in mjöl, salt och olja; knåda och låt jäsa övertäckt 45 minuter.",
+      "Koka krossad tomat, tomatpuré, vitlök och oregano i 10 minuter till en tjock sås.",
+      "Kavla degen till fyra pizzor och bred på sås; toppa med skinka och mozzarella.",
+      "Grädda på heta plåtar vid 250 °C i cirka 12–15 minuter tills bottnarna är genomgräddade."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 65,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Jäst färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Olivolja",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Lös jästen i fingervarmt vatten och arbeta in mjöl, salt och olja; knåda och låt jäsa övertäckt 45 minuter.",
+      "Koka krossad tomat, tomatpuré, vitlök och oregano i 10 minuter till en tjock sås.",
+      "Kavla degen till fyra pizzor och bred på sås; toppa med skinka och mozzarella. Lägg också på tunna skivor färsk tomat.",
+      "Grädda på heta plåtar vid 250 °C i cirka 12–15 minuter tills bottnarna är genomgräddade."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

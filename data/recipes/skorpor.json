@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "nr": 171,
+  "slug": "skorpor",
+  "name": "Skorpor",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 30,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 80,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Socker",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C och rör smör och socker mjukt.",
+      "Tillsätt ägg och mjölk och arbeta in mjöl, bakpulver, kardemumma och salt.",
+      "Forma två längder och grädda cirka 20 minuter; låt svalna något och skär i totalt 30 skivor.",
+      "Lägg skivorna på plåt och torka vid 100 °C i cirka 60 minuter tills de är torra; låt svalna helt."
+    ]
+  },
+  "lighter": {
+    "servings": 30,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 80,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 48,
+        "unit": "g",
+        "weight_g": 48
+      },
+      {
+        "name": "Socker",
+        "amount": 96,
+        "unit": "g",
+        "weight_g": 96
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C och rör smör och socker mjukt.",
+      "Tillsätt ägg och mjölk och arbeta in mjöl, bakpulver, kardemumma och salt.",
+      "Forma två längder och grädda cirka 20 minuter; låt svalna något och skär i totalt 30 skivor.",
+      "Lägg skivorna på plåt och torka vid 100 °C i cirka 60 minuter tills de är torra; låt svalna helt."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

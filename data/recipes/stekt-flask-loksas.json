@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "nr": 32,
+  "slug": "stekt-flask-loksas",
+  "name": "Stekt fläsk med löksås och potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris sidfläsk el. stekfläsk skivor rimmat rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka skalad potatis i cirka 20 minuter.",
+      "Stek fläsket i omgångar i en torr panna tills det är genomstekt; lägg åt sidan.",
+      "Skiva och mjukstek löken i smöret, strö över mjölet och vispa ner mjölken.",
+      "Sjud såsen 5 minuter, krydda och servera med fläsk och potatis."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris sidfläsk el. stekfläsk skivor rimmat rå",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Lök gul",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka skalad potatis i cirka 20 minuter.",
+      "Stek fläsket i omgångar i en torr panna tills det är genomstekt; lägg åt sidan.",
+      "Skiva och mjukstek löken i smöret, strö över mjölet och vispa ner mjölken.",
+      "Sjud såsen 5 minuter, krydda och servera med fläsk och potatis. Servera även med rivna morötter."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Komplettera med morot med samma antal portioner."
+  }
+}

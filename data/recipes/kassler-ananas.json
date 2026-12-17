@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "nr": 43,
+  "slug": "kassler-ananas",
+  "name": "Ugnsbakad kassler med ananas och ris",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ananas",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka riset och värm ugnen till 225 °C.",
+      "Skiva kasslern och varva med skivad ananas i en ugnsform.",
+      "Rör ihop grädde och senap och häll över; toppa med riven ost och peppar.",
+      "Gratinera i cirka 20 minuter tills kasslern är genomvarm och osten fått färg."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ananas",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 298,
+        "unit": "g",
+        "weight_g": 298
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 98,
+        "unit": "g",
+        "weight_g": 98
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Broccoli",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka riset och värm ugnen till 225 °C.",
+      "Skiva kasslern och varva med skivad ananas i en ugnsform.",
+      "Rör ihop mini fraiche och senap och häll över; toppa med riven ost och peppar.",
+      "Gratinera i cirka 20 minuter tills kasslern är genomvarm och osten fått färg. Koka broccolin i 4–5 minuter och servera till."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 % och ost mot en mindre mängd ost 17 %. Komplettera med broccoli med samma antal portioner."
+  }
+}

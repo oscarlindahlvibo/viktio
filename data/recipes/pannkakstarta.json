@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "nr": 182,
+  "slug": "pannkakstarta",
+  "name": "Pannkakstårta",
+  "category": "husman",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 8,
+    "yield_unit": "bitar",
+    "prep_time_min": 45,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Jordgubbssylt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Jordgubbar",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Vispa mjöl, mjölk, ägg och salt till en slät smet och låt stå 10 minuter.",
+      "Stek tunna pannkakor i smöret och låt dem kallna helt.",
+      "Vispa grädden och skiva jordgubbarna.",
+      "Varva pannkakor med sylt och en del av grädden; toppa med resten av grädden och jordgubbarna och kyl före uppskärning."
+    ]
+  },
+  "lighter": {
+    "servings": 8,
+    "yield_unit": "bitar",
+    "prep_time_min": 45,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 28,
+        "unit": "g",
+        "weight_g": 28
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Jordgubbssylt",
+        "amount": 195,
+        "unit": "g",
+        "weight_g": 195
+      },
+      {
+        "name": "Jordgubbar",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Vispa mjöl, mjölk, ägg och salt och låt stå 10 minuter.",
+      "Stek tunna pannkakor i smöret och låt kallna.",
+      "Vispa grädden och vänd ihop med kvargen; skiva jordgubbarna.",
+      "Varva pannkakor, sylt och en del av gräddkvargen och toppa med resten och jordgubbar; kyl före uppskärning."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

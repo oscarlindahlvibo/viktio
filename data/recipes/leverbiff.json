@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "nr": 31,
+  "slug": "leverbiff",
+  "name": "Leverbiff med lök och lingon",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt lever rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lingonsylt",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Mal levern fint och blanda med färs, ägg, mjöl, grädde och 100 g finhackad lök; krydda.",
+      "Koka potatisen mjuk i cirka 20 minuter.",
+      "Stek små biffar i hälften av smöret på medelvärme tills de är helt genomstekta.",
+      "Stek resterande lök i skivor i resten av smöret och servera med biffar, potatis och lingon."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt lever rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 170,
+        "unit": "g",
+        "weight_g": 170
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lingonsylt",
+        "amount": 78,
+        "unit": "g",
+        "weight_g": 78
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Mal levern fint och blanda med färs, ägg, mjöl, mini fraiche och 100 g finhackad lök; krydda.",
+      "Koka potatisen mjuk i cirka 20 minuter.",
+      "Stek små biffar i hälften av smöret på medelvärme tills de är helt genomstekta.",
+      "Stek resterande lök i skivor i resten av smöret och servera med biffar, potatis och lingon."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 % och blandfärs mot nötfärs 10 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "nr": 199,
+  "slug": "pho",
+  "name": "Pho med nötkött",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Nudlar risnudlar okokta",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "vatten",
+        "amount": 1800,
+        "unit": "g",
+        "weight_g": 1800
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Fisksås",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Kanel",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Kryddnejlika torkad malen",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Halvera löken och ingefäran och rosta snittytorna i torr kastrull tills de fått färg.",
+      "Häll på vatten, buljong, kanel och nejlika och sjud 30 minuter; sila och smaka av med fisksås, lime och salt.",
+      "Koka nudlarna enligt förpackningen och skiva köttet mycket tunt tvärs fibrerna.",
+      "Låt köttskivorna sjuda i buljongen tills de är genomlagade; fördela över nudlarna och toppa med basilika och chili."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "nr": 158,
+  "slug": "kanelbulle",
+  "name": "Kanelbullar",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 24,
+    "yield_unit": "bitar",
+    "prep_time_min": 110,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "till deg"
+      },
+      {
+        "name": "Socker",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120,
+        "note": "till deg"
+      },
+      {
+        "name": "Jäst färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "till fyllning och garnering"
+      },
+      {
+        "name": "Socker",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "till fyllning och garnering"
+      },
+      {
+        "name": "Kanel",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Lös jästen i fingervarm mjölk och arbeta in mjöl, socker, salt och mjukt smör till en smidig deg; låt jäsa 45 minuter.",
+      "Kavla till en rektangel och bred på fyllningen av resterande smör, socker och kanel.",
+      "Rulla ihop och skär i 24 bitar; lägg i formar och jäs 30 minuter.",
+      "Pensla med ägget och grädda vid 225 °C i 10–12 minuter; låt svalna under duk."
+    ]
+  },
+  "lighter": {
+    "servings": 24,
+    "yield_unit": "bitar",
+    "prep_time_min": 110,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60,
+        "note": "till deg"
+      },
+      {
+        "name": "Socker",
+        "amount": 72,
+        "unit": "g",
+        "weight_g": 72,
+        "note": "till deg"
+      },
+      {
+        "name": "Jäst färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40,
+        "note": "till fyllning och garnering"
+      },
+      {
+        "name": "Socker",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60,
+        "note": "till fyllning och garnering"
+      },
+      {
+        "name": "Kanel",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Lös jästen i fingervarm mjölk och arbeta in mjöl, socker, salt och mjukt smör till en smidig deg; låt jäsa 45 minuter.",
+      "Kavla till en rektangel och bred på fyllningen av resterande smör, socker och kanel.",
+      "Rulla ihop och skär i 24 bitar; lägg i formar och jäs 30 minuter.",
+      "Pensla med ägget och grädda vid 225 °C i 10–12 minuter; låt svalna under duk."
+    ],
+    "summary": "Mindre smör och socker används i samma deg och fyllning. Satsen ger fortfarande 24 bullar med kanel."
+  }
+}

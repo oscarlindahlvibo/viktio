@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "nr": 177,
+  "slug": "brunkal",
+  "name": "Brunkål",
+  "category": "husman",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Vitkål",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ljus sirap",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Strimla kålen grovt och bryn i smöret i omgångar.",
+      "Lägg tillbaka all kål i grytan och rör ner sirap och soja.",
+      "Tillsätt vatten, vinäger, salt och peppar och sjud under lock i cirka 50 minuter.",
+      "Låt överflödig vätska koka bort och servera som fyra tillbehörsportioner."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Vitkål",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 48,
+        "unit": "g",
+        "weight_g": 48
+      },
+      {
+        "name": "Ljus sirap",
+        "amount": 72,
+        "unit": "g",
+        "weight_g": 72
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Strimla kålen grovt och bryn i smöret i omgångar.",
+      "Lägg tillbaka all kål i grytan och rör ner sirap och soja.",
+      "Tillsätt vatten, vinäger, salt och peppar och sjud under lock i cirka 50 minuter.",
+      "Låt överflödig vätska koka bort och servera som fyra tillbehörsportioner."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "nr": 98,
+  "slug": "pulled-pork",
+  "name": "Pulled pork med coleslaw",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 240,
+    "ingredients": [
+      {
+        "name": "Gris fläskkarré rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Vitkål",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Morot",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Chilisås tomat",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Honung",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Gnid köttet med paprika, spiskummin, salt och peppar och lägg i en gryta med lock.",
+      "Blanda chilisås och honung med 200 g vatten, häll över och baka vid 150 °C i cirka 4 timmar tills köttet kan dras isär.",
+      "Strimla kål och morot fint och blanda med majonnäs och crème fraiche; förvara kallt.",
+      "Dra isär köttet och blanda med lite av skyn; servera i varma bröd med coleslaw."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 240,
+    "ingredients": [
+      {
+        "name": "Gris skinka innanlår rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Vitkål",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Morot",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 84,
+        "unit": "g",
+        "weight_g": 84
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Chilisås tomat",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Honung",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Gnid köttet med paprika, spiskummin, salt och peppar och lägg i en gryta med lock.",
+      "Blanda chilisås och honung med 200 g vatten, häll över och baka vid 150 °C i cirka 4 timmar tills köttet kan dras isär.",
+      "Strimla kål och morot fint och blanda med lättmajonnäs och mini fraiche; förvara kallt.",
+      "Dra isär köttet och blanda med lite av skyn; servera i varma bröd med coleslaw."
+    ],
+    "summary": "Byt crème fraiche mot mini fraiche 5 % och majonnäs mot lättmajonnäs. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

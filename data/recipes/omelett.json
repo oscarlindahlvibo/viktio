@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "nr": 140,
+  "slug": "omelett",
+  "name": "Omelett med grönsaker",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skiva svampen och stek i hälften av smöret tills vätskan kokat in; tillsätt spenat och tomatbitar.",
+      "Vispa ägg och grädde med salt och peppar.",
+      "Smält resten av smöret i en stor panna, häll i äggen och dra smeten mot mitten tills den börjar stanna.",
+      "Fördela grönsaker och ost ovanpå och tillaga under lock på låg värme tills äggen stannat."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 213,
+        "unit": "g",
+        "weight_g": 213
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 143,
+        "unit": "g",
+        "weight_g": 143
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 28,
+        "unit": "g",
+        "weight_g": 28
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skiva svampen och stek i hälften av smöret tills vätskan kokat in; tillsätt spenat och tomatbitar.",
+      "Vispa ägg och mini fraiche med salt och peppar.",
+      "Smält resten av smöret i en stor panna, häll i äggen och dra smeten mot mitten tills den börjar stanna.",
+      "Fördela grönsaker och ost ovanpå och tillaga under lock på låg värme tills äggen stannat."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 % och ost mot en mindre mängd ost 17 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

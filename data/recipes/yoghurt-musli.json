@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "nr": 146,
+  "slug": "yoghurt-musli",
+  "name": "Yoghurt med müsli och bär",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Frukostflingor müsli fullkorn m. socker frukt nötter",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Hallon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Honung",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Valnötter",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Fördela yoghurten i fyra skålar.",
+      "Skölj färska bär och låt rinna av; använd upptinade bär om så önskas.",
+      "Toppa yoghurten med müsli och grovhackade nötter.",
+      "Lägg på bär och ringla över honung; upphetta importerade frysta hallon enligt förpackningen före användning."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Frukostflingor müsli fullkorn m. socker frukt nötter",
+        "amount": 190,
+        "unit": "g",
+        "weight_g": 190
+      },
+      {
+        "name": "Hallon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Valnötter",
+        "amount": 48,
+        "unit": "g",
+        "weight_g": 48
+      }
+    ],
+    "steps": [
+      "Fördela yoghurten i fyra skålar.",
+      "Skölj färska bär och låt rinna av; använd upptinade bär om så önskas.",
+      "Toppa yoghurten med müsli och grovhackade nötter.",
+      "Lägg på bär och ringla över honung; upphetta importerade frysta hallon enligt förpackningen före användning."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

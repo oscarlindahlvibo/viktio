@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "nr": 36,
+  "slug": "fiskbullar-hummersas",
+  "name": "Fiskbullar i hummersås med ris",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Fiskbullar konserv. u. buljong",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "fiskbuljong",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Hummer kokt",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Koka riset enligt förpackningen och låt fiskbullarna rinna av.",
+      "Smält smöret och rör ner mjöl och tomatpuré.",
+      "Vispa i vatten, fiskbuljong och grädde och sjud 5 minuter till en slät sås.",
+      "Värm fiskbullarna och hackat kokt hummerkött försiktigt i såsen och avsluta med dill och salt; servera med ris."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Fiskbullar konserv. u. buljong",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 298,
+        "unit": "g",
+        "weight_g": 298
+      },
+      {
+        "name": "fiskbuljong",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Hummer kokt",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Broccoli",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka riset enligt förpackningen och låt fiskbullarna rinna av.",
+      "Smält smöret och rör ner mjöl och tomatpuré.",
+      "Vispa i vatten, fiskbuljong och mini fraiche och sjud 5 minuter till en slät sås.",
+      "Värm fiskbullarna och hackat kokt hummerkött försiktigt i såsen och avsluta med dill och salt; servera med ris. Koka broccolin i 4–5 minuter och servera till."
+    ],
+    "summary": "Gräddbasen byts mot mini fraiche och mindre smör, med broccoli vid sidan. Hummerköttet ger såsen samma smak i båda varianterna."
+  }
+}

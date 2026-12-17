@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "nr": 99,
+  "slug": "flaskfile-gorgonzola",
+  "name": "Fläskfilé med gorgonzolasås",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen mjuk i cirka 20 minuter.",
+      "Putsa fläskfilén och skär i tjocka skivor; salta och peppra.",
+      "Bryn köttet i smöret och häll i grädden; smula ner ädelosten.",
+      "Sjud försiktigt 10–12 minuter tills köttet är genomlagat och servera med potatisen."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 340,
+        "unit": "g",
+        "weight_g": 340
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 28,
+        "unit": "g",
+        "weight_g": 28
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Broccoli",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka potatisen mjuk i cirka 20 minuter.",
+      "Putsa fläskfilén och skär i tjocka skivor; salta och peppra.",
+      "Bryn köttet i smöret och häll i mini fraichen; smula ner ädelosten.",
+      "Sjud försiktigt 10–12 minuter tills köttet är genomlagat och servera med potatisen. Koka broccolin i 4–5 minuter och servera till."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 %. Komplettera med broccoli med samma antal portioner."
+  }
+}

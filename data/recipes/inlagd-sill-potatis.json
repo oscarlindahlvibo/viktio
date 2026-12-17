@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "nr": 12,
+  "slug": "inlagd-sill-potatis",
+  "name": "Inlagd sill med färskpotatis och gräddfil",
+  "category": "husman",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Sill inlagd u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Potatis färsk rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Gräddfil fett 12%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skrubba potatisen och koka mjuk i cirka 20 minuter.",
+      "Låt sillen rinna av; vikten i listan avser avrunnen sill.",
+      "Hacka rödlöken och dillen och lägg i varsin skål.",
+      "Servera sillen med varm potatis, gräddfil, lök och dill."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Sill inlagd u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Potatis färsk rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Yoghurt naturell lätt fett 0,5% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gurka",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Skrubba potatisen och koka mjuk i cirka 20 minuter.",
+      "Låt sillen rinna av; vikten i listan avser avrunnen sill.",
+      "Hacka rödlöken och dillen och lägg i varsin skål.",
+      "Servera sillen med varm potatis, gräddfil, lök och dill. Servera med skivad gurka."
+    ],
+    "summary": "Byt gräddfil mot lätt naturell yoghurt. Komplettera med gurka med samma antal portioner."
+  }
+}

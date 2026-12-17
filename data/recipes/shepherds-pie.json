@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "nr": 106,
+  "slug": "shepherds-pie",
+  "name": "Köttfärspaj med potatismos",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1100,
+        "unit": "g",
+        "weight_g": 1100
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen mjuk och mosa med mjölk och två tredjedelar av smöret.",
+      "Bryn färsen och hackad lök i oljan; tillsätt tärnad morot, tomatpuré och tomat och sjud 15 minuter.",
+      "Rör ner ärtor och kryddor och lägg i en ugnsform; bred moset över.",
+      "Toppa med ost och resterande smör och gratinera vid 225 °C i 20 minuter."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Röda linser konserv. u. lag",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1100,
+        "unit": "g",
+        "weight_g": 1100
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 14,
+        "unit": "g",
+        "weight_g": 14
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen mjuk och mosa med mjölk och två tredjedelar av smöret.",
+      "Bryn färsen och hackad lök i oljan; tillsätt tärnad morot, tomatpuré och tomat och sjud 15 minuter. Rör ner de kokta linserna i köttsåsen före nästa steg.",
+      "Rör ner ärtor och kryddor och lägg i en ugnsform; bred moset över.",
+      "Toppa med ost och resterande smör och gratinera vid 225 °C i 20 minuter."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk, ost mot en mindre mängd ost 17 % och blandfärs mot nötfärs 10 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

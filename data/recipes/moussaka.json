@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "nr": 97,
+  "slug": "moussaka",
+  "name": "Moussaka",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Aubergine",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 130,
+        "unit": "g",
+        "weight_g": 130
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skiva aubergine och potatis tunt, pensla med två tredjedelar av oljan och baka vid 225 °C i 20 minuter.",
+      "Bryn färs och lök i resten av oljan, tillsätt tomat, kanel, oregano och kryddor och sjud 15 minuter.",
+      "Smält smör, rör ner mjöl och vispa i mjölk; sjud 5 minuter och rör ner hälften av osten.",
+      "Varva grönsaker och köttsås i en form, häll på mjölksås och resterande ost och baka vid 200 °C i 35–40 minuter."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Röda linser konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Aubergine",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 85,
+        "unit": "g",
+        "weight_g": 85
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skiva aubergine och potatis tunt, pensla med två tredjedelar av oljan och baka vid 225 °C i 20 minuter.",
+      "Bryn färs och lök i resten av oljan, tillsätt tomat, kanel, oregano och kryddor och sjud 15 minuter. Rör ner de kokta linserna i köttsåsen före nästa steg.",
+      "Smält smör, rör ner mjöl och vispa i mjölk; sjud 5 minuter och rör ner hälften av osten.",
+      "Varva grönsaker och köttsås i en form, häll på mjölksås och resterande ost och baka vid 200 °C i 35–40 minuter."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk, ost mot en mindre mängd ost 17 % och blandfärs mot nötfärs 10 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

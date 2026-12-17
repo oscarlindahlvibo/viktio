@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "nr": 110,
+  "slug": "torskrygg-brynt-smor",
+  "name": "Torskrygg med brynt smör och pepparrot",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Pepparrot",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen mjuk och lägg torsken i en smord ugnsform; salta och peppra.",
+      "Baka fisken vid 150 °C i cirka 20–25 minuter tills den är genomlagad.",
+      "Smält resten av smöret i en liten kastrull och värm tills det doftar nötigt och bottenpartiklarna är gyllenbruna; ta från värmen.",
+      "Servera fisken med potatis, brynt smör, citron och finriven pepparrot."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 64,
+        "unit": "g",
+        "weight_g": 64
+      },
+      {
+        "name": "Pepparrot",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Broccoli",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      }
+    ],
+    "steps": [
+      "Koka potatisen mjuk och lägg torsken i en smord ugnsform; salta och peppra.",
+      "Baka fisken vid 150 °C i cirka 20–25 minuter tills den är genomlagad.",
+      "Smält resten av smöret i en liten kastrull och värm tills det doftar nötigt och bottenpartiklarna är gyllenbruna; ta från värmen.",
+      "Servera fisken med potatis, brynt smör, citron och finriven pepparrot. Koka broccolin i 4–5 minuter och servera till."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Komplettera med broccoli med samma antal portioner."
+  }
+}

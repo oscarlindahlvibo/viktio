@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "nr": 181,
+  "slug": "ostkaka",
+  "name": "Småländsk ostkaka med sylt",
+  "category": "husman",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 8,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Färskost cottage cheese naturell fett 4%",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Socker",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Jordgubbssylt",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 175 °C och smörj en ugnsform med smöret.",
+      "Vispa ägg och socker lätt och blanda med mjöl, mjölk och grädde.",
+      "Rör ner keso och finhackad mandel och häll i formen.",
+      "Grädda 50–60 minuter tills ostkakan har stannat och servera ljummen med sylt."
+    ]
+  },
+  "lighter": {
+    "servings": 8,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Färskost cottage cheese naturell fett 4%",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 255,
+        "unit": "g",
+        "weight_g": 255
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Socker",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Jordgubbssylt",
+        "amount": 130,
+        "unit": "g",
+        "weight_g": 130
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 175 °C och smörj en ugnsform med smöret.",
+      "Vispa ägg och socker lätt och blanda med mjöl, mjölk och mini fraiche.",
+      "Rör ner keso och finhackad mandel och häll i formen.",
+      "Grädda 50–60 minuter tills ostkakan har stannat och servera ljummen med sylt."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 % och standardmjölk mot lättmjölk. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

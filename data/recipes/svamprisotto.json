@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "nr": 136,
+  "slug": "svamprisotto",
+  "name": "Svamprisotto",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Champinjon",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "vatten",
+        "amount": 1300,
+        "unit": "g",
+        "weight_g": 1300
+      },
+      {
+        "name": "grönsaksbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm vatten och buljong i en kastrull; stek skivad svamp i oljan och en tredjedel av smöret.",
+      "Fräs hackad lök och ris i en tredjedel av smöret i en annan kastrull och häll på vinet.",
+      "Tillsätt varm buljong en slev i taget och rör ofta i 18–22 minuter tills riset är mjukt med liten kärna.",
+      "Rör ner svamp, resten av smöret och parmesan; smaka av och låt vila 2 minuter."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Champinjon",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 48,
+        "unit": "g",
+        "weight_g": 48
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 96,
+        "unit": "g",
+        "weight_g": 96
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "vatten",
+        "amount": 1300,
+        "unit": "g",
+        "weight_g": 1300
+      },
+      {
+        "name": "grönsaksbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Olivolja",
+        "amount": 14,
+        "unit": "g",
+        "weight_g": 14
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Värm vatten och buljong i en kastrull; stek skivad svamp i oljan och en tredjedel av smöret.",
+      "Fräs hackad lök och ris i en tredjedel av smöret i en annan kastrull och häll på vinet.",
+      "Tillsätt varm buljong en slev i taget och rör ofta i 18–22 minuter tills riset är mjukt med liten kärna.",
+      "Rör ner svamp, resten av smöret och parmesan; smaka av och låt vila 2 minuter. Värm ärtorna och servera till."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Komplettera med gröna ärtor frysvara med samma antal portioner."
+  }
+}

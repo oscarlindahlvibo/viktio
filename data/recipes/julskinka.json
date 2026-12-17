@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "nr": 173,
+  "slug": "julskinka",
+  "name": "Julskinka med senap",
+  "category": "husman",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 130,
+    "ingredients": [
+      {
+        "name": "Gris skinka julskinka rimmad rå fett ca 3%",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Socker",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 125 °C och lägg den rimmade råa skinkan i en ugnsform med en stektermometer i mitten.",
+      "Baka till 72 °C, cirka 2 timmar för en liten skinka; låt svalna och ta bort eventuell svål.",
+      "Blanda senap, ägg och socker och bred på; strö över ströbrödet.",
+      "Griljera vid 225 °C i 10–15 minuter tills ytan fått färg; låt vila och skär tunt till fyra rejäla tillbehörsportioner."
+    ]
+  },
+  "lighter": null
+}

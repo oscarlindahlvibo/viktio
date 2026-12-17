@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "nr": 148,
+  "slug": "smoothie-bar",
+  "name": "Bärsmoothie",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Banan",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Hallon",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Honung",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Skala bananerna och skär i bitar.",
+      "Lägg yoghurt, mjölk, banan, bär och honung i en mixer.",
+      "Mixa helt slätt och späd vid behov med kallt vatten.",
+      "Häll upp i fyra glas och servera direkt; upphetta importerade frysta hallon enligt förpackningen och kyl innan de mixas."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Banan",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Hallon",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Honung",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Skala bananerna och skär i bitar.",
+      "Lägg yoghurt, mjölk, banan, bär och honung i en mixer.",
+      "Mixa helt slätt och späd vid behov med kallt vatten.",
+      "Häll upp i fyra glas och servera direkt; upphetta importerade frysta hallon enligt förpackningen och kyl innan de mixas."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

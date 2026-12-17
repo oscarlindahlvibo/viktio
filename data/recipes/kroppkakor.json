@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "nr": 16,
+  "slug": "kroppkakor",
+  "name": "Kroppkakor med lingon",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Gris sidfläsk el. stekfläsk skivor rimmat rå",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Lingonsylt",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "kryddpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka skalad potatis mjuk, pressa den och låt svalna; blanda med mjöl, ägg och salt till en hanterbar deg.",
+      "Tärna fläsk och lök fint och stek i torr panna; smaksätt med kryddpeppar och låt svalna.",
+      "Dela degen i tolv delar, fyll med fläsk och lök och nyp ihop ordentligt.",
+      "Sjud kroppkakorna i lättsaltat vatten 10–12 minuter efter att de flutit upp; servera med smält smör och lingon."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Gris sidfläsk el. stekfläsk skivor rimmat rå",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 28,
+        "unit": "g",
+        "weight_g": 28
+      },
+      {
+        "name": "Lingonsylt",
+        "amount": 78,
+        "unit": "g",
+        "weight_g": 78
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "kryddpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka skalad potatis mjuk, pressa den och låt svalna; blanda med mjöl, ägg och salt till en hanterbar deg.",
+      "Tärna fläsk och lök fint och stek i torr panna; smaksätt med kryddpeppar och låt svalna.",
+      "Dela degen i tolv delar, fyll med fläsk och lök och nyp ihop ordentligt.",
+      "Sjud kroppkakorna i lättsaltat vatten 10–12 minuter efter att de flutit upp; servera med smält smör och lingon. Servera även med rivna morötter."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Komplettera med morot med samma antal portioner."
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "nr": 159,
+  "slug": "kardemummabulle",
+  "name": "Kardemummabullar",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 24,
+    "yield_unit": "bitar",
+    "prep_time_min": 110,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "till deg"
+      },
+      {
+        "name": "Socker",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120,
+        "note": "till deg"
+      },
+      {
+        "name": "Jäst färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "till fyllning och garnering"
+      },
+      {
+        "name": "Socker",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "till fyllning och garnering"
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Lös jästen i fingervarm mjölk och arbeta ihop med mjöl, socker, salt, hälften av kardemumman och mjukt smör; jäs 45 minuter.",
+      "Kavla degen och bred på resterande smör och socker blandat med resten av kardemumman.",
+      "Vik degen dubbel, skär 24 remsor och snurra till bullar; jäs på plåt 30 minuter.",
+      "Pensla med ägg och grädda vid 225 °C i 10–12 minuter; svalna under duk."
+    ]
+  },
+  "lighter": {
+    "servings": 24,
+    "yield_unit": "bitar",
+    "prep_time_min": 110,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60,
+        "note": "till deg"
+      },
+      {
+        "name": "Socker",
+        "amount": 72,
+        "unit": "g",
+        "weight_g": 72,
+        "note": "till deg"
+      },
+      {
+        "name": "Jäst färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40,
+        "note": "till fyllning och garnering"
+      },
+      {
+        "name": "Socker",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60,
+        "note": "till fyllning och garnering"
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Lös jästen i fingervarm mjölk och arbeta ihop med mjöl, socker, salt, hälften av kardemumman och mjukt smör; jäs 45 minuter.",
+      "Kavla degen och bred på resterande smör och socker blandat med resten av kardemumman.",
+      "Vik degen dubbel, skär 24 remsor och snurra till bullar; jäs på plåt 30 minuter.",
+      "Pensla med ägg och grädda vid 225 °C i 10–12 minuter; svalna under duk."
+    ],
+    "summary": "Mindre smör och socker används med oförändrad mängd mjöl och kardemumma. Satsen ger samma 24 bullar."
+  }
+}

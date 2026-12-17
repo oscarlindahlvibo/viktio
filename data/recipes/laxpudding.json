@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "nr": 13,
+  "slug": "laxpudding",
+  "name": "Laxpudding med skirat smör",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lax gravad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka potatisen med skal och låt svalna innan den skalas och skivas.",
+      "Varva potatis, lax och hackad dill i en form smord med lite av smöret.",
+      "Vispa ägg, mjölk, grädde och peppar och häll över; grädda vid 200 °C i 40 minuter tills äggstanningen har stannat.",
+      "Smält resterande smör på låg värme och servera det klara smörfettet till puddingen."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lax gravad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 170,
+        "unit": "g",
+        "weight_g": 170
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Broccoli",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka potatisen med skal och låt svalna innan den skalas och skivas.",
+      "Varva potatis, lax och hackad dill i en form smord med lite av smöret.",
+      "Vispa ägg, mjölk, mini fraiche och peppar och häll över; grädda vid 200 °C i 40 minuter tills äggstanningen har stannat.",
+      "Smält resterande smör på låg värme och servera det klara smörfettet till puddingen. Koka broccolin i 4–5 minuter och servera till."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 % och standardmjölk mot lättmjölk. Komplettera med broccoli med samma antal portioner."
+  }
+}

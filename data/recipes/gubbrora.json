@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "nr": 125,
+  "slug": "gubbrora",
+  "name": "Gubbröra på knäckebröd",
+  "category": "husman",
+  "meal_type": "any",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Ansjovis skarpsill konserv.",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ägg kokt",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Hårt bröd fullkorn råg fibrer ca 16% typ sport",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt ansjovisen rinna av väl och hacka den.",
+      "Hacka kokta ägg och rödlök fint.",
+      "Rör ihop med crème fraiche, majonnäs, dill och peppar.",
+      "Fördela på knäckebrödet precis före servering så att det behåller sin sprödhet."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Ansjovis skarpsill konserv.",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ägg kokt",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Hårt bröd fullkorn råg fibrer ca 16% typ sport",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt ansjovisen rinna av väl och hacka den.",
+      "Hacka kokta ägg och rödlök fint.",
+      "Rör ihop med mini fraiche, lättmajonnäs, dill och peppar.",
+      "Fördela på knäckebrödet precis före servering så att det behåller sin sprödhet."
+    ],
+    "summary": "Byt crème fraiche mot mini fraiche 5 % och majonnäs mot lättmajonnäs. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "nr": 129,
+  "slug": "coleslaw",
+  "name": "Coleslaw",
+  "category": "sallad",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Vitkål",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Socker",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Strimla kålen mycket fint och riv moroten grovt.",
+      "Blanda kål och salt och krama lätt så att kålen mjuknar.",
+      "Rör samman majonnäs, crème fraiche, senap, vinäger, socker och peppar.",
+      "Vänd ihop med grönsakerna och låt stå kallt 20 minuter; servera som fyra tillbehörsportioner."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Vitkål",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 175,
+        "unit": "g",
+        "weight_g": 175
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Socker",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Strimla kålen mycket fint och riv moroten grovt.",
+      "Blanda kål och salt och krama lätt så att kålen mjuknar.",
+      "Rör samman lättmajonnäs, mini fraiche, senap, vinäger, socker och peppar.",
+      "Vänd ihop med grönsakerna och låt stå kallt 20 minuter; servera som fyra tillbehörsportioner."
+    ],
+    "summary": "Byt crème fraiche mot mini fraiche 5 % och majonnäs mot lättmajonnäs. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

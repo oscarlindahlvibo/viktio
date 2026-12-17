@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "nr": 7,
+  "slug": "kalops",
+  "name": "Kalops med kokt potatis och rödbetor",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 120,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "vatten",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "lagerblad",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "kryddpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Rödbeta inlagd u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Skär köttet i kuber och bryn i smöret i en gryta.",
+      "Tillsätt skivad lök, morot, vatten, lagerblad, kryddpeppar och salt.",
+      "Sjud under lock i cirka 2 timmar tills köttet är mört; vispa ut mjölet i lite kallt vatten och red av de sista 5 minuterna.",
+      "Koka potatisen och servera med grytan och rödbetor."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "nr": 175,
+  "slug": "revbensspjall",
+  "name": "Revbensspjäll",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 120,
+    "ingredients": [
+      {
+        "name": "Gris revbensspjäll rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Honung",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 175 °C; köttvikten avser ätlig rå mängd, cirka 1,4 kg revben med ben.",
+      "Blanda honung, soja, olja, riven ingefära, vitlök, paprika och peppar.",
+      "Pensla revbenen, lägg i en form med lite vatten i botten och täck med folie; baka cirka 90 minuter tills de är möra.",
+      "Ta av folien, pensla igen och baka 20–30 minuter till fin yta; kontrollera att köttet är genomlagat."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 120,
+    "ingredients": [
+      {
+        "name": "Gris revbensspjäll rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Honung",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 23,
+        "unit": "g",
+        "weight_g": 23
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 175 °C; ribbvikten avser ätligt kött, köp cirka 1 kg med ben.",
+      "Blanda honung, soja, olja, ingefära, vitlök, paprika och peppar och pensla köttet.",
+      "Baka täckt med folie och lite vatten i cirka 90 minuter tills det är mört; ta av folien och pensla igen.",
+      "Lägg grova kålklyftor runt köttet och baka ytterligare 20–30 minuter tills kål och kött är genomlagade."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

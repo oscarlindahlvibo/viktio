@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "nr": 70,
+  "slug": "pasta-carbonara",
+  "name": "Pasta carbonara",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 36,
+        "unit": "g",
+        "weight_g": 36
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Koka pastan i lättsaltat vatten och spara en mugg kokvatten.",
+      "Tärna baconet och stek i smöret tills det är genomstekt och fått färg.",
+      "Vispa ihop ägg, äggulor och finriven parmesan.",
+      "Ta pannan från värmen, vänd ner pasta och äggblandning och späd med kokvatten till krämig konsistens; peppra och servera direkt."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Pasta fullkorn okokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Gris bacon rå mager",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 36,
+        "unit": "g",
+        "weight_g": 36
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 72,
+        "unit": "g",
+        "weight_g": 72
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka pastan i lättsaltat vatten och spara en mugg kokvatten.",
+      "Tärna baconet och stek i smöret tills det är genomstekt och fått färg.",
+      "Vispa ihop ägg, äggulor och finriven parmesan.",
+      "Ta pannan från värmen, vänd ner pasta och äggblandning och späd med kokvatten till krämig konsistens; peppra och servera direkt. Värm ärtorna och servera till."
+    ],
+    "summary": "Byt bacon mot en mindre mängd magert bacon och pasta mot fullkornspasta. Komplettera med gröna ärtor frysvara med samma antal portioner."
+  }
+}

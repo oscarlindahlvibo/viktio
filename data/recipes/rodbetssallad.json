@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "nr": 127,
+  "slug": "rodbetssallad",
+  "name": "Rödbetssallad",
+  "category": "husman",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Rödbeta kokt u. salt",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Tärna kokta, kalla rödbetor och äpple smått.",
+      "Finhacka löken och blanda med rödbetor och äpple.",
+      "Rör ihop majonnäs, crème fraiche, senap och peppar.",
+      "Vänd ihop och låt stå kallt 20 minuter; servera som fyra tillbehörsportioner."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Rödbeta kokt u. salt",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Tärna kokta, kalla rödbetor och äpple smått.",
+      "Finhacka löken och blanda med rödbetor och äpple.",
+      "Rör ihop lättmajonnäs, mini fraiche, senap och peppar.",
+      "Vänd ihop och låt stå kallt 20 minuter; servera som fyra tillbehörsportioner."
+    ],
+    "summary": "Byt crème fraiche mot mini fraiche 5 % och majonnäs mot lättmajonnäs. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

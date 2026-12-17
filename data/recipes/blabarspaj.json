@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "nr": 164,
+  "slug": "blabarspaj",
+  "name": "Blåbärspaj",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 8,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Socker",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Blåbär",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatismjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C och lägg blåbären i en pajform.",
+      "Blanda bären med potatismjöl, kanel och en fjärdedel av sockret.",
+      "Nyp ihop mjöl, havregryn, smör och resten av sockret till smulor.",
+      "Fördela över bären och grädda cirka 30 minuter tills fyllningen bubblar och smulorna fått färg."
+    ]
+  },
+  "lighter": {
+    "servings": 8,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 72,
+        "unit": "g",
+        "weight_g": 72
+      },
+      {
+        "name": "Socker",
+        "amount": 96,
+        "unit": "g",
+        "weight_g": 96
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Blåbär",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatismjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C och lägg blåbären i en pajform.",
+      "Blanda bären med potatismjöl, kanel och en fjärdedel av sockret.",
+      "Nyp ihop mjöl, havregryn, smör och resten av sockret till smulor.",
+      "Fördela över bären och grädda cirka 30 minuter tills fyllningen bubblar och smulorna fått färg."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

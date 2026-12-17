@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "nr": 135,
+  "slug": "halloumi-tallrik",
+  "name": "Halloumi med bulgur och grönsaker",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Ost halloumi rå fett 22%",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Bulgur",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Squash",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök röd",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Olivolja",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka bulgurn och skär paprika, zucchini och lök i stora bitar.",
+      "Rosta grönsakerna med två tredjedelar av oljan vid 225 °C i 20 minuter.",
+      "Stek skivad halloumi gyllene i resten av oljan.",
+      "Rör ihop yoghurt, citron, vitlök och kryddor och servera med bulgur, grönsaker och halloumi."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Ost halloumi rå fett 22%",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "Bulgur",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Squash",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök röd",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Olivolja",
+        "amount": 36,
+        "unit": "g",
+        "weight_g": 36
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka bulgurn och skär paprika, zucchini och lök i stora bitar.",
+      "Rosta grönsakerna med två tredjedelar av oljan vid 225 °C i 20 minuter.",
+      "Stek skivad halloumi gyllene i resten av oljan.",
+      "Rör ihop yoghurt, citron, vitlök och kryddor och servera med bulgur, grönsaker och halloumi. Skölj de kokta kikärtorna, värm försiktigt och servera till."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Komplettera med kikärtor konserv. u. lag med samma antal portioner."
+  }
+}

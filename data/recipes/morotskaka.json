@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "nr": 169,
+  "slug": "morotskaka",
+  "name": "Morotskaka",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 16,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Socker",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "till kaka"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Kanel",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Färskost cream cheese fett 27%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Socker",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "till glasyr"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 175 °C och riv morötterna fint.",
+      "Vispa ägg med 250 g socker; rör ner morot och olja och vänd ner mjöl, bakpulver och kanel.",
+      "Häll i en bakpappersklädd form och grädda 35–40 minuter tills en provsticka är torr; låt kallna.",
+      "Vispa färskost med mjukt smör, resten av sockret finmalet och citron till glasyr och bred på kakan."
+    ]
+  },
+  "lighter": {
+    "servings": 16,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Socker",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "till kaka"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 81,
+        "unit": "g",
+        "weight_g": 81
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Kanel",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Färskost cream cheese extra light fett 5%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "Socker",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90,
+        "note": "till glasyr"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 175 °C och riv morötterna fint.",
+      "Vispa äggen med huvuddelen av sockret och rör ner morot och olja; vänd ner mjöl, bakpulver och kanel.",
+      "Grädda i en bakpappersklädd form 35–40 minuter tills en provsticka är torr; låt kallna.",
+      "Vispa lättfärskost, mjukt smör, resten av sockret finmalet och citron; bred tunt över kakan."
+    ],
+    "summary": "Byt färskost mot lättfärskost. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

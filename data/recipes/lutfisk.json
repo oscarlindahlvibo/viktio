@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "nr": 37,
+  "slug": "lutfisk",
+  "name": "Lutfisk med vit sås, ärtor och potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Lutfisk rå frysvara",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "kryddpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Tillaga den urvattnade lutfisken enligt förpackningens anvisning, vanligen i täckt form vid 200 °C cirka 35–40 minuter.",
+      "Koka skalad potatis mjuk i cirka 20 minuter.",
+      "Smält smöret, rör ner mjölet och vispa ner mjölken; sjud 5 minuter och salta.",
+      "Värm ärtorna och servera fisken väl avrunnen med potatis, sås och kryddpeppar."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Lutfisk rå frysvara",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 28,
+        "unit": "g",
+        "weight_g": 28
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "kryddpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Tillaga den urvattnade lutfisken enligt förpackningens anvisning, vanligen i täckt form vid 200 °C cirka 35–40 minuter.",
+      "Koka skalad potatis mjuk i cirka 20 minuter.",
+      "Smält smöret, rör ner mjölet och vispa ner mjölken; sjud 5 minuter och salta.",
+      "Värm ärtorna och servera fisken väl avrunnen med potatis, sås och kryddpeppar."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

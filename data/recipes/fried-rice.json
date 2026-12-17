@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "nr": 88,
+  "slug": "fried-rice",
+  "name": "Stekt ris med ägg och grönsaker",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ris långkornigt parboiled kokt m. salt",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Använd nykokt ris eller ris som kylts snabbt och förvarats i kyl; lossa kornen.",
+      "Finhacka morot, lök och vitlök och stek i hälften av oljan med ärtorna.",
+      "Skjut åt sidan och rör ihop äggen i resten av oljan tills de stelnat.",
+      "Vänd ner ris och soja och stek under omrörning tills allt är rykande varmt."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ris långkornigt parboiled kokt m. salt",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 22,
+        "unit": "g",
+        "weight_g": 22
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Använd nykokt ris eller ris som kylts snabbt och förvarats i kyl; lossa kornen.",
+      "Finhacka morot, lök och vitlök och stek i hälften av oljan med ärtorna.",
+      "Skjut åt sidan och rör ihop äggen i resten av oljan tills de stelnat.",
+      "Vänd ner ris och soja och stek under omrörning tills allt är rykande varmt. Servera även med fint strimlad vitkål."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Komplettera med vitkål med samma antal portioner."
+  }
+}

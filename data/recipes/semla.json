@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "nr": 167,
+  "slug": "semla",
+  "name": "Semla",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 120,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Socker",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "till deg"
+      },
+      {
+        "name": "Jäst färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Mandelmassa",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Socker",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25,
+        "note": "till fyllning och garnering"
+      }
+    ],
+    "steps": [
+      "Lös jästen i fingervarm mjölk och arbeta in mjöl, den större mängden socker, smör, kardemumma och salt; knåda och jäs 45 minuter.",
+      "Forma 12 bullar och jäs 30 minuter; pensla med ägg och grädda vid 225 °C i 10–12 minuter; låt kallna.",
+      "Skär av locken, gröp ur lite inkråm och blanda med mandelmassa och lite ovispad grädde till fyllning.",
+      "Fyll bullarna, vispa resten av grädden och lägg ovanpå; sätt på locken och pudra över resterande finmalet socker."
+    ]
+  },
+  "lighter": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 120,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Socker",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60,
+        "note": "till deg"
+      },
+      {
+        "name": "Jäst färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Mandelmassa",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Socker",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15,
+        "note": "till fyllning och garnering"
+      }
+    ],
+    "steps": [
+      "Gör en deg av jäst, fingervarm mjölk, mjöl, huvuddelen av sockret, smör, kardemumma och salt; knåda och jäs 45 minuter.",
+      "Forma 12 bullar, jäs 30 minuter, pensla med ägg och grädda vid 225 °C i 10–12 minuter; låt kallna.",
+      "Skär lock och blanda urgröpt inkråm med mandelmassa och lite av kvargen; fyll bullarna.",
+      "Vispa grädden och vänd ihop med resten av kvargen; fyll, lägg på lock och pudra med resten av sockret."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

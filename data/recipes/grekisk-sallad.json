@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "nr": 118,
+  "slug": "grekisk-sallad",
+  "name": "Grekisk sallad",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomat",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Gurka",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök röd",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Olivolja",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär tomater och gurka i grova bitar och skiva rödlöken tunt.",
+      "Lägg grönsakerna på ett fat och fördela avrunna oliver över.",
+      "Smula fetaosten i stora bitar ovanpå.",
+      "Vispa olja, vinäger, oregano och peppar och ringla över; servera med rågbrödet."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 260,
+        "unit": "g",
+        "weight_g": 260
+      },
+      {
+        "name": "Tomat",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Gurka",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök röd",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Skär tomater och gurka i grova bitar och skiva rödlöken tunt.",
+      "Lägg grönsakerna på ett fat och fördela avrunna oliver över.",
+      "Smula fetaosten i stora bitar ovanpå.",
+      "Vispa olja, vinäger, oregano och peppar och ringla över; servera med rågbrödet. Skölj de kokta bönorna och vänd ner i salladen."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Komplettera med vita bönor torkade kokta u. salt med samma antal portioner."
+  }
+}

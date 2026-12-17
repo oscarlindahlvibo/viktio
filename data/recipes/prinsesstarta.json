@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "nr": 168,
+  "slug": "prinsesstarta",
+  "name": "Prinsesstårta",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 150,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Potatismjöl",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60,
+        "note": "till botten"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Socker",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180,
+        "note": "till botten"
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 54,
+        "unit": "g",
+        "weight_g": 54
+      },
+      {
+        "name": "Socker",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70,
+        "note": "till vaniljkräm"
+      },
+      {
+        "name": "Potatismjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25,
+        "note": "till vaniljkräm"
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Hallonsylt",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Mandelmassa",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Socker",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "till marsipanlock"
+      }
+    ],
+    "steps": [
+      "Vispa hela ägg med 180 g socker luftigt; vänd ner mjöl, 60 g potatismjöl och bakpulver och grädda i en 24 cm form vid 175 °C i 25–30 minuter; låt kallna.",
+      "Vispa mjölk, äggulor, 70 g socker och 25 g potatismjöl i kastrull; värm under vispning tills det tjocknar utan kokning, tillsätt vanilj och kyl.",
+      "Dela bottnen i tre; fyll med sylt och vaniljkräm, vispa grädden och forma en kupol ovanpå.",
+      "Knåda mandelmassan med sista sockret och kavla tunt mellan bakplåtspapper; täck tårtan och kyl minst 1 timme."
+    ]
+  },
+  "lighter": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 150,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Potatismjöl",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60,
+        "note": "till botten"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Socker",
+        "amount": 108,
+        "unit": "g",
+        "weight_g": 108,
+        "note": "till botten"
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 54,
+        "unit": "g",
+        "weight_g": 54
+      },
+      {
+        "name": "Socker",
+        "amount": 42,
+        "unit": "g",
+        "weight_g": 42,
+        "note": "till vaniljkräm"
+      },
+      {
+        "name": "Potatismjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25,
+        "note": "till vaniljkräm"
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Hallonsylt",
+        "amount": 117,
+        "unit": "g",
+        "weight_g": 117
+      },
+      {
+        "name": "Mandelmassa",
+        "amount": 210,
+        "unit": "g",
+        "weight_g": 210
+      },
+      {
+        "name": "Socker",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60,
+        "note": "till marsipanlock"
+      }
+    ],
+    "steps": [
+      "Vispa hela ägg med hälften av sockret luftigt; vänd ner mjöl, huvuddelen av potatismjölet och bakpulver och grädda vid 175 °C i 25–30 minuter; kyl.",
+      "Vispa mjölk, äggulor, resten av potatismjölet, vanilj och en tredjedel av återstående socker och värm under omrörning utan kokning tills det tjocknar; kyl.",
+      "Dela bottnen i tre och fyll med sylt och vaniljkräm; vispa grädden och vänd ihop med kvargen och bred som en kupol.",
+      "Knåda mandelmassan med sista sockret, kavla tunt och täck tårtan; kyl minst 1 timme."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

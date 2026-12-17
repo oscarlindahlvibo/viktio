@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "nr": 180,
+  "slug": "gravlax",
+  "name": "Gravlax",
+  "category": "husman",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 2895,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Socker",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Använd lax som enligt förpackningen lämpar sig för gravning; frys och tina vid behov enligt leverantörens anvisning och ta bort eventuella ben.",
+      "Blanda salt, socker och grovstött peppar och gnid in fisken; lägg rikligt med dill på köttsidan.",
+      "Lägg i en tät matlåda i kyl vid högst 4 °C i 2 dygn och vänd efter ett dygn.",
+      "Skrapa av kryddor och torka fisken; skiva tunt och servera kall som fyra tillbehörsportioner. Näringsberäkningen räknar försiktigt med hela salt- och sockermängden."
+    ]
+  },
+  "lighter": null
+}

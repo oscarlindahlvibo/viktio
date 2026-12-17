@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "nr": 22,
+  "slug": "falukorv-stuvade-makaroner",
+  "name": "Stekt falukorv med stuvade makaroner",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Korv falukorv kött 58%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka makaronerna enligt förpackningen och häll av.",
+      "Smält hälften av smöret i en kastrull, rör ner mjöl och vispa ner mjölken; sjud i 5 minuter.",
+      "Blanda makaronerna med stuvningen och krydda.",
+      "Skiva korven och stek i resten av smöret tills den är genomvarm; servera med makaronerna."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Korv middagskorv fett ca 9% kött ca 55 %",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta fullkorn okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Koka makaronerna enligt förpackningen och häll av.",
+      "Smält hälften av smöret i en kastrull, rör ner mjöl och vispa ner mjölken; sjud i 5 minuter.",
+      "Blanda makaronerna med stuvningen och krydda.",
+      "Skiva korven och stek i resten av smöret tills den är genomvarm; servera med makaronerna. Servera även med rivna morötter."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk, falukorv mot magrare middagskorv och pasta mot fullkornspasta. Komplettera med morot med samma antal portioner."
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "nr": 160,
+  "slug": "sockerkaka",
+  "name": "Sockerkaka",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Socker",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 175 °C och smörj en sockerkaksform med lite av smöret.",
+      "Vispa ägg och socker ljust; smält resterande smör och blanda med mjölken.",
+      "Blanda mjöl, bakpulver och vaniljsocker och vänd ner i äggvispet växelvis med smörmjölken.",
+      "Häll i formen och grädda 30–35 minuter tills en provsticka är torr; låt svalna innan kakan stjälps upp."
+    ]
+  },
+  "lighter": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Socker",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 175 °C och smörj en sockerkaksform med lite av smöret.",
+      "Vispa ägg och socker ljust; smält resten av smöret och blanda med mjölk och yoghurt.",
+      "Vänd ner mjöl, bakpulver och vaniljsocker växelvis med vätskan.",
+      "Grädda i 30–35 minuter tills en provsticka är torr och låt svalna."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

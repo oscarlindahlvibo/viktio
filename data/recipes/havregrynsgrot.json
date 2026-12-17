@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "nr": 142,
+  "slug": "havregrynsgrot",
+  "name": "Havregrynsgröt med bär",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Hallon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Blanda havregryn, vatten och salt i en kastrull.",
+      "Koka upp under omrörning och sjud cirka 5 minuter.",
+      "Rör om tills gröten har önskad konsistens och fördela i fyra skålar.",
+      "Servera med mjölken och bären; upphetta importerade frysta hallon enligt förpackningen innan de används."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "nr": 196,
+  "slug": "sushi-bowl",
+  "name": "Pokébowl med lax",
+  "category": "fisk",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Ris sushiris kokt",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mango",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Socker",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Koka sushiris enligt förpackningen; vikten i listan avser kokt ris. Vänd ner vinäger och socker och låt svalna något.",
+      "Skär laxen i kuber och baka vid 175 °C cirka 12–15 minuter tills fisken är genomlagad; låt svalna något.",
+      "Skär avokado, mango och gurka och blanda majonnäs med finhackad chili och lime.",
+      "Fördela ris, lax och grönsaker i fyra skålar och toppa med sås, soja och sesam."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ris sushiris kokt",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitkål",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mango",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 56,
+        "unit": "g",
+        "weight_g": 56
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Socker",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Koka sushiris enligt förpackningen; vikten i listan avser kokt ris. Vänd ner vinäger och socker och låt svalna något.",
+      "Skär laxen i kuber och baka vid 175 °C cirka 12–15 minuter tills fisken är genomlagad; låt svalna något.",
+      "Skär avokado, mango och gurka och blanda lättmajonnäs med finhackad chili och lime. Strimla vitkålen fint och lägg den bland grönsakerna.",
+      "Fördela ris, lax och grönsaker i fyra skålar och toppa med sås, soja och sesam."
+    ],
+    "summary": "Byt majonnäs mot lättmajonnäs. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

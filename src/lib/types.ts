@@ -88,6 +88,12 @@ export interface FoodWithNutrition extends Food {
 }
 
 export interface Recipe {
+  slug?: string | null;
+  variant_of?: string | null;
+  variant_kind?: 'classic' | 'lighter' | null;
+  lighter_summary?: string | null;
+  steps?: string[] | null;
+  category?: string | null;
   visibility?: 'public' | 'private' | 'hidden';
   id: string;
   name: string;

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "nr": 51,
+  "slug": "kottsoppa",
+  "name": "Köttsoppa med rotfrukter",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 110,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Kålrot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Purjolök",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 1600,
+        "unit": "g",
+        "weight_g": 1600
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "lagerblad",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär köttet i små bitar och koka upp med vatten och lagerblad; skumma av.",
+      "Tillsätt buljong, salt och peppar och sjud under lock cirka 90 minuter tills köttet är mört.",
+      "Skala och tärna potatis och rotfrukter, strimla purjon och lägg i grytan.",
+      "Koka ytterligare 20 minuter tills allt är mjukt och avsluta med hackad persilja."
+    ]
+  },
+  "lighter": null
+}

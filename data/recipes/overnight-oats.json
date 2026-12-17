@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "nr": 145,
+  "slug": "overnight-oats",
+  "name": "Overnight oats",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 250,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Chiafrö",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Hallon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Honung",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Blanda havregryn, yoghurt, mjölk och chiafrön i en skål.",
+      "Rör ner honungen och fördela i fyra burkar med lock.",
+      "Ställ i kyl minst 4 timmar, gärna över natten.",
+      "Rör om och toppa med bär vid servering; upphetta importerade frysta hallon enligt förpackningen och kyl före användning."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 250,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Chiafrö",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Hallon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Honung",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Blanda havregryn, yoghurt, mjölk och chiafrön i en skål.",
+      "Rör ner honungen och fördela i fyra burkar med lock.",
+      "Ställ i kyl minst 4 timmar, gärna över natten.",
+      "Rör om och toppa med bär vid servering; upphetta importerade frysta hallon enligt förpackningen och kyl före användning."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "nr": 57,
+  "slug": "kycklingsoppa",
+  "name": "Kycklingsoppa med grönsaker",
+  "category": "soppa",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Purjolök",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Stjälkselleri",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "vatten",
+        "amount": 1500,
+        "unit": "g",
+        "weight_g": 1500
+      },
+      {
+        "name": "hönsbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär kyckling och skalad potatis i bitar och skiva de övriga grönsakerna.",
+      "Fräs grönsakerna i oljan och tillsätt vatten, buljong och timjan.",
+      "Lägg i kycklingbitarna och sjud cirka 20 minuter tills kyckling och potatis är genomlagade.",
+      "Kontrollera att kycklingen når minst 72 °C och smaka av med salt och peppar."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "nr": 189,
+  "slug": "halloumiburgare",
+  "name": "Halloumiburgare",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Ost halloumi rå fett 22%",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vitkål",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Morot",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Tomat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär potatisen i klyftor och baka med två tredjedelar av oljan vid 225 °C i cirka 30 minuter.",
+      "Strimla kål och morot och blanda med majonnäs, crème fraiche, senap och peppar.",
+      "Skiva halloumin i fyra stora eller åtta mindre skivor och stek i resten av oljan tills ytan är gyllene.",
+      "Bygg burgare med bröd, sallad, tomat, halloumi och kålsallad och servera med potatis."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Ost halloumi rå fett 22%",
+        "amount": 264,
+        "unit": "g",
+        "weight_g": 264
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 27,
+        "unit": "g",
+        "weight_g": 27
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 56,
+        "unit": "g",
+        "weight_g": 56
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vitkål",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Morot",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Tomat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      }
+    ],
+    "steps": [
+      "Skär potatisen i klyftor och baka med två tredjedelar av oljan vid 225 °C i cirka 30 minuter.",
+      "Strimla kål och morot och blanda med lättmajonnäs, mini fraiche, senap och peppar.",
+      "Skiva halloumin i fyra stora eller åtta mindre skivor och stek i resten av oljan tills ytan är gyllene.",
+      "Bygg burgare med bröd, sallad, tomat, halloumi och kålsallad och servera med potatis. Skölj de kokta kikärtorna, värm försiktigt och servera till."
+    ],
+    "summary": "Byt crème fraiche mot mini fraiche 5 % och majonnäs mot lättmajonnäs. Komplettera med kikärtor konserv. u. lag med samma antal portioner."
+  }
+}

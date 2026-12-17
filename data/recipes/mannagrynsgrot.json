@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "nr": 144,
+  "slug": "mannagrynsgrot",
+  "name": "Mannagrynsgröt",
+  "category": "husman",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Mannagryn",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 1600,
+        "unit": "g",
+        "weight_g": 1600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Socker",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Koka upp mjölken försiktigt med saltet.",
+      "Vispa ner mannagrynen i en tunn stråle.",
+      "Sjud på låg värme under omrörning cirka 5 minuter tills gröten tjocknat; rör ner smöret.",
+      "Servera i fyra skålar med socker och kanel."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Mannagryn",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 1600,
+        "unit": "g",
+        "weight_g": 1600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Socker",
+        "amount": 48,
+        "unit": "g",
+        "weight_g": 48
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Koka upp mjölken försiktigt med saltet.",
+      "Vispa ner mannagrynen i en tunn stråle.",
+      "Sjud på låg värme under omrörning cirka 5 minuter tills gröten tjocknat; rör ner smöret.",
+      "Servera i fyra skålar med socker och kanel."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}

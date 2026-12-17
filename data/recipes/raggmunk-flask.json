@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "nr": 5,
+  "slug": "raggmunk-flask",
+  "name": "Raggmunk med fläsk och lingon",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Gris sidfläsk el. stekfläsk skivor rimmat rå",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Lingonsylt",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Vispa mjöl, mjölk, ägg och salt till en slät smet.",
+      "Skala och finriv potatisen och rör ner direkt i smeten.",
+      "Stek små tunna raggmunkar i smör på båda sidor tills potatisen är mjuk.",
+      "Stek fläsket genomvarmt och frasigt i en torr panna; servera med raggmunkar och lingon."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Gris sidfläsk el. stekfläsk skivor rimmat rå",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Lingonsylt",
+        "amount": 78,
+        "unit": "g",
+        "weight_g": 78
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Vispa mjöl, mjölk, ägg och salt; rör ner finriven potatis.",
+      "Fördela smeten tunt på två bakpappersklädda plåtar penslade med smöret.",
+      "Grädda vid 225 °C i 20–25 minuter tills potatisen är mjuk; stek fläsket i torr panna.",
+      "Servera med lingon och fint strimlad vitkål."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Komplettera med vitkål med samma antal portioner."
+  }
+}

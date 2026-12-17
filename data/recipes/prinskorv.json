@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "nr": 174,
+  "slug": "prinskorv",
+  "name": "Prinskorv",
+  "category": "husman",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Korv prinskorv kött 61%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Torka korvarna och skär ett grunt kryss i ändarna.",
+      "Värm smöret i en stekpanna på medelvärme.",
+      "Stek korvarna 10–12 minuter och vänd dem ofta tills de är varma rakt igenom.",
+      "Servera med senap som fyra tillbehörsportioner."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Korv prinskorv kött 61%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Torka korvarna och skär ett grunt kryss i ändarna.",
+      "Lägg i en ugnsform och fördela smöret över.",
+      "Baka vid 200 °C i cirka 15 minuter och vänd efter halva tiden tills de är genomvarma.",
+      "Servera med senap som fyra tillbehörsportioner."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

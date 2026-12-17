@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "nr": 17,
+  "slug": "palt",
+  "name": "Pitepalt med fläsk",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1500,
+        "unit": "g",
+        "weight_g": 1500
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Gris sidfläsk el. stekfläsk skivor rimmat rå",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Lingonsylt",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Finriv den skalade råa potatisen och pressa bort en del vätska; arbeta in mjöl och salt till en fast men formbar deg.",
+      "Tärna fläsket smått och dela degen i tolv delar.",
+      "Tryck en grop i varje degbit, lägg i fläsk och slut degen runt fyllningen.",
+      "Sjud palten försiktigt i rikligt med saltat vatten cirka 50 minuter tills fläsk och deg är genomlagade; servera med smör och lingon."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1500,
+        "unit": "g",
+        "weight_g": 1500
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Gris sidfläsk el. stekfläsk skivor rimmat rå",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Lingonsylt",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Finriv den skalade råa potatisen och pressa bort en del vätska; arbeta in mjöl och salt till en fast men formbar deg.",
+      "Tärna fläsket smått och dela degen i tolv delar.",
+      "Tryck en grop i varje degbit, lägg i fläsk och slut degen runt fyllningen.",
+      "Sjud palten försiktigt i rikligt med saltat vatten cirka 50 minuter tills fläsk och deg är genomlagade; servera med smör och lingon. Servera även med fint strimlad vitkål."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Komplettera med vitkål med samma antal portioner."
+  }
+}

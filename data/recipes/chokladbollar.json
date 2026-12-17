@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "nr": 166,
+  "slug": "chokladbollar",
+  "name": "Chokladbollar",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 20,
+    "yield_unit": "bitar",
+    "prep_time_min": 50,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Socker",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Rör mjukt smör och socker till en jämn massa.",
+      "Arbeta in havregryn, kakao, vaniljsocker och vatten.",
+      "Rulla 20 lika stora bollar med lätt fuktade händer.",
+      "Rulla i kokos och kyl minst 30 minuter före servering."
+    ]
+  },
+  "lighter": {
+    "servings": 20,
+    "yield_unit": "bitar",
+    "prep_time_min": 50,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Socker",
+        "amount": 96,
+        "unit": "g",
+        "weight_g": 96
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 46,
+        "unit": "g",
+        "weight_g": 46
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Rör mjukt smör och socker till en jämn massa.",
+      "Arbeta in havregryn, kakao, vaniljsocker och vatten.",
+      "Rulla 20 lika stora bollar med lätt fuktade händer.",
+      "Rulla i kokos och kyl minst 30 minuter före servering."
+    ],
+    "summary": "Använd mindre av de fettrika ingredienserna enligt mängderna i listan. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

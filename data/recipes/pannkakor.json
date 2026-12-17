@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "nr": 19,
+  "slug": "pannkakor",
+  "name": "Pannkakor med sylt",
+  "category": "husman",
+  "meal_type": "any",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Jordgubbssylt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Vispa mjölet med hälften av mjölken till en klumpfri smet.",
+      "Vispa ner resterande mjölk, ägg och salt och låt stå i 10 minuter.",
+      "Smält lite smör i pannan inför varje pannkaka och stek tunna pannkakor på båda sidor.",
+      "Servera med sylten; rör om i smeten mellan gräddningarna."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Jordgubbssylt",
+        "amount": 104,
+        "unit": "g",
+        "weight_g": 104
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Hallon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Vispa mjölet med hälften av mjölken till en klumpfri smet.",
+      "Vispa ner resterande mjölk, ägg och salt och låt stå i 10 minuter.",
+      "Smält lite smör i pannan inför varje pannkaka och stek tunna pannkakor på båda sidor.",
+      "Servera med sylten; rör om i smeten mellan gräddningarna. Servera kvargen till. Servera med bären; upphetta importerade frysta hallon enligt förpackningen före användning."
+    ],
+    "summary": "Byt standardmjölk mot lättmjölk. Komplettera med kvarg naturell fett 0,2% och hallon med samma antal portioner."
+  }
+}

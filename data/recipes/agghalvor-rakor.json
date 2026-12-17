@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "nr": 179,
+  "slug": "agghalvor-rakor",
+  "name": "Ägghalvor med räkor",
+  "category": "husman",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Koka äggen i 9 minuter och kyl direkt i kallt vatten.",
+      "Skala och halvera äggen och lägg på ett fat.",
+      "Fördela majonnäs och avrunna räkor på halvorna.",
+      "Toppa med rom, dill och citron och servera som fyra tillbehörsportioner."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 126,
+        "unit": "g",
+        "weight_g": 126
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Koka äggen i 9 minuter och kyl direkt i kallt vatten.",
+      "Skala och halvera äggen och lägg på ett fat.",
+      "Fördela lättmajonnäs och avrunna räkor på halvorna.",
+      "Toppa med rom, dill och citron och servera som fyra tillbehörsportioner."
+    ],
+    "summary": "Byt majonnäs mot lättmajonnäs. Antalet portioner är detsamma och de vanliga smakerna behålls."
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "nr": 83,
+  "slug": "kycklingfile-gratang",
+  "name": "Kycklingfilé i ugn med fetaost och tomat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Bulgur",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      }
+    ],
+    "steps": [
+      "Koka bulgur enligt förpackningen och värm ugnen till 200 °C.",
+      "Lägg kycklingen i en form och fördela skivade tomater och smulad fetaost runt om.",
+      "Blanda grädde, olja, finriven vitlök och kryddor och häll över.",
+      "Baka 25–30 minuter tills kycklingen når minst 72 °C; strö över basilika och servera med bulgur."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 163,
+        "unit": "g",
+        "weight_g": 163
+      },
+      {
+        "name": "Tomat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 255,
+        "unit": "g",
+        "weight_g": 255
+      },
+      {
+        "name": "Olivolja",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Bulgur",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      }
+    ],
+    "steps": [
+      "Koka bulgur enligt förpackningen och värm ugnen till 200 °C.",
+      "Lägg kycklingen i en form och fördela skivade tomater och smulad fetaost runt om.",
+      "Blanda mini fraiche, olja, finriven vitlök och kryddor och häll över.",
+      "Baka 25–30 minuter tills kycklingen når minst 72 °C; strö över basilika och servera med bulgur."
+    ],
+    "summary": "Byt grädde mot mini fraiche 5 %. Mängden tillsatt fett minskas också med samma antal portioner."
+  }
+}
