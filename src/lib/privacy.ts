@@ -26,6 +26,7 @@ export const PERSONAL_TABLES = [
   { table: 'habits', owner: 'user_id' },
   { table: 'habit_logs', owner: 'user_id' },
   { table: 'training_sessions', owner: 'user_id' },
+  { table: 'outdoor_sessions', owner: 'user_id' },
   { table: 'training_sets', owner: 'user_id' },
   { table: 'training_programs', owner: 'user_id', order: 'user_id' },
   { table: 'food_favorites', owner: 'user_id', order: 'created_at' },

@@ -4,6 +4,11 @@ const config: CapacitorConfig = {
   appId: 'se.vibogruppen.viktio',
   appName: 'Viktio',
   webDir: 'dist',
+  android: {
+    // Required by @capacitor-community/background-geolocation so GPS keeps
+    // reporting while the app is in the background for more than five minutes.
+    useLegacyBridge: true,
+  },
   plugins: {
     SplashScreen: {
       launchShowDuration: 0,
