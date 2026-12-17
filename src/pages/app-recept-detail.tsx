@@ -8,9 +8,11 @@ import { useState, useEffect } from 'react';
 import { useParams, useRouter, useSearchParams } from '@/lib/navigation';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
-import type { Recipe, RecipeIngredient } from '@/lib/types';
+import type { RecipeIngredient } from '@/lib/types';
+import { RecipeImage } from '@/components/recipe/recipe-image';
+import { isLighterVariant, pointsPerPortion, variantComparison, type CatalogRecipe } from '@/components/recipe/recipe-variants';
 import { formatPoints } from '@/lib/points';
-import { ChevronLeft, Clock, Users, Flame, AlertTriangle, ExternalLink, Plus, Minus, Utensils } from 'lucide-react';
+import { ChevronLeft, Clock, Users, Flame, AlertTriangle, ExternalLink, Plus, Minus } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
 import { MEALS, formatLogContext, readLogContext, recipeLogAmounts, withLogContext } from '@/lib/log-context';
@@ -24,13 +26,17 @@ function isSectionHeading(raw: string) {
 }
 
 export default function RecipeDetailPage() {
-  const params = useParams();
+  const { id } = useParams();
+  return <RecipeDetail key={id} recipeId={id} />;
+}
+
+function RecipeDetail({ recipeId }: { recipeId: string }) {
   const router = useRouter();
   const { user } = useAuth();
   const { pointsPaused } = usePointsPause();
   const favorites = useFoodFavorites();
-  const recipeId = params.id as string;
-  const [recipe, setRecipe] = useState<(Recipe & { unmatched_count?: number }) | null>(null);
+  const [recipe, setRecipe] = useState<CatalogRecipe | null>(null);
+  const [counterpart, setCounterpart] = useState<CatalogRecipe | null>(null);
   const [personal, setPersonal] = useState<PersonalRecipePoints | null>(null);
   const [personalError, setPersonalError] = useState(false);
   async function reloadPersonal() {
@@ -50,16 +56,28 @@ export default function RecipeDetailPage() {
 
   useEffect(() => {
     let active = true;
-    setLoading(true);
-    setLoadError(false);
-    setShowLog(false);
     void Promise.all([
       supabase.from('recipes').select('*').eq('id', recipeId).maybeSingle(),
       supabase.from('recipe_ingredients').select('*, food:foods(name)').eq('recipe_id', recipeId),
-    ]).then(([recipeResponse, ingredientResponse]) => {
+    ]).then(async ([recipeResponse, ingredientResponse]) => {
       if (!active) return;
-      setRecipe(recipeResponse.data as typeof recipe);
-      setServings(recipeResponse.data?.servings ?? 1);
+      const current = recipeResponse.data as CatalogRecipe | null;
+      let other: CatalogRecipe | null = null;
+      if (current?.variant_kind === 'lighter' && current.variant_of) {
+        const { data } = await supabase.from('recipes').select('*').eq('id', current.variant_of).maybeSingle();
+        const classic = data as CatalogRecipe | null;
+        if (classic && isLighterVariant(current, classic)) other = classic;
+      } else if (current && current.variant_kind !== 'lighter' && 'variant_of' in current) {
+        const { data } = await supabase.from('recipes').select('*')
+          .eq('variant_of', current.id).eq('variant_kind', 'lighter')
+          .order('created_at', { ascending: false }).order('id').limit(1).maybeSingle();
+        const lighter = data as CatalogRecipe | null;
+        if (lighter && isLighterVariant(lighter, current)) other = lighter;
+      }
+      if (!active) return;
+      setRecipe(current);
+      setCounterpart(other);
+      setServings(current?.servings ?? 1);
       setIngredients((ingredientResponse.data ?? []) as RecipeIngredient[]);
       setLoadError(Boolean(recipeResponse.error || ingredientResponse.error));
       setLoading(false);
@@ -70,6 +88,7 @@ export default function RecipeDetailPage() {
   useEffect(() => {
     let active = true;
     setPersonal(null);
+    setPersonalError(false);
     if (user) void getRecipePointsForUser(recipeId).then(p => { if (active) { setPersonal(p); setPersonalError(false); } }).catch(() => { if (active) setPersonalError(true); });
     return () => { active = false; };
   }, [recipeId, user?.id]);
@@ -116,7 +135,8 @@ export default function RecipeDetailPage() {
   const displayRecipe = personal?.total_points != null ? { ...recipe, total_points: personal.total_points } : recipe;
   const perPortion = recipeLogAmounts(displayRecipe, 1);
   const loggedAmounts = recipeLogAmounts(displayRecipe, logPortions);
-  const pointsUnknown = Boolean(user) && (!personal || personal.total_points == null || personalError);
+  const displayedPoints = pointsPerPortion(displayRecipe);
+  const pointsUnknown = displayedPoints === null || Boolean(user && (personal?.total_points == null || personalError));
   const hasUnmatched = personal ? personal.total_points == null : (recipe.unmatched_count ?? 0) > 0 || ingredients.some(
     (ingredient) => ingredient.confidence === 'unmatched'
       && (ingredient.food_id || !isSectionHeading(ingredient.raw_text ?? '')),
@@ -126,18 +146,19 @@ export default function RecipeDetailPage() {
     : ingredients.some((ingredient) => ingredient.confidence === 'low' && !personal?.ingredients.find(i => i.id === ingredient.id)?.corrected)
       ? pointsPaused ? 'Vissa ingredienser bygger på uppskattningar.' : 'Poängen baseras delvis på uppskattade värden.'
       : null;
-  const totalTime = (recipe.prep_time_min || 0) + (recipe.cook_time_min || 0);
+  const totalTime = (recipe.prep_time_min ?? 0) + (recipe.cook_time_min ?? 0);
+  const selectedKind = recipe.variant_kind === 'lighter' ? 'lighter' : 'classic';
+  const classic = selectedKind === 'classic' ? recipe : counterpart;
+  const lighter = selectedKind === 'lighter' ? recipe : counterpart;
+  const comparison = !pointsPaused && classic && lighter ? variantComparison(classic, lighter) : null;
+  const lighterSummary = lighter?.lighter_summary?.trim() || classic?.lighter_summary?.trim();
+  const steps = recipe.steps?.filter((step) => step.trim()) ?? [];
 
   return (
-    <div className="flex h-[calc(100dvh-var(--app-nav-offset))] flex-col">
+    <div className="mx-auto flex h-[calc(100dvh-var(--app-nav-offset))] w-full max-w-3xl flex-col">
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
-        {/* Hero image */}
-        <div className="relative h-56 bg-muted">
-          {recipe.image_url ? (
-            <img src={recipe.image_url} alt={recipe.name} className="h-full w-full object-cover" />
-          ) : (
-            <div className="grid h-full place-items-center"><Utensils className="h-12 w-12 stroke-[1.25] text-muted-foreground" aria-hidden="true" /></div>
-          )}
+        <div className="relative">
+          <RecipeImage recipe={recipe} classic={classic ?? undefined} className="h-64 w-full md:h-96" />
           <button
             onClick={() => router.back()}
             aria-label="Tillbaka"
@@ -154,12 +175,38 @@ export default function RecipeDetailPage() {
 
         <div className="px-4 pt-6 md:px-6">
           <h1 className="mb-3 text-title font-semibold tracking-tight">{recipe.name}</h1>
+          {!pointsPaused && (
+            <p className="mb-3 inline-block rounded-full bg-brand-soft px-3 py-1 text-sm font-semibold text-foreground">
+              {pointsUnknown ? 'Okända poäng' : `${formatPoints(displayedPoints)} poäng per portion`}
+            </p>
+          )}
+          {((classic && lighter) || lighterSummary) && (
+            <section aria-label="Receptvarianter" className="mb-4 space-y-3 rounded-3xl bg-card p-4 shadow-card">
+              {classic && lighter && <div role="group" aria-label="Välj variant" className="flex gap-1 rounded-xl bg-muted p-1">
+                {([
+                  { kind: 'lighter', label: 'Lättare', variant: lighter },
+                  { kind: 'classic', label: 'Klassisk', variant: classic },
+                ] as const).map(({ kind, label, variant }) => (
+                  <button key={kind} type="button" aria-pressed={kind === selectedKind} disabled={adding}
+                    className={`min-h-11 flex-1 rounded-lg px-3 text-sm font-medium ${kind === selectedKind
+                      ? 'bg-surface text-brand shadow-sm' : 'text-muted-foreground'}`}
+                    onClick={() => {
+                      if (variant.id !== recipeId) router.replace(withLogContext(`/app/recept/${variant.id}`, context));
+                    }}>
+                    {label}
+                  </button>
+                ))}
+              </div>}
+              {comparison && <p className="text-sm font-medium">{comparison}{user && <span className="block text-xs font-normal text-muted-foreground">Receptens grundvärden</span>}</p>}
+              {lighterSummary && <p className="text-sm text-muted-foreground">{lighterSummary}</p>}
+            </section>
+          )}
           {/* Meta info */}
           <div className="mb-4 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
             <FavoriteButton favorites={favorites} target={{ column: 'recipe_id', id: recipe.id }} name={recipe.name} />
             <span className="flex items-center gap-1">
               <Clock className="h-4 w-4" />
-              {totalTime} min
+              {totalTime > 0 ? `${totalTime} min` : 'Tid saknas'}
             </span>
             <span className="flex items-center gap-1">
               <Users className="h-4 w-4" />
@@ -206,11 +253,7 @@ export default function RecipeDetailPage() {
             </div>
 
             <p className="mb-2 text-sm text-muted-foreground">Näringsvärden per portion</p>
-            <div className={`grid ${pointsPaused ? 'grid-cols-3' : 'grid-cols-4'} gap-2 text-center`}>
-              {!pointsPaused && <div className="rounded-xl bg-muted p-2">
-                <p className="text-xs text-muted-foreground">Poäng</p>
-                <p className="font-bold text-brand">{formatPoints(pointsUnknown ? null : perPortion.points)}</p>
-              </div>}
+            <div className="grid grid-cols-3 gap-2 text-center">
               <div className="rounded-xl bg-muted p-2">
                 <p className="text-xs text-muted-foreground">kcal</p>
                 <p className="font-bold">{personal?.kcal_per_serving == null && user ? '–' : Math.round(personal?.kcal_per_serving ?? perPortion.kcal)}</p>
@@ -274,11 +317,17 @@ export default function RecipeDetailPage() {
           </div>
 
           {/* Instructions */}
-          {recipe.instructions && (
-            <div className="mb-4">
-              <h2 className="text-lg font-bold mb-3">Tillagning</h2>
-              <p className="text-sm text-muted-foreground whitespace-pre-line">{recipe.instructions}</p>
-            </div>
+          {(steps.length > 0 || recipe.instructions) && (
+            <section className="mb-4">
+              <h2 className="mb-3 text-lg font-bold">Tillagning</h2>
+              {steps.length > 0 ? (
+                <ol className="list-decimal space-y-3 rounded-3xl bg-card py-4 pl-10 pr-4 text-sm shadow-card marker:font-semibold marker:text-brand">
+                  {steps.map((step, index) => <li key={index} className="pl-1">{step}</li>)}
+                </ol>
+              ) : (
+                <p className="whitespace-pre-line text-sm text-muted-foreground">{recipe.instructions}</p>
+              )}
+            </section>
           )}
 
           {/* External source link */}

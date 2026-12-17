@@ -3,29 +3,29 @@ import { FavoriteButton, useFoodFavorites } from '@/components/food/favorites';
 
 import { useState, useEffect, useMemo } from 'react';
 import { supabase } from '@/lib/supabase/client';
-import type { Recipe } from '@/lib/types';
+import { RecipeImage } from '@/components/recipe/recipe-image';
+import { pointsPerPortion, preferredRecipes, type CatalogRecipe } from '@/components/recipe/recipe-variants';
 import { formatPoints } from '@/lib/points';
-import { Utensils, Search, Link2, Clock, Users, Flame, Plus, Loader2 } from 'lucide-react';
+import { Search, Link2, Clock, Plus, Loader2 } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
 import { Link, useRouter, useSearchParams } from '@/lib/navigation';
-import { readLogContext, recipeLogAmounts, withLogContext } from '@/lib/log-context';
+import { readLogContext, withLogContext } from '@/lib/log-context';
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 import { callFunction } from '@/lib/api';
 
 const FILTERS = [
   { key: 'all', label: 'Alla' },
-  { key: 'breakfast', label: 'Frukost' },
-  { key: 'lunch', label: 'Lunch' },
-  { key: 'dinner', label: 'Middag' },
-  { key: 'snack', label: 'Mellanmål' },
-  { key: 'hogprotein', label: 'Högprotein' },
-  { key: 'vegetarisk', label: 'Vegetariskt' },
-  { key: 'vegan', label: 'Veganskt' },
-  { key: 'snabb', label: 'Snabbt' },
-  { key: 'laggpoints', label: 'Låga poäng' },
-  { key: 'familjevanlig', label: 'Familjevänligt' },
+  { key: 'husman', label: 'Husman' },
+  { key: 'vardag', label: 'Vardag' },
+  { key: 'soppa', label: 'Soppa' },
+  { key: 'fisk', label: 'Fisk' },
+  { key: 'vegetariskt', label: 'Vegetariskt' },
+  { key: 'sallad', label: 'Sallad' },
+  { key: 'frukost', label: 'Frukost' },
+  { key: 'mellanmal', label: 'Mellanmål' },
+  { key: 'bakat', label: 'Bakat' },
 ];
 
 const SORTS = [
@@ -40,8 +40,9 @@ export default function RecipesPage() {
   const favorites = useFoodFavorites();
   const { push: navigate } = useRouter();
   const context = readLogContext(useSearchParams());
-  const [recipes, setRecipes] = useState<Recipe[]>([]);
+  const [recipes, setRecipes] = useState<CatalogRecipe[]>([]);
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState(false);
   const [query, setQuery] = useState('');
   const [activeFilter, setActiveFilter] = useState('all');
   const [activeSort, setActiveSort] = useState('points_asc');
@@ -53,50 +54,45 @@ export default function RecipesPage() {
   const [recipeSearching, setRecipeSearching] = useState(false);
 
   useEffect(() => {
+    let active = true;
     supabase
       .from('recipes')
       .select('*')
       .order('created_at', { ascending: false })
-      .then(({ data }) => {
-        setRecipes((data as Recipe[]) || []);
+      .order('id')
+      .then(({ data, error }) => {
+        if (!active) return;
+        setRecipes((data ?? []) as CatalogRecipe[]);
+        setLoadError(Boolean(error));
         setLoading(false);
       });
+    return () => { active = false; };
   }, []);
 
+  const catalog = useMemo(() => preferredRecipes(recipes), [recipes]);
+  const sort = pointsPaused && activeSort === 'points_asc' ? 'name_asc' : activeSort;
   const filtered = useMemo(() => {
-    let result = [...recipes];
+    const term = query.trim().toLocaleLowerCase('sv-SE');
+    const result = catalog.filter(({ recipe, classic }) => (
+      (activeFilter === 'all' || (recipe.category ?? classic?.category) === activeFilter)
+      && (!term || [recipe.name, classic?.name].some((name) => name?.toLocaleLowerCase('sv-SE').includes(term)))
+    ));
 
-    if (query) {
-      const q = query.toLowerCase();
-      result = result.filter((r) => r.name.toLowerCase().includes(q));
-    }
-
-    if (activeFilter !== 'all' && (!pointsPaused || activeFilter !== 'laggpoints')) {
-      result = result.filter((r) => {
-        if (['breakfast', 'lunch', 'dinner', 'snack'].includes(activeFilter)) {
-          return r.meal_type === activeFilter;
-        }
-        return r.tags?.includes(activeFilter);
-      });
-    }
-
-    switch (pointsPaused && activeSort === 'points_asc' ? 'name_asc' : activeSort) {
-      case 'points_asc':
-        result.sort((a, b) => (a.total_points / a.servings) - (b.total_points / b.servings));
-        break;
-      case 'protein_desc':
-        result.sort((a, b) => b.protein_per_serving - a.protein_per_serving);
-        break;
-      case 'time_asc':
-        result.sort((a, b) => ((a.prep_time_min || 0) + (a.cook_time_min || 0)) - ((b.prep_time_min || 0) + (b.cook_time_min || 0)));
-        break;
-      case 'name_asc':
-        result.sort((a, b) => a.name.localeCompare(b.name, 'sv'));
-        break;
-    }
-
+    result.sort(({ recipe: a }, { recipe: b }) => {
+      switch (sort) {
+        case 'points_asc':
+          return (pointsPerPortion(a) ?? Infinity) - (pointsPerPortion(b) ?? Infinity)
+            || a.name.localeCompare(b.name, 'sv');
+        case 'protein_desc':
+          return b.protein_per_serving - a.protein_per_serving;
+        case 'time_asc':
+          return ((a.prep_time_min ?? 0) + (a.cook_time_min ?? 0)) - ((b.prep_time_min ?? 0) + (b.cook_time_min ?? 0));
+        default:
+          return a.name.localeCompare(b.name, 'sv');
+      }
+    });
     return result;
-  }, [recipes, query, activeFilter, activeSort, pointsPaused]);
+  }, [catalog, query, activeFilter, sort]);
 
   const handleImport = async (url: string) => {
     setImporting(true);
@@ -163,7 +159,7 @@ export default function RecipesPage() {
 
         {/* Filters */}
         <div className="flex gap-2 overflow-x-auto no-scrollbar px-1 pb-2 pt-1">
-          {FILTERS.filter((filter) => !pointsPaused || filter.key !== 'laggpoints').map((f) => (
+          {FILTERS.map((f) => (
             <button
               key={f.key}
               onClick={() => setActiveFilter(f.key)}
@@ -185,9 +181,9 @@ export default function RecipesPage() {
             <button
               key={s.key}
               onClick={() => setActiveSort(s.key)}
-              aria-pressed={(pointsPaused && activeSort === 'points_asc' ? 'name_asc' : activeSort) === s.key}
+              aria-pressed={sort === s.key}
               className={`min-h-11 px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap ${
-                (pointsPaused && activeSort === 'points_asc' ? 'name_asc' : activeSort) === s.key
+                sort === s.key
                   ? 'bg-brand-soft text-foreground'
                   : 'text-muted-foreground'
               }`}
@@ -197,62 +193,43 @@ export default function RecipesPage() {
           ))}
         </div>
 
-        {/* Recipe cards */}
         {loading ? (
-          <div className="text-center py-8 text-muted-foreground">Laddar recept...</div>
+          <p role="status" className="py-8 text-center text-muted-foreground">Laddar recept…</p>
+        ) : loadError ? (
+          <p role="alert" className="py-8 text-center text-muted-foreground">Kunde inte läsa recepten</p>
         ) : filtered.length === 0 ? (
-          <div className="text-center py-12 text-muted-foreground">
-            Inga recept hittades
-          </div>
+          <p className="py-12 text-center text-muted-foreground">Inga recept hittades</p>
         ) : (
-          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-            {filtered.map((recipe) => {
-              const pointsPerServing = recipeLogAmounts(recipe, 1).points;
-              const totalTime = (recipe.prep_time_min || 0) + (recipe.cook_time_min || 0);
+          <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            {filtered.map(({ recipe, classic }) => {
+              const points = pointsPerPortion(recipe);
+              const totalTime = (recipe.prep_time_min ?? 0) + (recipe.cook_time_min ?? 0);
               return (
-                <div key={recipe.id} className="relative min-w-0">
+                <article key={recipe.id} className="relative min-w-0 rounded-3xl bg-card shadow-card">
                   <Link
                     href={withLogContext(`/app/recept/${recipe.id}`, context)}
-                    className="block rounded-3xl bg-card shadow-card overflow-hidden tap-scale hover:bg-surface transition-colors"
+                    className="block h-full overflow-hidden rounded-3xl hover:bg-surface"
                   >
-                    <div className="flex">
-                      <div className="m-2 grid w-16 shrink-0 place-items-center self-stretch overflow-hidden rounded-2xl bg-muted sm:w-20">
-                        {recipe.image_url ? (
-                          <img loading="lazy" src={recipe.image_url} alt={recipe.name} className="h-full w-full object-cover" />
-                        ) : (
-                          <Utensils className="h-6 w-6 stroke-[1.65] text-muted-foreground" aria-hidden="true" />
+                    <RecipeImage recipe={recipe} classic={classic} lazy className="h-44 w-full" />
+                    <div className="space-y-2 px-4 pb-4 pt-3">
+                      <h2 className="break-words font-semibold leading-snug">{recipe.name}</h2>
+                      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
+                        {!pointsPaused && (
+                          <span className="rounded-full bg-brand-soft px-2 py-0.5 font-medium text-foreground">
+                            {points === null ? 'Okända poäng' : `${formatPoints(points)} poäng per portion`}
+                          </span>
                         )}
-                      </div>
-                      <div className="min-w-0 flex-1 py-4 pl-1 pr-12">
-                        <h2 className="break-words font-semibold leading-snug">{recipe.name}</h2>
-                        <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
-                          <span className="flex items-center gap-1">
-                            <Clock className="h-3 w-3" />
-                            {totalTime} min
-                          </span>
-                          <span className="flex items-center gap-1">
-                            <Users className="h-3 w-3" />
-                            {recipe.servings} portioner
-                          </span>
-                          <span className="flex items-center gap-1">
-                            <Flame className="h-3 w-3" />
-                            {Math.round(recipe.kcal_per_serving)} kcal
-                          </span>
-                        </div>
-                        <div className="mt-2 flex flex-wrap items-center gap-2">
-                          {!pointsPaused && <span className="px-2 py-0.5 rounded-full bg-brand-soft text-foreground text-xs font-medium">
-                            {formatPoints(pointsPerServing)} poäng/portion
-                          </span>}
-                          {recipe.source_name && recipe.source_name !== 'Viktio' && (
-                            <span className="text-xs text-muted-foreground">{recipe.source_name}</span>
-                          )}
-                        </div>
+                        <span className="flex items-center gap-1">
+                          <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+                          {totalTime > 0 ? `${totalTime} min` : 'Tid saknas'}
+                        </span>
+                        {recipe.source_name && recipe.source_name !== 'Viktio' && <span>{recipe.source_name}</span>}
                       </div>
                     </div>
                   </Link>
                   <FavoriteButton favorites={favorites} target={{ column: 'recipe_id', id: recipe.id }}
-                    name={recipe.name} className="absolute right-1 top-1" />
-                </div>
+                    name={recipe.name} className="absolute right-2 top-2 bg-surface shadow-card" />
+                </article>
               );
             })}
           </div>
