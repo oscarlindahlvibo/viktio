@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Activity, ChevronLeft, ChevronRight, CircleDot, Dumbbell, HeartPulse, Move, Search } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Search } from 'lucide-react';
+import { ExerciseMedia } from './exercise-media';
 import { supabase } from '@/lib/supabase/client';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
@@ -9,14 +10,6 @@ import {
   equipmentOptions, filterExercises, resolveExerciseVariant,
   type CatalogExercise, type ExerciseFilters,
 } from '@/lib/exercises';
-
-const CATEGORY_ICONS = {
-  strength: Dumbbell,
-  core: CircleDot,
-  hiit: Activity,
-  cardio: HeartPulse,
-  mobility: Move,
-};
 
 export function useExercises() {
   const [exercises, setExercises] = useState<CatalogExercise[] | null>(null);
@@ -41,17 +34,6 @@ export function useExercises() {
       setRevision((value) => value + 1);
     },
   };
-}
-
-function ExerciseIcon({ exercise, large = false }: { exercise: CatalogExercise; large?: boolean }) {
-  const Icon = CATEGORY_ICONS[exercise.category as keyof typeof CATEGORY_ICONS] ?? Move;
-  return (
-    <span aria-hidden className={large
-      ? 'grid h-28 place-items-center rounded-2xl bg-brand-soft text-brand'
-      : 'grid size-12 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand'}>
-      <Icon className={large ? 'size-9' : 'size-5'} />
-    </span>
-  );
 }
 
 export function ExerciseDetail({ exercise, exercises, onClose }: {
@@ -103,7 +85,7 @@ export function ExerciseDetail({ exercise, exercises, onClose }: {
           <SheetTitle ref={title} tabIndex={-1}>{current.name}</SheetTitle>
           <SheetDescription className="mt-1 pr-9">{subtitle}</SheetDescription>
         </div>
-        <ExerciseIcon exercise={current} large />
+        <ExerciseMedia exercise={current} large />
         {current.description && <p className="text-sm leading-relaxed">{current.description}</p>}
         {current.instructions.length > 0 && (
           <section>
@@ -233,7 +215,7 @@ export function ExerciseLibrary({ catalog, onPick }: {
           <li key={ex.id}>
             <button type="button" onClick={() => onPick ? onPick(ex) : setSelected(ex)}
               className="flex w-full items-center gap-3 rounded-3xl bg-card p-3 text-left text-card-foreground shadow-card hover:bg-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring">
-              <ExerciseIcon exercise={ex} />
+              <ExerciseMedia exercise={ex} />
               <span className="min-w-0 grow">
                 <span className="block text-sm font-semibold">{ex.name}</span>
                 <span className="block text-xs text-muted-foreground">

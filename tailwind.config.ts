@@ -1,3 +1,4 @@
+import plugin from 'tailwindcss/plugin';
 import type { Config } from 'tailwindcss';
 
 const config: Config = {
@@ -122,6 +123,13 @@ const config: Config = {
       },
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [
+    require('tailwindcss-animate'),
+    // Tailwind 3.3 lacks size-* (added in 3.4); the app uses it for icons and avatars.
+    plugin(({ matchUtilities, theme }) => {
+      matchUtilities({ size: (value) => ({ width: value, height: value }) },
+        { values: { ...theme('spacing'), full: '100%' } });
+    }),
+  ],
 };
 export default config;
