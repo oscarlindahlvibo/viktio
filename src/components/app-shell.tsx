@@ -1,3 +1,4 @@
+import { BrandLogo } from '@/components/brand/brand-logo';
 
 import { readLogContext, withLogContext } from '@/lib/log-context';
 import { Link, usePathname, useSearchParams } from '@/lib/navigation';
@@ -24,6 +25,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen bg-background">
       <div className="relative mx-auto min-h-screen max-w-md bg-background md:max-w-3xl xl:max-w-screen-2xl [--app-nav-offset:calc(4.5rem+env(safe-area-inset-bottom))]">
+        <header className="flex items-center justify-between px-5 pb-1 pt-[max(1rem,env(safe-area-inset-top))] md:px-7">
+          <Link href="/app" aria-label="Viktio, Idag" className="inline-flex min-h-11 items-center text-brand"><BrandLogo className="h-8" /></Link>
+          <Link href="/app/profil" className="inline-flex min-h-11 items-center rounded-full bg-brand-soft px-4 text-xs font-semibold text-brand">Min profil</Link>
+        </header>
         <main className="min-h-screen pb-[var(--app-nav-offset)]">{children}</main>
 
         {/* Bottom Navigation */}

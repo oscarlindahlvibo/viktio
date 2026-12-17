@@ -1,3 +1,4 @@
+import { BrandLogo } from '@/components/brand/brand-logo';
 
 import { useState } from 'react';
 import { useRouter } from '@/lib/navigation';
@@ -5,7 +6,7 @@ import { supabase } from '@/lib/supabase/client';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { Leaf, Loader2, ChevronRight } from 'lucide-react';
+import { Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
 import { Link } from '@/lib/navigation';
 
@@ -30,11 +31,11 @@ export default function LoginPage() {
   return (
     <div className="flex min-h-dvh flex-col bg-background px-6 py-8 md:py-12">
       <div className="flex flex-1 flex-col justify-center mx-auto w-full max-w-[28rem]">
-        <div className="flex items-center gap-3 mb-8">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-soft">
-            <Leaf className="h-5 w-5 stroke-[1.75] text-brand" />
-          </div>
-          <span className="text-section font-semibold tracking-tight">Viktio</span>
+        <Link href="/" aria-label="Viktio startsida" className="mb-8 inline-flex min-h-11 self-start items-center text-brand"><BrandLogo className="h-10" /></Link>
+        <div className="brand-hero relative mb-8 flex h-36 items-center justify-between overflow-hidden rounded-3xl px-6">
+          <div className="brand-orbit absolute -right-8 -top-24 h-64 w-64" aria-hidden="true" />
+          <p className="relative text-xl font-medium leading-snug tracking-tight">Din vardag.<br /><span className="text-hero-accent">Din riktning.</span></p>
+          <img src="/illustrations/breakfast.webp" alt="" width="136" height="136" className="relative -mr-3 h-32 w-32" />
         </div>
 
         <h1 className="text-title font-semibold tracking-tight mb-2">Välkommen tillbaka</h1>
@@ -83,11 +84,7 @@ export default function LoginPage() {
         </div>
       </div>
 
-      <div className="mt-auto pt-8 text-center">
-        <Link href="/register?demo=1" className="text-sm text-muted-foreground inline-flex items-center gap-1">
-          Prova med demo-konto <ChevronRight className="h-4 w-4" />
-        </Link>
-      </div>
+
     </div>
   );
 }

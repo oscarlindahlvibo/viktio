@@ -14,26 +14,26 @@
 @layer base {
   :root {
     color-scheme: light;
-    --background: 50.00 27.27% 95.69%;
-    --foreground: 102.86 10.45% 13.14%;
-    --card: 0.00 0.00% 100.00%;
-    --surface: 0.00 0.00% 100.00%;
-    --muted: 52.50 20.00% 92.16%;
-    --muted-foreground: 90.00 5.38% 36.47%;
-    --primary: 151.58 33.93% 21.96%;
-    --primary-foreground: 0.00 0.00% 100.00%;
-    --brand: 150.00 32.43% 29.02%;
-    --brand-soft: 105.00 21.05% 92.55%;
-    --highlight: 29.32 52.38% 32.94%;
-    --border: 54.00 16.13% 87.84%;
-    --input: 77.14 5.60% 50.98%;
-    --destructive: 355.30 54.50% 41.37%;
+    --background: 40.000 46.154% 94.902%;
+    --foreground: 163.448 31.183% 18.235%;
+    --card: 40.000 100.000% 98.824%;
+    --surface: 40.000 100.000% 98.824%;
+    --muted: 38.571 28.000% 90.196%;
+    --muted-foreground: 68.571 3.590% 38.235%;
+    --primary: 163.077 35.135% 21.765%;
+    --primary-foreground: 0.000 0.000% 100.000%;
+    --brand: 160.000 32.847% 26.863%;
+    --brand-soft: 84.000 18.519% 89.412%;
+    --highlight: 20.412 53.005% 35.882%;
+    --border: 46.154 16.456% 84.510%;
+    --input: 86.667 3.644% 48.431%;
+    --destructive: 349.744 55.981% 40.980%;
     --destructive-foreground: 0.00 0.00% 100.00%;
-    --success: 150.00 32.43% 29.02%;
+    --success: 160.000 32.847% 26.863%;
     --success-foreground: 0.00 0.00% 100.00%;
-    --warning: 29.32 52.38% 32.94%;
+    --warning: 20.412 53.005% 35.882%;
     --warning-foreground: 0.00 0.00% 100.00%;
-    --scrim: 96.00 12.82% 7.65%;
+    --scrim: 160.909 40.741% 10.588%;
     --chart-1: 150.00 32.43% 29.02%;
     --chart-2: 182.07 15.85% 35.88%;
     --chart-3: 254.21 17.43% 42.75%;
@@ -51,36 +51,81 @@
     --accent-foreground: var(--foreground);
     --ring: var(--brand);
     --radius: 0.875rem;
+    --category-breakfast: 29.434 63.855% 32.549%;
+    --category-breakfast-soft: 37.143 77.778% 89.412%;
+    --category-lunch: 152.727 29.333% 29.412%;
+    --category-lunch-soft: 96.923 25.490% 90.000%;
+    --category-dinner: 267.907 20.976% 40.196%;
+    --category-dinner-soft: 281.538 33.333% 92.353%;
+    --category-snack: 12.990 47.783% 39.804%;
+    --category-snack-soft: 20.625 69.565% 90.980%;
+    --category-training: 200.833 42.857% 32.941%;
+    --category-training-soft: 200.000 42.857% 91.765%;
+    --category-progress: 294.706 16.346% 40.784%;
+    --category-progress-soft: 300.000 24.444% 91.176%;
+    --category-nutrition: 38.667 58.442% 30.196%;
+    --category-nutrition-soft: 44.571 55.556% 87.647%;
+    --hero-from: 165.000 41.860% 16.863%;
+    --hero-via: 156.364 23.741% 27.255%;
+    --hero-to: 23.265 32.026% 30.000%;
+    --hero-foreground: 0.000 0.000% 100.000%;
+    --hero-accent: 37.561 84.828% 71.569%;
+    --hero-track: 148.696 10.132% 55.490%;
+    --energy: 37.561 84.828% 71.569%;
+    --energy-foreground: 33.529 36.957% 18.039%;
   }
   .dark {
     color-scheme: dark;
-    --background: 90.00 8.70% 9.02%;
-    --foreground: 48.00 29.41% 93.33%;
-    --card: 96.00 7.69% 12.75%;
-    --surface: 94.29 8.64% 15.88%;
-    --muted: 94.29 7.87% 17.45%;
-    --muted-foreground: 77.14 9.09% 69.80%;
-    --primary: 48.00 29.41% 93.33%;
-    --primary-foreground: 102.86 10.45% 13.14%;
-    --brand: 126.00 20.00% 70.59%;
-    --brand-soft: 128.57 15.22% 18.04%;
-    --highlight: 29.66 53.29% 67.25%;
-    --border: 97.50 8.16% 19.22%;
-    --input: 90.00 5.74% 47.84%;
-    --destructive: 356.59 78.57% 78.04%;
-    --destructive-foreground: 355.00 20.00% 11.76%;
-    --success: 126.00 20.00% 70.59%;
-    --success-foreground: 140.00 20.00% 11.76%;
-    --warning: 29.66 53.29% 67.25%;
-    --warning-foreground: 26.25 26.67% 11.76%;
-    --scrim: 96.00 12.82% 7.65%;
+    --background: 153.333 18.367% 9.608%;
+    --foreground: 40.000 46.154% 94.902%;
+    --card: 152.308 17.808% 14.314%;
+    --surface: 152.000 16.854% 17.451%;
+    --muted: 145.714 14.000% 19.608%;
+    --muted-foreground: 76.364 7.914% 72.745%;
+    --primary: 37.043 76.159% 70.392%;
+    --primary-foreground: 163.448 31.183% 18.235%;
+    --brand: 100.909 19.643% 78.039%;
+    --brand-soft: 142.857 17.949% 22.941%;
+    --highlight: 29.444 75.000% 71.765%;
+    --border: 140.000 12.676% 27.843%;
+    --input: 127.059 7.359% 54.706%;
+    --destructive: 353.684 100.000% 85.098%;
+    --destructive-foreground: 343.256 50.588% 16.667%;
+    --success: 100.909 19.643% 78.039%;
+    --success-foreground: 163.448 31.183% 18.235%;
+    --warning: 29.444 75.000% 71.765%;
+    --warning-foreground: 163.448 31.183% 18.235%;
+    --scrim: 160.909 40.741% 10.588%;
     --chart-1: 126.00 20.00% 70.59%;
     --chart-2: 176.36 21.29% 69.61%;
     --chart-3: 255.48 25.62% 76.27%;
     --chart-4: 29.66 53.29% 67.25%;
     --chart-5: 9.23 63.93% 76.08%;
     --card-shadow: 0 2px 6px hsl(var(--scrim) / 0.14), 0 8px 24px hsl(var(--scrim) / 0.12);
+    --category-breakfast: 37.778 77.143% 72.549%;
+    --category-breakfast-soft: 31.875 32.000% 19.608%;
+    --category-lunch: 89.388 36.842% 73.922%;
+    --category-lunch-soft: 126.667 16.364% 21.569%;
+    --category-dinner: 268.500 46.512% 83.137%;
+    --category-dinner-soft: 271.200 20.661% 23.725%;
+    --category-snack: 17.647 75.221% 77.843%;
+    --category-snack-soft: 18.000 25.862% 22.745%;
+    --category-training: 201.724 50.877% 77.647%;
+    --category-training-soft: 203.077 33.913% 22.549%;
+    --category-progress: 286.667 36.000% 80.392%;
+    --category-progress-soft: 282.857 17.355% 23.725%;
+    --category-nutrition: 42.857 62.687% 73.725%;
+    --category-nutrition-soft: 45.517 28.155% 20.196%;
+    --hero-from: 165.000 41.860% 16.863%;
+    --hero-via: 156.364 23.741% 27.255%;
+    --hero-to: 23.265 32.026% 30.000%;
+    --hero-foreground: 0.000 0.000% 100.000%;
+    --hero-accent: 37.561 84.828% 71.569%;
+    --hero-track: 148.696 10.132% 55.490%;
+    --energy: 37.561 84.828% 71.569%;
+    --energy-foreground: 33.529 36.957% 18.039%;
   }
+
 }
 
 @layer base {
@@ -204,4 +249,20 @@
 
 .animate-scale-in {
   animation: scale-in 0.2s ease-out;
+}
+
+/* Hero colors remain deliberately deep in both themes. White text never sits on the energy accent. */
+@layer components {
+  .brand-hero {
+    background: linear-gradient(125deg, hsl(var(--hero-from)) 0%, hsl(var(--hero-via)) 58%, hsl(var(--hero-to)) 100%);
+    color: hsl(var(--hero-foreground));
+  }
+  .brand-orbit {
+    border: 1px solid hsl(var(--hero-from) / .55);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }

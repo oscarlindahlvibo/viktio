@@ -26,3 +26,15 @@ describe('PointsRing', () => {
     expect(markup).toContain('stroke-dashoffset="0"');
   });
 });
+
+describe('PointsRing hero', () => {
+  it('keeps the numeric budget available and uses the dedicated hero palette', () => {
+    const markup = renderToStaticMarkup(<PointsRing hero used={8} budget={49} remaining={41} />);
+    expect(markup).toContain('>41<');
+    expect(markup).toContain('av 49');
+    expect(markup).toContain('stroke-hero-accent');
+    expect(markup).toContain('stroke-hero-track');
+    expect(markup).toContain('text-hero-foreground');
+    expect(markup).not.toContain('text-muted-foreground');
+  });
+});

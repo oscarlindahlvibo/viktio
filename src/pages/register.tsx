@@ -1,22 +1,21 @@
+import { BrandLogo } from '@/components/brand/brand-logo';
 
-import { useState, useEffect } from 'react';
-import { useRouter, useSearchParams } from '@/lib/navigation';
+import { useState } from 'react';
+import { useRouter } from '@/lib/navigation';
 import { supabase } from '@/lib/supabase/client';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { Leaf, Loader2 } from 'lucide-react';
+import { Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
 import { PRIVACY_POLICY_VERSION } from '@/lib/privacy';
 import { Link } from '@/lib/navigation';
 
 export default function RegisterPage() {
   const router = useRouter();
-  const searchParams = useSearchParams();
-  const isDemo = searchParams.get('demo') === '1';
 
-  const [email, setEmail] = useState(isDemo ? 'demo@viktio.se' : '');
-  const [password, setPassword] = useState(isDemo ? 'viktio123' : '');
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const [consent, setConsent] = useState(false);
 
@@ -49,22 +48,15 @@ export default function RegisterPage() {
   return (
     <div className="flex min-h-dvh flex-col bg-background px-6 py-8 md:py-12">
       <div className="flex flex-1 flex-col justify-center mx-auto w-full max-w-[28rem]">
-        <div className="flex items-center gap-3 mb-8">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-soft">
-            <Leaf className="h-5 w-5 stroke-[1.75] text-brand" />
-          </div>
-          <span className="text-section font-semibold tracking-tight">Viktio</span>
+        <Link href="/" aria-label="Viktio startsida" className="mb-8 inline-flex min-h-11 self-start items-center text-brand"><BrandLogo className="h-10" /></Link>
+        <div className="brand-hero relative mb-8 flex h-36 items-center justify-between overflow-hidden rounded-3xl px-6">
+          <div className="brand-orbit absolute -right-8 -top-24 h-64 w-64" aria-hidden="true" />
+          <p className="relative text-xl font-medium leading-snug tracking-tight">Din vardag.<br /><span className="text-hero-accent">Din riktning.</span></p>
+          <img src="/illustrations/breakfast.webp" alt="" width="136" height="136" className="relative -mr-3 h-32 w-32" />
         </div>
 
         <h1 className="text-title font-semibold tracking-tight mb-2">Kom igång</h1>
         <p className="text-sm text-muted-foreground mb-6">Skapa ditt konto för att använda Viktio.</p>
-
-        {isDemo && (
-          <div className="mb-6 rounded-xl bg-brand-soft p-4 text-sm text-brand">
-            <p className="font-semibold">Demo-konto</p>
-            <p className="mt-1">Fälten är ifyllda. Tryck på &quot;Skapa konto&quot; för att börja.</p>
-          </div>
-        )}
 
         <form onSubmit={handleRegister} className="space-y-4">
           <div className="space-y-2">
@@ -99,7 +91,7 @@ export default function RegisterPage() {
               type="checkbox"
               checked={consent}
               onChange={(e) => setConsent(e.target.checked)}
-              className="mt-1 h-4 w-4 accent-[hsl(var(--primary))]"
+              className="mt-1 h-4 w-4 accent-primary"
               required
             />
             <span>

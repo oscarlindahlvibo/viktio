@@ -4,7 +4,7 @@ import { useState } from 'react';
 import type { FoodLogEntry, MealType } from '@/lib/types';
 import { MEAL_LABELS } from '@/hooks/use-daily-data';
 import { formatPoints } from '@/lib/points';
-import { Trash2, Plus, Coffee, Sun, Moon, Apple, ChevronRight, Bookmark } from 'lucide-react';
+import { Trash2, Plus, ChevronRight, Bookmark } from 'lucide-react';
 import { EditLogEntrySheet } from './edit-log-entry-sheet';
 import { supabase } from '@/lib/supabase/client';
 import { toast } from 'sonner';
@@ -23,11 +23,11 @@ interface MealTimelineProps {
   onCopyYesterday: (meal: MealType) => void;
 }
 
-const MEAL_ICONS: Record<string, typeof Coffee> = {
-  breakfast: Coffee,
-  lunch: Sun,
-  dinner: Moon,
-  snack: Apple,
+const MEAL_STYLES: Record<MealType, string> = {
+  breakfast: 'bg-category-breakfast-soft text-category-breakfast',
+  lunch: 'bg-category-lunch-soft text-category-lunch',
+  dinner: 'bg-category-dinner-soft text-category-dinner',
+  snack: 'bg-category-snack-soft text-category-snack',
 };
 
 export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals, copying, onCopyYesterday }: MealTimelineProps) {
@@ -103,14 +103,14 @@ export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals,
       {mealTypes.map((mealType) => {
         const entries = meals[mealType] || [];
         const mealPoints = entries.reduce((sum, e) => sum + e.points, 0);
-        const Icon = MEAL_ICONS[mealType];
+
 
         return (
           <div key={mealType} className="overflow-hidden rounded-3xl bg-card shadow-card">
-            <div className="flex items-center justify-between gap-2 px-4 pt-4 pb-2">
+            <div className="flex items-center justify-between gap-2 px-4 pt-3 pb-2">
               <div className="flex items-center gap-2">
-                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-muted">
-                  <Icon className="h-[18px] w-[18px] stroke-[1.75] text-muted-foreground" />
+                <div className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl ${MEAL_STYLES[mealType]}`}>
+                  <img src={`/illustrations/${mealType}.webp`} alt="" width="64" height="64" className="h-14 w-14" />
                 </div>
                 <span className="font-semibold">{MEAL_LABELS[mealType]}</span>
               </div>

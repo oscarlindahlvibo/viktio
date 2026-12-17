@@ -145,7 +145,7 @@ export default function DashboardPage() {
     ? previous.meals : [];
 
   return (
-    <div className="space-y-6 px-4 pb-8 pt-[max(1.5rem,env(safe-area-inset-top))] md:px-6">
+    <div className="space-y-6 px-4 pb-8 pt-2 md:px-6">
       <DateSelector date={date} onChange={(selected) => {
         setParams((current) => {
           const next = new URLSearchParams(current);
@@ -161,23 +161,25 @@ export default function DashboardPage() {
       ) : (
         <div className="grid gap-6 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:grid-rows-[auto_1fr] md:gap-x-8">
           {!pointsPaused && (
-            <section aria-label="Poängöversikt" className="rounded-3xl bg-card px-4 pt-6 shadow-card md:col-start-1 md:row-start-1 md:self-start">
-              <PointsRing used={usedPoints} budget={dailyBudget} remaining={remainingPoints} />
-              <dl className="mt-6 grid grid-cols-2 divide-x border-t py-4 text-center">
+            <section aria-label="Poängöversikt" className="brand-hero relative isolate overflow-hidden rounded-[2rem] px-4 pt-5 shadow-card md:col-start-1 md:row-start-1 md:self-start">
+              <div className="brand-orbit absolute -right-24 -top-16 -z-10 h-80 w-80" aria-hidden="true" />
+              <p className="mb-4 text-center text-xs font-semibold uppercase tracking-[.18em] text-hero-accent">Plats för hela din dag</p>
+              <PointsRing hero used={usedPoints} budget={dailyBudget} remaining={remainingPoints} />
+              <dl className="mt-5 grid grid-cols-2 divide-x divide-hero-foreground/20 border-t border-hero-foreground/20 py-4 text-center">
                 <div>
-                  <dt className="text-xs text-muted-foreground">Använda poäng</dt>
+                  <dt className="text-xs text-hero-foreground">Använda poäng</dt>
                   <dd className="text-section font-normal">{formatPoints(usedPoints)}</dd>
                 </div>
                 <div>
-                  <dt className="text-xs text-muted-foreground">Veckopool kvar</dt>
-                  <dd className="text-section font-normal text-highlight">{poolLeft == null ? '–' : formatPoints(poolLeft)}</dd>
+                  <dt className="text-xs text-hero-foreground">Veckopool kvar</dt>
+                  <dd className="text-section font-medium text-hero-accent">{poolLeft == null ? '–' : formatPoints(poolLeft)}</dd>
                 </div>
               </dl>
             </section>
           )}
           <section aria-labelledby="diary-heading" className="min-w-0 md:col-start-2 md:row-start-1 md:row-span-2">
             <div className="mb-1 flex min-h-[44px] items-center justify-between">
-              <h2 id="diary-heading" className="text-section font-semibold tracking-tight">Dagbok</h2>
+              <h2 id="diary-heading" className="text-section font-semibold tracking-tight">Dina måltider</h2>
               {copyAvailable && logEntries.length > 0 && (
                 <DiaryCopy date={date} busy={copying} onCopy={(destination) => handleCopy(date, destination)} />
               )}
