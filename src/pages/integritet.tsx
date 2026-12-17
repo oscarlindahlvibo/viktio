@@ -23,8 +23,22 @@ export default function PrivacyPolicyPage() {
             <h2 className="font-semibold mb-1">Vilka uppgifter behandlar vi?</h2>
             <p>
               E-post, namn, kön, födelsedatum, längd, vikt, mått, mål, matdagbok, träning, sömn, vatten, humör och vanor
-              som du själv registrerar. Om du kopplar Apple Hälsa eller Health Connect läser vi steg och vikt därifrån.
+              som du själv registrerar. Under ett utepass kan du dela din plats för att Viktio ska kunna spara rutten.
               Uppgifter om hälsa är känsliga personuppgifter och behandlas bara med ditt uttryckliga samtycke.
+            </p>
+          </section>
+          <section>
+            <h2 className="font-semibold mb-1">Apple Hälsa och Health Connect</h2>
+            <p>
+              Om du aktiverar import hämtar Viktio de uppgifter du har valt att dela. Steg, viktmätningar och aktiv energi
+              kan hämtas för de senaste sju dagarna. Viktio sparar dagliga stegtotaler, viktmätningar och beräknad
+              aktivitet på sin egen server i Sverige för att visa din historik och utveckling.
+              I den här versionen kan Viktio läsa de här uppgifterna och skriver inga uppgifter till Apple Hälsa eller
+              Health Connect. Vi säljer aldrig hälsodata och använder dem aldrig för reklam eller marknadsföring.
+            </p>
+            <p className="mt-2">
+              Du kan stänga av varje import i din Viktio-profil eller återkalla behörigheter direkt i Apple Hälsa
+              eller Health Connect. Tidigare importerade uppgifter finns kvar i Viktio tills du tar bort dem eller raderar kontot.
             </p>
           </section>
           <section>
