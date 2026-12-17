@@ -1,3 +1,5 @@
+import { DietPicker } from '@/components/diet/diet-picker';
+import { DEFAULT_DIET, effectiveDiet, validFastingDays, type DietSettings, type SafetyFlags, type DietProfile } from '@/lib/diet';
 import { ageBlockReason, goalPolicy, GOAL_BLOCK_TEXT, positiveNumber } from '@/lib/safety';
 import { toLocalDate } from '@/lib/dates';
 import { STARTER_KEY } from '@/lib/starter-program';
@@ -28,7 +30,7 @@ import { toast } from 'sonner';
 
 export const dynamic = 'force-dynamic';
 
-const STEPS = ['Om dig', 'Mål', 'Aktivitet', 'Kost'] as const;
+const STEPS = ['Om dig', 'Mål', 'Aktivitet', 'Kost', 'Upplägg'] as const;
 
 const ACTIVITY_OPTIONS: { value: ActivityLevel; label: string; desc: string }[] = [
   { value: 'sedentary', label: 'Stillasittande', desc: 'Lite eller ingen träning' },
@@ -72,6 +74,8 @@ const ALLERGY_OPTIONS = [
 export default function OnboardingPage() {
   const router = useRouter();
   const { user, refreshProfile } = useAuth();
+  const [diet, setDiet] = useState<DietSettings>(DEFAULT_DIET);
+  const [nutritionSafety, setNutritionSafety] = useState<SafetyFlags | null>(null);
   const [step, setStep] = useState(0);
   const [loading, setLoading] = useState(false);
 
@@ -105,15 +109,19 @@ export default function OnboardingPage() {
   const validProfile = firstName.trim() && ageReason !== 'birth_date'
     && positiveNumber(goalInput.heightCm) && positiveNumber(goalInput.weightKg);
 
+  const dietProfile = { date_of_birth: dateOfBirth, points_paused: !policy.allowed, nutrition_safety: nutritionSafety } as DietProfile;
+  const safeDiet = effectiveDiet(diet, dietProfile);
+  const validDiet = safeDiet.fasting_mode !== '5:2' || validFastingDays(safeDiet.fasting_days);
+
   const canProceed = () => {
     if (step === 0) return firstName.trim() && ageReason !== 'birth_date';
     if (step === 1 || step === 3) return validProfile;
     if (step === 2) return activityLevel && pace;
-    return true;
+    return validDiet && !!safeDiet.fasting_window_start;
   };
 
   const handleComplete = async () => {
-    if (!user || !validProfile) return;
+    if (!user || !validProfile || !validDiet) return;
     setLoading(true);
 
     try {
@@ -146,12 +154,17 @@ export default function OnboardingPage() {
           .split(',')
           .map((s) => s.trim())
           .filter(Boolean),
+        nutrition_safety: nutritionSafety,
         onboarding_completed: true,
       });
 
       if (profileError) throw profileError;
 
-      if (goals) await saveGoals(user.id, goals);
+      if (goals) {
+        await saveGoals(user.id, goals);
+        const { error: dietError } = await supabase.from('user_goals').update(safeDiet).eq('user_id', user.id).select('id').single();
+        if (dietError) throw dietError;
+      }
 
       await refreshProfile();
       toast.success('Välkommen till Viktio, ' + firstName + '.');
@@ -416,6 +429,23 @@ export default function OnboardingPage() {
                   className="h-12 rounded-xl"
                 />
               </div>
+            </div>
+          )}
+          {step === 4 && (
+            <div className="space-y-5">
+              <h2 className="text-2xl font-semibold">Ditt upplägg · frivilligt</h2>
+              {policy.allowed ? (
+                <>
+                  <p className="text-sm text-muted-foreground">Poäng är förvalt. Fortsätt med det eller välj ett annat upplägg. Du kan ändra senare i profilen.</p>
+                  <DietPicker value={safeDiet} onChange={setDiet} profile={dietProfile} onSafetyChange={(flags) => {
+                    setNutritionSafety(flags);
+                    setDiet(effectiveDiet(diet, { ...dietProfile, nutrition_safety: flags }));
+                  }} />
+                  {!validDiet && <p role="alert" className="text-sm">Välj två dagar som inte följer på varandra.</p>}
+                </>
+              ) : (
+                <p className="text-sm text-muted-foreground">Dina automatiska mål är pausade. Du kan fortsätta med matdagboken utan att räkna. Kostupplägg kan väljas senare från profilen när mål är tillgängliga.</p>
+              )}
             </div>
           )}
         </div>

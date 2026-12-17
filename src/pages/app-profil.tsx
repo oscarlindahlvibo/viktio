@@ -1,3 +1,4 @@
+import { Link } from '@/lib/navigation';
 import { usePointsPause } from '@/components/safety/use-points-pause';
 import { PointsPauseControl } from '@/components/safety/points-pause-control';
 import { ageBlockReason, goalPolicy, GOAL_BLOCK_TEXT, positiveNumber } from '@/lib/safety';
@@ -143,6 +144,8 @@ export default function ProfilePage() {
         </button>
         <h1 className="text-[2rem] font-semibold leading-tight tracking-tight">Min profil</h1>
       </div>
+
+      <Link href="/app/upplagg" className="mb-6 flex min-h-14 items-center justify-between rounded-3xl bg-category-nutrition-soft p-4 font-medium text-category-nutrition">Kostupplägg <span aria-hidden="true">→</span></Link>
 
       {/* Personal info */}
       <Card className="mb-6 rounded-3xl border-0 p-4 shadow-card sm:p-6">

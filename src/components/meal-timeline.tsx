@@ -1,3 +1,4 @@
+import type { TrackingMode } from '@/lib/diet';
 
 import { Link } from '@/lib/navigation';
 import { useState } from 'react';
@@ -14,6 +15,7 @@ import { CopyYesterdayButton } from '@/components/food/diary-copy';
 import { withLogContext } from '@/lib/log-context';
 
 interface MealTimelineProps {
+  trackingMode?: TrackingMode;
   meals: Record<string, FoodLogEntry[]>;
   onDelete: (id: string) => void;
   date: string;
@@ -30,7 +32,9 @@ const MEAL_STYLES: Record<MealType, string> = {
   snack: 'bg-category-snack-soft text-category-snack',
 };
 
-export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals, copying, onCopyYesterday }: MealTimelineProps) {
+export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals, copying, onCopyYesterday, trackingMode = 'points' }: MealTimelineProps) {
+  const unit = trackingMode === 'points' ? 'poäng' : trackingMode === 'carbs' ? 'g kolhydrater' : 'kcal';
+  const value = (entry: FoodLogEntry) => trackingMode === 'points' ? entry.points : trackingMode === 'carbs' ? entry.carbohydrate_g : entry.kcal;
   const mealTypes: MealType[] = ['breakfast', 'lunch', 'dinner', 'snack'];
   const [editingEntry, setEditingEntry] = useState<FoodLogEntry | null>(null);
   const [savingMealType, setSavingMealType] = useState<string | null>(null);
@@ -102,7 +106,7 @@ export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals,
     <div className="space-y-3">
       {mealTypes.map((mealType) => {
         const entries = meals[mealType] || [];
-        const mealPoints = entries.reduce((sum, e) => sum + e.points, 0);
+        const mealPoints = entries.reduce((sum, e) => sum + value(e), 0);
 
 
         return (
@@ -114,7 +118,7 @@ export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals,
                 </div>
                 <span className="font-semibold">{MEAL_LABELS[mealType]}</span>
               </div>
-              <span className="text-sm font-medium text-muted-foreground">{formatPoints(mealPoints)} poäng</span>
+              <span className="text-sm font-medium text-muted-foreground">{formatPoints(mealPoints)} {unit}</span>
             </div>
 
             {entries.length > 0 ? (
@@ -138,7 +142,7 @@ export function MealTimeline({ meals, onDelete, date, onUpdated, yesterdayMeals,
                       </p>
                     </button>
                     <div className="flex items-center gap-2">
-                      <span className="text-sm font-semibold">{formatPoints(entry.points)}</span>
+                      <span className="text-sm font-semibold">{formatPoints(value(entry))} {unit}</span>
                       <button
                         onClick={() => onDelete(entry.id)}
                         aria-label={`Ta bort ${entry.name}`}

@@ -1,3 +1,5 @@
+import { useDiet } from '@/components/diet/use-diet';
+import { recipeSuitability } from '@/lib/diet';
 import { usePointsPause } from '@/components/safety/use-points-pause';
 import { FavoriteButton, useFoodFavorites } from '@/components/food/favorites';
 
@@ -49,6 +51,8 @@ const SORTS = [
 
 export default function RecipesPage() {
   const { pointsPaused } = usePointsPause();
+  const { settings: diet } = useDiet();
+  const [dietFilter, setDietFilter] = useState('all');
   const favorites = useFoodFavorites();
   const { push: navigate } = useRouter();
   const context = readLogContext(useSearchParams());
@@ -87,7 +91,8 @@ export default function RecipesPage() {
   const filtered = useMemo(() => {
     const term = query.trim().toLocaleLowerCase('sv-SE');
     const result = catalog.filter(({ recipe, classic }) => (
-      (activeFilter === 'all' || (recipe.category ?? classic?.category) === activeFilter)
+      (dietFilter === 'all' || (dietFilter === 'fits' ? recipeSuitability(recipe, diet).fits : dietFilter === 'lchf' ? recipeSuitability(recipe, diet).lchf : recipeSuitability(recipe, diet).highProtein))
+      && (activeFilter === 'all' || (recipe.category ?? classic?.category) === activeFilter)
       && (!term || [recipe.name, classic?.name].some((name) => name?.toLocaleLowerCase('sv-SE').includes(term)))
     ));
 
@@ -107,7 +112,7 @@ export default function RecipesPage() {
       }
     });
     return result;
-  }, [catalog, query, activeFilter, sort]);
+  }, [catalog, query, activeFilter, sort, dietFilter, diet.tracking_mode, diet.carb_level, diet.macro_profile]);
 
   const handleImport = async (url: string) => {
     setImporting(true);
@@ -172,6 +177,8 @@ export default function RecipesPage() {
           />
         </div>
 
+        <div className="mb-2 flex flex-wrap gap-2" aria-label="Kostupplägg">{[{ key: 'all', label: 'Alla upplägg' }, { key: 'fits', label: 'Passar ditt upplägg' }, { key: 'lchf', label: 'LCHF' }, { key: 'protein', label: 'Proteinrikt' }].map((filter) => <button key={filter.key} type="button" aria-pressed={dietFilter === filter.key} onClick={() => setDietFilter(filter.key)} className={`min-h-11 rounded-full border px-3 text-sm ${dietFilter === filter.key ? 'border-category-nutrition bg-category-nutrition-soft text-category-nutrition' : 'border-border bg-card text-foreground'}`}>{filter.label}</button>)}</div>
+        <p className="mb-4 text-xs text-muted-foreground">LCHF: högst 10 g kolhydrater. Proteinrikt: minst 30 g protein per portion. Lågkolhydratmatchning: högst en tredjedel av dagsgränsen. Poäng och balanserat: alla recept.</p>
         {/* Filters */}
         <div className="flex gap-2 overflow-x-auto no-scrollbar px-1 pb-2 pt-1">
           {FILTERS.map((f) => (
@@ -228,6 +235,7 @@ export default function RecipesPage() {
                   >
                     <RecipeImage recipe={recipe} classic={classic} lazy className="h-44 w-full" />
                     <div className="space-y-2 px-4 pb-4 pt-3">
+                      <div className="flex flex-wrap gap-1">{[...(recipeSuitability(recipe, diet).lchf ? ['LCHF'] : []), ...(recipeSuitability(recipe, diet).highProtein ? ['Proteinrikt'] : [])].map((label) => <span key={label} className="rounded-full bg-category-nutrition-soft px-2 py-1 text-xs text-category-nutrition">{label}</span>)}</div>
                       <h2 className="break-words font-semibold leading-snug">{recipe.name}</h2>
                       <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
                         {!pointsPaused && (

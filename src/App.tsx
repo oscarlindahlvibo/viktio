@@ -17,6 +17,7 @@ const MatSok = lazy(() => import('@/pages/app-mat-sok'));
 const MatSkanna = lazy(() => import('@/pages/app-mat-skanna'));
 const MatSparade = lazy(() => import('@/pages/app-mat-sparade'));
 const MatSparadeDetail = lazy(() => import('@/pages/app-mat-sparade-detail'));
+const Upplagg = lazy(() => import('@/pages/app-upplagg'));
 const Profil = lazy(() => import('@/pages/app-profil'));
 const Recept = lazy(() => import('@/pages/app-recept'));
 const ReceptDetail = lazy(() => import('@/pages/app-recept-detail'));
@@ -55,6 +56,7 @@ export default function App() {
               <Route path="mat/skanna" element={<MatSkanna />} />
               <Route path="mat/sparade" element={<MatSparade />} />
               <Route path="mat/sparade/:id" element={<MatSparadeDetail />} />
+              <Route path="upplagg" element={<Upplagg />} />
               <Route path="profil" element={<Profil />} />
               <Route path="recept" element={<Recept />} />
               <Route path="recept/:id" element={<ReceptDetail />} />

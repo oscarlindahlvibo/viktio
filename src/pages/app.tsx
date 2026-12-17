@@ -1,3 +1,5 @@
+import { dailyTargets, dietSettings, effectiveDiet, trackingSummary } from '@/lib/diet';
+import { FastingRow } from '@/components/diet/fasting-row';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Dumbbell, HeartHandshake, Loader2 } from 'lucide-react';
 import { useSearchParams } from 'react-router-dom';
@@ -35,11 +37,13 @@ export default function DashboardPage() {
   const totals = useMemo(() => calculateMealTotals(logEntries), [logEntries]);
   const meals = useMemo(() => groupByMeal(logEntries), [logEntries]);
 
+  const diet = effectiveDiet(dietSettings(goal), profile);
+  const targets = dailyTargets(goal, diet);
+  const summary = trackingSummary(diet, targets, totals);
   const dailyBudget = goal?.daily_points_budget ?? 30;
   const weeklyPool = goal?.weekly_points_pool ?? 0;
   const usedPoints = totals.points;
-  const remainingPoints = Math.max(dailyBudget - usedPoints, 0);
-  const proteinTarget = goal?.protein_target_g ?? 0;
+  const proteinTarget = diet.tracking_mode === 'points' ? goal?.protein_target_g ?? 0 : targets.protein ?? 0;
   const activeMinutes = activityEntries.reduce((sum, a) => sum + a.duration_min, 0);
   const activityKcal = activityEntries.reduce((sum, a) => sum + a.estimated_kcal, 0);
 
@@ -161,20 +165,24 @@ export default function DashboardPage() {
       ) : (
         <div className="grid gap-6 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:grid-rows-[auto_1fr] md:gap-x-8">
           {!pointsPaused && (
-            <section aria-label="Poängöversikt" className="brand-hero relative isolate overflow-hidden rounded-[2rem] px-4 pt-5 shadow-card md:col-start-1 md:row-start-1 md:self-start">
+            <section aria-label="Dagens mål" className="brand-hero relative isolate overflow-hidden rounded-[2rem] px-4 pt-5 shadow-card md:col-start-1 md:row-start-1 md:self-start">
               <div className="brand-orbit absolute -right-24 -top-16 -z-10 h-80 w-80" aria-hidden="true" />
               <p className="mb-4 text-center text-xs font-semibold uppercase tracking-[.18em] text-hero-accent">Plats för hela din dag</p>
-              <PointsRing hero used={usedPoints} budget={dailyBudget} remaining={remainingPoints} />
+              <PointsRing hero used={summary.used} budget={summary.budget} remaining={summary.remaining} unit={summary.unit} />
+              {summary.budget === null && <p className="text-center text-sm text-hero-foreground">Mål saknas · kontrollera profilen</p>}
+              {(summary.over ?? 0) > 0 && <p className="mt-2 text-center text-sm text-hero-foreground">{formatPoints(summary.over)} {summary.unit} över dagens mål</p>}
               <dl className="mt-5 grid grid-cols-2 divide-x divide-hero-foreground/20 border-t border-hero-foreground/20 py-4 text-center">
                 <div>
-                  <dt className="text-xs text-hero-foreground">Använda poäng</dt>
-                  <dd className="text-section font-normal">{formatPoints(usedPoints)}</dd>
+                  <dt className="text-xs text-hero-foreground">Loggat · {summary.unit}</dt>
+                  <dd className="text-section font-normal">{formatPoints(summary.used)}</dd>
                 </div>
                 <div>
-                  <dt className="text-xs text-hero-foreground">Veckopool kvar</dt>
-                  <dd className="text-section font-medium text-hero-accent">{poolLeft == null ? '–' : formatPoints(poolLeft)}</dd>
+                  <dt className="text-xs text-hero-foreground">{diet.tracking_mode === 'points' ? 'Veckopool kvar' : 'Energi · kcal'}</dt>
+                  <dd className="text-section font-medium text-hero-accent">{diet.tracking_mode === 'points' ? (poolLeft == null ? '–' : formatPoints(poolLeft)) : `${Math.round(totals.kcal)} / ${targets.kcal ?? '–'}`}</dd>
                 </div>
               </dl>
+              <FastingRow settings={diet} date={date} sex={profile?.sex} />
+              <Link href="/app/upplagg" className="mb-3 flex min-h-11 items-center justify-center text-sm font-medium text-hero-accent">Ändra kostupplägg →</Link>
             </section>
           )}
           <section aria-labelledby="diary-heading" className="min-w-0 md:col-start-2 md:row-start-1 md:row-span-2">
@@ -197,7 +205,7 @@ export default function DashboardPage() {
                 ))}
               </div>
             ) : (
-              <MealTimeline key={date} meals={meals} onDelete={handleDeleteEntry} date={date} onUpdated={notifyDiaryChanged}
+              <MealTimeline trackingMode={diet.tracking_mode} key={date} meals={meals} onDelete={handleDeleteEntry} date={date} onUpdated={notifyDiaryChanged}
                 yesterdayMeals={yesterdayMeals} copying={copying}
                 onCopyYesterday={copyYesterday} />
             )}
@@ -217,6 +225,7 @@ export default function DashboardPage() {
               </div>
             )}
 
+            {!pointsPaused && diet.tracking_mode === 'calories' && <div className="space-y-4 rounded-3xl bg-card p-4 shadow-card">{(['carbs', 'fat'] as const).map((key) => <div key={key}><div className="mb-2 flex justify-between text-sm"><span>{key === 'carbs' ? 'Kolhydrater' : 'Fett'}</span><span>{Math.round(totals[key])} / {targets[key] ?? '–'} g</span></div><div className="h-2 overflow-hidden rounded-full bg-muted"><div className="h-full bg-category-nutrition" style={{ width: `${Math.min(totals[key] / (targets[key] || 1), 1) * 100}%` }} /></div></div>)}</div>}
             {activityEntries.length > 0 && (
               <div className="flex items-center gap-3 rounded-3xl bg-card p-4 shadow-card">
                 <div className="grid h-10 w-10 place-items-center rounded-xl bg-muted">
@@ -229,7 +238,7 @@ export default function DashboardPage() {
               </div>
             )}
 
-            {!pointsPaused && <LifestyleCard
+            {!pointsPaused && diet.tracking_mode === 'points' && <LifestyleCard
               date={date}
               pointsUsed={usedPoints}
               pointsBudget={dailyBudget}
@@ -240,6 +249,7 @@ export default function DashboardPage() {
         </div>
       )}
 
+      <Link href="/app/upplagg" className="inline-flex min-h-11 items-center rounded-xl bg-category-nutrition-soft px-4 text-sm font-medium text-category-nutrition">Välj kostupplägg</Link>
       <section aria-label="Stöd och inställningar" className="flex flex-wrap items-center gap-x-3 gap-y-1 border-t pt-3">
         <Link href="/app/coach" className="inline-flex min-h-11 items-center gap-2 rounded-xl px-2 text-sm font-medium text-muted-foreground hover:bg-muted">
           <HeartHandshake className="h-4 w-4" aria-hidden="true" /> Stöd just nu

@@ -2,13 +2,14 @@ import { formatPoints } from '@/lib/points';
 
 interface PointsRingProps {
   used: number;
-  budget: number;
-  remaining: number;
+  budget: number | null;
+  remaining: number | null;
   hero?: boolean;
+  unit?: string;
 }
 
-export function PointsRing({ used, budget, remaining, hero = false }: PointsRingProps) {
-  const percentage = budget > 0 ? Math.min(Math.max((used / budget) * 100, 0), 100) : 0;
+export function PointsRing({ used, budget, remaining, hero = false, unit = 'poäng' }: PointsRingProps) {
+  const percentage = budget !== null && budget > 0 ? Math.min(Math.max((used / budget) * 100, 0), 100) : 0;
 
   return (
     <div className="relative mx-auto grid aspect-square w-full max-w-[224px] place-items-center">
@@ -30,9 +31,9 @@ export function PointsRing({ used, budget, remaining, hero = false }: PointsRing
         )}
       </svg>
       <div className="relative text-center">
-        <p className={`text-sm font-medium ${hero ? 'text-hero-foreground' : 'text-muted-foreground'}`}>Poäng kvar</p>
-        <p className="my-1 text-[4rem] font-medium leading-none tracking-tight">{formatPoints(remaining)}</p>
-        <p className={`text-sm ${hero ? 'text-hero-foreground' : 'text-muted-foreground'}`}>av {formatPoints(budget)}</p>
+        <p className={`text-sm font-medium ${hero ? 'text-hero-foreground' : 'text-muted-foreground'}`}>{unit === 'poäng' ? 'Poäng' : unit} kvar</p>
+        <p className="my-1 text-[4rem] font-medium leading-none tracking-tight">{remaining === null ? '–' : formatPoints(remaining)}</p>
+        <p className={`text-sm ${hero ? 'text-hero-foreground' : 'text-muted-foreground'}`}>av {budget === null ? '–' : formatPoints(budget)}</p>
       </div>
     </div>
   );
