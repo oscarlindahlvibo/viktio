@@ -31,7 +31,7 @@ Poäng avrundas per ingrediensrad innan summan delas med antalet portioner. När
 | Korv Stroganoff med ris | 30,4 | 15,6 | 1000,5 / 595,1 | 0 / 0 |
 | Biff Stroganoff med ris | 25,8 | 16,2 | 838,2 / 586,1 | 0 / 0 |
 | Flygande Jakob | 24,5 | 14,1 | 994,2 / 661,6 | 0 / 0 |
-| Wallenbergare med potatismos och ärtor | 29,0 | 18,9 | 982,9 / 691,4 | 0 / 0 |
+| Wallenbergare med potatismos och ärtor | 29,7 | 19,7 | 982,9 / 691,4 | 0 / 0 |
 | Biff à la Lindström | 19,7 | 14,9 | 764,0 / 675,3 | 0 / 0 |
 | Sjömansbiff | 17,8 | 13,7 | 626,4 / 546,0 | 0 / 0 |
 | Rotmos med fläsklägg | 17,4 | 11,9 | 647,0 / 494,4 | 0 / 0 |
@@ -75,7 +75,7 @@ Poäng avrundas per ingrediensrad innan summan delas med antalet portioner. När
 | Tacos med köttfärs | 30,3 | 17,7 | 1077,0 / 760,8 | 0 / 0 |
 | Tacos med kyckling och bönor | 24,7 | 15,3 | 973,0 / 724,4 | 0 / 0 |
 | Chili con carne med ris | 20,2 | 15,7 | 903,9 / 791,3 | 0 / 0 |
-| Pasta carbonara | 21,5 | 15,7 | 862,9 / 660,8 | 0 / 0 |
+| Pasta carbonara | 21,9 | 16,0 | 862,9 / 660,8 | 0 / 0 |
 | Pasta med kyckling och pesto | 25,8 | 15,4 | 1021,9 / 746,4 | 0 / 0 |
 | Pasta med laxsås | 28,5 | 18,5 | 1073,2 / 807,2 | 0 / 0 |
 | Pasta med räksås | 27,2 | 13,9 | 982,9 / 618,4 | 0 / 0 |
@@ -101,13 +101,13 @@ Poäng avrundas per ingrediensrad innan summan delas med antalet portioner. När
 | Kycklingspett med jordnötssås | 26,9 | 17,7 | 997,8 / 724,4 | 0 / 0 |
 | Gyrostallrik med tzatziki | 27,4 | 16,5 | 755,6 / 564,1 | 0 / 0 |
 | Kebabtallrik med vitlökssås | 28,3 | 17,8 | 1036,9 / 731,3 | 0 / 0 |
-| Falafeltallrik med hummus | 24,9 | 19,0 | 1094,3 / 913,1 | 0 / 0 |
+| Falafeltallrik med hummus | 26,9 | 21,0 | 1094,3 / 913,1 | 0 / 0 |
 | Moussaka | 26,4 | 15,8 | 990,4 / 702,8 | 0 / 0 |
 | Pulled pork med coleslaw | 27,9 | 19,4 | 1009,8 / 629,6 | 0 / 0 |
 | Fläskfilé med gorgonzolasås | 34,2 | 19,2 | 1060,8 / 644,6 | 0 / 0 |
 | Fläskfilé med svampsås och potatis | 29,4 | 16,5 | 938,0 / 589,0 | 0 / 0 |
 | Fläskkotlett med äpple och lök | 29,4 | 18,6 | 973,8 / 688,9 | 0 / 0 |
-| Entrecôte med bearnaisesås och klyftpotatis | 31,8 | 19,0 | 1030,4 / 727,0 | 0 / 0 |
+| Entrecôte med bearnaisesås och klyftpotatis | 32,3 | 19,6 | 1030,4 / 727,0 | 0 / 0 |
 | Pasta med köttfärssås och grönsaker | 23,5 | 15,8 | 976,2 / 781,6 | 0 / 0 |
 | Köttfärsgratäng med potatis | 29,2 | 15,1 | 1063,8 / 657,5 | 0 / 0 |
 | Fyllda paprikor med köttfärs och ris | 21,4 | 14,0 | 875,0 / 678,5 | 0 / 0 |
@@ -136,8 +136,8 @@ Poäng avrundas per ingrediensrad innan summan delas med antalet portioner. När
 | Potatissallad | 28,2 | 12,2 | 908,3 / 454,1 | 0 / 0 |
 | Coleslaw | 22,7 | 7,5 | 742,5 / 308,0 | 0 / 0 |
 | Vegetarisk chili | 7,9 | — | 554,8 / — | 0 / — |
-| Linsgryta med kokosmjölk | 23,9 | 13,5 | 997,1 / 709,9 | 0 / 0 |
-| Röd linssoppa | 4,1 | — | 428,1 / — | 0 / — |
+| Linsgryta med kokosmjölk | 27,0 | 16,6 | 997,1 / 709,9 | 0 / 0 |
+| Röd linssoppa | 7,4 | — | 428,1 / — | 0 / — |
 | Kikärtscurry med spenat | 27,7 | 17,3 | 1040,8 / 753,7 | 0 / 0 |
 | Vegetarisk lasagne | 25,9 | 17,1 | 1004,6 / 774,9 | 0 / 0 |
 | Halloumi med bulgur och grönsaker | 26,9 | 21,0 | 962,3 / 832,4 | 0 / 0 |
@@ -167,13 +167,13 @@ Poäng avrundas per ingrediensrad innan summan delas med antalet portioner. När
 | Kardemummabullar | 7,2 | 4,7 | 217,4 / 152,0 | 0 / 0 |
 | Sockerkaka | 8,9 | 5,4 | 256,6 / 167,9 | 0 / 0 |
 | Kladdkaka | 8,7 | 5,3 | 242,6 / 156,2 | 0 / 0 |
-| Äppelkaka med vaniljsås | 13,2 | 7,1 | 400,0 / 228,7 | 0 / 0 |
+| Äppelkaka med vaniljsås | 13,4 | 7,2 | 400,0 / 228,7 | 0 / 0 |
 | Äppelpaj | 14,6 | 9,4 | 427,4 / 291,6 | 0 / 0 |
 | Blåbärspaj | 14,9 | 9,7 | 447,2 / 311,4 | 0 / 0 |
 | Rabarberpaj | 13,7 | 8,5 | 402,2 / 266,4 | 0 / 0 |
 | Chokladbollar | 5,5 | 3,4 | 158,4 / 102,7 | 0 / 0 |
 | Semla | 16,4 | 9,6 | 523,3 / 327,2 | 0 / 0 |
-| Prinsesstårta | 19,5 | 11,8 | 578,9 / 371,1 | 0 / 0 |
+| Prinsesstårta | 19,7 | 12,0 | 578,9 / 371,1 | 0 / 0 |
 | Morotskaka | 12,0 | 6,6 | 358,4 / 215,2 | 0 / 0 |
 | Våfflor med sylt och grädde | 38,9 | 22,3 | 1093,6 / 681,3 | 0 / 0 |
 | Skorpor | 3,4 | 2,4 | 106,9 / 79,2 | 0 / 0 |

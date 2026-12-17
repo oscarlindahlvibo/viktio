@@ -1,6 +1,6 @@
 {
   "foods_fetched_at": "2026-12-17T07:25:19.304Z",
-  "corpus_sha256": "d0aa3ad1c4bea5effe3387a38cd99c869519e4687a7bdbe29ff82ab6abd0b3b1",
+  "corpus_sha256": "75c509edf9a9cec1f3efcc1c55186ad7b67059b9fe42da77f492a63efaacfb69",
   "engine": "v2",
   "recipes": [
     {
@@ -4762,7 +4762,7 @@
           "fat_g": 55,
           "carbohydrate_g": 67.5,
           "fiber_g": 11.5,
-          "points": 29
+          "points": 29.7
         },
         "unmatched_count": 0,
         "lines": [
@@ -4782,7 +4782,7 @@
             "unit": "g",
             "weight_g": 72,
             "confidence": "high",
-            "points": 1.8
+            "points": 4.9
           },
           {
             "raw_text": "250 g Vispgrädde fett 40%",
@@ -4865,7 +4865,7 @@
           "fat_g": 21.2,
           "carbohydrate_g": 68.8,
           "fiber_g": 11.5,
-          "points": 18.9
+          "points": 19.7
         },
         "unmatched_count": 0,
         "lines": [
@@ -4885,7 +4885,7 @@
             "unit": "g",
             "weight_g": 72,
             "confidence": "high",
-            "points": 1.8
+            "points": 4.9
           },
           {
             "raw_text": "213 g Mini fraiche fett 5%",
@@ -14152,7 +14152,7 @@
           "fat_g": 45.9,
           "carbohydrate_g": 72.9,
           "fiber_g": 4,
-          "points": 21.5
+          "points": 21.9
         },
         "unmatched_count": 0,
         "lines": [
@@ -14190,7 +14190,7 @@
             "unit": "g",
             "weight_g": 36,
             "confidence": "high",
-            "points": 0.9
+            "points": 2.4
           },
           {
             "raw_text": "120 g Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
@@ -14237,7 +14237,7 @@
           "fat_g": 19.6,
           "carbohydrate_g": 76.8,
           "fiber_g": 13.2,
-          "points": 15.7
+          "points": 16
         },
         "unmatched_count": 0,
         "lines": [
@@ -14275,7 +14275,7 @@
             "unit": "g",
             "weight_g": 36,
             "confidence": "high",
-            "points": 0.9
+            "points": 2.4
           },
           {
             "raw_text": "72 g Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
@@ -20188,7 +20188,7 @@
           "fat_g": 56.5,
           "carbohydrate_g": 100.5,
           "fiber_g": 31,
-          "points": 24.9
+          "points": 26.9
         },
         "unmatched_count": 0,
         "lines": [
@@ -20199,7 +20199,7 @@
             "unit": "g",
             "weight_g": 300,
             "confidence": "high",
-            "points": 7.5
+            "points": 15.6
           },
           {
             "raw_text": "400 g Kikärtor konserv. u. lag",
@@ -20336,7 +20336,7 @@
           "fat_g": 36,
           "carbohydrate_g": 100.5,
           "fiber_g": 31,
-          "points": 19
+          "points": 21
         },
         "unmatched_count": 0,
         "lines": [
@@ -20347,7 +20347,7 @@
             "unit": "g",
             "weight_g": 300,
             "confidence": "high",
-            "points": 7.5
+            "points": 15.6
           },
           {
             "raw_text": "400 g Kikärtor konserv. u. lag",
@@ -21592,7 +21592,7 @@
           "fat_g": 73.7,
           "carbohydrate_g": 42.7,
           "fiber_g": 5.5,
-          "points": 31.8
+          "points": 32.3
         },
         "unmatched_count": 0,
         "lines": [
@@ -21630,7 +21630,7 @@
             "unit": "g",
             "weight_g": 54,
             "confidence": "high",
-            "points": 1.4
+            "points": 3.7
           },
           {
             "raw_text": "30 g Vinäger ättiksyra 7%",
@@ -21704,7 +21704,7 @@
           "fat_g": 33.9,
           "carbohydrate_g": 52.5,
           "fiber_g": 8.1,
-          "points": 19
+          "points": 19.6
         },
         "unmatched_count": 0,
         "lines": [
@@ -21751,7 +21751,7 @@
             "unit": "g",
             "weight_g": 54,
             "confidence": "high",
-            "points": 1.4
+            "points": 3.7
           },
           {
             "raw_text": "30 g Vinäger ättiksyra 7%",
@@ -27805,7 +27805,7 @@
           "fat_g": 48,
           "carbohydrate_g": 103,
           "fiber_g": 14.7,
-          "points": 23.9
+          "points": 27
         },
         "unmatched_count": 0,
         "lines": [
@@ -27816,7 +27816,7 @@
             "unit": "g",
             "weight_g": 300,
             "confidence": "high",
-            "points": 7.5
+            "points": 19.8
           },
           {
             "raw_text": "600 g Kokosmjölk fett ca 24%",
@@ -27926,7 +27926,7 @@
           "fat_g": 17.2,
           "carbohydrate_g": 102.3,
           "fiber_g": 14.4,
-          "points": 13.5
+          "points": 16.6
         },
         "unmatched_count": 0,
         "lines": [
@@ -27937,7 +27937,7 @@
             "unit": "g",
             "weight_g": 300,
             "confidence": "high",
-            "points": 7.5
+            "points": 19.8
           },
           {
             "raw_text": "600 g Kokosmjölk fett ca 6%",
@@ -28051,7 +28051,7 @@
           "fat_g": 7.7,
           "carbohydrate_g": 61.8,
           "fiber_g": 13.9,
-          "points": 4.1
+          "points": 7.4
         },
         "unmatched_count": 0,
         "lines": [
@@ -28062,7 +28062,7 @@
             "unit": "g",
             "weight_g": 320,
             "confidence": "high",
-            "points": 8
+            "points": 21.1
           },
           {
             "raw_text": "300 g Morot",
@@ -32896,7 +32896,7 @@
           "fat_g": 23.6,
           "carbohydrate_g": 41.8,
           "fiber_g": 1.8,
-          "points": 13.2
+          "points": 13.4
         },
         "unmatched_count": 0,
         "lines": [
@@ -32988,7 +32988,7 @@
             "unit": "g",
             "weight_g": 36,
             "confidence": "high",
-            "points": 0.9
+            "points": 2.4
           },
           {
             "raw_text": "50 g Socker",
@@ -33026,7 +33026,7 @@
           "fat_g": 8,
           "carbohydrate_g": 33.3,
           "fiber_g": 1.8,
-          "points": 7.1
+          "points": 7.2
         },
         "unmatched_count": 0,
         "lines": [
@@ -33118,7 +33118,7 @@
             "unit": "g",
             "weight_g": 36,
             "confidence": "high",
-            "points": 0.9
+            "points": 2.4
           },
           {
             "raw_text": "30 g Socker",
@@ -34003,7 +34003,7 @@
           "fat_g": 31.6,
           "carbohydrate_g": 63.3,
           "fiber_g": 3.2,
-          "points": 19.5
+          "points": 19.7
         },
         "unmatched_count": 0,
         "lines": [
@@ -34068,7 +34068,7 @@
             "unit": "g",
             "weight_g": 54,
             "confidence": "high",
-            "points": 1.4
+            "points": 3.7
           },
           {
             "raw_text": "70 g Socker",
@@ -34142,7 +34142,7 @@
           "fat_g": 16.2,
           "carbohydrate_g": 45.3,
           "fiber_g": 2.1,
-          "points": 11.8
+          "points": 12
         },
         "unmatched_count": 0,
         "lines": [
@@ -34207,7 +34207,7 @@
             "unit": "g",
             "weight_g": 54,
             "confidence": "high",
-            "points": 1.4
+            "points": 3.7
           },
           {
             "raw_text": "42 g Socker",

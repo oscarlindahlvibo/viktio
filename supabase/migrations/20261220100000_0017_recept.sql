@@ -4280,9 +4280,9 @@ BEGIN
       "fat_g": 55,
       "carbohydrate_g": 67.5,
       "fiber_g": 11.5,
-      "points": 29
+      "points": 29.7
     },
-    "total_points": 115.8
+    "total_points": 118.9
   },
   {
     "slug": "wallenbergare-lattare",
@@ -4371,9 +4371,9 @@ BEGIN
       "fat_g": 21.2,
       "carbohydrate_g": 68.8,
       "fiber_g": 11.5,
-      "points": 18.9
+      "points": 19.7
     },
-    "total_points": 75.6
+    "total_points": 78.7
   },
   {
     "slug": "biff-a-la-lindstrom",
@@ -12171,9 +12171,9 @@ BEGIN
       "fat_g": 45.9,
       "carbohydrate_g": 72.9,
       "fiber_g": 4,
-      "points": 21.5
+      "points": 21.9
     },
-    "total_points": 86
+    "total_points": 87.5
   },
   {
     "slug": "pasta-carbonara-lattare",
@@ -12256,9 +12256,9 @@ BEGIN
       "fat_g": 19.6,
       "carbohydrate_g": 76.8,
       "fiber_g": 13.2,
-      "points": 15.7
+      "points": 16
     },
-    "total_points": 62.6
+    "total_points": 64.1
   },
   {
     "slug": "pasta-pesto-kyckling",
@@ -17303,9 +17303,9 @@ BEGIN
       "fat_g": 56.5,
       "carbohydrate_g": 100.5,
       "fiber_g": 31,
-      "points": 24.9
+      "points": 26.9
     },
-    "total_points": 99.6
+    "total_points": 107.7
   },
   {
     "slug": "falafel-tallrik-lattare",
@@ -17424,9 +17424,9 @@ BEGIN
       "fat_g": 36,
       "carbohydrate_g": 100.5,
       "fiber_g": 31,
-      "points": 19
+      "points": 21
     },
-    "total_points": 76
+    "total_points": 84.1
   },
   {
     "slug": "moussaka",
@@ -18461,9 +18461,9 @@ BEGIN
       "fat_g": 73.7,
       "carbohydrate_g": 42.7,
       "fiber_g": 5.5,
-      "points": 31.8
+      "points": 32.3
     },
-    "total_points": 127
+    "total_points": 129.3
   },
   {
     "slug": "entrecote-bearnaise-lattare",
@@ -18570,9 +18570,9 @@ BEGIN
       "fat_g": 33.9,
       "carbohydrate_g": 52.5,
       "fiber_g": 8.1,
-      "points": 19
+      "points": 19.6
     },
-    "total_points": 76.1
+    "total_points": 78.4
   },
   {
     "slug": "kottfarssas-pasta",
@@ -22233,7 +22233,7 @@ BEGIN
     "slug": "rakmacka",
     "base_slug": "rakmacka",
     "name": "Räksmörgås",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "lunch",
     "variant_kind": "classic",
     "serving_role": "huvudratt",
@@ -22317,7 +22317,7 @@ BEGIN
     "slug": "rakmacka-lattare",
     "base_slug": "rakmacka",
     "name": "Räksmörgås",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "lunch",
     "variant_kind": "lighter",
     "serving_role": "huvudratt",
@@ -22402,7 +22402,7 @@ BEGIN
     "slug": "skagenrora-toast",
     "base_slug": "skagenrora-toast",
     "name": "Toast Skagen",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "huvudratt",
@@ -22486,7 +22486,7 @@ BEGIN
     "slug": "skagenrora-toast-lattare",
     "base_slug": "skagenrora-toast",
     "name": "Toast Skagen",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "huvudratt",
@@ -22571,7 +22571,7 @@ BEGIN
     "slug": "smorgastarta",
     "base_slug": "smorgastarta",
     "name": "Smörgåstårta",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "huvudratt",
@@ -22673,7 +22673,7 @@ BEGIN
     "slug": "smorgastarta-lattare",
     "base_slug": "smorgastarta",
     "name": "Smörgåstårta",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "huvudratt",
@@ -22776,7 +22776,7 @@ BEGIN
     "slug": "gubbrora",
     "base_slug": "gubbrora",
     "name": "Gubbröra på knäckebröd",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "huvudratt",
@@ -22854,7 +22854,7 @@ BEGIN
     "slug": "gubbrora-lattare",
     "base_slug": "gubbrora",
     "name": "Gubbröra på knäckebröd",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "huvudratt",
@@ -22933,7 +22933,7 @@ BEGIN
     "slug": "sillsallad",
     "base_slug": "sillsallad",
     "name": "Sillsallad",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "huvudratt",
@@ -23017,7 +23017,7 @@ BEGIN
     "slug": "sillsallad-lattare",
     "base_slug": "sillsallad",
     "name": "Sillsallad",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "huvudratt",
@@ -23102,7 +23102,7 @@ BEGIN
     "slug": "rodbetssallad",
     "base_slug": "rodbetssallad",
     "name": "Rödbetssallad",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "tillbehor",
@@ -23174,7 +23174,7 @@ BEGIN
     "slug": "rodbetssallad-lattare",
     "base_slug": "rodbetssallad",
     "name": "Rödbetssallad",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "tillbehor",
@@ -23247,7 +23247,7 @@ BEGIN
     "slug": "potatissallad",
     "base_slug": "potatissallad",
     "name": "Potatissallad",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "tillbehor",
@@ -23331,7 +23331,7 @@ BEGIN
     "slug": "potatissallad-lattare",
     "base_slug": "potatissallad",
     "name": "Potatissallad",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "tillbehor",
@@ -23416,7 +23416,7 @@ BEGIN
     "slug": "coleslaw",
     "base_slug": "coleslaw",
     "name": "Coleslaw",
-    "category": "sallad",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "tillbehor",
@@ -23500,7 +23500,7 @@ BEGIN
     "slug": "coleslaw-lattare",
     "base_slug": "coleslaw",
     "name": "Coleslaw",
-    "category": "sallad",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "tillbehor",
@@ -23775,9 +23775,9 @@ BEGIN
       "fat_g": 48,
       "carbohydrate_g": 103,
       "fiber_g": 14.7,
-      "points": 23.9
+      "points": 27
     },
-    "total_points": 95.7
+    "total_points": 108
   },
   {
     "slug": "linsgryta-lattare",
@@ -23878,9 +23878,9 @@ BEGIN
       "fat_g": 17.2,
       "carbohydrate_g": 102.3,
       "fiber_g": 14.4,
-      "points": 13.5
+      "points": 16.6
     },
-    "total_points": 54.1
+    "total_points": 66.4
   },
   {
     "slug": "rod-linssoppa",
@@ -23974,9 +23974,9 @@ BEGIN
       "fat_g": 7.7,
       "carbohydrate_g": 61.8,
       "fiber_g": 13.9,
-      "points": 4.1
+      "points": 7.4
     },
-    "total_points": 16.4
+    "total_points": 29.5
   },
   {
     "slug": "kikartscurry",
@@ -25682,7 +25682,7 @@ BEGIN
     "slug": "risgrynsgrot",
     "base_slug": "risgrynsgrot",
     "name": "Risgrynsgröt",
-    "category": "husman",
+    "category": "frukost",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "huvudratt",
@@ -25754,7 +25754,7 @@ BEGIN
     "slug": "risgrynsgrot-lattare",
     "base_slug": "risgrynsgrot",
     "name": "Risgrynsgröt",
-    "category": "husman",
+    "category": "frukost",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "huvudratt",
@@ -25827,7 +25827,7 @@ BEGIN
     "slug": "mannagrynsgrot",
     "base_slug": "mannagrynsgrot",
     "name": "Mannagrynsgröt",
-    "category": "husman",
+    "category": "frukost",
     "meal_type": "breakfast",
     "variant_kind": "classic",
     "serving_role": "frukost_mellanmal",
@@ -25893,7 +25893,7 @@ BEGIN
     "slug": "mannagrynsgrot-lattare",
     "base_slug": "mannagrynsgrot",
     "name": "Mannagrynsgröt",
-    "category": "husman",
+    "category": "frukost",
     "meal_type": "breakfast",
     "variant_kind": "lighter",
     "serving_role": "frukost_mellanmal",
@@ -28349,9 +28349,9 @@ BEGIN
       "fat_g": 23.6,
       "carbohydrate_g": 41.8,
       "fiber_g": 1.8,
-      "points": 13.2
+      "points": 13.4
     },
-    "total_points": 158.9
+    "total_points": 160.4
   },
   {
     "slug": "appelkaka-lattare",
@@ -28460,9 +28460,9 @@ BEGIN
       "fat_g": 8,
       "carbohydrate_g": 33.3,
       "fiber_g": 1.8,
-      "points": 7.1
+      "points": 7.2
     },
-    "total_points": 85
+    "total_points": 86.5
   },
   {
     "slug": "appelpaj",
@@ -29350,9 +29350,9 @@ BEGIN
       "fat_g": 31.6,
       "carbohydrate_g": 63.3,
       "fiber_g": 3.2,
-      "points": 19.5
+      "points": 19.7
     },
-    "total_points": 233.9
+    "total_points": 236.2
   },
   {
     "slug": "prinsesstarta-lattare",
@@ -29476,9 +29476,9 @@ BEGIN
       "fat_g": 16.2,
       "carbohydrate_g": 45.3,
       "fiber_g": 2.1,
-      "points": 11.8
+      "points": 12
     },
-    "total_points": 142.1
+    "total_points": 144.4
   },
   {
     "slug": "morotskaka",
@@ -29681,7 +29681,7 @@ BEGIN
     "slug": "vafflor",
     "base_slug": "vafflor",
     "name": "Våfflor med sylt och grädde",
-    "category": "husman",
+    "category": "bakat",
     "meal_type": "snack",
     "variant_kind": "classic",
     "serving_role": "frukost_mellanmal",
@@ -29759,7 +29759,7 @@ BEGIN
     "slug": "vafflor-lattare",
     "base_slug": "vafflor",
     "name": "Våfflor med sylt och grädde",
-    "category": "husman",
+    "category": "bakat",
     "meal_type": "snack",
     "variant_kind": "lighter",
     "serving_role": "frukost_mellanmal",
@@ -30170,7 +30170,7 @@ BEGIN
     "slug": "julskinka",
     "base_slug": "julskinka",
     "name": "Julskinka med senap",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "tillbehor",
@@ -30230,7 +30230,7 @@ BEGIN
     "slug": "prinskorv",
     "base_slug": "prinskorv",
     "name": "Prinskorv",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "tillbehor",
@@ -30278,7 +30278,7 @@ BEGIN
     "slug": "prinskorv-lattare",
     "base_slug": "prinskorv",
     "name": "Prinskorv",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "tillbehor",
@@ -30490,7 +30490,7 @@ BEGIN
     "slug": "rodkal",
     "base_slug": "rodkal",
     "name": "Rödkål",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "tillbehor",
@@ -30568,7 +30568,7 @@ BEGIN
     "slug": "rodkal-lattare",
     "base_slug": "rodkal",
     "name": "Rödkål",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "tillbehor",
@@ -30647,7 +30647,7 @@ BEGIN
     "slug": "brunkal",
     "base_slug": "brunkal",
     "name": "Brunkål",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "tillbehor",
@@ -30725,7 +30725,7 @@ BEGIN
     "slug": "brunkal-lattare",
     "base_slug": "brunkal",
     "name": "Brunkål",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "tillbehor",
@@ -30804,7 +30804,7 @@ BEGIN
     "slug": "gronkal",
     "base_slug": "gronkal",
     "name": "Långkål",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "tillbehor",
@@ -30882,7 +30882,7 @@ BEGIN
     "slug": "gronkal-lattare",
     "base_slug": "gronkal",
     "name": "Långkål",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "tillbehor",
@@ -30961,7 +30961,7 @@ BEGIN
     "slug": "agghalvor-rakor",
     "base_slug": "agghalvor-rakor",
     "name": "Ägghalvor med räkor",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "tillbehor",
@@ -31027,7 +31027,7 @@ BEGIN
     "slug": "agghalvor-rakor-lattare",
     "base_slug": "agghalvor-rakor",
     "name": "Ägghalvor med räkor",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "tillbehor",
@@ -31094,7 +31094,7 @@ BEGIN
     "slug": "gravlax",
     "base_slug": "gravlax",
     "name": "Gravlax",
-    "category": "husman",
+    "category": "buffe",
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "tillbehor",
@@ -31154,7 +31154,7 @@ BEGIN
     "slug": "ostkaka",
     "base_slug": "ostkaka",
     "name": "Småländsk ostkaka med sylt",
-    "category": "husman",
+    "category": "bakat",
     "meal_type": "snack",
     "variant_kind": "classic",
     "serving_role": "bakverk",
@@ -31238,7 +31238,7 @@ BEGIN
     "slug": "ostkaka-lattare",
     "base_slug": "ostkaka",
     "name": "Småländsk ostkaka med sylt",
-    "category": "husman",
+    "category": "bakat",
     "meal_type": "snack",
     "variant_kind": "lighter",
     "serving_role": "bakverk",
@@ -31323,7 +31323,7 @@ BEGIN
     "slug": "pannkakstarta",
     "base_slug": "pannkakstarta",
     "name": "Pannkakstårta",
-    "category": "husman",
+    "category": "bakat",
     "meal_type": "snack",
     "variant_kind": "classic",
     "serving_role": "bakverk",
@@ -31401,7 +31401,7 @@ BEGIN
     "slug": "pannkakstarta-lattare",
     "base_slug": "pannkakstarta",
     "name": "Pannkakstårta",
-    "category": "husman",
+    "category": "bakat",
     "meal_type": "snack",
     "variant_kind": "lighter",
     "serving_role": "bakverk",

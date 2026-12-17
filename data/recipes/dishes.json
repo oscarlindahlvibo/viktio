@@ -850,56 +850,56 @@
   "nr": 122,
   "slug": "rakmacka",
   "name": "Räksmörgås",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "lunch"
  },
  {
   "nr": 123,
   "slug": "skagenrora-toast",
   "name": "Toast Skagen",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 124,
   "slug": "smorgastarta",
   "name": "Smörgåstårta",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 125,
   "slug": "gubbrora",
   "name": "Gubbröra på knäckebröd",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 126,
   "slug": "sillsallad",
   "name": "Sillsallad",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 127,
   "slug": "rodbetssallad",
   "name": "Rödbetssallad",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 128,
   "slug": "potatissallad",
   "name": "Potatissallad",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 129,
   "slug": "coleslaw",
   "name": "Coleslaw",
-  "category": "sallad",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
@@ -997,14 +997,14 @@
   "nr": 143,
   "slug": "risgrynsgrot",
   "name": "Risgrynsgröt",
-  "category": "husman",
+  "category": "frukost",
   "meal_type": "any"
  },
  {
   "nr": 144,
   "slug": "mannagrynsgrot",
   "name": "Mannagrynsgröt",
-  "category": "husman",
+  "category": "frukost",
   "meal_type": "breakfast"
  },
  {
@@ -1186,7 +1186,7 @@
   "nr": 170,
   "slug": "vafflor",
   "name": "Våfflor med sylt och grädde",
-  "category": "husman",
+  "category": "bakat",
   "meal_type": "snack"
  },
  {
@@ -1207,14 +1207,14 @@
   "nr": 173,
   "slug": "julskinka",
   "name": "Julskinka med senap",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 174,
   "slug": "prinskorv",
   "name": "Prinskorv",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
@@ -1228,49 +1228,49 @@
   "nr": 176,
   "slug": "rodkal",
   "name": "Rödkål",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 177,
   "slug": "brunkal",
   "name": "Brunkål",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 178,
   "slug": "gronkal",
   "name": "Långkål",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 179,
   "slug": "agghalvor-rakor",
   "name": "Ägghalvor med räkor",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 180,
   "slug": "gravlax",
   "name": "Gravlax",
-  "category": "husman",
+  "category": "buffe",
   "meal_type": "any"
  },
  {
   "nr": 181,
   "slug": "ostkaka",
   "name": "Småländsk ostkaka med sylt",
-  "category": "husman",
+  "category": "bakat",
   "meal_type": "snack"
  },
  {
   "nr": 182,
   "slug": "pannkakstarta",
   "name": "Pannkakstårta",
-  "category": "husman",
+  "category": "bakat",
   "meal_type": "snack"
  },
  {
