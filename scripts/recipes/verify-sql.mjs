@@ -27,6 +27,8 @@ try{
  const files=(await readdir('supabase/migrations')).filter(f=>f.endsWith('.sql')&&Number(f.match(/_(\d{4})_/)?.[1])<=16).sort();
  assert.equal(files.length,16);
  for(const f of files)await db.exec(await readFile(`supabase/migrations/${f}`,'utf8'));
+ // 0019 only replaces calibrate_v2 (dried legumes, egg yolk); the cached recipe points use that rule.
+ await db.exec(await readFile('supabase/migrations/20261221100000_0019_torra_baljvaxter.sql','utf8'));
  const oldRecipes=(await db.query('SELECT to_jsonb(r) row FROM recipes r ORDER BY id')).rows;
  const oldIngredients=(await db.query('SELECT to_jsonb(i) row FROM recipe_ingredients i ORDER BY id')).rows;
  const migration=await readFile('supabase/migrations/20261220100000_0017_recept.sql','utf8');

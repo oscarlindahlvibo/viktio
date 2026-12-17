@@ -5,7 +5,7 @@ export function productRange(food) {
   if(kcal<5) return [0,0];
   if(['gronsaker','svamp'].includes(cat) && !/(potatis|avokado|avocado|oliv)/.test(name)) return [0,0];
   if(cat==='frukt') return [.3,1.5];
-  if(['kycklingbrost','kalkonbrost','agg','baljvaxter','mejeri_latt'].includes(cat)) return [.5,2.5];
+  if(['kycklingbrost','kalkonbrost','agg','baljvaxter','mejeri_latt'].includes(cat)) { const k=kcal>=250?kcal/120:1; return [.5*k,2.5*k]; }
   if(cat==='fisk') return fat>=8?[2.5,4.5]:[.5,2.5];
   if(cat==='potatis' || ['pasta_ris','spannmal'].includes(cat)&&kcal<180 || cat==='gronsaker'&&name.includes('potatis')) return [2,4];
   if(['kott','flask'].includes(cat)) return [4,8];

@@ -39,7 +39,12 @@ export function calibrateV2(raw: number, kcal: number, protein: number, fat: num
   let bounds: [number, number] | undefined;
   if (['gronsaker', 'svamp'].includes(category) && !/(potatis|avokado|avocado|oliv)/i.test(name)) return 0;
   if (category === 'frukt') bounds = [0.3, 1.5];
-  else if (['kycklingbrost', 'kalkonbrost', 'agg', 'baljvaxter', 'mejeri_latt'].includes(category)) bounds = [0.5, 2.5];
+  else if (['kycklingbrost', 'kalkonbrost', 'agg', 'baljvaxter', 'mejeri_latt'].includes(category)) {
+    // The interval is set for ready-to-eat foods (~120 kcal/100 g). Dried legumes and egg yolk are
+    // about three times as energy-dense, so the interval scales with energy to match per kcal.
+    const scale = kcal >= 250 - 1e-8 ? kcal / 120 : 1;
+    bounds = [0.5 * scale, 2.5 * scale];
+  }
   else if (category === 'fisk') bounds = fat >= 8 - 1e-8 ? [2.5, 4.5] : [0.5, 2.5];
   else if (category === 'potatis' || (['pasta_ris', 'spannmal'].includes(category) && kcal < 180 - 1e-8)) bounds = [2, 4];
   else if (['kott', 'flask'].includes(category)) bounds = [4, 8];

@@ -72,3 +72,11 @@ it('v1 keeps rounding only after scaling a portion', () => {
   const n = { ...nutrition, kcal: 101, protein_g: 0, sugar_g: 0, fat_g: 0, saturated_fat_g: 0, fiber_g: 0, sodium_mg: 0 };
   expect(calculatePointsFromNutrition(n, 200, false, null, DEFAULT_CONFIG)).toBe(6.1);
 });
+it('v2 scales the lean-food interval for dried legumes and egg yolk instead of capping them like cooked ones', () => {
+  const dry = { ...base, calories: 339, protein: 24, fiber: 11, fat: 1.6, category: 'baljvaxter', name: 'Linser torkade', config: V2_CONFIG };
+  const pts = calculateFoodPoints(dry)!;
+  expect(pts).toBeGreaterThan(2.5);
+  expect(pts).toBeLessThanOrEqual(2.5 * 339 / 120 + 1e-6);
+  const cooked = { ...dry, calories: 116, protein: 9, fiber: 4, fat: 0.4, name: 'Linser kokta' };
+  expect(calculateFoodPoints(cooked)!).toBeLessThanOrEqual(2.5);
+});
