@@ -13,6 +13,7 @@ export const PERSONAL_TABLES = [
   { table: 'user_goals', owner: 'user_id' },
   { table: 'weight_entries', owner: 'user_id' },
   { table: 'measurements', owner: 'user_id' },
+  { table: 'body_measurements', owner: 'user_id' },
   { table: 'food_log', owner: 'user_id' },
   { table: 'activity_log', owner: 'user_id' },
   { table: 'saved_meals', owner: 'user_id', children: ['saved_meal_items'] },

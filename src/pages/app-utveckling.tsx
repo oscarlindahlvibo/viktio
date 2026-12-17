@@ -1,491 +1,227 @@
-import { MovementWeekCard } from '@/components/training/movement-week-card';
-import { usePointsPause } from '@/components/safety/use-points-pause';
-
-import { useState, useEffect, useMemo } from 'react';
-import { supabase } from '@/lib/supabase/client';
-import { updateWeightAndGoals } from '@/lib/goals';
+import { useEffect, useMemo, useState } from 'react';
+import { Pencil, Plus, Trash2 } from 'lucide-react';
+import { toast } from 'sonner';
+import { GoalCard } from '@/components/progress/goal-card';
+import { MeasurementCard } from '@/components/progress/measurement-card';
+import { MilestoneCard } from '@/components/progress/milestone-card';
+import { card, longDate, numberFormat } from '@/components/progress/presentation';
+import { DecimalField, ProgressDialog } from '@/components/progress/progress-dialog';
+import { WeeklySummary } from '@/components/progress/weekly-summary';
+import { WeightChart } from '@/components/progress/weight-chart';
 import { useAuth } from '@/components/providers/auth-provider';
-import type { WeightEntry, Profile, UserGoal } from '@/lib/types';
-import { Award, Check, Plus, Scale, Target, TrendingDown, X } from 'lucide-react';
+import { usePointsPause } from '@/components/safety/use-points-pause';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { toast } from 'sonner';
-import {
-  LineChart, Line, XAxis, YAxis, ResponsiveContainer, Tooltip, CartesianGrid,
-  BarChart, Bar,
-} from 'recharts';
-import { calculateBMI, bmiCategory } from '@/lib/health';
 import { toLocalDate } from '@/lib/dates';
+import { updateWeightAndGoals } from '@/lib/goals';
+import { progressMilestones, progressMovement, progressStreak, stepsPerDay, type SleepByDay } from '@/lib/progress/activity';
+import { loadProgressData, type ProgressData } from '@/lib/progress/data';
+import { measureKinds, measurementHistory } from '@/lib/progress/measurements';
+import { parsePositiveDecimal } from '@/lib/progress/number';
+import { forecastWeightGoal, weightGoalProgress } from '@/lib/progress/weight';
+import { GOAL_BLOCK_TEXT, goalPolicy, positiveNumber } from '@/lib/safety';
+import { supabase } from '@/lib/supabase/client';
 
-export default function DevelopmentPage() {
-  const { user, profile, refreshProfile } = useAuth();
-  const { pointsPaused, ageReason } = usePointsPause();
-  const [weightEntries, setWeightEntries] = useState<WeightEntry[]>([]);
-  const [goal, setGoal] = useState<UserGoal | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [showAdd, setShowAdd] = useState(false);
-  const [tab, setTab] = useState<'weight' | 'progress'>('weight');
-
-  // Add weight form
-  const [weight, setWeight] = useState('');
-  const [waist, setWaist] = useState('');
-  const [note, setNote] = useState('');
-
-  const loadWeightEntries = async () => {
-    if (!user) return;
-    const { data } = await supabase
-      .from('weight_entries')
-      .select('*')
-      .eq('user_id', user.id)
-      .order('logged_at', { ascending: true });
-    setWeightEntries((data as WeightEntry[]) || []);
-
-    const { data: g } = await supabase
-      .from('user_goals')
-      .select('*')
-      .eq('user_id', user.id)
-      .maybeSingle();
-    setGoal(g as UserGoal);
-    setLoading(false);
-  };
-
-  useEffect(() => {
-    loadWeightEntries();
-  }, [user]);
-
-  const handleAddWeight = async () => {
-    if (!user || !weight) return;
-    const { error } = await supabase.from('weight_entries').insert({
-      user_id: user.id,
-      weight_kg: parseFloat(weight),
-      waist_cm: waist ? parseFloat(waist) : null,
-      note: note || null,
-      logged_at: new Date().toISOString(),
-    });
-
-    if (error) {
-      toast.error('Kunde inte spara');
-    } else {
-      // A new weight changes the calorie target, so the points budget follows it.
-      await updateWeightAndGoals(user.id, parseFloat(weight)).catch(() => undefined);
-      await refreshProfile();
-      toast.success('Vikten är sparad.');
-      setShowAdd(false);
-      setWeight('');
-      setWaist('');
-      setNote('');
-      loadWeightEntries();
-    }
-  };
-
-  const handleDeleteWeight = async (id: string) => {
-    await supabase.from('weight_entries').delete().eq('id', id);
-    loadWeightEntries();
-    toast.success('Borttagen');
-  };
-
-  const chartData = useMemo(() => {
-    return weightEntries.map((e) => ({
-      date: new Date(e.logged_at).toLocaleDateString('sv-SE', { day: 'numeric', month: 'short' }),
-      weight: parseFloat(e.weight_kg.toFixed(1)),
-    }));
-  }, [weightEntries]);
-
-  const currentWeight = weightEntries.length > 0
-    ? parseFloat(weightEntries[weightEntries.length - 1].weight_kg.toFixed(1))
-    : profile?.current_weight_kg || 0;
-  const startWeight = weightEntries.length > 0
-    ? parseFloat(weightEntries[0].weight_kg.toFixed(1))
-    : profile?.current_weight_kg || 0;
-  const targetWeight = profile?.target_weight_kg || 0;
-  const showGoal = !pointsPaused && targetWeight > 0;
-  const totalLost = Math.round((startWeight - currentWeight) * 10) / 10;
-  const toGoal = Math.round((currentWeight - targetWeight) * 10) / 10;
-  const bmi = profile ? calculateBMI(currentWeight, profile.height_cm || 0) : 0;
-  const bmiCat = bmiCategory(bmi);
-
-  const milestones = [
-    { label: '-5 kg', achieved: totalLost >= 5 },
-    { label: '-10 kg', achieved: totalLost >= 10 },
-    { label: '5% av kroppsvikt', achieved: totalLost >= startWeight * 0.05 },
-    { label: '10% av kroppsvikt', achieved: totalLost >= startWeight * 0.1 },
-    ...(showGoal ? [{ label: 'Målvikt', achieved: currentWeight <= targetWeight }] : []),
-  ];
-
-  // Weekly report data
-  const weeklyReport = useMemo(() => {
-    const sevenDaysAgo = new Date();
-    sevenDaysAgo.setDate(sevenDaysAgo.getDate() - 7);
-    const startDate = toLocalDate(sevenDaysAgo);
-    return {
-      startDate,
-      weightChange: weightEntries.length >= 2
-        ? Math.round((currentWeight - (weightEntries[Math.max(0, weightEntries.length - 8)]?.weight_kg || currentWeight)) * 10) / 10
-        : 0,
-    };
-  }, [weightEntries, currentWeight]);
-
-  if (loading) {
-    return <div className="flex items-center justify-center min-h-screen text-muted-foreground">Laddar...</div>;
-  }
-
-  return (
-    <div className="mx-auto min-h-screen max-w-xl px-4 pb-8 pt-8">
-      <h1 className="mb-6 text-[2rem] font-semibold leading-tight tracking-tight">Utveckling</h1>
-
-      {/* Tabs */}
-      <nav aria-label="Utvecklingsvyer" className="mb-6 flex gap-1 rounded-2xl bg-muted p-1">
-        <button
-          onClick={() => setTab('weight')}
-          aria-pressed={tab === 'weight'}
-          className={`min-h-11 flex-1 rounded-xl text-sm ${tab === 'weight' ? 'bg-card font-semibold text-brand shadow-card' : 'font-medium text-muted-foreground'}`}
-        >
-          Vikt
-        </button>
-        <button
-          onClick={() => setTab('progress')}
-          aria-pressed={tab === 'progress'}
-          className={`min-h-11 flex-1 rounded-xl text-sm ${tab === 'progress' ? 'bg-card font-semibold text-brand shadow-card' : 'font-medium text-muted-foreground'}`}
-        >
-          Veckorapport
-        </button>
-      </nav>
-
-      {tab === 'weight' && (
-        <>
-          {/* Weight summary cards */}
-          <div className={`mb-6 grid ${showGoal ? 'grid-cols-3' : 'grid-cols-2'} gap-2`}>
-            <div className="rounded-3xl bg-card text-card-foreground shadow-card p-3 text-center">
-              <p className="text-xs text-muted-foreground mb-1">Startvikt</p>
-              <p className="text-2xl font-light tabular-nums tracking-tight sm:text-3xl">{startWeight}</p>
-              <p className="text-xs text-muted-foreground">kg</p>
-            </div>
-            <div className="rounded-3xl bg-surface p-3 text-center text-foreground shadow-card">
-              <p className="text-xs text-muted-foreground mb-1">Idag</p>
-              <p className="text-2xl font-light tabular-nums tracking-tight sm:text-3xl">{currentWeight}</p>
-              <p className="text-xs text-muted-foreground">kg</p>
-            </div>
-            {showGoal && <div className="rounded-3xl bg-card text-card-foreground shadow-card p-3 text-center">
-              <p className="text-xs text-muted-foreground mb-1">Målvikt</p>
-              <p className="text-2xl font-light tabular-nums tracking-tight sm:text-3xl">{targetWeight}</p>
-              <p className="text-xs text-muted-foreground">kg</p>
-            </div>}
-          </div>
-
-          {showGoal && (
-            <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4 mb-4">
-              <div className="flex justify-between items-center mb-2">
-                <span className="text-sm font-medium flex items-center gap-1">
-                  <TrendingDown className="size-4 text-muted-foreground" aria-hidden />
-                  {totalLost > 0 ? `−${totalLost} kg` : `${totalLost} kg`}
-                </span>
-                <span className="text-sm text-muted-foreground">
-                  {toGoal > 0 ? `${toGoal} kg kvar` : 'Mål uppnått'}
-                </span>
-              </div>
-              <div className="h-1 overflow-hidden rounded-full bg-muted text-brand">
-                <div
-                  className="h-full rounded-full bg-current transition-all duration-700"
-                  style={{
-                    width: `${Math.min((totalLost / Math.max(startWeight - targetWeight, 0.1)) * 100, 100)}%`,
-                  }}
-                />
-              </div>
-            </div>
-          )}
-
-          {/* Chart */}
-          {chartData.length > 1 && (
-            <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4 mb-4">
-              <h2 className="mb-4 text-lg font-semibold">Viktkurva</h2>
-              <ResponsiveContainer width="100%" height={200}>
-                <LineChart data={chartData} accessibilityLayer margin={{ top: 8, right: 16, bottom: 0, left: 0 }}>
-                  <CartesianGrid vertical={false} stroke="hsl(var(--border))" />
-                  <XAxis dataKey="date" tick={{ fontSize: 12, fill: 'hsl(var(--muted-foreground))' }} axisLine={false} tickLine={false} tickMargin={8} />
-                  <YAxis width={36} domain={['auto', 'auto']} tick={{ fontSize: 12, fill: 'hsl(var(--muted-foreground))' }} axisLine={false} tickLine={false} />
-                  <Tooltip
-                    cursor={false}
-                    contentStyle={{
-                      backgroundColor: 'hsl(var(--card))',
-                      color: 'hsl(var(--card-foreground))',
-                      border: '1px solid hsl(var(--border))',
-                      borderRadius: '12px',
-                      fontSize: '12px',
-                    }}
-                  />
-                  <Line
-                    type="monotone"
-                    dataKey="weight"
-                    name="Vikt"
-                    stroke="hsl(var(--brand, var(--primary)))"
-                    strokeWidth={2}
-                    dot={{ fill: 'hsl(var(--brand, var(--primary)))', r: 3 }}
-                  />
-                </LineChart>
-              </ResponsiveContainer>
-            </div>
-          )}
-
-          {/* BMI */}
-          {!ageReason && bmi > 0 && (
-            <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4 mb-4">
-              <div className="flex justify-between items-center">
-                <span className="text-sm font-medium">BMI</span>
-                <span className="text-sm font-medium tabular-nums">{bmi} – {bmiCat.label}</span>
-              </div>
-            </div>
-          )}
-
-          {!pointsPaused && (
-            <div className="mb-4">
-              <h3 className="text-sm font-semibold mb-3 flex items-center gap-2">
-                <Award className="h-4 w-4 text-muted-foreground" />
-                Milstolpar
-              </h3>
-              <ul className="divide-y divide-border rounded-3xl bg-card px-4 text-card-foreground shadow-card">
-                {milestones.map((m) => (
-                  <li key={m.label} className="flex min-h-11 items-center gap-3 py-2 text-sm">
-                    <span className="grid size-5 shrink-0 place-items-center" aria-hidden>
-                      {m.achieved ? <Check className="size-4 text-brand" /> : <span className="size-3 rounded-full border border-current text-muted-foreground" />}
-                    </span>
-                    <span>{m.label} <span className="sr-only">{m.achieved ? 'Uppnått' : 'Inte uppnått'}</span></span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-
-          <Button onClick={() => setShowAdd(true)} className="mb-4 min-h-11 gap-2">
-            <Plus className="size-4" aria-hidden />
-            Logga vikt
-          </Button>
-
-          {/* Recent entries */}
-          <div className="space-y-2">
-            {weightEntries.slice(-5).reverse().map((e) => (
-              <div key={e.id} className="flex items-center justify-between p-3 rounded-[20px] bg-card text-card-foreground shadow-card">
-                <div>
-                  <p className="font-semibold text-sm">{e.weight_kg} kg</p>
-                  <p className="text-xs text-muted-foreground">
-                    {new Date(e.logged_at).toLocaleDateString('sv-SE', { day: 'numeric', month: 'long' })}
-                    {e.waist_cm && ` • midja ${e.waist_cm} cm`}
-                  </p>
-                  {e.note && <p className="text-xs text-muted-foreground mt-1">{e.note}</p>}
-                </div>
-                <button
-                  onClick={() => handleDeleteWeight(e.id)}
-                  aria-label={`Ta bort viktregistreringen för ${new Date(e.logged_at).toLocaleDateString('sv-SE', { day: 'numeric', month: 'long' })}`}
-                  className="grid size-11 shrink-0 place-items-center rounded-xl text-muted-foreground hover:text-destructive"
-                >
-                  <X className="h-4 w-4" />
-                </button>
-              </div>
-            ))}
-          </div>
-
-          {/* Add weight sheet */}
-          {showAdd && (
-            <div className="fixed inset-0 z-[60] bg-background/80 backdrop-blur-sm flex items-end justify-center animate-fade-in">
-              <div className="max-h-[90dvh] w-full max-w-md overflow-y-auto rounded-t-3xl bg-card p-6 pb-28 text-card-foreground shadow-card animate-slide-up">
-                <div className="flex items-center justify-between mb-4">
-                  <h2 className="text-lg font-bold">Logga vikt</h2>
-                  <button onClick={() => setShowAdd(false)} aria-label="Stäng" className="grid size-11 place-items-center rounded-xl hover:bg-muted">
-                    <X className="h-5 w-5" />
-                  </button>
-                </div>
-                <div className="space-y-3">
-                  <div>
-                    <label className="text-sm font-medium">Vikt (kg)</label>
-                    <Input
-                      type="number"
-                      inputMode="decimal"
-                      step="0.1"
-                      value={weight}
-                      onChange={(e) => setWeight(e.target.value)}
-                      placeholder="t.ex. 97,4"
-                      className="h-12 rounded-xl"
-                      autoFocus
-                    />
-                  </div>
-                  <div>
-                    <label className="text-sm font-medium">Midja (cm) – frivilligt</label>
-                    <Input
-                      type="number"
-                      value={waist}
-                      onChange={(e) => setWaist(e.target.value)}
-                      placeholder="Valfritt"
-                      className="h-12 rounded-xl"
-                    />
-                  </div>
-                  <div>
-                    <label className="text-sm font-medium">Anteckning – frivilligt</label>
-                    <Input
-                      value={note}
-                      onChange={(e) => setNote(e.target.value)}
-                      placeholder="Valfritt"
-                      className="h-12 rounded-xl"
-                    />
-                  </div>
-                  <Button onClick={handleAddWeight} className="w-full h-12 rounded-xl">
-                    Spara
-                  </Button>
-                </div>
-              </div>
-            </div>
-          )}
-        </>
-      )}
-
-      {tab === 'progress' && (
-        <WeeklyReport
-          userId={user?.id || ''}
-          goal={goal}
-          pointsPaused={pointsPaused}
-          weeklyWeightChange={weeklyReport.weightChange}
-        />
-      )}
-    </div>
-  );
+export default function ProgressPage({ sleepByDay }: { sleepByDay?: SleepByDay }) {
+  const { user } = useAuth();
+  return user && <ProgressView key={user.id} userId={user.id} sleepByDay={sleepByDay} />;
 }
 
-function WeeklyReport({ userId, goal, weeklyWeightChange, pointsPaused }: { userId: string; goal: UserGoal | null; weeklyWeightChange: number; pointsPaused: boolean }) {
-  const [report, setReport] = useState<{
-    avgPoints: number;
-    daysInTarget: number;
-    avgProtein: number;
-  } | null>(null);
-  const [chartData, setChartData] = useState<{ day: string; points: number }[]>([]);
+function ProgressView({ userId, sleepByDay }: { userId: string; sleepByDay?: SleepByDay }) {
+  const { profile, refreshProfile } = useAuth();
+  const { pointsPaused } = usePointsPause();
+  const [data, setData] = useState<ProgressData | null>(null);
+  const [readError, setReadError] = useState(false);
+  const [revision, setRevision] = useState(0);
+  const [deleting, setDeleting] = useState<string | null>(null);
+  const today = toLocalDate();
 
   useEffect(() => {
-    if (!userId) return;
-    (async () => {
-      const sevenDaysAgo = new Date();
-      sevenDaysAgo.setDate(sevenDaysAgo.getDate() - 7);
-      const startDate = toLocalDate(sevenDaysAgo);
-
-      const { data: logs } = await supabase
-        .from('food_log')
-        .select('points, protein_g, logged_at')
-        .eq('user_id', userId)
-        .gte('logged_at', startDate);
-
-      if (!logs) return;
-
-      // Group by day
-      const byDay: Record<string, { points: number; protein: number }> = {};
-      const dayLabels: string[] = [];
-      for (let i = 6; i >= 0; i--) {
-        const d = new Date();
-        d.setDate(d.getDate() - i);
-        const key = toLocalDate(d);
-        const label = d.toLocaleDateString('sv-SE', { weekday: 'short' });
-        dayLabels.push(label);
-        byDay[key] = { points: 0, protein: 0 };
+    const controller = new AbortController();
+    loadProgressData(userId, controller.signal).then((result) => {
+      if (!controller.signal.aborted) {
+        setData(result);
+        setReadError(false);
       }
+    }).catch(() => {
+      if (!controller.signal.aborted) setReadError(true);
+    });
+    return () => controller.abort();
+  }, [userId, revision]);
 
-      logs.forEach((log: { points: number; protein_g: number; logged_at: string }) => {
-        if (byDay[log.logged_at]) {
-          byDay[log.logged_at].points += log.points;
-          byDay[log.logged_at].protein += log.protein_g;
-        }
-      });
+  const summary = useMemo(() => {
+    if (!data) return null;
+    const history = measurementHistory(data.measurements, data.legacyMeasurements, data.weights, today);
+    const weights = data.weights.map(({ logged_at, weight_kg }) => ({ date: toLocalDate(new Date(logged_at)), value: weight_kg }))
+      .filter(({ date, value }) => date <= today && positiveNumber(value));
+    const movement = progressMovement(data.activities, data.training, data.outdoor).filter(({ date }) => date <= today);
+    const steps = stepsPerDay(data.activities, data.checkins);
+    const loggedDates = new Set([
+      ...data.food.map(({ logged_at }) => logged_at),
+      ...data.checkins.map(({ date }) => date),
+      ...weights.map(({ date }) => date),
+      ...movement.map(({ date }) => date),
+      ...history.flatMap(({ series }) => series.map(({ date }) => date)),
+    ]);
+    const activeDates = [...loggedDates, ...[...steps].filter(([, count]) => count > 0).map(([date]) => date)];
+    return { history, weights, movement, steps, loggedDates, streak: progressStreak(today, activeDates) };
+  }, [data, today]);
 
-      const dailyBudget = goal?.daily_points_budget || 30;
-      const daysInTarget = Object.values(byDay).filter((d) => d.points <= dailyBudget).length;
-      const avgPoints = Object.values(byDay).reduce((sum, d) => sum + d.points, 0) / 7;
-      const avgProtein = Object.values(byDay).reduce((sum, d) => sum + d.protein, 0) / 7;
+  function reload() {
+    setReadError(false);
+    setRevision((value) => value + 1);
+  }
 
-      setReport({
-        avgPoints: Math.round(avgPoints * 10) / 10,
-        daysInTarget,
-        avgProtein: Math.round(avgProtein),
-      });
+  const savedProfile = profile?.id === userId ? profile : null;
+  const profileWeight = positiveNumber(savedProfile?.current_weight_kg) ? savedProfile.current_weight_kg : null;
+  const start = summary?.weights[0]?.value ?? profileWeight;
+  const current = summary?.weights.at(-1)?.value ?? profileWeight;
+  const policyInput = {
+    today: new Date(),
+    dateOfBirth: savedProfile?.date_of_birth,
+    heightCm: savedProfile?.height_cm,
+    weightKg: current,
+    sex: savedProfile?.sex,
+    activity: savedProfile?.activity_level ?? 'moderate',
+  };
+  const showWeightGoals = !pointsPaused && goalPolicy(policyInput).allowed;
+  const target = showWeightGoals && positiveNumber(savedProfile?.target_weight_kg) ? savedProfile.target_weight_kg : null;
+  const progress = start != null && current != null && target != null ? weightGoalProgress(start, current, target) : null;
+  const forecast = summary && start != null && current != null && target != null
+    ? forecastWeightGoal(summary.weights, current, target, start, today)
+    : null;
 
-      const chartArr = Object.entries(byDay).map(([key, val], idx) => ({
-        day: dayLabels[idx],
-        points: Math.round(val.points * 10) / 10,
-      }));
-      setChartData(chartArr);
-    })();
-  }, [userId, goal]);
+  async function saveWeight(form: FormData) {
+    const weight = parsePositiveDecimal(form.get('weight'));
+    const waist = parsePositiveDecimal(form.get('waist'), 500);
+    if (weight == null) throw new Error('Ange en giltig vikt i kg.');
+    if (String(form.get('waist') ?? '').trim() && waist == null) throw new Error('Ange ett midjemått över 0 och högst 500 cm.');
+    const { error } = await supabase.from('weight_entries').insert({
+      user_id: userId, weight_kg: weight, waist_cm: waist, note: String(form.get('note') ?? '').trim() || null,
+    });
+    if (error) throw new Error('Kunde inte spara vikten. Försök igen.');
+    reload();
+    try {
+      await updateWeightAndGoals(userId, weight);
+      await refreshProfile();
+      toast.success('Vikten är sparad.');
+    } catch {
+      toast.info('Vikten är sparad. Profilen eller målen kunde inte uppdateras.');
+    }
+  }
 
-  if (!report) {
-    return <div className="text-center py-8 text-muted-foreground">Laddar rapport...</div>;
+  async function saveTarget(form: FormData) {
+    const goal = parsePositiveDecimal(form.get('target'));
+    if (goal == null) throw new Error('Ange en giltig målvikt i kg.');
+    const policy = goalPolicy({ ...policyInput, today: new Date(), targetWeightKg: goal });
+    if (policy.reason) throw new Error(GOAL_BLOCK_TEXT[policy.reason]);
+    if (!showWeightGoals) throw new Error('Viktmålet är pausat.');
+    const { error } = await supabase.from('profiles').update({ target_weight_kg: goal })
+      .eq('id', userId).select('id').single();
+    if (error) throw new Error('Kunde inte spara målvikten. Försök igen.');
+    await refreshProfile();
+    toast.success('Målvikten är sparad.');
+  }
+
+  async function saveMeasurement(form: FormData) {
+    const kind = measureKinds.find(({ kind }) => kind === form.get('kind'))?.kind;
+    const value = parsePositiveDecimal(form.get('value'), 500);
+    if (!kind || value == null) throw new Error('Välj ett mått och ange ett värde över 0 och högst 500 cm.');
+    const { error } = await supabase.from('body_measurements').insert({ user_id: userId, kind, value_cm: value });
+    if (error) throw new Error('Kunde inte spara måttet. Försök igen.');
+    reload();
+    toast.success('Måttet är sparat.');
+  }
+
+  async function deleteWeight(id: string) {
+    if (deleting || !window.confirm('Vill du ta bort viktregistreringen?')) return;
+    setDeleting(id);
+    try {
+      const { error } = await supabase.from('weight_entries').delete().eq('user_id', userId).eq('id', id);
+      if (error) throw error;
+      reload();
+      toast.success('Registreringen är borttagen.');
+    } catch {
+      toast.error('Kunde inte ta bort viktregistreringen.');
+    } finally {
+      setDeleting(null);
+    }
   }
 
   return (
-    <div className="space-y-4">
-      <h2 className="text-lg font-bold">Veckorapport</h2>
-
-      {/* Key stats */}
-      <div className="grid grid-cols-2 gap-3">
-        {!pointsPaused && <>
-        <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
-          <p className="text-xs text-muted-foreground mb-1">Snitt poäng/dag</p>
-          <p className="text-3xl font-light tabular-nums tracking-tight">{report.avgPoints}</p>
-        </div>
-        <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
-          <p className="text-xs text-muted-foreground mb-1">Dagar inom budget</p>
-          <p className="text-3xl font-light tabular-nums tracking-tight">{report.daysInTarget}/7</p>
-        </div>
-        </>}
-        <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
-          <p className="text-xs text-muted-foreground mb-1">Snitt protein/dag</p>
-          <p className="text-3xl font-light tabular-nums tracking-tight">{report.avgProtein} <span className="text-sm font-normal text-muted-foreground">g</span></p>
-        </div>
-      </div>
-
-      <MovementWeekCard />
-
-      {/* Weight change */}
-      <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
-        <div className="flex items-center gap-2">
-          <Scale className="h-5 w-5 text-muted-foreground" />
-          <span className="text-sm font-medium">Viktändring denna vecka</span>
-        </div>
-        <p className="mt-1 text-3xl font-light tabular-nums tracking-tight">
-          {weeklyWeightChange > 0 ? '+' : ''}{weeklyWeightChange} kg
-        </p>
-      </div>
-
-      {/* Points chart */}
-      {!pointsPaused && chartData.length > 0 && (
-        <div className="rounded-3xl bg-card text-card-foreground shadow-card p-4">
-          <h3 className="text-sm font-semibold mb-3">Poäng per dag</h3>
-          <ResponsiveContainer width="100%" height={180}>
-            <BarChart data={chartData} accessibilityLayer margin={{ top: 8, right: 8, bottom: 0, left: 0 }}>
-              <CartesianGrid vertical={false} stroke="hsl(var(--border))" />
-              <XAxis dataKey="day" tick={{ fontSize: 12, fill: 'hsl(var(--muted-foreground))' }} axisLine={false} tickLine={false} tickMargin={8} />
-              <YAxis width={32} tick={{ fontSize: 12, fill: 'hsl(var(--muted-foreground))' }} axisLine={false} tickLine={false} />
-              <Tooltip
-                cursor={false}
-                contentStyle={{
-                  backgroundColor: 'hsl(var(--card))',
-                  color: 'hsl(var(--card-foreground))',
-                  border: '1px solid hsl(var(--border))',
-                  borderRadius: '12px',
-                  fontSize: '12px',
-                }}
-              />
-              <Bar name="Poäng" dataKey="points" fill="hsl(var(--brand, var(--primary)))" maxBarSize={24} radius={[4, 4, 0, 0]} />
-            </BarChart>
-          </ResponsiveContainer>
+    <div className="mx-auto max-w-xl px-4 pb-8 pt-5">
+      <h1 className="mb-4 text-[2rem] font-semibold leading-tight tracking-tight">Framsteg</h1>
+      {readError && (
+        <div role="alert" className={`${card} mb-4 flex flex-wrap items-center justify-between gap-2 text-sm`}>
+          <p>Kunde inte läsa framstegen.</p>
+          <Button variant="outline" type="button" onClick={reload}>Försök igen</Button>
         </div>
       )}
-
-      {/* Insights */}
-      {!pointsPaused && <div className="rounded-3xl bg-surface p-4 text-foreground shadow-card">
-        <h3 className="mb-2 font-semibold">Insikter</h3>
-        <div className="space-y-2">
-          <p className="text-sm text-muted-foreground">
-            Du låg inom din poängbudget {report.daysInTarget} av 7 dagar.
-          </p>
-          {report.avgProtein < (goal?.protein_target_g || 100) && (
-            <p className="text-sm text-muted-foreground">
-              Ditt proteinsnitt ({report.avgProtein}g) ligger under ditt mål ({Math.round(goal?.protein_target_g || 0)}g). Försök lägga till mer protein i frukosten.
-            </p>
-          )}
-        </div>
+      {!data && !readError && <p role="status" className="text-sm text-muted-foreground">Laddar framsteg…</p>}
+      {data && summary && <div className="space-y-4">
+        <GoalCard start={start} current={current} target={target} progress={progress} forecast={forecast} canSetTarget={showWeightGoals}
+          weightAction={
+            <ProgressDialog title="Logga vikt" description="Registrera en viktmätning för idag." onSave={saveWeight}
+              trigger={<Button type="button" className="min-h-11 gap-1.5 rounded-xl"><Plus size={16} aria-hidden />Uppdatera vikt</Button>}>
+              <DecimalField name="weight" label="Vikt (kg)" required />
+              <DecimalField name="waist" label="Midja (cm) – frivilligt" />
+              <label className="block space-y-1 text-sm font-medium">
+                <span>Anteckning – frivilligt</span>
+                <Input name="note" className="h-11" />
+              </label>
+            </ProgressDialog>
+          }
+          targetAction={
+            <ProgressDialog title={target == null ? 'Sätt målvikt' : 'Ändra målvikt'}
+              description="Målvikten visas i ditt målkort och i viktkurvan." onSave={saveTarget}
+              trigger={<Button type="button" variant="ghost" className="min-h-11 gap-1.5 rounded-xl px-2">
+                <Pencil size={14} aria-hidden />{target == null ? 'Sätt målvikt' : 'Ändra mål'}
+              </Button>}>
+              <DecimalField name="target" label="Målvikt (kg)" placeholder={target == null ? undefined : numberFormat.format(target)} required />
+            </ProgressDialog>
+          }
+        />
+        <WeightChart weights={summary.weights} today={today} target={target} />
+        <MeasurementCard history={summary.history}
+          action={
+            <ProgressDialog title="Logga kroppsmått" description="Registrera ett mått för idag." onSave={saveMeasurement}
+              trigger={<Button type="button" variant="outline" className="min-h-11 gap-1.5 rounded-xl"><Plus size={16} aria-hidden />Logga mått</Button>}>
+              <label className="block space-y-1 text-sm font-medium">
+                <span>Typ av mått</span>
+                <select name="kind" className="h-11 w-full rounded-md border border-input bg-background px-3 text-sm">
+                  {measureKinds.map(({ kind, label }) => <option key={kind} value={kind}>{label}</option>)}
+                </select>
+              </label>
+              <DecimalField name="value" label="Mått (cm)" required />
+            </ProgressDialog>
+          }
+        />
+        <WeeklySummary today={today} food={data.food} movement={summary.movement} loggedDates={summary.loggedDates}
+          steps={summary.steps} pointsPaused={!showWeightGoals} sleepByDay={sleepByDay} />
+        <MilestoneCard streak={summary.streak} milestones={progressMilestones(summary.weights, start, summary.movement)} pointsPaused={!showWeightGoals} />
+        {data.weights.length > 0 && (
+          <details className={card}>
+            <summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold">Senaste viktregistreringarna</summary>
+            <ul className="divide-y divide-border">
+              {data.weights.slice(-5).reverse().map(({ id, logged_at, weight_kg, waist_cm, note }) => (
+                <li key={id} className="flex items-center justify-between gap-2 py-2">
+                  <div className="min-w-0">
+                    <p className="text-sm font-semibold">{numberFormat.format(weight_kg)} kg</p>
+                    <p className="text-xs text-muted-foreground">
+                      {longDate.format(new Date(logged_at))}{positiveNumber(waist_cm) && ` · Midja ${numberFormat.format(waist_cm)} cm`}
+                    </p>
+                    {note && <p className="break-words text-xs text-muted-foreground">{note}</p>}
+                  </div>
+                  <button type="button" onClick={() => void deleteWeight(id)} disabled={deleting != null}
+                    aria-label={`Ta bort viktregistreringen från ${longDate.format(new Date(logged_at))}`}
+                    className="grid size-11 shrink-0 place-items-center rounded-xl text-muted-foreground hover:bg-muted">
+                    <Trash2 size={16} aria-hidden />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
       </div>}
     </div>
   );
