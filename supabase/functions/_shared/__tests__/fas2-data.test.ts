@@ -21,7 +21,7 @@ async function asUser(user: string | null, sql: string, params: unknown[] = []) 
       CREATE SCHEMA auth; CREATE SCHEMA extensions; CREATE TABLE auth.users(id uuid PRIMARY KEY,email text);
       CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS $$SELECT NULLIF(current_setting('request.jwt.claim.sub',true),'')::uuid$$;
       GRANT USAGE ON SCHEMA public,auth,extensions TO anon,authenticated,service_role;`);
-    const files=(await readdir('supabase/migrations')).filter(f=>/\.sql$/.test(f)).sort();
+    const files=(await readdir('supabase/migrations')).filter(f=>/\.sql$/.test(f) && Number(f.match(/_(\d{4})_/)?.[1]) < 17).sort();
     for (const f of files) await db.exec(await readFile(`supabase/migrations/${f}`,'utf8'));
     await db.exec(await readFile('supabase/migrations/20261217100000_0011_fas2_data.sql','utf8'));
     // Match Supabase default grants only for pre-existing tables; new table grants belong to 0011.

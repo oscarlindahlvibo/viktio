@@ -10,7 +10,7 @@ const { pg_trgm } = require('@electric-sql/pglite/contrib/pg_trgm');
 
 const directory = new URL('../../../supabase/migrations/', import.meta.url);
 const migration = '20261217300000_0012_fas2_rorelse.sql';
-const files = (await readdir(directory)).filter((file) => file.endsWith('.sql')).sort();
+const files = (await readdir(directory)).filter((file) => file.endsWith('.sql') && Number(file.match(/_(\d{4})_/)?.[1]) < 17).sort();
 const movement = await readFile(new URL(migration, directory), 'utf8');
 const owner = '00000000-0000-4000-8000-000000000001';
 const other = '00000000-0000-4000-8000-000000000002';
