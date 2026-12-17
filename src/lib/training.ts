@@ -154,6 +154,7 @@ export interface SessionPayload {
   estimated_kcal: number;
   bonus_points: number;
   completed_as_planned: boolean;
+  timing_log?: WorkoutTimingLog;
   sets: {
     exercise_slug: string;
     exercise_name: string;
@@ -161,5 +162,22 @@ export interface SessionPayload {
     reps: number | null;
     duration_sec: number | null;
     weight_kg: number | null;
+  }[];
+}
+
+export interface WorkoutTimingLog {
+  version: 1;
+  total_ms: number;
+  active_ms: number;
+  rest_ms: number;
+  paused_ms: number;
+  sets: {
+    exercise_index: number;
+    exercise_slug: string;
+    set_number: number;
+    started_at: string | null;
+    finished_at: string | null;
+    active_ms: number | null;
+    rest_ms: number | null;
   }[];
 }

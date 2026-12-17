@@ -12,6 +12,9 @@ import { supabase } from '@/lib/supabase/client';
 import type { SessionPayload } from '@/lib/training';
 import { useActiveProgram } from './program-tab';
 import { ExerciseDetail, useExercises } from './exercise-library';
+import { FocusSession } from './session/focus-session';
+import { readWorkout } from '@/lib/workout/draft';
+import { newSet } from '@/lib/workout/session';
 import type { CatalogExercise } from '@/lib/exercises';
 
 type Receipt = { id: string; minutes: number; kcal: number | null };
@@ -21,7 +24,8 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
   const { profile } = useAuth();
   const router = useRouter();
   const { starter, loading, failed } = useActiveProgram();
-  const { exercises } = useExercises();
+  const catalog = useExercises();
+  const { exercises } = catalog;
   const [info, setInfo] = useState<CatalogExercise | null>(null);
   const today = toLocalDate();
   const state = starter ? starterWeek(starter, today) : null;
@@ -30,11 +34,13 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
     try { return JSON.parse(localStorage.getItem(draftKey) ?? 'null'); }
     catch { return null; }
   });
+  const guidedKey = `viktio.training.starter.focus:${userId}:${day}`;
+  const [guidedDraft] = useState(() => readWorkout(guidedKey));
+  const [guided, setGuided] = useState(!!guidedDraft);
   const [easyChoice, setEasy] = useState(false);
   const [seated, setSeated] = useState(false);
   const [pain, setPain] = useState(false);
   const [minutes, setMinutes] = useState('');
-  const [reps, setReps] = useState<Record<string, string>>({});
   const [receipt, setReceipt] = useState<Receipt>();
   const [saving, setSaving] = useState(false);
   const [failedSave, setFailedSave] = useState(false);
@@ -45,14 +51,8 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
   const walk = state?.day === 'walk';
   const name = walk ? seated ? SEATED : 'Promenad' : 'Enkel styrka';
   const activeMinutes = Number(minutes);
-  const strengthSets = STARTER_STRENGTH.flatMap(({ slug, name: exerciseName }) => [1, 2].flatMap((set) => {
-    const value = Number(reps[`${slug}:${set}`]);
-    return Number.isInteger(value) && value >= 1 && value <= 100
-      ? [{ exercise_slug: slug, exercise_name: exerciseName, set_number: set, reps: value, duration_sec: null, weight_kg: null }]
-      : [];
-  }));
   const durationValid = Number.isFinite(activeMinutes) && activeMinutes >= 0.5 && activeMinutes <= 120;
-  const canSave = durationValid && (walk || strengthSets.length > 0);
+  const canSave = durationValid && walk;
 
   const save = async () => {
     if (inFlight.current) return;
@@ -79,7 +79,7 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
         estimated_kcal: estimateKcal(walk && !seated ? 3.5 : 2.5, (profile?.id === userId ? profile.current_weight_kg : null) ?? 75, activeMinutes, 'low'),
         bonus_points: NO_ACTIVITY_BONUS,
         completed_as_planned: !pain,
-        sets: walk ? [walkingSet] : strengthSets,
+        sets: [walkingSet],
       };
     }
 
@@ -120,6 +120,17 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
       <Button variant="outline" className="min-h-11" disabled>Byt till enklare variant</Button>
     </main>
   );
+
+  if (guided && (guidedDraft || (state?.canStart && state.day === 'strength' && starter?.next_day === day))) {
+    return <FocusSession draftKey={guidedKey} initial={guidedDraft} catalog={catalog} starter
+      title="Enkel styrka" name="Kom igång · Enkel styrka" programKey={STARTER_KEY} programDay={day}
+      nextProgramDay={day + 1} weightKg={(profile?.id === userId ? profile.current_weight_kg : null) ?? 75}
+      exercises={STARTER_STRENGTH.map(({ slug, name: exerciseName, easy }) => ({
+        slug, name: exerciseName, category: 'strength', target: '5–8', restSec: 60, timed: false,
+        instruction: easier ? easy : undefined,
+        sets: Array.from({ length: easier ? 1 : state?.strengthSets ?? 1 }, () => newSet('5–8')),
+      }))} />;
+  }
 
   if (loading) return <p className="p-4">Hämtar tillfället</p>;
   if (failed || !state?.canStart || starter?.next_day !== day) return (
@@ -177,25 +188,17 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
             <div className="space-y-3">
               <p>Prova ett set av en övning som känns bekväm. Därifrån kan du välja om du vill fortsätta.</p>
               <p className="text-sm text-muted-foreground">Prova omkring 5–8 bekväma repetitioner per övning.</p>
-              {STARTER_STRENGTH.map(({ name: exerciseName, slug, easy }) => (
-                <fieldset key={slug} className="min-w-0 space-y-2 rounded-3xl bg-card p-4 text-card-foreground shadow-card">
-                  <legend className="px-1 text-sm font-medium">{exerciseName}</legend>
-                  <div className="flex justify-end">{infoButton(slug)}</div>
-                  {easier && <p className="text-sm text-muted-foreground">{easy}</p>}
-                  {(easier || state.strengthSets === 1 ? [1] : [1, 2]).map((set) => (
-                    <label className="block text-sm" key={set}>{set === 1 ? 'Repetitioner' : 'Repetitioner i ett frivilligt extra set'}
-                      <Input type="number" min={1} max={100} value={reps[`${slug}:${set}`] ?? ''}
-                        onChange={(event) => setReps({ ...reps, [`${slug}:${set}`]: event.target.value })} />
-                    </label>
-                  ))}
-                </fieldset>
-              ))}
+              <Button className="h-14 w-full rounded-2xl" onClick={() => setGuided(true)}>Öppna fokusläget</Button>
             </div>
           )}
-          <label className="block text-sm font-medium">Minuter i rörelse
-            <Input type="number" inputMode="decimal" min={0.5} max={120} step={0.5} value={minutes} onChange={(event) => setMinutes(event.target.value)} />
-          </label>
-          <Button className="min-h-11" disabled={!canSave} onClick={save}>Spara och avsluta</Button>
+          {walk && (
+            <>
+              <label className="block text-sm font-medium">Minuter i rörelse
+                <Input type="number" inputMode="decimal" min={0.5} max={120} step={0.5} value={minutes} onChange={(event) => setMinutes(event.target.value)} />
+              </label>
+              <Button className="min-h-11" disabled={!canSave} onClick={save}>Spara och avsluta</Button>
+            </>
+          )}
         </>
       )}
       {info && <ExerciseDetail exercise={info} exercises={exercises ?? []} onClose={() => setInfo(null)} />}
