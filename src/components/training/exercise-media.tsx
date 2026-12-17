@@ -28,7 +28,7 @@ function CategoryIcon({ exercise, large }: { exercise: CatalogExercise; large: b
 }
 
 /** Thumbnail in lists; start and end frame that fade into each other in the detail view. */
-export function ExerciseMedia({ exercise, large = false }: { exercise: CatalogExercise; large?: boolean }) {
+export function ExerciseMedia({ exercise, large = false, focus = false }: { exercise: CatalogExercise; large?: boolean; focus?: boolean }) {
   const images = (exercise.images ?? []).filter(Boolean);
   const [phase, setPhase] = useState(0);
   const [playing, setPlaying] = useState(() => !prefersReducedMotion());
@@ -56,7 +56,7 @@ export function ExerciseMedia({ exercise, large = false }: { exercise: CatalogEx
   const labels = ['Startläge', 'Slutläge'];
   return (
     <figure className="space-y-2">
-      <div className="relative mx-auto aspect-square w-full max-w-sm overflow-hidden rounded-2xl bg-[#ECEAE4]">
+      <div className={`relative mx-auto aspect-square w-full overflow-hidden rounded-2xl bg-[#ECEAE4] ${focus ? 'max-w-[min(100%,36dvh)]' : 'max-w-sm'}`}>
         {images.map((src, index) => (
           <img key={src} src={src} decoding="async"
             alt={`${exercise.name}, ${(labels[index] ?? `bild ${index + 1}`).toLocaleLowerCase('sv-SE')}`}
@@ -64,7 +64,7 @@ export function ExerciseMedia({ exercise, large = false }: { exercise: CatalogEx
             className={`absolute inset-0 size-full object-contain transition-opacity duration-700 ease-in-out motion-reduce:transition-none ${index === phase ? 'opacity-100' : 'opacity-0'}`} />
         ))}
       </div>
-      {images.length > 1 && (
+      {images.length > 1 && !focus && (
         <figcaption className="flex items-center justify-center gap-2">
           <div role="group" aria-label="Välj bild" className="flex gap-1 rounded-xl bg-muted p-1">
             {images.slice(0, 2).map((src, index) => (
