@@ -22575,7 +22575,7 @@ BEGIN
     "meal_type": "any",
     "variant_kind": "classic",
     "serving_role": "huvudratt",
-    "servings": 4,
+    "servings": 10,
     "yield_unit": "portioner",
     "prep_time_min": 150,
     "cook_time_min": 0,
@@ -22660,12 +22660,12 @@ BEGIN
       "Garnera med resten av räkorna, skivat ägg, grönsaker, dill och citron och skär i fyra stora portionsbitar."
     ],
     "nutrition": {
-      "kcal": 1680.5,
-      "protein_g": 60.8,
-      "fat_g": 128.9,
-      "carbohydrate_g": 71.2,
-      "fiber_g": 7.3,
-      "points": 50.6
+      "kcal": 672.2,
+      "protein_g": 24.3,
+      "fat_g": 51.5,
+      "carbohydrate_g": 28.5,
+      "fiber_g": 2.9,
+      "points": 20.3
     },
     "total_points": 202.5
   },
@@ -22677,7 +22677,7 @@ BEGIN
     "meal_type": "any",
     "variant_kind": "lighter",
     "serving_role": "huvudratt",
-    "servings": 4,
+    "servings": 10,
     "yield_unit": "portioner",
     "prep_time_min": 150,
     "cook_time_min": 0,
@@ -22763,12 +22763,12 @@ BEGIN
     ],
     "summary": "Byt crème fraiche mot mini fraiche 5 %, färskost mot lättfärskost och majonnäs mot lättmajonnäs. Antalet portioner är detsamma och de vanliga smakerna behålls.",
     "nutrition": {
-      "kcal": 961.3,
-      "protein_g": 65.5,
-      "fat_g": 42.7,
-      "carbohydrate_g": 76.9,
-      "fiber_g": 7.3,
-      "points": 24.7
+      "kcal": 384.5,
+      "protein_g": 26.2,
+      "fat_g": 17.1,
+      "carbohydrate_g": 30.8,
+      "fiber_g": 2.9,
+      "points": 9.9
     },
     "total_points": 98.9
   },

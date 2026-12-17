@@ -1,6 +1,6 @@
 {
   "foods_fetched_at": "2026-12-17T07:25:19.304Z",
-  "corpus_sha256": "8e83115336a228087b0807285cdfbeabc71455e4f109119821943b6fb6441b09",
+  "corpus_sha256": "d0aa3ad1c4bea5effe3387a38cd99c869519e4687a7bdbe29ff82ab6abd0b3b1",
   "engine": "v2",
   "recipes": [
     {
@@ -26531,12 +26531,12 @@
       "name": "Smörgåstårta",
       "classic": {
         "per_serving": {
-          "kcal": 1680.5,
-          "protein_g": 60.8,
-          "fat_g": 128.9,
-          "carbohydrate_g": 71.2,
-          "fiber_g": 7.3,
-          "points": 50.6
+          "kcal": 672.2,
+          "protein_g": 24.3,
+          "fat_g": 51.5,
+          "carbohydrate_g": 28.5,
+          "fiber_g": 2.9,
+          "points": 20.3
         },
         "unmatched_count": 0,
         "lines": [
@@ -26652,12 +26652,12 @@
       },
       "lighter": {
         "per_serving": {
-          "kcal": 961.3,
-          "protein_g": 65.5,
-          "fat_g": 42.7,
-          "carbohydrate_g": 76.9,
-          "fiber_g": 7.3,
-          "points": 24.7
+          "kcal": 384.5,
+          "protein_g": 26.2,
+          "fat_g": 17.1,
+          "carbohydrate_g": 30.8,
+          "fiber_g": 2.9,
+          "points": 9.9
         },
         "unmatched_count": 0,
         "lines": [

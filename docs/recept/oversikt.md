@@ -129,7 +129,7 @@ Poäng avrundas per ingrediensrad innan summan delas med antalet portioner. När
 | Linssallad med fetaost | 19,9 | 13,2 | 735,7 / 531,2 | 0 / 0 |
 | Räksmörgås | 22,7 | 13,3 | 826,5 / 549,1 | 0 / 0 |
 | Toast Skagen | 30,2 | 14,7 | 987,1 / 542,1 | 0 / 0 |
-| Smörgåstårta | 50,6 | 24,7 | 1680,5 / 961,3 | 0 / 0 |
+| Smörgåstårta | 20,3 | 9,9 | 672,2 / 384,5 | 0 / 0 |
 | Gubbröra på knäckebröd | 20,7 | 11,3 | 753,0 / 493,7 | 0 / 0 |
 | Sillsallad | 23,6 | 12,4 | 890,8 / 576,4 | 0 / 0 |
 | Rödbetssallad | 19,7 | 6,8 | 674,9 / 305,6 | 0 / 0 |
