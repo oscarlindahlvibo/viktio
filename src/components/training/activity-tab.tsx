@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Clock, Dumbbell, Flame, Plus, Trash2 } from 'lucide-react';
 import { toast } from 'sonner';
 import { supabase } from '@/lib/supabase/client';
@@ -129,7 +130,9 @@ export function ActivityTab() {
             <div key={a.id} className="flex items-center gap-3 p-3 rounded-3xl bg-card text-card-foreground shadow-card">
               <Dumbbell className="size-4 shrink-0 text-muted-foreground" aria-hidden />
               <div className="min-w-0 flex-1">
-                <p className="font-medium text-sm">{a.activity}</p>
+                {a.source === 'outdoor'
+                  ? <Link to={`/app/traning/ute?pass=${a.id}`} className="inline-flex min-h-8 items-center text-sm font-medium text-brand underline underline-offset-2">{a.activity} ute</Link>
+                  : <p className="font-medium text-sm">{a.activity}</p>}
                 {a.source !== 'health_steps' && <p className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
                   <span className="flex items-center gap-1"><Clock className="size-4" aria-hidden />{a.duration_min} min</span>
                   <span className="flex items-center gap-1"><Flame className="size-4" aria-hidden />cirka {Math.round(a.estimated_kcal)} kcal</span>
@@ -137,7 +140,9 @@ export function ActivityTab() {
                 </p>}
               </div>
               <button
-                onClick={() => handleDelete(a.id)}
+                onClick={() => {
+                  if (a.source !== 'outdoor' || window.confirm('Ta bort utepasset och dess sparade rutt?')) void handleDelete(a.id);
+                }}
                 aria-label={`Ta bort ${a.activity}`}
                 className="grid size-11 shrink-0 place-items-center rounded-xl text-muted-foreground hover:text-destructive"
               >

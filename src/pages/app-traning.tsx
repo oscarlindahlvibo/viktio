@@ -1,5 +1,6 @@
 import { StarterProgramCard } from '@/components/training/starter-program-card';
-import { useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { ArrowRight, Route } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { ActivityTab } from '@/components/training/activity-tab';
 import { NextSessionCard, ProgramTab, useActiveProgram } from '@/components/training/program-tab';
@@ -21,7 +22,15 @@ function LibraryTab() {
 }
 
 export default function TrainingPage() {
-  const [tab, setTab] = useState<Tab>('today');
+  const [params, setParams] = useSearchParams();
+  const view = params.get('vy');
+  const tab: Tab = view === 'historik' ? 'history' : view === 'program' || view === 'exercises' ? view : 'today';
+  const setTab = (next: Tab) => setParams((previous) => {
+    const updated = new URLSearchParams(previous);
+    if (next === 'today') updated.delete('vy');
+    else updated.set('vy', next === 'history' ? 'historik' : next);
+    return updated;
+  }, { replace: true });
   const activeProgram = useActiveProgram();
   const { program, starter, userId, nextDay, reload, loading, failed } = activeProgram;
 
@@ -44,6 +53,14 @@ export default function TrainingPage() {
 
       {tab === 'today' && (
         <>
+          <Link to="/app/traning/ute" className="mb-4 flex min-h-16 items-center gap-3 rounded-3xl bg-brand-soft px-4 py-3 text-foreground shadow-card">
+            <Route className="size-6 shrink-0 text-brand" aria-hidden />
+            <span className="flex-1">
+              <span className="block font-semibold">Starta utepass</span>
+              <span className="block text-xs text-muted-foreground">Promenad, löpning eller cykling</span>
+            </span>
+            <ArrowRight className="size-5 shrink-0 text-brand" aria-hidden />
+          </Link>
           {starter && userId ? (
             <StarterProgramCard key={starter.next_day} plan={starter} userId={userId} reload={reload} />
           ) : program ? (
