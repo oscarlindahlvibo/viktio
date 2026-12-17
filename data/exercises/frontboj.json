@@ -1,0 +1,38 @@
+{
+  "slug": "frontboj",
+  "name": "Frontböj",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Insida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Skivstång",
+    "Skivstångsställning"
+  ],
+  "location": "gym",
+  "level": "advanced",
+  "met": 5,
+  "met_code": "02052",
+  "description": "Stången vilar framför halsen på axlarna genom hela knäböjen.",
+  "instructions": [
+    "Ställ in säkerhetsarmarna och lägg stången på främre axlarna.",
+    "Håll armbågarna högt och böj knän och höfter.",
+    "Res dig med trycket kvar under hela foten."
+  ],
+  "common_mistakes": [
+    "Armbågarna faller så att stången rullar fram.",
+    "Höften skjuter upp före bröstet."
+  ],
+  "easier_variant": "slug:goblet-squat",
+  "harder_variant": "Pausa kort i botten med lägre vikt.",
+  "source_exercise_id": "Front_Squat_Clean_Grip",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

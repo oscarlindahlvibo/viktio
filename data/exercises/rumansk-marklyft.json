@@ -1,0 +1,38 @@
+{
+  "slug": "rumansk-marklyft",
+  "name": "Rumänska marklyft",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Baksida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Ryggsträckare",
+    "Bål"
+  ],
+  "equipment": [
+    "Skivstång",
+    "Hantlar"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 5,
+  "met_code": "02052",
+  "description": "Vikten sänks från stående med en höftfällning som belastar baksida lår och säte.",
+  "instructions": [
+    "Starta upprätt med vikten framför låren och lätt böjda knän.",
+    "Skjut höften bakåt och låt vikten glida nära benen.",
+    "Vänd när baksida lår stramas och sträck höften."
+  ],
+  "common_mistakes": [
+    "Knäna fortsätter böjas under hela sänkningen.",
+    "Vikten hamnar långt framför kroppen."
+  ],
+  "easier_variant": "slug:hoftfallning",
+  "harder_variant": "slug:enbensmarklyft",
+  "source_exercise_id": "Romanian_Deadlift",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

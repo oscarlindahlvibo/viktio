@@ -1,0 +1,37 @@
+{
+  "slug": "mountain-climbers",
+  "name": "Mountain climbers",
+  "category": "hiit",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Raka magmuskeln",
+    "Höftböjare"
+  ],
+  "secondary_muscles": [
+    "Främre axlar",
+    "Djupa magmuskler"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 11,
+  "met_code": "02214",
+  "description": "Växelvisa knädrag i hög planka kombinerar bålstöd med rörelse i höften.",
+  "instructions": [
+    "Stå i hög planka med händerna under axlarna.",
+    "För ett knä fram under kroppen och sätt tillbaka foten.",
+    "Byt ben i en rytm där axlarna stannar över händerna."
+  ],
+  "common_mistakes": [
+    "Höften studsar upp vid varje byte.",
+    "Händerna hamnar långt framför axlarna."
+  ],
+  "easier_variant": "Sätt händerna på en stadig bänk och kliv långsamt.",
+  "harder_variant": "Öka stegfrekvensen så länge bålen ligger stilla.",
+  "source_exercise_id": "Mountain_Climbers",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "step-up",
+  "name": "Step-up",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Insida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Stabilt steg"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 5.5,
+  "met_code": "02001",
+  "description": "Det övre benet lyfter kroppen när du kliver upp på ett stabilt steg.",
+  "instructions": [
+    "Placera hela främre foten mitt på ett lågt steg.",
+    "Pressa genom den foten tills du står upprätt.",
+    "Kliv ned långsamt och upprepa med andra benet."
+  ],
+  "common_mistakes": [
+    "Bakre foten tar sats från golvet.",
+    "Knät faller in när du kliver upp."
+  ],
+  "easier_variant": "Använd ett lägre steg med ett räcke vid sidan.",
+  "harder_variant": "Håll hantlar längs kroppen.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

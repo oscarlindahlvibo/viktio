@@ -1,0 +1,37 @@
+{
+  "slug": "hantelpress-lutande",
+  "name": "Lutande hantelpress",
+  "category": "strength",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Övre bröst"
+  ],
+  "secondary_muscles": [
+    "Främre axlar",
+    "Triceps"
+  ],
+  "equipment": [
+    "Hantlar",
+    "Bänk"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En svagt lutad bänk flyttar en del av pressens arbete mot övre bröstet.",
+  "instructions": [
+    "Välj en måttlig lutning och sätt fötterna stadigt.",
+    "Håll hantlarna på sidorna av övre bröstet och pressa dem uppåt.",
+    "Sänk tills överarmarna ligger i en bekväm vinkel."
+  ],
+  "common_mistakes": [
+    "Bänken är så brant att rörelsen mest blir axelpress.",
+    "Hantlarna faller ut åt sidorna i botten."
+  ],
+  "easier_variant": "slug:hantelpress",
+  "harder_variant": "slug:bankpress-lutande",
+  "source_exercise_id": "Incline_Dumbbell_Press",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

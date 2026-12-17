@@ -1,0 +1,35 @@
+{
+  "slug": "hoftbojarstretch",
+  "name": "Höftböjarstretch",
+  "category": "mobility",
+  "muscle_group": "Höft",
+  "primary_muscles": [
+    "Höftböjare"
+  ],
+  "secondary_muscles": [
+    "Framsida lår"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 2.3,
+  "met_code": "02101",
+  "description": "En halvknästående position låter dig stretcha framsidan av den bakre höften.",
+  "instructions": [
+    "Ställ ett knä på ett mjukt underlag och andra foten framför dig.",
+    "Tippa bäckenet lite bakåt och flytta tyngden fram några centimeter.",
+    "Håll en mild sträckning och byt sida."
+  ],
+  "common_mistakes": [
+    "Ländryggen svankar för att komma längre fram.",
+    "Fötterna hamnar i samma smala linje."
+  ],
+  "easier_variant": "Håll i ett stöd och flytta tyngden mindre.",
+  "harder_variant": "Lyft armen på den bakre bensidan över huvudet.",
+  "source_exercise_id": "Kneeling_Hip_Flexor",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

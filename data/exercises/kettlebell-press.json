@@ -1,0 +1,37 @@
+{
+  "slug": "kettlebell-press",
+  "name": "Axelpress med kettlebell",
+  "category": "strength",
+  "muscle_group": "Axlar",
+  "primary_muscles": [
+    "Främre axlar",
+    "Mellersta axlar"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Kappmuskeln"
+  ],
+  "equipment": [
+    "Kettlebell"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Vikten vilar mot underarmen på vägen från axeln till ovanför huvudet.",
+  "instructions": [
+    "Håll kettlebellen nära axeln med handleden i linje med underarmen.",
+    "Pressa upp tills vikten är över axeln.",
+    "Sänk tillbaka till viloläget och byt hand efter setet."
+  ],
+  "common_mistakes": [
+    "Handleden böjs bak under vikten.",
+    "Bålen lutar åt motsatt sida i pressen."
+  ],
+  "easier_variant": "slug:axelpress",
+  "harder_variant": "slug:kettlebell-clean-press",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

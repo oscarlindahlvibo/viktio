@@ -1,0 +1,36 @@
+{
+  "slug": "sidolyft-kabel",
+  "name": "Sidolyft i kabel",
+  "category": "strength",
+  "muscle_group": "Axlar",
+  "primary_muscles": [
+    "Mellersta axlar"
+  ],
+  "secondary_muscles": [
+    "Kappmuskeln",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Kabelmaskin"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En låg kabel belastar axelns utsida även när armen hänger nära kroppen.",
+  "instructions": [
+    "Stå med sidan mot kabeln och ta handtaget i den yttre handen.",
+    "För armen utåt i en mjuk båge till axelhöjd.",
+    "För tillbaka armen långsamt nära höften."
+  ],
+  "common_mistakes": [
+    "Bålen tippar för att få upp handtaget.",
+    "Axeln hissas upp före armen."
+  ],
+  "easier_variant": "slug:sidolyft",
+  "harder_variant": "Pausa innan armen når bottenläget.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

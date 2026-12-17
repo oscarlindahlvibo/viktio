@@ -1,0 +1,36 @@
+{
+  "slug": "hoftlyft-ett-ben",
+  "name": "Enbenshöftlyft",
+  "category": "strength",
+  "muscle_group": "Säte",
+  "primary_muscles": [
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Baksida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 3,
+  "met_code": "02056",
+  "description": "En fot tar belastningen medan höften hålls jämn åt båda sidor.",
+  "instructions": [
+    "Ligg på rygg med ena foten i golvet och andra knät lyft.",
+    "Pressa ned stödfoten och lyft höften utan att vrida bäckenet.",
+    "Sänk lugnt och byt stödben."
+  ],
+  "common_mistakes": [
+    "Bäckenet tippar över mot det lyfta benet.",
+    "Lyftet avslutas genom att ryggen svankar."
+  ],
+  "easier_variant": "slug:hoftlyft",
+  "harder_variant": "Placera stödfoten på ett stabilt lågt steg.",
+  "source_exercise_id": "Single_Leg_Glute_Bridge",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

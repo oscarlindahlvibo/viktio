@@ -1,0 +1,37 @@
+{
+  "slug": "skivstangsrodd",
+  "name": "Skivstångsrodd",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Breda ryggmuskeln",
+    "Rombmusklerna"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Bakre axlar"
+  ],
+  "equipment": [
+    "Skivstång"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Ryggen och armarna drar stången mot bålen från en framåtfälld position.",
+  "instructions": [
+    "Greppa stången axelbrett och skjut höften bakåt med mjuka knän.",
+    "Dra stången mot nedre revbenen med bröstet kvar i samma vinkel.",
+    "Sänk tills armarna är långa."
+  ],
+  "common_mistakes": [
+    "Överkroppen reser sig vid varje drag.",
+    "Stången driver långt fram under sänkningen."
+  ],
+  "easier_variant": "slug:rodd-broststod",
+  "harder_variant": "Pausa ett ögonblick med stången nära bålen.",
+  "source_exercise_id": "Bent_Over_Barbell_Row",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

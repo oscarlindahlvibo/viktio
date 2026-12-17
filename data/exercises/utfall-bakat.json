@@ -1,0 +1,37 @@
+{
+  "slug": "utfall-bakat",
+  "name": "Bakåtutfall",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Insida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Ett steg bakåt låter det främre benet bromsa och resa kroppen.",
+  "instructions": [
+    "Stå stadigt och ta ett steg bak med ena foten.",
+    "Sänk bakre knät rakt ned medan främre foten ligger plant.",
+    "Tryck ned främre foten för att kliva ihop och byt sida."
+  ],
+  "common_mistakes": [
+    "Bakre steget sätts snett in bakom främre foten.",
+    "Bakre foten skjuter ifrån hårt på uppvägen."
+  ],
+  "easier_variant": "slug:split-squat",
+  "harder_variant": "Håll hantlar längs sidorna.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

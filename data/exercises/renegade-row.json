@@ -1,0 +1,37 @@
+{
+  "slug": "renegade-row",
+  "name": "Renegade row",
+  "category": "core",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Breda ryggmuskeln",
+    "Sneda magmuskler"
+  ],
+  "secondary_muscles": [
+    "Rombmusklerna",
+    "Biceps"
+  ],
+  "equipment": [
+    "Hantlar"
+  ],
+  "location": "both",
+  "level": "advanced",
+  "met": 2.8,
+  "met_code": "02024",
+  "description": "En hantelrodd från hög planka utmanar bålen att hålla bäckenet stilla.",
+  "instructions": [
+    "Stöd händerna på halksäkra kantiga hantlar och stå brett med fötterna.",
+    "Dra en hantel mot höften utan att vrida kroppen.",
+    "Sätt tillbaka hanteln kontrollerat och byt arm."
+  ],
+  "common_mistakes": [
+    "Runda hantlar kan rulla under stödhanden.",
+    "Höften öppnas så att kroppen vrids uppåt."
+  ],
+  "easier_variant": "slug:hantelrodd",
+  "harder_variant": "Flytta fötterna något närmare varandra.",
+  "source_exercise_id": "Alternating_Renegade_Row",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

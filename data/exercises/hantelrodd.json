@@ -1,0 +1,38 @@
+{
+  "slug": "hantelrodd",
+  "name": "Hantelrodd",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Breda ryggmuskeln",
+    "Rombmusklerna"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Bakre axlar"
+  ],
+  "equipment": [
+    "Hantlar",
+    "Bänk"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En arm i taget drar hanteln bakåt med stöd av en bänk.",
+  "instructions": [
+    "Stöd ena handen och knät mot en stadig bänk.",
+    "Låt hanteln hänga och för armbågen mot bakfickan.",
+    "Sänk hanteln lugnt och byt sida."
+  ],
+  "common_mistakes": [
+    "Överkroppen vrids för att få hanteln högre.",
+    "Hanteln rycks från bottenläget."
+  ],
+  "easier_variant": "slug:rodd-broststod",
+  "harder_variant": "slug:renegade-row",
+  "source_exercise_id": "One-Arm_Dumbbell_Row",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

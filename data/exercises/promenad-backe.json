@@ -1,0 +1,38 @@
+{
+  "slug": "promenad-backe",
+  "name": "Promenad i backe",
+  "category": "cardio",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte",
+    "Vader"
+  ],
+  "secondary_muscles": [
+    "Baksida lår",
+    "Höftböjare"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "outdoors",
+  "level": "beginner",
+  "met": 5.3,
+  "met_code": "17082",
+  "description": "Gång uppför ökar arbetet i säte, lår och vader vid samma fart.",
+  "instructions": [
+    "Välj en backe med fast underlag och börja i lugnt tempo.",
+    "Korta stegen och låt kroppen luta lätt fram som en enhet.",
+    "Sänk farten före nedförsbacken och ta korta mjuka steg ned."
+  ],
+  "common_mistakes": [
+    "För långa steg gör uppförsgången ryckig.",
+    "Kroppen fälls kraftigt i midjan."
+  ],
+  "easier_variant": "slug:promenad",
+  "harder_variant": "Välj en något längre måttlig backe.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

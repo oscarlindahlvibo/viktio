@@ -1,0 +1,38 @@
+{
+  "slug": "farmer-walk",
+  "name": "Farmers walk",
+  "category": "strength",
+  "muscle_group": "Helkropp",
+  "primary_muscles": [
+    "Underarmens böjmuskler",
+    "Kappmuskeln"
+  ],
+  "secondary_muscles": [
+    "Bål",
+    "Säte"
+  ],
+  "equipment": [
+    "Hantlar",
+    "Kettlebell"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": null,
+  "met_code": null,
+  "description": "Tunga redskap bärs längs sidorna medan grepp och bål stabiliserar gången.",
+  "instructions": [
+    "Lyft en vikt i varje hand med fötterna stadigt.",
+    "Gå med jämna steg och låt vikterna hänga stilla.",
+    "Stanna innan greppet tröttnar helt och sätt ned vikterna kontrollerat."
+  ],
+  "common_mistakes": [
+    "Stegen blir så långa att vikterna gungar.",
+    "En axel sjunker lägre än den andra."
+  ],
+  "easier_variant": "Bär lättare vikter en kort sträcka.",
+  "harder_variant": "slug:suitcase-carry",
+  "source_exercise_id": "Farmers_Walk",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

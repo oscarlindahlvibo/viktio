@@ -1,0 +1,37 @@
+{
+  "slug": "uppresning-stol",
+  "name": "Resa sig från stol",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Insida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Bänk eller stol"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "En sits ger en tydlig vändpunkt för en enkel knäböj.",
+  "instructions": [
+    "Ställ en stadig stol mot väggen och sätt dig nära framkanten.",
+    "Luta dig lite framåt och pressa ned fötterna för att stå upp.",
+    "För höften bak och sätt dig mjukt igen."
+  ],
+  "common_mistakes": [
+    "Fötterna står så långt fram att du måste ta sats.",
+    "Du faller ned sista biten mot sitsen."
+  ],
+  "easier_variant": "Använd en högre sits och stöd händerna lätt på låren.",
+  "harder_variant": "slug:knaboj",
+  "source_exercise_id": "Chair_Squat",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

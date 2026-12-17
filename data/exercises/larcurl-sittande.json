@@ -1,0 +1,35 @@
+{
+  "slug": "larcurl-sittande",
+  "name": "Sittande lårcurl",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Baksida lår"
+  ],
+  "secondary_muscles": [
+    "Vader"
+  ],
+  "equipment": [
+    "Styrkemaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Sittande mot ett ryggstöd böjer du knäna mot maskinens motstånd.",
+  "instructions": [
+    "Ställ in knäleden vid vridpunkten och lägg rullen strax ovanför hälarna.",
+    "Spänn fast lårdynan och dra hälarna ned och bak.",
+    "Bromsa rörelsen på vägen tillbaka till långa ben."
+  ],
+  "common_mistakes": [
+    "Lårdynan lämnar så mycket utrymme att benen lyfter.",
+    "Bålen fälls fram vid varje drag."
+  ],
+  "easier_variant": "Minska lasten och använd en bekväm knävinkel.",
+  "harder_variant": "slug:larcurl",
+  "source_exercise_id": "Seated_Leg_Curl",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

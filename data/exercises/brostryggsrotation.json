@@ -1,0 +1,36 @@
+{
+  "slug": "brostryggsrotation",
+  "name": "Bröstryggsrotation på sidan",
+  "category": "mobility",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Sneda magmuskler",
+    "Bröstryggens små muskler"
+  ],
+  "secondary_muscles": [
+    "Bröst"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": null,
+  "met_code": null,
+  "description": "Övre delen av ryggen roterar medan knän och höft ligger stilla.",
+  "instructions": [
+    "Ligg på sidan med böjda knän och båda händerna framför bröstet.",
+    "För den övre armen bakåt i en båge och följ handen med blicken.",
+    "Återgå när knäna börjar vilja följa med och byt sida."
+  ],
+  "common_mistakes": [
+    "Övre knät lyfter från det undre.",
+    "Axeln tvingas ned när bröstkorgen har slutat rotera."
+  ],
+  "easier_variant": "Vila den övre armen på en kudde i vändläget.",
+  "harder_variant": "Stanna två andetag i ett bekvämt öppet läge.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

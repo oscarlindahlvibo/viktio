@@ -1,0 +1,37 @@
+{
+  "slug": "knaboj",
+  "name": "Knäböj",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Insida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Böj höfter och knän med kroppsvikten för att träna lår och säte.",
+  "instructions": [
+    "Stå ungefär höftbrett med tårna lätt utåt.",
+    "Böj knän och höfter samtidigt så långt du har kontroll.",
+    "Pressa upp med tryck genom hela foten."
+  ],
+  "common_mistakes": [
+    "Hälarna lättar från golvet.",
+    "Knäna faller inåt."
+  ],
+  "easier_variant": "slug:uppresning-stol",
+  "harder_variant": "slug:goblet-squat",
+  "source_exercise_id": "Bodyweight_Squat",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

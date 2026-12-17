@@ -1,0 +1,36 @@
+{
+  "slug": "dead-bug",
+  "name": "Dead bug",
+  "category": "core",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Raka magmuskeln",
+    "Djupa magmuskler"
+  ],
+  "secondary_muscles": [
+    "Sneda magmuskler"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 2.8,
+  "met_code": "02024",
+  "description": "Motsatt arm och ben rör sig medan bålen håller ländryggen stilla.",
+  "instructions": [
+    "Ligg på rygg med armarna uppåt och knäna över höfterna.",
+    "För ena armen bakåt och motsatt ben framåt i utandningen.",
+    "Vänd innan ryggen ändrar läge och byt sida."
+  ],
+  "common_mistakes": [
+    "Benet sänks så långt att ländryggen svankar.",
+    "Benen rör sig snabbare än bålen hinner stabilisera."
+  ],
+  "easier_variant": "Rör bara benen och nudda golvet med en häl åt gången.",
+  "harder_variant": "Håll en lätt hantel stilla över bröstet medan benen växlar.",
+  "source_exercise_id": "Dead_Bug",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

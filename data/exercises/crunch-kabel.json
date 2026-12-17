@@ -1,0 +1,36 @@
+{
+  "slug": "crunch-kabel",
+  "name": "Kabelcrunch",
+  "category": "core",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Raka magmuskeln",
+    "Djupa magmuskler"
+  ],
+  "secondary_muscles": [
+    "Sneda magmuskler"
+  ],
+  "equipment": [
+    "Kabelmaskin"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 2.8,
+  "met_code": "02024",
+  "description": "Magmusklerna för bröstkorgen ned mot bäckenet mot en vikt uppifrån.",
+  "instructions": [
+    "Fäst ett rep i den övre trissan och sätt dig på knä mot maskinen.",
+    "Håll repändarna nära tinningarna medan du rullar bröstkorgen mot bäckenet.",
+    "Räta upp bålen långsamt med höfterna kvar ovanför knäna."
+  ],
+  "common_mistakes": [
+    "Sätet förflyttas bak i stället för att bröstkorgen rullas.",
+    "Armarna drar ned repet."
+  ],
+  "easier_variant": "slug:crunch",
+  "harder_variant": "Pausa när revbenen är nära bäckenet.",
+  "source_exercise_id": "Cable_Crunch",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

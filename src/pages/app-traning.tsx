@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { cn } from '@/lib/utils';
 import { ActivityTab } from '@/components/training/activity-tab';
 import { NextSessionCard, ProgramTab, useActiveProgram } from '@/components/training/program-tab';
-import { ExerciseLibrary } from '@/components/training/exercise-library';
+import { ExerciseLibrary, useExercises } from '@/components/training/exercise-library';
 import { HistoryTab } from '@/components/training/history-tab';
 
 const TABS = [
@@ -14,6 +14,11 @@ const TABS = [
 ] as const;
 
 type Tab = (typeof TABS)[number]['key'];
+
+function LibraryTab() {
+  const catalog = useExercises();
+  return <ExerciseLibrary catalog={catalog} />;
+}
 
 export default function TrainingPage() {
   const [tab, setTab] = useState<Tab>('today');
@@ -53,7 +58,7 @@ export default function TrainingPage() {
         </>
       )}
       {tab === 'program' && <ProgramTab activeProgram={activeProgram} />}
-      {tab === 'exercises' && <ExerciseLibrary />}
+      {tab === 'exercises' && <LibraryTab />}
       {tab === 'history' && <HistoryTab />}
     </div>
   );

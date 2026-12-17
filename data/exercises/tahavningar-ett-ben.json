@@ -1,0 +1,35 @@
+{
+  "slug": "tahavningar-ett-ben",
+  "name": "Tåhävningar på ett ben",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Vader"
+  ],
+  "secondary_muscles": [
+    "Fotens små muskler"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 3,
+  "met_code": "02056",
+  "description": "En vad lyfter och bromsar kroppens vikt på egen hand.",
+  "instructions": [
+    "Stå på en fot med handen nära ett stadigt stöd.",
+    "Tryck framfoten mot underlaget och lyft hälen.",
+    "Sänk långsamt och byt sida efter setet."
+  ],
+  "common_mistakes": [
+    "Balansen tas ut genom att fotleden rullar utåt.",
+    "Stödhanden drar kroppen uppåt."
+  ],
+  "easier_variant": "slug:tahavningar",
+  "harder_variant": "Håll en lätt hantel med den fria handen.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

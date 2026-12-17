@@ -1,0 +1,37 @@
+{
+  "slug": "utfall",
+  "name": "Utfallssteg",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Insida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Ett steg framåt följs av en knäböjning där främre benet gör merparten av arbetet.",
+  "instructions": [
+    "Kliv fram och behåll höftbredd mellan fötterna.",
+    "Böj båda knäna och sänk bakre knät mot golvet.",
+    "Tryck ifrån med främre foten och byt ben."
+  ],
+  "common_mistakes": [
+    "Fötterna hamnar på en smal linje.",
+    "Främre hälen lättar."
+  ],
+  "easier_variant": "slug:split-squat",
+  "harder_variant": "slug:utfall-hantlar",
+  "source_exercise_id": "Bodyweight_Walking_Lunge",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

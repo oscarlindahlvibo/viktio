@@ -1,0 +1,38 @@
+{
+  "slug": "good-morning",
+  "name": "Good morning",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Baksida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Ryggsträckare",
+    "Bål"
+  ],
+  "equipment": [
+    "Skivstång",
+    "Skivstångsställning"
+  ],
+  "location": "gym",
+  "level": "advanced",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En höftfällning med stången på övre ryggen belastar baksida lår och säte.",
+  "instructions": [
+    "Ställ in säkerhetsarmarna och börja med lätt stång och mjuka knän.",
+    "För höften bakåt tills baksida lår stramas medan stången hålls över foten.",
+    "Räta upp dig genom att sträcka höften."
+  ],
+  "common_mistakes": [
+    "Rörelsen fortsätter efter att bäckenet slutat tippa.",
+    "Stången vilar på nacken."
+  ],
+  "easier_variant": "slug:hoftfallning",
+  "harder_variant": "Pausa kort när baksida lår är spänd med låg last.",
+  "source_exercise_id": "Good_Morning",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

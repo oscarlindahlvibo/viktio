@@ -1,0 +1,36 @@
+{
+  "slug": "latsdrag-neutralt",
+  "name": "Latsdrag med neutralt grepp",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Breda ryggmuskeln"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Rombmusklerna"
+  ],
+  "equipment": [
+    "Kabelmaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Handflatorna möts runt ett smalt handtag i ett drag mot övre bröstet.",
+  "instructions": [
+    "Fäst ett neutralt handtag och placera låren under dynan.",
+    "För armbågarna ned längs sidorna och dra handtaget till brösthöjd.",
+    "Släpp upp handtaget med en lugn rörelse."
+  ],
+  "common_mistakes": [
+    "Överkroppen lutas långt bak så draget blir en rodd.",
+    "Handlederna böjs på slutet."
+  ],
+  "easier_variant": "Sänk motståndet och behåll armbågarna nära sidorna.",
+  "harder_variant": "slug:chins-assisterade",
+  "source_exercise_id": "Close-Grip_Front_Lat_Pulldown",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

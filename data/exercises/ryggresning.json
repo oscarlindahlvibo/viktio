@@ -1,0 +1,36 @@
+{
+  "slug": "ryggresning",
+  "name": "Ryggresning",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Ryggsträckare",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Baksida lår"
+  ],
+  "equipment": [
+    "Ryggresningsbänk"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Ryggsträckare och säte arbetar när du fäller och reser överkroppen kring höften.",
+  "instructions": [
+    "Ställ dynan under höftvecket och förankra fötterna.",
+    "Fäll överkroppen framåt från höfterna.",
+    "Res dig tills bröstkorg och ben ligger ungefär i linje."
+  ],
+  "common_mistakes": [
+    "Dynan hamnar över höftvecket och låser höften.",
+    "Rörelsen fortsätter förbi rak kropp i toppen."
+  ],
+  "easier_variant": "slug:hoftfallning",
+  "harder_variant": "Håll en lätt viktskiva nära bröstet.",
+  "source_exercise_id": "Hyperextensions_Back_Extensions",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

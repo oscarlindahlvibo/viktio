@@ -1,0 +1,37 @@
+{
+  "slug": "hoftfallning",
+  "name": "Höftfällning",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Baksida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Ryggsträckare",
+    "Bål"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Höften förs bakåt för att öva rörelsen som används i rumänska marklyft.",
+  "instructions": [
+    "Stå med mjuka knän och händerna på höftvecken.",
+    "För höften bakåt medan bröstet följer fram.",
+    "Tryck golvet ifrån dig och återgå till stående."
+  ],
+  "common_mistakes": [
+    "Knäna böjs som i en knäböj.",
+    "Blicken lyfts så att nacken översträcks."
+  ],
+  "easier_variant": "Stå nära en vägg och nudda den med sätet.",
+  "harder_variant": "slug:rumansk-marklyft",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

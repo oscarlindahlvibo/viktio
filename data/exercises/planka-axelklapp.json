@@ -1,0 +1,36 @@
+{
+  "slug": "planka-axelklapp",
+  "name": "Planka med axelklapp",
+  "category": "core",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Sneda magmuskler"
+  ],
+  "secondary_muscles": [
+    "Djupa magmuskler",
+    "Säte"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 2.8,
+  "met_code": "02024",
+  "description": "En hand lämnar golvet i taget medan bålen håller höfterna stilla.",
+  "instructions": [
+    "Stå i hög planka med fötterna lite bredare än höfterna.",
+    "Lyft ena handen och nudda motsatt axel.",
+    "Sätt tillbaka handen lugnt och byt sida."
+  ],
+  "common_mistakes": [
+    "Höfterna svänger från sida till sida.",
+    "Handen slår i golvet på vägen tillbaka."
+  ],
+  "easier_variant": "Sätt händerna på en hög stabil bänk.",
+  "harder_variant": "Flytta fötterna närmare varandra.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

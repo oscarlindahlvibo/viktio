@@ -1,0 +1,36 @@
+{
+  "slug": "brostpress-maskin",
+  "name": "Bröstpress i maskin",
+  "category": "strength",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Bröst"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Styrkemaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Bröstet pressar handtagen framåt i en styrd bana.",
+  "instructions": [
+    "Ställ in sitsen så att handtagen möter mitten av bröstet.",
+    "Sätt fötterna stadigt och pressa handtagen framåt.",
+    "För tillbaka handtagen tills du når ett bekvämt bröstdjup."
+  ],
+  "common_mistakes": [
+    "Axlarna åker uppåt i pressen.",
+    "Handlederna böjs bak när du trycker."
+  ],
+  "easier_variant": "Minska vikten och flytta startläget lite framåt.",
+  "harder_variant": "slug:hantelpress",
+  "source_exercise_id": "Machine_Bench_Press",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

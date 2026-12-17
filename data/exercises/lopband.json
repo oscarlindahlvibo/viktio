@@ -1,0 +1,38 @@
+{
+  "slug": "lopband",
+  "name": "Löpning på löpband",
+  "category": "cardio",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte",
+    "Vader"
+  ],
+  "secondary_muscles": [
+    "Baksida lår",
+    "Höftböjare"
+  ],
+  "equipment": [
+    "Löpband"
+  ],
+  "location": "gym",
+  "level": "intermediate",
+  "met": 8.5,
+  "met_code": "12030",
+  "description": "Löpbandet håller farten jämn så att du kan hitta en stadig stegrytm.",
+  "instructions": [
+    "Fäst säkerhetsklämman och starta bandet i gångfart.",
+    "Höj farten i små steg tills du joggar bekvämt.",
+    "Sänk till gång och stoppa bandet innan du kliver av."
+  ],
+  "common_mistakes": [
+    "Du kliver upp när bandet redan går fort.",
+    "Händerna stannar på räckena vid löpfart."
+  ],
+  "easier_variant": "slug:gang-jogg",
+  "harder_variant": "Lägg till en liten lutning och justera farten vid behov.",
+  "source_exercise_id": "Running_Treadmill",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

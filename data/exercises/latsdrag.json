@@ -1,0 +1,36 @@
+{
+  "slug": "latsdrag",
+  "name": "Latsdrag",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Breda ryggmuskeln"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Rombmusklerna"
+  ],
+  "equipment": [
+    "Kabelmaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Ett drag uppifrån belastar breda ryggmuskeln och armbågsböjarna.",
+  "instructions": [
+    "Sätt låren under dynan och greppa stången något bredare än axlarna.",
+    "Dra armbågarna nedåt tills stången är vid övre bröstet.",
+    "Låt armarna sträckas kontrollerat med en liten bakåtlutning."
+  ],
+  "common_mistakes": [
+    "Stången dras ned bakom huvudet.",
+    "Hela överkroppen gungar bakåt."
+  ],
+  "easier_variant": "slug:latsdrag-neutralt",
+  "harder_variant": "slug:pullups",
+  "source_exercise_id": "Wide-Grip_Lat_Pulldown",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

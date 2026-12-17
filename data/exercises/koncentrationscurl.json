@@ -1,0 +1,37 @@
+{
+  "slug": "koncentrationscurl",
+  "name": "Koncentrationscurl",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Biceps",
+    "Överarmsmuskeln"
+  ],
+  "secondary_muscles": [
+    "Underarmens böjmuskler"
+  ],
+  "equipment": [
+    "Hantlar",
+    "Bänk"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Insidan av låret ger överarmen stöd när armbågen böjs.",
+  "instructions": [
+    "Sitt med fötterna brett och luta dig lite fram.",
+    "Stöd överarmen mot lårets insida och lyft hanteln i en båge.",
+    "Sänk tills armen är lång och byt hand."
+  ],
+  "common_mistakes": [
+    "Armbågen glider bort från låret.",
+    "Hanteln vrids upp med handleden."
+  ],
+  "easier_variant": "Använd lättare hantel och håll den fria handen på andra låret.",
+  "harder_variant": "Pausa med böjd armbåge innan sänkningen.",
+  "source_exercise_id": "Concentration_Curls",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

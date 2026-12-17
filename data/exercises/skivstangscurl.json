@@ -1,0 +1,36 @@
+{
+  "slug": "skivstangscurl",
+  "name": "Skivstångscurl",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Biceps",
+    "Överarmsmuskeln"
+  ],
+  "secondary_muscles": [
+    "Underarmens böjmuskler"
+  ],
+  "equipment": [
+    "Skivstång"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En rak stång ger båda armbågsböjarna samma belastning.",
+  "instructions": [
+    "Greppa ungefär axelbrett med handflatorna framåt.",
+    "Lyft stången genom att böja armbågarna.",
+    "Sänk med överarmarna kvar intill kroppen."
+  ],
+  "common_mistakes": [
+    "Knä och höft ger stången fart.",
+    "Axlarna åker fram i toppläget."
+  ],
+  "easier_variant": "slug:bicepscurl",
+  "harder_variant": "Förläng sänkningen utan att höja vikten.",
+  "source_exercise_id": "Barbell_Curl",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

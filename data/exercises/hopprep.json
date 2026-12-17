@@ -1,0 +1,35 @@
+{
+  "slug": "hopprep",
+  "name": "Hopprep",
+  "category": "hiit",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Vader"
+  ],
+  "secondary_muscles": [
+    "Fotens små muskler"
+  ],
+  "equipment": [
+    "Hopprep"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 11.8,
+  "met_code": "15551",
+  "description": "Små spänstiga hopp koordineras med att repet passerar under fötterna.",
+  "instructions": [
+    "Börja med repet bakom kroppen och armbågarna nära sidorna.",
+    "Snurra med handlederna och lyft fötterna precis när repet når dem.",
+    "Landa mjukt och behåll en jämn hopp- och reprytm."
+  ],
+  "common_mistakes": [
+    "Höga hopp gör rytmen svår att hålla.",
+    "Armarna gör stora cirklar och förkortar repet."
+  ],
+  "easier_variant": "Öva små rytmiska hopp utan rep.",
+  "harder_variant": "Växla landningsfot mellan hoppen.",
+  "source_exercise_id": "Rope_Jumping",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

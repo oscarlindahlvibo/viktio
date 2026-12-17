@@ -1,0 +1,36 @@
+{
+  "slug": "hammercurl",
+  "name": "Hammercurl",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Biceps",
+    "Överarmsmuskeln"
+  ],
+  "secondary_muscles": [
+    "Underarmens böjmuskler"
+  ],
+  "equipment": [
+    "Hantlar"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Hantlarna lyfts med tummarna uppåt och belastar armbågsböjarna.",
+  "instructions": [
+    "Stå med handflatorna inåt mot låren.",
+    "Böj armbågarna medan tummarna fortsätter peka uppåt.",
+    "Sänk utan att vrida greppet."
+  ],
+  "common_mistakes": [
+    "Överarmarna förs långt fram.",
+    "Överkroppen svänger för att starta rörelsen."
+  ],
+  "easier_variant": "Gör ett lyft i taget sittande.",
+  "harder_variant": "slug:bicepscurl-lutande",
+  "source_exercise_id": "Hammer_Curls",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

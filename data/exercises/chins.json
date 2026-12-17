@@ -1,0 +1,36 @@
+{
+  "slug": "chins",
+  "name": "Chins",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Breda ryggmuskeln"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Rombmusklerna"
+  ],
+  "equipment": [
+    "Räcke"
+  ],
+  "location": "both",
+  "level": "advanced",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Med handflatorna mot kroppen drar du hakan mot räcket.",
+  "instructions": [
+    "Greppa räcket ungefär axelbrett med handflatorna mot dig.",
+    "Böj armbågarna och för bröstet mot räcket.",
+    "Sänk lugnt tills armarna är långa."
+  ],
+  "common_mistakes": [
+    "Benen sparkas fram för att få fart.",
+    "Halsen sträcks upp för att nå över räcket."
+  ],
+  "easier_variant": "slug:chins-assisterade",
+  "harder_variant": "Använd viktbälte först när du kan hålla samma rörelse under hela setet.",
+  "source_exercise_id": "Chin-Up",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

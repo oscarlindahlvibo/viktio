@@ -1,0 +1,36 @@
+{
+  "slug": "omvanda-flyes",
+  "name": "Omvända hantelflyes",
+  "category": "strength",
+  "muscle_group": "Axlar",
+  "primary_muscles": [
+    "Bakre axlar"
+  ],
+  "secondary_muscles": [
+    "Kappmuskeln",
+    "Rombmusklerna"
+  ],
+  "equipment": [
+    "Hantlar"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Bakre axeln för överarmarna utåt när överkroppen är framåtfälld.",
+  "instructions": [
+    "Fäll i höften med hantlarna hängande under axlarna.",
+    "Håll armbågarna mjuka och för armarna ut åt sidorna.",
+    "Sänk i samma bana utan att gunga i höften."
+  ],
+  "common_mistakes": [
+    "Skuldrorna rycks upp till öronen.",
+    "Armbågarna böjs så mycket att rörelsen blir en rodd."
+  ],
+  "easier_variant": "Luta bröstet mot en bänk och använd lätta hantlar.",
+  "harder_variant": "slug:omvand-pec-deck",
+  "source_exercise_id": "Reverse_Flyes",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

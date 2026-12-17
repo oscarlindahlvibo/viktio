@@ -1,5 +1,6 @@
 import { ProactiveCoach } from '@/components/coach/coach-card';
 import { useRef, useState } from 'react';
+import { Info } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { useAuth } from '@/components/providers/auth-provider';
@@ -10,6 +11,8 @@ import { starterWalkMinutes, starterWeek, STARTER_KEY, STARTER_STRENGTH } from '
 import { supabase } from '@/lib/supabase/client';
 import type { SessionPayload } from '@/lib/training';
 import { useActiveProgram } from './program-tab';
+import { ExerciseDetail, useExercises } from './exercise-library';
+import type { CatalogExercise } from '@/lib/exercises';
 
 type Receipt = { id: string; minutes: number; kcal: number | null };
 const SEATED = 'Sittande rörelse';
@@ -18,6 +21,8 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
   const { profile } = useAuth();
   const router = useRouter();
   const { starter, loading, failed } = useActiveProgram();
+  const { exercises } = useExercises();
+  const [info, setInfo] = useState<CatalogExercise | null>(null);
   const today = toLocalDate();
   const state = starter ? starterWeek(starter, today) : null;
   const draftKey = `viktio.training.starter:${userId}:${day}`;
@@ -125,10 +130,22 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
   );
 
   const walkRange = starterWalkMinutes(state, easier);
+  const infoButton = (slug: string) => {
+    const exercise = exercises?.find((item) => item.slug === slug);
+    return exercise && (
+      <button type="button" className="grid size-11 shrink-0 place-items-center rounded-lg text-brand hover:bg-muted"
+        aria-label={`Instruktioner för ${exercise.name}`} onClick={() => setInfo(exercise)}>
+        <Info className="size-4" aria-hidden />
+      </button>
+    );
+  };
   return (
     <main className="mx-auto max-w-xl space-y-4 px-4 pb-24 pt-8">
       <p className="text-sm text-muted-foreground">Kom igång · vecka {state.week + 1}</p>
-      <h1 className="text-2xl font-semibold tracking-tight">{name}</h1>
+      <div className="flex items-center justify-between gap-2">
+        <h1 className="text-2xl font-semibold tracking-tight">{name}</h1>
+        {walk && !seated && !pain && infoButton('promenad')}
+      </div>
       <div className="sticky top-0 z-10 flex flex-wrap gap-2 bg-background py-2">
         <Button variant="outline" className="min-h-11" onClick={leave}>Avsluta</Button>
         <Button variant="outline" className="min-h-11" aria-pressed={easier} onClick={() => setEasy(true)}>
@@ -163,6 +180,7 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
               {STARTER_STRENGTH.map(({ name: exerciseName, slug, easy }) => (
                 <fieldset key={slug} className="min-w-0 space-y-2 rounded-3xl bg-card p-4 text-card-foreground shadow-card">
                   <legend className="px-1 text-sm font-medium">{exerciseName}</legend>
+                  <div className="flex justify-end">{infoButton(slug)}</div>
                   {easier && <p className="text-sm text-muted-foreground">{easy}</p>}
                   {(easier || state.strengthSets === 1 ? [1] : [1, 2]).map((set) => (
                     <label className="block text-sm" key={set}>{set === 1 ? 'Repetitioner' : 'Repetitioner i ett frivilligt extra set'}
@@ -180,6 +198,7 @@ export function StarterSession({ userId, day }: { userId: string; day: number })
           <Button className="min-h-11" disabled={!canSave} onClick={save}>Spara och avsluta</Button>
         </>
       )}
+      {info && <ExerciseDetail exercise={info} exercises={exercises ?? []} onClose={() => setInfo(null)} />}
     </main>
   );
 }

@@ -1,0 +1,38 @@
+{
+  "slug": "goblet-squat",
+  "name": "Goblet squat",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Insida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Hantlar",
+    "Kettlebell"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En vikt nära bröstet ger motstånd och motvikt i knäböjen.",
+  "instructions": [
+    "Håll en hantel eller kettlebell nära bröstbenet.",
+    "Böj knä och höft medan tår och hälar behåller golvkontakt.",
+    "Pressa upp till stående och håll vikten nära kroppen."
+  ],
+  "common_mistakes": [
+    "Vikten sjunker ned till magen.",
+    "Armbågarna pressar knäna utåt i botten."
+  ],
+  "easier_variant": "slug:knaboj",
+  "harder_variant": "slug:frontboj",
+  "source_exercise_id": "Goblet_Squat",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

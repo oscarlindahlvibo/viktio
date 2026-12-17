@@ -1,0 +1,36 @@
+{
+  "slug": "pec-deck",
+  "name": "Pec deck",
+  "category": "strength",
+  "muscle_group": "Bröst",
+  "primary_muscles": [
+    "Bröst"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Främre axlar"
+  ],
+  "equipment": [
+    "Styrkemaskin"
+  ],
+  "location": "gym",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Maskinen ger motstånd när överarmarna förs ihop framför bröstet.",
+  "instructions": [
+    "Ställ in sätet så att axlarna hamnar strax över armstöden.",
+    "För ihop handtagen eller dynorna framför kroppen.",
+    "Bromsa på vägen ut och stanna vid mild sträckning."
+  ],
+  "common_mistakes": [
+    "Armarna förs bak förbi vad axlarna klarar bekvämt.",
+    "Huvudet skjuts fram när armarna möts."
+  ],
+  "easier_variant": "Börja med mindre utslag och lägre last.",
+  "harder_variant": "slug:kabelflyes",
+  "source_exercise_id": "Butterfly",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

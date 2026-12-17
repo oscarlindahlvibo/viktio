@@ -1,0 +1,36 @@
+{
+  "slug": "hoftlyft",
+  "name": "Höftlyft",
+  "category": "strength",
+  "muscle_group": "Säte",
+  "primary_muscles": [
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Baksida lår",
+    "Bål"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3,
+  "met_code": "02056",
+  "description": "I höftlyftet arbetar sätet när bäckenet lyfts från golvet.",
+  "instructions": [
+    "Ligg på rygg med böjda ben och fötterna i golvet.",
+    "Pressa ned fötterna och lyft höften.",
+    "Stanna när höfter och lår ligger i linje med bålen och sänk lugnt."
+  ],
+  "common_mistakes": [
+    "Rörelsen tas ut i ländryggen.",
+    "Fötterna hamnar så långt ut att övningen mest känns i låren."
+  ],
+  "easier_variant": "Lyft höften en kortare sträcka.",
+  "harder_variant": "slug:hoftlyft-ett-ben",
+  "source_exercise_id": "Butt_Lift_Bridge",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

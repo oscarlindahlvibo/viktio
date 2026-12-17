@@ -1,0 +1,38 @@
+{
+  "slug": "hampelmannen",
+  "name": "Hampelmannen",
+  "category": "hiit",
+  "muscle_group": "Helkropp",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte",
+    "Vader"
+  ],
+  "secondary_muscles": [
+    "Axlar",
+    "Bål"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 7.5,
+  "met_code": "02020",
+  "description": "Små hopp samordnas med att armarna förs ut och upp.",
+  "instructions": [
+    "Börja upprätt med fötterna ihop och armarna längs sidorna.",
+    "Hoppa ut med fötterna och för armarna upp i en båge.",
+    "Hoppa tillbaka till mitten och landa mjukt."
+  ],
+  "common_mistakes": [
+    "Landningen blir tung och stel.",
+    "Armarnas rörelse tvingas förbi bekväm höjd."
+  ],
+  "easier_variant": "Kliv ut åt sidan med en fot i taget.",
+  "harder_variant": "Behåll mjuka landningar i ett något snabbare tempo.",
+  "source_exercise_id": "Jumping_Jacks",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

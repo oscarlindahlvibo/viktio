@@ -42,6 +42,10 @@ try {
     CREATE ROLE service_role;
     CREATE SCHEMA auth;
     CREATE SCHEMA extensions;
+    CREATE SCHEMA storage;
+    CREATE TABLE storage.buckets (id text PRIMARY KEY, name text NOT NULL, public boolean NOT NULL);
+    CREATE TABLE storage.objects (bucket_id text NOT NULL REFERENCES storage.buckets(id), name text NOT NULL);
+    ALTER TABLE storage.objects ENABLE ROW LEVEL SECURITY;
     CREATE TABLE auth.users (id uuid PRIMARY KEY);
     CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE
       AS $$ SELECT nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;

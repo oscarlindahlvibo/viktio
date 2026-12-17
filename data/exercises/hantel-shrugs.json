@@ -1,0 +1,36 @@
+{
+  "slug": "hantel-shrugs",
+  "name": "Shrugs med hantlar",
+  "category": "strength",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Kappmuskeln"
+  ],
+  "secondary_muscles": [
+    "Skulderbladshöjaren",
+    "Underarmens böjmuskler"
+  ],
+  "equipment": [
+    "Hantlar"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "Övre delen av kappmuskeln lyfter skuldrorna mot öronen.",
+  "instructions": [
+    "Håll hantlarna på sidorna med raka armar.",
+    "För axlarna rakt uppåt och stanna till.",
+    "Sänk dem långsamt till ett avslappnat läge."
+  ],
+  "common_mistakes": [
+    "Axlarna rullas runt under lasten.",
+    "Armbågarna böjs för att få upp hantlarna."
+  ],
+  "easier_variant": "Använd lättare hantlar i ett mindre rörelseutslag.",
+  "harder_variant": "Pausa en sekund i toppläget.",
+  "source_exercise_id": "Dumbbell_Shrug",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

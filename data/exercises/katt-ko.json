@@ -1,0 +1,35 @@
+{
+  "slug": "katt-ko",
+  "name": "Katt och ko",
+  "category": "mobility",
+  "muscle_group": "Rygg",
+  "primary_muscles": [
+    "Ryggsträckare"
+  ],
+  "secondary_muscles": [
+    "Raka magmuskeln"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": null,
+  "met_code": null,
+  "description": "Ryggen rör sig mellan en rundad och en lätt sträckt position på alla fyra.",
+  "instructions": [
+    "Sätt händer under axlar och knän under höfter.",
+    "Andas ut och runda ryggen mjukt från bäckenet mot nacken.",
+    "Andas in och vinkla bäckenet åt andra hållet till en bekväm svank."
+  ],
+  "common_mistakes": [
+    "Rörelsen sker bara i nacken.",
+    "Armbågarna böjs för att skapa större rörelse."
+  ],
+  "easier_variant": "Gör små bäckentippningar sittande.",
+  "harder_variant": "Sakta ned och låt rörelsen passera en ryggdel i taget.",
+  "source_exercise_id": "Cat_Stretch",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

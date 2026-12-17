@@ -1,0 +1,36 @@
+{
+  "slug": "omvand-crunch",
+  "name": "Omvänd crunch",
+  "category": "core",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Raka magmuskeln",
+    "Djupa magmuskler"
+  ],
+  "secondary_muscles": [
+    "Sneda magmuskler"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 2.8,
+  "met_code": "02024",
+  "description": "Bäckenet rullar upp mot bröstkorgen med böjda knän.",
+  "instructions": [
+    "Ligg på rygg med låren uppåt och knäna böjda.",
+    "Tippa bäckenet så svanskotan lättar från golvet.",
+    "Sänk tills bäckenet vilar och behåll knävinkeln."
+  ],
+  "common_mistakes": [
+    "Benen pendlar för att skapa fart.",
+    "Höfterna släpps ned tvärt mellan repetitionerna."
+  ],
+  "easier_variant": "slug:dead-bug",
+  "harder_variant": "slug:knalyft-hangande",
+  "source_exercise_id": "Reverse_Crunch",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

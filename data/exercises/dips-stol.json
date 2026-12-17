@@ -1,0 +1,36 @@
+{
+  "slug": "dips-stol",
+  "name": "Dips mot stol",
+  "category": "strength",
+  "muscle_group": "Armar",
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Främre axlar",
+    "Bröst"
+  ],
+  "equipment": [
+    "Bänk eller stol"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 3,
+  "met_code": "02056",
+  "description": "Sittande dips belastar triceps när du pressar upp från en stabil kant.",
+  "instructions": [
+    "Ställ en stadig stol mot väggen och greppa framkanten.",
+    "Flytta sätet strax framför kanten med fötterna i golvet.",
+    "Böj armbågarna bakåt till ett bekvämt djup och pressa upp."
+  ],
+  "common_mistakes": [
+    "Stolen kan glida när vikten flyttas.",
+    "Axlarna pressas långt ned i bottenläget."
+  ],
+  "easier_variant": "Böj knäna och flytta fötterna närmare stolen.",
+  "harder_variant": "slug:dips",
+  "source_exercise_id": "Bench_Dips",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

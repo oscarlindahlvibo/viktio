@@ -1,0 +1,37 @@
+{
+  "slug": "suitcase-carry",
+  "name": "Ensidig bärgång",
+  "category": "core",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Sneda magmuskler"
+  ],
+  "secondary_muscles": [
+    "Djupa magmuskler",
+    "Säte"
+  ],
+  "equipment": [
+    "Hantlar",
+    "Kettlebell"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": null,
+  "met_code": null,
+  "description": "En vikt på ena sidan utmanar bålen att hålla dig upprätt när du går.",
+  "instructions": [
+    "Lyft en hantel eller kettlebell på ena sidan.",
+    "Gå med jämna steg och håll höfter och skuldror i nivå.",
+    "Ställ ned vikten innan greppet släpper och byt sida."
+  ],
+  "common_mistakes": [
+    "Kroppen lutar bort från vikten.",
+    "Vikten stöds mot låret under gången."
+  ],
+  "easier_variant": "slug:farmer-walk",
+  "harder_variant": "Gå något längre med samma upprätta hållning.",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

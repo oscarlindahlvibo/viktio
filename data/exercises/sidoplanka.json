@@ -1,0 +1,36 @@
+{
+  "slug": "sidoplanka",
+  "name": "Sidoplanka",
+  "category": "core",
+  "muscle_group": "Bål",
+  "primary_muscles": [
+    "Sneda magmuskler"
+  ],
+  "secondary_muscles": [
+    "Djupa magmuskler",
+    "Säte"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "both",
+  "level": "intermediate",
+  "met": 2.8,
+  "met_code": "02024",
+  "description": "Sidoplankan låter bålens sida hålla bäckenet uppe.",
+  "instructions": [
+    "Placera underarmen i golvet med armbågen under axeln.",
+    "Lägg fötterna ovanpå eller strax framför varandra och lyft höften.",
+    "Håll axlar och höfter staplade innan du byter sida."
+  ],
+  "common_mistakes": [
+    "Höften roterar mot golvet.",
+    "Axeln sjunker ihop över stödarmen."
+  ],
+  "easier_variant": "Böj knäna och använd det undre knät som stöd.",
+  "harder_variant": "Lyft det övre benet och behåll bäckenets position.",
+  "source_exercise_id": "Side_Bridge",
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

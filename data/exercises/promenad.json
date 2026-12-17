@@ -1,0 +1,38 @@
+{
+  "slug": "promenad",
+  "name": "Promenad",
+  "category": "cardio",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Framsida lår",
+    "Säte",
+    "Vader"
+  ],
+  "secondary_muscles": [
+    "Baksida lår",
+    "Höftböjare"
+  ],
+  "equipment": [
+    "Ingen utrustning"
+  ],
+  "location": "outdoors",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "17160",
+  "description": "En promenad ger jämn rörelse i ett tempo du väljer själv.",
+  "instructions": [
+    "Välj ett underlag där du känner dig stadig.",
+    "Börja lugnt och låt armarna röra sig naturligt vid sidan.",
+    "Öka farten gradvis till en takt som känns bekväm."
+  ],
+  "common_mistakes": [
+    "För långa steg gör gången ryckig.",
+    "Tempot höjs tvärt i början."
+  ],
+  "easier_variant": "Välj en plan och kort sträcka.",
+  "harder_variant": "slug:promenad-backe",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "kettlebell-marklyft",
+  "name": "Marklyft med kettlebell",
+  "category": "strength",
+  "muscle_group": "Ben och säte",
+  "primary_muscles": [
+    "Baksida lår",
+    "Säte"
+  ],
+  "secondary_muscles": [
+    "Ryggsträckare",
+    "Bål"
+  ],
+  "equipment": [
+    "Kettlebell"
+  ],
+  "location": "both",
+  "level": "beginner",
+  "met": 3.5,
+  "met_code": "02054",
+  "description": "En kettlebell mellan fötterna ger ett kompakt grepp för att öva marklyft.",
+  "instructions": [
+    "Ställ vikten mellan fötterna och fäll i höften för att greppa den.",
+    "Spänn bålen och pressa ned fötterna till upprätt stående.",
+    "Fäll i höften igen och ställ ner vikten mitt mellan fötterna."
+  ],
+  "common_mistakes": [
+    "Vikten hamnar långt framför foten.",
+    "Armarna böjs i stället för att hänga långa."
+  ],
+  "easier_variant": "Placera vikten på en låg stadig förhöjning.",
+  "harder_variant": "slug:marklyft",
+  "source_exercise_id": null,
+  "images": [],
+  "image_source": null,
+  "image_license": null
+}
