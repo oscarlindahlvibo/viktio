@@ -3,7 +3,7 @@ import { shiftLocalDate, toLocalDate } from '@/lib/dates';
 import type { DatedValue } from './weight';
 
 export type FoodDay = { logged_at: string; points: number | null };
-export type Checkin = { date: string; steps: number | null };
+export type Checkin = { date: string; steps: number | null; sleep_hours?: number | null };
 export type Activity = { id: string; logged_at: string; duration_min: number; source: string | null; activity: string };
 export type Training = { started_at: string; activity_log_id: string | null; duration_min: number | null; active_seconds: number | null };
 export type Outdoor = { id: string; started_at: string; moving_seconds: number; distance_m: number };

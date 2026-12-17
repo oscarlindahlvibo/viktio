@@ -20,14 +20,15 @@ import { measureKinds, measurementHistory } from '@/lib/progress/measurements';
 import { parsePositiveDecimal } from '@/lib/progress/number';
 import { forecastWeightGoal, weightGoalProgress } from '@/lib/progress/weight';
 import { GOAL_BLOCK_TEXT, goalPolicy, positiveNumber } from '@/lib/safety';
+import { exportWeightToHealth } from '@/lib/health/export';
 import { supabase } from '@/lib/supabase/client';
 
-export default function ProgressPage({ sleepByDay }: { sleepByDay?: SleepByDay }) {
+export default function ProgressPage() {
   const { user } = useAuth();
-  return user && <ProgressView key={user.id} userId={user.id} sleepByDay={sleepByDay} />;
+  return user && <ProgressView key={user.id} userId={user.id} />;
 }
 
-function ProgressView({ userId, sleepByDay }: { userId: string; sleepByDay?: SleepByDay }) {
+function ProgressView({ userId }: { userId: string }) {
   const { profile, refreshProfile } = useAuth();
   const { pointsPaused } = usePointsPause();
   const [data, setData] = useState<ProgressData | null>(null);
@@ -64,7 +65,10 @@ function ProgressView({ userId, sleepByDay }: { userId: string; sleepByDay?: Sle
       ...history.flatMap(({ series }) => series.map(({ date }) => date)),
     ]);
     const activeDates = [...loggedDates, ...[...steps].filter(([, count]) => count > 0).map(([date]) => date)];
-    return { history, weights, movement, steps, loggedDates, streak: progressStreak(today, activeDates) };
+    const sleepByDay: SleepByDay = Object.fromEntries(data.checkins
+      .filter(({ sleep_hours }) => positiveNumber(sleep_hours))
+      .map(({ date, sleep_hours }) => [date, Math.round(Number(sleep_hours) * 60)]));
+    return { history, weights, movement, steps, sleepByDay, loggedDates, streak: progressStreak(today, activeDates) };
   }, [data, today]);
 
   function reload() {
@@ -96,11 +100,12 @@ function ProgressView({ userId, sleepByDay }: { userId: string; sleepByDay?: Sle
     const waist = parsePositiveDecimal(form.get('waist'), 500);
     if (weight == null) throw new Error('Ange en giltig vikt i kg.');
     if (String(form.get('waist') ?? '').trim() && waist == null) throw new Error('Ange ett midjemått över 0 och högst 500 cm.');
-    const { error } = await supabase.from('weight_entries').insert({
+    const { data: saved, error } = await supabase.from('weight_entries').insert({
       user_id: userId, weight_kg: weight, waist_cm: waist, note: String(form.get('note') ?? '').trim() || null,
-    });
+    }).select('logged_at').single();
     if (error) throw new Error('Kunde inte spara vikten. Försök igen.');
     reload();
+    void exportWeightToHealth({ userId, weightKg: weight, loggedAt: saved.logged_at });
     try {
       await updateWeightAndGoals(userId, weight);
       await refreshProfile();
@@ -197,7 +202,7 @@ function ProgressView({ userId, sleepByDay }: { userId: string; sleepByDay?: Sle
           }
         />
         <WeeklySummary today={today} food={data.food} movement={summary.movement} loggedDates={summary.loggedDates}
-          steps={summary.steps} pointsPaused={!showWeightGoals} sleepByDay={sleepByDay} />
+          steps={summary.steps} pointsPaused={!showWeightGoals} sleepByDay={summary.sleepByDay} />
         <MilestoneCard streak={summary.streak} milestones={progressMilestones(summary.weights, start, summary.movement)} pointsPaused={!showWeightGoals} />
         {data.weights.length > 0 && (
           <details className={card}>

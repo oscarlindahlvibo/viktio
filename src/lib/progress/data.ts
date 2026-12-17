@@ -21,7 +21,7 @@ export async function loadProgressData(userId: string, signal: AbortSignal) {
     rows<BodyMeasurement>('body_measurements', 'kind,value_cm,logged_at'),
     rows<LegacyMeasurement>('measurements', 'logged_at,waist_cm,hip_cm,chest_cm,arm_cm,thigh_cm'),
     rows<FoodDay>('food_log', 'logged_at,points'),
-    rows<Checkin>('daily_checkins', 'date,steps'),
+    rows<Checkin>('daily_checkins', 'date,steps,sleep_hours'),
     rows<Activity>('activity_log', 'id,logged_at,duration_min,source,activity'),
     rows<Training>('training_sessions', 'started_at,activity_log_id,duration_min,active_seconds', true),
     rows<Outdoor>('outdoor_sessions', 'id,started_at,moving_seconds,distance_m'),

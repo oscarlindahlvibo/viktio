@@ -1,9 +1,9 @@
 import { describe, expect, it, vi } from 'vitest';
 
-const { from, available, samples } = vi.hoisted(() => ({ from: vi.fn(), available: vi.fn(), samples: vi.fn() }));
-vi.mock('@/lib/supabase/client', () => ({ supabase: { from } }));
+const { from, rpc, available, samples } = vi.hoisted(() => ({ from: vi.fn(), rpc: vi.fn(), available: vi.fn(), samples: vi.fn() }));
+vi.mock('@/lib/supabase/client', () => ({ supabase: { from, rpc } }));
 vi.mock('@capgo/capacitor-health', () => ({ Health: { isAvailable: available, readSamples: samples } }));
-vi.mock('@capacitor/core', () => ({ Capacitor: { isNativePlatform: () => true } }));
+vi.mock('@capacitor/core', () => ({ Capacitor: { isNativePlatform: () => true, getPlatform: () => 'ios' } }));
 
 const { stepKcal, STEP_BASELINE, syncHealth } = await import('../health-sync');
 
@@ -18,21 +18,20 @@ describe('stepKcal', () => {
   });
 });
 
-it('writes synced activity rows with zero bonus even when steps have an energy estimate', async () => {
-  const insert = vi.fn().mockResolvedValue({});
-  const upsert = vi.fn().mockResolvedValue({});
-  const filters = { eq: vi.fn().mockReturnThis(), in: vi.fn().mockResolvedValue({}) };
-  from.mockImplementation((table: string) => table === 'daily_checkins' ? { upsert } : {
-    insert, delete: () => filters,
-  });
+it('imports steps through one database call with zero bonus points', async () => {
+  rpc.mockImplementation((name: string) => Promise.resolve(name === 'health_session_windows' ? { data: [], error: null } : { data: 0, error: null }));
   available.mockResolvedValue({ available: true });
-  samples.mockResolvedValueOnce({ samples: [{ startDate: '2026-12-16T12:00:00Z', value: 11000 }] });
-  samples.mockResolvedValueOnce({ samples: [] });
-  vi.stubGlobal('localStorage', { getItem: () => '1', setItem: vi.fn() });
+  const end = new Date(Date.now() - 60_000);
+  const start = new Date(end.getTime() - 30 * 60_000);
+  samples.mockResolvedValueOnce({ samples: [{ startDate: start.toISOString(), endDate: end.toISOString(), value: 11000, unit: 'count', sourceId: 'com.apple.health' }] });
+  const store = new Map<string, string>([['viktio.health.preferences:owner', JSON.stringify({ steps: true })]]);
+  vi.stubGlobal('localStorage', { getItem: (key: string) => store.get(key) ?? null, setItem: (key: string, value: string) => store.set(key, value) });
   try {
-    expect(await syncHealth('owner', 75)).toEqual({ days: 1, weights: 0 });
-    expect(insert).toHaveBeenCalledWith([expect.objectContaining({ source: 'health_steps', bonus_points: 0, estimated_kcal: 200 })]);
-    expect(upsert).toHaveBeenCalledWith([expect.objectContaining({ steps: 11000 })], { onConflict: 'user_id,date' });
+    const result = await syncHealth('owner', 75);
+    expect(result).toMatchObject({ days: 1, missingPermission: false });
+    const save = rpc.mock.calls.find(([name]) => name === 'save_health_import');
+    expect(save?.[1].p_days).toEqual([expect.objectContaining({ steps: 11000 })]);
+    expect(JSON.stringify(save?.[1].p_days)).not.toMatch(/"bonus_points":[1-9]/);
   } finally {
     vi.unstubAllGlobals();
   }
