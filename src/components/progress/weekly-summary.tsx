@@ -57,7 +57,7 @@ export function WeeklySummary({ today, food, loggedDates, movement, steps, point
         <div>
           <p className="text-sm font-semibold">Sömn</p>
           {week.sleepMinutes == null
-            ? <Link href="/app/profil" className="inline-flex min-h-8 items-center text-xs text-muted-foreground underline underline-offset-2">Koppla Apple Hälsa för sömn</Link>
+            ? <Link href="/app/livsstil" className="inline-flex min-h-8 items-center text-xs text-muted-foreground underline underline-offset-2">Logga sömn i din dagliga incheckning</Link>
             : <p className="text-xs text-muted-foreground">{Math.floor(week.sleepMinutes / 60)} tim {week.sleepMinutes % 60} min i snitt per natt</p>}
         </div>
       </div>
