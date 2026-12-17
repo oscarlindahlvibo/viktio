@@ -2,7 +2,7 @@ import { BrandLogo } from '@/components/brand/brand-logo';
 
 import { readLogContext, withLogContext } from '@/lib/log-context';
 import { Link, usePathname, useSearchParams } from '@/lib/navigation';
-import { Home, UtensilsCrossed, BookOpen, CalendarDays, Dumbbell, TrendingUp } from 'lucide-react';
+import { Home, UtensilsCrossed, BookOpen, CalendarDays, Dumbbell, ChartNoAxesCombined } from 'lucide-react';
 import { useAuth } from '@/components/providers/auth-provider';
 import { useMealReminderListener } from '@/components/food/meal-reminder-listener';
 import { cn } from '@/lib/utils';
@@ -13,7 +13,7 @@ const NAV_ITEMS = [
   { href: '/app/plan', label: 'Veckoplan', icon: CalendarDays, wideOnly: true },
   { href: '/app/recept', label: 'Recept', icon: BookOpen },
   { href: '/app/traning', label: 'Träning', icon: Dumbbell },
-  { href: '/app/utveckling', label: 'Utveckling', icon: TrendingUp },
+  { href: '/app/utveckling', label: 'Framsteg', icon: ChartNoAxesCombined },
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {

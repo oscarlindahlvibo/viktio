@@ -64,6 +64,7 @@ export default function App() {
               <Route path="plan" element={<Plan />} />
               <Route path="coach" element={<Coach />} />
               <Route path="utveckling" element={<Utveckling />} />
+              <Route path="framsteg" element={<Utveckling />} />
               <Route path="livsstil" element={<Livsstil />} />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
