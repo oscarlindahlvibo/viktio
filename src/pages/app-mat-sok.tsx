@@ -7,7 +7,7 @@ import { usePointEngineConfig } from '@/hooks/use-daily-data';
 import { searchLocalFoods } from '@/lib/api';
 import { formatPoints } from '@/lib/points';
 import type { FoodCategory } from '@/lib/types';
-import { Search, ScanLine, X, Loader2, Star, BookOpen } from 'lucide-react';
+import { Search, ScanLine, X, Loader2, Star, BookOpen, PackagePlus } from 'lucide-react';
 import { Link } from '@/lib/navigation';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
@@ -153,6 +153,18 @@ export default function FoodSearchPage() {
                 <p className="text-xs text-muted-foreground">Hitta inspiration</p>
               </div>
             </Link>
+            <Link
+              href={withLogContext('/app/mat/skanna?manual=1', context)}
+              className="flex items-center gap-3 p-4 rounded-3xl bg-card shadow-card tap-scale sm:col-span-2"
+            >
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-category-nutrition-soft">
+                <PackagePlus className="h-5 w-5 stroke-[1.75] text-category-nutrition" />
+              </div>
+              <div>
+                <p className="font-semibold text-sm">Lägg till ny vara</p>
+                <p className="text-xs text-muted-foreground">Med bild, streckkod och näringsvärden. Delas med alla.</p>
+              </div>
+            </Link>
           </div>
 
           {/* Zero-point categories */}
@@ -195,17 +207,14 @@ export default function FoodSearchPage() {
                   {results.length ? 'Kunde inte söka i alla källor.' : 'Kunde inte söka efter livsmedel.'}
                 </p>
               )}
-              {results.length === 0 && (
-                <>
-                  {!searchFailed && <p className="mb-3 text-muted-foreground">Inga träffar för ”{searchTerm}”.</p>}
-                  <Button variant="outline" className="rounded-xl" onClick={() => {
-                    const params = new URLSearchParams({ manual: '1', name: searchTerm });
-                    router.push(withLogContext(`/app/mat/skanna?${params}`, context));
-                  }}>
-                    Lägg till mat manuellt
-                  </Button>
-                </>
-              )}
+              {results.length === 0 && !searchFailed && <p className="mb-3 text-muted-foreground">Inga träffar för ”{searchTerm}”.</p>}
+              <p className="mb-2 text-sm text-muted-foreground">{results.length ? 'Hittar du inte rätt vara?' : 'Lägg till den så hittar alla den nästa gång.'}</p>
+              <Button variant="outline" className="rounded-xl" onClick={() => {
+                const params = new URLSearchParams({ manual: '1', name: searchTerm });
+                router.push(withLogContext(`/app/mat/skanna?${params}`, context));
+              }}>
+                <PackagePlus className="mr-2 h-4 w-4" />Lägg till ny vara
+              </Button>
             </div>
           )}
         </div>
@@ -246,6 +255,7 @@ function FoodResultRow({ food, pointsPaused, onClick }: { food: LogFood; pointsP
         <p className="font-medium text-sm truncate">{food.name}</p>
         <div className="flex items-center gap-2 text-xs text-muted-foreground">
           {food.brand && <span className="truncate">{food.brand}</span>}
+          {food.status === 'user_created' && <span className="shrink-0 rounded-full bg-muted px-1.5 py-px text-[10px]">Tillagd av användare</span>}
           {food.package_size && <span>• {food.package_size}</span>}
         </div>
         <div className="flex items-center gap-2 mt-0.5">

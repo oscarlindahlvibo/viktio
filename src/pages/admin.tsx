@@ -9,6 +9,7 @@ import { toast } from 'sonner';
 import type { FoodStatus } from '@/lib/types';
 import { cn } from '@/lib/utils';
 import { Input } from '@/components/ui/input';
+import { Button } from '@/components/ui/button';
 
 const FOOD_STATUS_LABELS: Record<FoodStatus, string> = {
   imported: 'Importerad',
@@ -112,19 +113,27 @@ export default function AdminPage() {
 
 function FoodsAdmin() {
   const [foods, setFoods] = useState<
-    { id: string; name: string; brand: string | null; status: FoodStatus; zero_point: boolean; barcode: string | null }[]
+    { id: string; name: string; brand: string | null; status: FoodStatus; zero_point: boolean; barcode: string | null; image_url: string | null;
+      food_nutrition: { kcal: number | null; protein_g: number | null; carbohydrate_g: number | null; sugar_g: number | null; fat_g: number | null }[] }[]
   >([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState('');
+  const [review, setReview] = useState(false);
+
+  const verify = async (id: string) => {
+    const { error } = await supabase.rpc('verify_user_food', { p_food_id: id });
+    if (error) return toast.error('Kunde inte godkänna varan');
+    setFoods((current) => current.map((f) => f.id === id ? { ...f, status: 'verified' } : f));
+  };
 
   const loadFoods = async () => {
     setLoading(true);
-    const { data } = await supabase
+    let query = supabase
       .from('foods')
-      .select('id, name, brand, status, zero_point, barcode')
-      .ilike('name', `%${search}%`)
-      .order('created_at', { ascending: false })
-      .limit(50);
+      .select('id, name, brand, status, zero_point, barcode, image_url, food_nutrition(kcal, protein_g, carbohydrate_g, sugar_g, fat_g)')
+      .ilike('name', `%${search}%`);
+    if (review) query = query.eq('status', 'user_created');
+    const { data } = await query.order('created_at', { ascending: false }).limit(50);
     setFoods(data || []);
     setLoading(false);
   };
@@ -132,10 +141,14 @@ function FoodsAdmin() {
   useEffect(() => {
     const t = setTimeout(loadFoods, 300);
     return () => clearTimeout(t);
-  }, [search]);
+  }, [search, review]);
 
   return (
     <div>
+      <label className="mb-3 flex min-h-11 items-center gap-3 text-sm">
+        <input type="checkbox" checked={review} onChange={(e) => setReview(e.target.checked)} />
+        Visa bara varor från användare som väntar på granskning
+      </label>
       <Input
         type="text"
         aria-label="Sök i matdatabasen"
@@ -148,7 +161,8 @@ function FoodsAdmin() {
       <div className="space-y-2">
         {foods.map((f) => (
           <div key={f.id} className="flex flex-wrap items-center justify-between gap-2 rounded-[20px] bg-card p-4 text-card-foreground shadow-card">
-            <div className="min-w-0 break-words">
+            {f.image_url && <img src={f.image_url} alt="" className="size-14 shrink-0 rounded-xl object-cover" />}
+            <div className="min-w-0 flex-1 break-words">
               <p className="text-sm font-medium">{f.name}</p>
               <p className="text-xs text-muted-foreground">
                 {f.brand && `${f.brand} • `}
@@ -159,7 +173,11 @@ function FoodsAdmin() {
                 }>{FOOD_STATUS_LABELS[f.status] ?? 'Okänd status'}</span>
                 {f.barcode && ` • ${f.barcode}`}
               </p>
+              {f.status === 'user_created' && f.food_nutrition[0] && <p className="text-xs text-muted-foreground">
+                Per 100 g: {f.food_nutrition[0].kcal} kcal · fett {f.food_nutrition[0].fat_g ?? '–'} · kolhydrater {f.food_nutrition[0].carbohydrate_g ?? '–'} (socker {f.food_nutrition[0].sugar_g ?? '–'}) · protein {f.food_nutrition[0].protein_g ?? '–'}
+              </p>}
             </div>
+            {f.status === 'user_created' && <Button size="sm" variant="outline" className="rounded-xl" onClick={() => void verify(f.id)}>Godkänn</Button>}
             {f.zero_point && (
               <span className="rounded-full bg-muted px-2 py-1 text-xs font-medium text-foreground">Nollpoäng</span>
             )}

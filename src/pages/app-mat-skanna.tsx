@@ -1,38 +1,24 @@
 
-import { useState, useRef, useEffect, useCallback, type FormEvent } from 'react';
+import { useState, useRef, useEffect, useCallback } from 'react';
 import { useRouter, useSearchParams } from '@/lib/navigation';
 import { Capacitor } from '@capacitor/core';
 import { CapacitorBarcodeScanner, CapacitorBarcodeScannerTypeHint } from '@capacitor/barcode-scanner';
 import { supabase } from '@/lib/supabase/client';
 import { usePointEngineConfig } from '@/hooks/use-daily-data';
-import { foodLogAmounts, foodLogPoints, mapExternalFood, mapLocalFood, type LogFood } from '@/lib/food-log';
+import { mapExternalFood, mapLocalFood, type LogFood } from '@/lib/food-log';
 import { X, Loader2, AlertCircle, Keyboard } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
-import { createLogWriteId, formatLogContext, readLogContext, withLogContext } from '@/lib/log-context';
-import { useAuth } from '@/components/providers/auth-provider';
+import { readLogContext, withLogContext } from '@/lib/log-context';
 import { useFoodFavorites } from '@/components/food/favorites';
 import { FoodAddSheet } from '@/components/food-add-sheet';
-
-const MANUAL_NUTRIENTS = [
-  { key: 'kcal', label: 'Energi (kcal)', required: true },
-  { key: 'sugar_g', label: 'Socker (g)', required: true },
-  { key: 'protein_g', required: false, label: 'Protein (g)' },
-  { key: 'carbohydrate_g', required: false, label: 'Kolhydrater (g)' },
-  { key: 'fat_g', required: false, label: 'Fett (g)' },
-  { key: 'saturated_fat_g', required: false, label: 'Mättat fett (g)' },
-  { key: 'fiber_g', required: false, label: 'Fiber (g)' },
-  { key: 'sodium_mg', required: false, label: 'Natrium (mg)' },
-] as const satisfies readonly { key: string; label: string; required?: boolean }[];
-
-const parseAmount = (value: string) => value.trim() ? Number(value.replace(',', '.')) : null;
+import { CustomFoodForm } from '@/components/food/custom-food-form';
 
 export default function ScannerPage() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const context = readLogContext(searchParams);
-  const { user } = useAuth();
   const favorites = useFoodFavorites();
   const manualName = searchParams.get('name') || '';
   const openManualFood = searchParams.get('manual') === '1' || manualName !== '';
@@ -55,14 +41,6 @@ export default function ScannerPage() {
   const [lookupFailed, setLookupFailed] = useState(false);
   const [cameraError, setCameraError] = useState(false);
 
-  // Manual food entry form
-  const [manualFoodName, setManualFoodName] = useState(manualName);
-  const [nutrients, setNutrients] = useState<Partial<Record<(typeof MANUAL_NUTRIENTS)[number]['key'], string>>>({});
-  const [manualPackageSize, setManualPackageSize] = useState('');
-  const [manualWeight, setManualWeight] = useState('100');
-  const [savingManual, setSavingManual] = useState(false);
-  const [manualIds, setManualIds] = useState<{ food: string; nutrition: string; log: string } | null>(null);
-  const [saveError, setSaveError] = useState('');
 
   const stopCamera = useCallback(() => {
     cameraGeneration.current += 1;
@@ -203,90 +181,6 @@ export default function ScannerPage() {
     if (barcode.trim().length >= 8) void searchBarcode(barcode.trim());
   };
 
-  const handleSaveManual = async (event: FormEvent) => {
-    event.preventDefault();
-    if (!user || savingManual) return;
-    const weight = parseAmount(manualWeight);
-    const values = MANUAL_NUTRIENTS.map(({ key, required }) => ({
-      required, value: parseAmount(nutrients[key] ?? ''),
-    }));
-    if (!manualFoodName.trim() || weight == null || !Number.isFinite(weight) || weight <= 0 ||
-      values.some(({ required, value }) => value == null ? required : !Number.isFinite(value) || value < 0)) {
-      setSaveError('Ange namn, energi, socker och en mängd över 0 g. Använd giltiga näringsvärden.');
-      return;
-    }
-
-    const ids = manualIds ?? { food: createLogWriteId(), nutrition: createLogWriteId(), log: createLogWriteId() };
-    const nutrition = {
-      id: ids.nutrition,
-      food_id: ids.food,
-      kcal: parseAmount(nutrients.kcal ?? ''),
-      sugar_g: parseAmount(nutrients.sugar_g ?? ''),
-      protein_g: parseAmount(nutrients.protein_g ?? ''),
-      carbohydrate_g: parseAmount(nutrients.carbohydrate_g ?? ''),
-      fat_g: parseAmount(nutrients.fat_g ?? ''),
-      saturated_fat_g: parseAmount(nutrients.saturated_fat_g ?? ''),
-      fiber_g: parseAmount(nutrients.fiber_g ?? ''),
-      sodium_mg: parseAmount(nutrients.sodium_mg ?? ''),
-      salt_g: null,
-      per_amount: 100,
-      unit: 'g',
-    };
-    setManualIds(ids);
-    setSaveError('');
-    setSavingManual(true);
-
-    try {
-      const { error: foodError } = await supabase.from('foods').upsert({
-        id: ids.food,
-        name: manualFoodName.trim(),
-        barcode: barcode.trim() || null,
-        package_size: manualPackageSize.trim() || null,
-        status: 'user_created',
-        zero_point: false,
-        created_by: user.id,
-      }, { ignoreDuplicates: true });
-      if (foodError) throw new Error('Kunde inte spara varan. Försök igen.');
-
-      const { error: nutritionError } = await supabase.from('food_nutrition').upsert(nutrition, { ignoreDuplicates: true });
-      if (nutritionError) throw new Error('Kunde inte spara näringsvärdena. Försök igen.');
-
-      const { data: engineVersion } = await supabase
-        .from('point_engine_versions')
-        .select('id')
-        .eq('is_active', true)
-        .maybeSingle();
-      const amounts = foodLogAmounts(nutrition, weight);
-      const { error: logError } = await supabase.from('food_log').upsert({
-        id: ids.log,
-        user_id: user.id,
-        food_id: ids.food,
-        name: manualFoodName.trim(),
-        meal_type: context.meal,
-        quantity: weight,
-        unit: 'g',
-        weight_g: weight,
-        kcal: amounts.kcal,
-        protein_g: amounts.protein_g ?? 0,
-        carbohydrate_g: amounts.carbohydrate_g ?? 0,
-        fat_g: amounts.fat_g ?? 0,
-        fiber_g: amounts.fiber_g ?? 0,
-        points: foodLogPoints(nutrition, weight, false, null, config ?? undefined),
-        nutrition_snapshot: nutrition,
-        engine_version_id: engineVersion?.id ?? null,
-        logged_at: context.date,
-      }, { ignoreDuplicates: true });
-      if (logError) throw new Error('Varan sparades. Försök igen för att lägga till den i dagboken.');
-
-      toast.success('Varan har sparats och lagts till i dagboken');
-      router.push(withLogContext('/app', context));
-    } catch (error) {
-      setSaveError(error instanceof Error ? error.message : 'Kunde inte lägga till varan i dagboken');
-    } finally {
-      setSavingManual(false);
-    }
-  };
-
   return (
     <div className="min-h-screen bg-background">
       <div className="max-w-md mx-auto relative min-h-screen">
@@ -390,48 +284,12 @@ export default function ScannerPage() {
 
         {showManualFood && !searching && (
           <div className="min-h-screen bg-background px-6 pb-6 pt-[calc(4.5rem+env(safe-area-inset-top))]">
-            {notFound && (
-              <div className="mb-5">
+            <CustomFoodForm initialName={manualName} initialBarcode={barcode} context={context} heading={notFound ? (
+              <div>
                 <h2 className="text-xl font-bold">{lookupFailed ? 'Kunde inte slå upp streckkoden' : 'Vi hittade inte produkten'}</h2>
-                <p className="text-sm text-muted-foreground">Streckkod: {barcode}</p>
+                <p className="text-sm text-muted-foreground">Lägg till den så hittar du och andra den nästa gång.</p>
               </div>
-            )}
-            <form onSubmit={handleSaveManual} className="space-y-3">
-              <fieldset disabled={manualIds !== null || savingManual} className="min-w-0 space-y-3">
-                <label className="block text-sm font-medium">
-                  Namn
-                  <Input required value={manualFoodName} onChange={(event) => setManualFoodName(event.target.value)} />
-                </label>
-                <label className="block text-sm font-medium">
-                  Förpackningsstorlek
-                  <Input value={manualPackageSize} onChange={(event) => setManualPackageSize(event.target.value)} placeholder="t.ex. 500 g" />
-                </label>
-                <p className="pt-2 text-sm font-medium">Näringsvärden per 100 g</p>
-                <p className="text-sm text-muted-foreground" id="manual-sugar-help">
-                  Ange värdet för socker från förpackningen. Ange 0 om varan har 0 g socker per 100 g.
-                </p>
-                <div className="grid grid-cols-2 gap-3">
-                  {MANUAL_NUTRIENTS.map(({ key, label, required }) => (
-                    <label key={key} className="text-sm font-medium">
-                      {label}{required && ' · krävs'}
-                      <Input inputMode="decimal" required={required}
-                        aria-describedby={key === 'sugar_g' ? 'manual-sugar-help' : undefined}
-                        value={nutrients[key] ?? ''}
-                        onChange={(event) => setNutrients((current) => ({ ...current, [key]: event.target.value }))} />
-                    </label>
-                  ))}
-                </div>
-                <label className="block text-sm font-medium">
-                  Mängd att logga (g)
-                  <Input inputMode="decimal" required value={manualWeight} onChange={(event) => setManualWeight(event.target.value)} />
-                </label>
-              </fieldset>
-              <p className="text-sm font-medium">{formatLogContext(context)}</p>
-              {saveError && <p role="alert" className="text-sm text-warning">{saveError}</p>}
-              <Button type="submit" disabled={savingManual} className="w-full rounded-xl">
-                {savingManual ? 'Sparar…' : 'Spara och lägg till'}
-              </Button>
-            </form>
+            ) : <h2 className="text-xl font-bold">Lägg till en vara</h2>} />
           </div>
         )}
 

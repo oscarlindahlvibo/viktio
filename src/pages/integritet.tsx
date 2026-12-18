@@ -42,6 +42,14 @@ export default function PrivacyPolicyPage() {
             </p>
           </section>
           <section>
+            <h2 className="font-semibold mb-1">Varor som du lägger till</h2>
+            <p>
+              När du lägger till en ny vara delas namn, märke, streckkod, förpackningsbild och näringsvärden med alla
+              som använder Viktio. Ditt namn visas inte. Varan finns kvar i den gemensamma databasen även om du raderar
+              ditt konto, men kopplingen till dig tas bort. Fotografera bara förpackningen.
+            </p>
+          </section>
+          <section>
             <h2 className="font-semibold mb-1">Varför?</h2>
             <p>För att räkna ut dina poäng och mål, visa din utveckling och ge dig råd i appen. Vi säljer aldrig dina uppgifter och använder dem inte för reklam.</p>
           </section>
