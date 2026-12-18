@@ -1,0 +1,280 @@
+.screen {
+  @apply pointer-events-auto fixed inset-0 m-0 h-full max-h-none w-full max-w-none overflow-y-auto overscroll-contain bg-[#172f28] text-[#fff8e9];
+}
+
+.screenBody {
+  @apply relative mx-auto flex min-h-full w-full max-w-md flex-col justify-center gap-3 px-5;
+}
+
+.close {
+  @apply absolute right-4 top-0 grid size-11 place-items-center rounded-full bg-white/10 hover:bg-white/20;
+}
+
+.heading {
+  @apply space-y-1.5 text-center;
+}
+
+.headingArt {
+  @apply mx-auto grid size-14 place-items-center rounded-[1.1rem] bg-[#dbe9d8];
+}
+
+.eyebrow {
+  @apply text-xs font-medium text-[#c5d5ca];
+}
+
+.title {
+  @apply break-words text-[1.75rem] font-semibold leading-tight outline-none;
+}
+
+.centerLight {
+  @apply text-center text-[#d3e2d9];
+}
+
+.refSummary {
+  @apply flex items-center gap-3;
+}
+
+.setupThumbnail {
+  @apply size-16 rounded-xl object-cover;
+}
+
+.minWidth {
+  @apply min-w-0;
+}
+
+.label {
+  @apply break-words font-semibold;
+}
+
+.mutedText {
+  @apply text-sm text-muted-foreground;
+}
+
+.spacedGroup {
+  @apply space-y-4;
+}
+
+.setupTitle {
+  @apply text-lg font-semibold;
+}
+
+.setupHelp {
+  @apply mt-1 text-sm text-muted-foreground;
+}
+
+.cards {
+  @apply grid grid-cols-2 gap-2.5;
+}
+
+.selectedIcon {
+  @apply absolute right-2.5 top-2.5 text-primary;
+}
+
+.cardTitle {
+  @apply font-semibold;
+}
+
+.caption {
+  @apply text-xs text-muted-foreground;
+}
+
+.checkIcon {
+  @apply mr-2 inline text-primary;
+}
+
+.registration {
+  @apply space-y-3 rounded-2xl border border-border p-3;
+}
+
+.details {
+  @apply space-y-3 rounded-2xl border border-border bg-card p-3;
+}
+
+.savedCode {
+  @apply break-all text-sm text-muted-foreground;
+}
+
+.fieldLabel {
+  @apply block space-y-1.5 text-sm font-medium;
+}
+
+.playIcon {
+  @apply mr-2 inline;
+}
+
+.tested {
+  @apply text-sm text-primary;
+}
+
+.card {
+  @apply relative flex min-h-[8.75rem] flex-col items-start justify-end rounded-2xl border px-3 py-2.5 text-left focus-visible:ring-2 focus-visible:ring-primary;
+}
+
+.illustration {
+  @apply size-16 shrink-0;
+}
+
+.shortGroup {
+  @apply space-y-2.5;
+}
+
+.viewfinder {
+  @apply relative mx-auto aspect-square w-full max-w-[320px] overflow-hidden rounded-[1.4rem] border border-[#93a397]/30 bg-[#10251f] text-[#c5d5ca];
+}
+
+.reticle {
+  @apply pointer-events-none absolute inset-[13%] rounded-2xl border-2 border-dashed border-white/75 shadow-[0_0_0_100px_rgba(0,0,0,0.12)];
+}
+
+.cameraMessage {
+  @apply absolute inset-0 grid place-content-center gap-3 p-6 text-center text-sm;
+}
+
+.cameraIcon {
+  @apply mx-auto size-9 opacity-70;
+}
+
+.text {
+  @apply text-sm;
+}
+
+.video {
+  @apply size-full object-cover;
+}
+
+.fileButton {
+  @apply inline-flex items-center justify-center gap-2 disabled:opacity-50;
+}
+
+.scanner {
+  @apply min-h-[6rem] overflow-hidden rounded-2xl bg-[#10251f];
+}
+
+.group {
+  @apply space-y-3;
+}
+
+.scannedCode {
+  @apply break-all rounded-xl bg-muted p-3 text-sm;
+}
+
+.bright {
+  @apply text-white;
+}
+
+.feedback {
+  @apply text-sm text-[#f1cd91];
+}
+
+.problem {
+  @apply rounded-3xl border border-white/10 bg-white/5 px-4 py-[clamp(0.65rem,2.4dvh,1.35rem)] text-center;
+}
+
+.solved {
+  @apply text-xs font-medium text-[#d1e2d6];
+}
+
+.expression {
+  @apply my-1.5 text-[clamp(1.7rem,5dvh,2.8rem)] font-semibold tracking-tight;
+}
+
+.answer {
+  @apply inline-block min-w-[5rem] rounded-xl bg-[#10251f] px-3 py-1 text-2xl tabular-nums text-[#f1cd91];
+}
+
+.mathFeedback {
+  @apply min-h-[1.25rem] text-center text-sm text-[#f1cd91];
+}
+
+.keypad {
+  @apply grid grid-cols-3 gap-2;
+}
+
+.digit {
+  @apply min-h-[clamp(2.75rem,7.8dvh,4rem)] rounded-2xl border border-white/10 bg-white/10 text-2xl font-semibold hover:bg-white/20;
+}
+
+.erase {
+  @apply grid place-items-center;
+}
+
+.captured {
+  @apply aspect-square w-full rounded-xl object-cover;
+}
+
+.reference {
+  @apply flex items-center gap-3 rounded-2xl bg-white/5 p-2.5;
+}
+
+.refThumbnail {
+  @apply size-12 rounded-lg object-cover;
+}
+
+.lightText {
+  @apply text-sm text-[#d3e2d9];
+}
+
+.shakePanel {
+  @apply space-y-3 rounded-3xl border border-white/10 bg-white/5 px-5 py-7 text-center;
+}
+
+.shakeArt {
+  @apply mx-auto grid size-24 place-items-center rounded-full bg-[#dbe9d8];
+}
+
+.shakeCount {
+  @apply text-4xl font-semibold tabular-nums;
+}
+
+.shakeTarget {
+  @apply text-xl text-[#c5d5ca];
+}
+
+.meter {
+  @apply h-3 overflow-hidden rounded-full bg-white/10;
+}
+
+.meterFill {
+  @apply h-full rounded-full bg-[#e7b66b] transition-[width];
+}
+
+.primaryButton {
+  @apply inline-flex min-h-[3rem] w-full items-center justify-center gap-2 rounded-2xl bg-[#e7b66b] px-4 font-semibold text-[#231c11] hover:bg-[#f1c986] focus-visible:ring-[#f1c986] disabled:opacity-50;
+}
+
+.field {
+  @apply min-h-[3rem] w-full rounded-xl border border-input bg-background px-3 text-base;
+}
+
+.secondary {
+  @apply min-h-[3rem] w-full rounded-2xl border px-4 text-sm font-medium disabled:opacity-50;
+}
+
+.headingArt > svg {
+  @apply size-11;
+}
+
+.card {
+  @apply border-border bg-card hover:bg-muted/70;
+}
+
+.card[aria-pressed='true'] {
+  @apply border-primary bg-primary/10 ring-1 ring-primary;
+}
+
+.secondary {
+  border-color: color-mix(in srgb, currentColor 25%, transparent);
+}
+
+.secondary:hover {
+  background-color: color-mix(in srgb, currentColor 7%, transparent);
+}
+
+.video[data-live='false'] {
+  visibility: hidden;
+}
+
+.screen :is(button, input, select):focus-visible {
+  outline: 2px solid #f1cd91;
+  outline-offset: 3px;
+}
