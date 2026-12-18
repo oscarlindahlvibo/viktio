@@ -42,6 +42,10 @@ export default function PrivacyPolicyPage() {
             </p>
           </section>
           <section>
+            <h2 className="font-semibold mb-1">Sömnmätning</h2>
+            <p>Nattläget använder telefonens rörelse för att uppskatta sömntid och sömnfaser. Om du själv aktiverar mikrofonen beräknas en ljudnivå per mätfönster samt tider, nivåer och antal ljudtoppar som kan vara snarkning, prat eller andra ljud. Inget ljud spelas in, sparas eller skickas till servern. Uppskattade faser, ljudnivåer, ljudtoppar och dina morgonnoteringar sparas på vår server och ingår i din dataexport. En lokal kopia används för att återställa en avbruten natt och tas bort från enheten när natten har avslutats och sparats. Mätningen pausas när appen lämnar förgrunden. Resultaten är inte medicinska mätningar.</p>
+          </section>
+          <section>
             <h2 className="font-semibold mb-1">Varor som du lägger till</h2>
             <p>
               När du lägger till en ny vara delas namn, märke, streckkod, förpackningsbild och näringsvärden med alla

@@ -1,0 +1,78 @@
+{
+  "id": "00000000-0000-4000-8000-000000000301",
+  "user_id": "00000000-0000-4000-8000-000000000302",
+  "started_at": "2026-12-17T21:30:00+00:00",
+  "ended_at": "2026-12-18T05:30:00+00:00",
+  "wake_date": "2026-12-18",
+  "time_in_bed_min": 480.0,
+  "sleep_min": 425,
+  "quality": 85,
+  "morning_feeling": null,
+  "tags": [],
+  "stages": [
+    {
+      "at": 1797543000000,
+      "duration": 1200000,
+      "phase": "awake"
+    },
+    {
+      "at": 1797544200000,
+      "duration": 2400000,
+      "phase": "light"
+    },
+    {
+      "at": 1797546600000,
+      "duration": 5100000,
+      "phase": "deep"
+    },
+    {
+      "at": 1797551700000,
+      "duration": 3300000,
+      "phase": "light"
+    },
+    {
+      "at": 1797555000000,
+      "duration": 600000,
+      "phase": "awake"
+    },
+    {
+      "at": 1797555600000,
+      "duration": 1200000,
+      "phase": "gap"
+    },
+    {
+      "at": 1797556800000,
+      "duration": 3600000,
+      "phase": "light"
+    },
+    {
+      "at": 1797560400000,
+      "duration": 6000000,
+      "phase": "deep"
+    },
+    {
+      "at": 1797566400000,
+      "duration": 5100000,
+      "phase": "light"
+    },
+    {
+      "at": 1797571500000,
+      "duration": 300000,
+      "phase": "awake"
+    }
+  ],
+  "sound_events": [
+    {
+      "at": 1797548580000,
+      "level": 0.18,
+      "count": 3
+    },
+    {
+      "at": 1797554820000,
+      "level": 0.23,
+      "count": 2
+    }
+  ],
+  "source": "night_mode",
+  "completed": true
+}
