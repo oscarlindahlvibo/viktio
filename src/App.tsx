@@ -23,6 +23,7 @@ const Recept = lazy(() => import('@/pages/app-recept'));
 const ReceptDetail = lazy(() => import('@/pages/app-recept-detail'));
 const Traning = lazy(() => import('@/pages/app-traning'));
 const TraningUte = lazy(() => import('@/pages/app-traning-ute'));
+const TraningGuidat = lazy(() => import('@/pages/app-traning-guidat'));
 const TraningPass = lazy(() => import('@/pages/app-traning-pass'));
 const Utveckling = lazy(() => import('@/pages/app-utveckling'));
 const Somn = lazy(() => import('@/pages/app-somn'));
@@ -70,6 +71,7 @@ export default function App() {
               <Route path="recept/:id" element={<ReceptDetail />} />
               <Route path="traning" element={<Traning />} />
               <Route path="traning/ute" element={<TraningUte />} />
+              <Route path="traning/guidat" element={<TraningGuidat />} />
               <Route path="traning/pass" element={<TraningPass />} />
               <Route path="plan" element={<Plan />} />
               <Route path="coach" element={<Coach />} />

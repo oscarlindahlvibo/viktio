@@ -27,7 +27,7 @@ export function SessionSummary({ session }: { session: OutdoorSession }) {
   return (
     <div className="space-y-4">
       <p className="text-sm text-muted-foreground">
-        {outdoorActivities[activity]} · {new Date(session.started_at).toLocaleDateString('sv-SE', { day: 'numeric', month: 'long', year: 'numeric' })}
+        {session.guided ? `${session.guided.title}${session.guided.week ? ` (vecka ${session.guided.week}, pass ${session.guided.session})` : ''}${session.guided.completed ? '' : ', ej fullföljt'} · ` : ''}{outdoorActivities[activity]} · {new Date(session.started_at).toLocaleDateString('sv-SE', { day: 'numeric', month: 'long', year: 'numeric' })}
       </p>
       <Suspense fallback={<MapFallback />}>
         <RouteMap route={session.route} overview />

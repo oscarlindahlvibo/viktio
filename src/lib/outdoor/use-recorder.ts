@@ -4,7 +4,9 @@ import { readVoiceSettings, speak, stopSpeaking } from '@/lib/voice';
 import { finishReport, progressReport, reportStep } from './format';
 import { nativeTracking, watchOutdoorLocation } from './location';
 import { outdoorActivities, outdoorKcal, simplifyRoute, type OutdoorActivity } from './math';
-import type { ReportInterval } from './preferences';
+import type { ReportInterval, ReportStat } from './preferences';
+import { guidedCues, guidedRecord, type GuidedWorkout } from './guided';
+import { Haptics, ImpactStyle } from '@capacitor/haptics';
 import type { OutdoorSession } from './sessions';
 import { breakTrack, newTrack, recordFix } from './tracker';
 
@@ -12,7 +14,7 @@ type Phase = 'ready' | 'running' | 'paused' | 'finished';
 type LocationIssue = 'denied' | 'unavailable' | null;
 const FIRST_FIX_WAIT = 25_000;
 
-export function useOutdoorRecorder(activity: OutdoorActivity, autoPause: boolean, keepAwake: boolean, reports: ReportInterval) {
+export function useOutdoorRecorder(activity: OutdoorActivity, autoPause: boolean, keepAwake: boolean, reports: ReportInterval, stats?: ReportStat[], guide?: GuidedWorkout | null) {
   const phaseRef = useRef<Phase>('ready');
   const [phase, setPhase] = useState<Phase>('ready');
   const [track, setTrack] = useState(newTrack);
@@ -24,6 +26,12 @@ export function useOutdoorRecorder(activity: OutdoorActivity, autoPause: boolean
   const startTime = useRef(0);
   const cutoff = useRef(0);
   const reportIndex = useRef(0);
+  // Guidance counts time while the pass runs, not while it is paused by hand.
+  const pausedAt = useRef(0);
+  const pausedTotal = useRef(0);
+  const guidedAt = useRef(0);
+  const activeSeconds = (at: number) => startTime.current
+    ? Math.max(0, (at - startTime.current - pausedTotal.current - (pausedAt.current ? at - pausedAt.current : 0)) / 1000) : 0;
   const [attempt, setAttempt] = useState(0);
 
   function announce(message: string) {
@@ -51,6 +59,7 @@ export function useOutdoorRecorder(activity: OutdoorActivity, autoPause: boolean
   function pause() {
     if (phaseRef.current !== 'running') return;
     transition('paused');
+    pausedAt.current = Date.now();
     publish(breakTrack(current.current));
     announce('Passet är pausat.');
   }
@@ -58,6 +67,8 @@ export function useOutdoorRecorder(activity: OutdoorActivity, autoPause: boolean
   function resume() {
     if (phaseRef.current !== 'paused') return;
     cutoff.current = Date.now();
+    pausedTotal.current += cutoff.current - pausedAt.current;
+    pausedAt.current = 0;
     setIssue(null);
     transition('running');
     announce('Passet fortsätter.');
@@ -75,6 +86,7 @@ export function useOutdoorRecorder(activity: OutdoorActivity, autoPause: boolean
     const recorded = current.current;
     transition('finished');
     const moving = Math.round(recorded.seconds);
+    const guidedSeconds = activeSeconds(ended);
     announce(finishReport(activity, recorded.meters, moving));
     return {
       id: crypto.randomUUID(),
@@ -87,6 +99,7 @@ export function useOutdoorRecorder(activity: OutdoorActivity, autoPause: boolean
       estimated_kcal: outdoorKcal(activity, recorded.meters, recorded.seconds, weightKg),
       splits: recorded.splits,
       route: simplifyRoute(recorded.route),
+      guided: guide ? guidedRecord(guide, guidedSeconds) : null,
     };
   }
 
@@ -97,6 +110,23 @@ export function useOutdoorRecorder(activity: OutdoorActivity, autoPause: boolean
   }, [phase]);
 
   useEffect(() => () => { if (phaseRef.current !== 'ready') void stopSpeaking(); }, []);
+
+  // Guided cues run on their own clock so they keep time when GPS is weak.
+  useEffect(() => {
+    if (!guide || phase !== 'running') return;
+    const check = () => {
+      const at = activeSeconds(Date.now());
+      const before = guidedAt.current;
+      const cues = guidedCues(guide, before, at);
+      guidedAt.current = at;
+      if (!cues.length) return;
+      void Haptics.impact({ style: ImpactStyle.Heavy }).catch(() => navigator.vibrate?.(300));
+      if (readVoiceSettings().enabled) cues.forEach((cue, i) => void speak(cue, { interrupt: i === 0 && before > 5 }));
+    };
+    check();
+    const tick = window.setInterval(check, 500);
+    return () => window.clearInterval(tick);
+  }, [guide, phase]);
 
   useEffect(() => {
     if (phase !== 'running') return;
@@ -125,7 +155,7 @@ export function useOutdoorRecorder(activity: OutdoorActivity, autoPause: boolean
       const step = reportStep(reports, next.meters, next.seconds);
       if (step > reportIndex.current) {
         reportIndex.current = step;
-        void speak(progressReport(reports, step, activity, next.meters, next.seconds));
+        void speak(progressReport(reports, step, activity, next.meters, next.seconds, stats, next.splits));
       }
     }, (denied) => {
       if (active) setIssue(denied ? 'denied' : 'unavailable');
@@ -158,6 +188,6 @@ export function useOutdoorRecorder(activity: OutdoorActivity, autoPause: boolean
     };
   }, [keepAwake, activeSession, wakeQueue]);
 
-  return { phase, track, issue, wakeError, now, elapsed: startTime.current ? (now - startTime.current) / 1000 : 0,
+  return { phase, track, issue, wakeError, now, elapsed: startTime.current ? (now - startTime.current) / 1000 : 0, activeElapsed: activeSeconds(now),
     start, pause, resume, finish, retryLocation };
 }

@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, Bike, Footprints, Pause, Play, Square, Timer } from 'lucide-react';
+import { ArrowLeft, Bike, ChevronRight, Footprints, Headphones, Pause, Play, Square, Timer, X } from 'lucide-react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '@/components/providers/auth-provider';
 import { Button } from '@/components/ui/button';
@@ -8,10 +8,12 @@ import { MapFallback, OutdoorMetric, SessionSummary } from '@/components/trainin
 import { clockTime, distanceKm, pace, paceUnit } from '@/lib/outdoor/format';
 import { nativeTracking, openLocationSettings } from '@/lib/outdoor/location';
 import { outdoorActivities, type OutdoorActivity } from '@/lib/outdoor/math';
-import { readOutdoorPreferences, saveOutdoorPreferences, type ReportInterval } from '@/lib/outdoor/preferences';
+import { readOutdoorPreferences, REPORT_INTERVALS, REPORT_STATS, saveOutdoorPreferences } from '@/lib/outdoor/preferences';
 import { getOutdoorSession, saveOutdoorSession, type OutdoorSession } from '@/lib/outdoor/sessions';
 import { GPS_GAP_MS } from '@/lib/outdoor/tracker';
 import { useOutdoorRecorder } from '@/lib/outdoor/use-recorder';
+import { durationText, findWorkout, guidedState, stepLabel, totalSeconds, type GuidedWorkout } from '@/lib/outdoor/guided';
+import { GuidedTimeline, STEP_COLORS } from '@/components/training/outdoor/guided-timeline';
 import { readVoiceSettings } from '@/lib/voice';
 import { cn } from '@/lib/utils';
 
@@ -77,13 +79,41 @@ function SavedSession({ id, fromHistory }: { id: string; fromHistory: boolean })
   );
 }
 
+function GuidedNow({ guide, elapsed }: { guide: GuidedWorkout; elapsed: number }) {
+  const state = guidedState(guide, elapsed);
+  const next = guide.steps[state.index + 1];
+  return (
+    <section aria-label="Guidat pass" className="rounded-3xl bg-card p-4 text-card-foreground shadow-card">
+      <div className="flex items-center justify-between gap-3">
+        <div className="min-w-0">
+          <p className="truncate text-xs text-muted-foreground">{guide.title}</p>
+          <p className="flex items-center gap-2 text-2xl font-semibold">
+            {state.step && <span className={cn('size-3 rounded-full', STEP_COLORS[state.step.kind])} aria-hidden />}
+            {state.step ? stepLabel(state.step.kind, guide.activity) : 'Klart'}
+          </p>
+        </div>
+        {state.step && <p className="text-4xl font-light tabular-nums" aria-label={`${state.remaining} sekunder kvar av steget`}>{clockTime(state.remaining)}</p>}
+      </div>
+      <GuidedTimeline workout={guide} progress={state.progress} className="mt-3" />
+      <p className="mt-2 text-xs text-muted-foreground">
+        {state.done ? 'Det guidade passet är klart. GPS fortsätter tills du avslutar.'
+          : next ? `Sedan: ${stepLabel(next.kind, guide.activity).toLocaleLowerCase('sv-SE')} ${durationText(next.seconds)}` : 'Sista steget'}
+      </p>
+    </section>
+  );
+}
+
 function Recorder() {
   const { user, profile } = useAuth();
   const navigate = useNavigate();
-  const [activity, setActivity] = useState<OutdoorActivity>('walk');
+  const [params, setParams] = useSearchParams();
+  const [guide] = useState(() => findWorkout(params.get('guide')));
+  const [activity, setActivity] = useState<OutdoorActivity>(guide?.activity ?? 'walk');
   const [preferences, setPreferences] = useState(readOutdoorPreferences);
-  const { autoPause, keepAwake, reports } = preferences;
-  const recorder = useOutdoorRecorder(activity, autoPause, keepAwake, reports);
+  const { reports, stats, keepAwake } = preferences;
+  // Auto-pause would stop the clock during walking breaks, so guided passes never use it.
+  const autoPause = guide ? false : preferences.autoPause;
+  const recorder = useOutdoorRecorder(activity, autoPause, keepAwake, reports, stats, guide);
   const [summary, setSummary] = useState<OutdoorSession>();
   const [saving, setSaving] = useState(false);
   const savingRef = useRef(false);
@@ -159,9 +189,10 @@ function Recorder() {
     return (
       <div className="space-y-4">
         <header className="flex items-center justify-between gap-2">
-          <h1 className="text-3xl font-semibold tracking-tight">{outdoorActivities[activity]}</h1>
+          <h1 className="text-3xl font-semibold tracking-tight">{guide ? guide.title : outdoorActivities[activity]}</h1>
           <p role="status" className="rounded-full bg-brand-soft px-3 py-1.5 text-center text-xs font-semibold">{status}</p>
         </header>
+        {guide && <GuidedNow guide={guide} elapsed={recorder.activeElapsed} />}
         <dl className="grid grid-cols-2 gap-3">
           <OutdoorMetric label="Tid" value={clockTime(recorder.elapsed)} />
           <OutdoorMetric label="Distans" value={distanceKm(track.meters)} unit="km" />
@@ -199,6 +230,34 @@ function Recorder() {
     <div className="space-y-5">
       <BackToTraining />
       <h1 className="text-3xl font-semibold tracking-tight">Starta utepass</h1>
+      {guide ? (
+        <section aria-label="Valt guidat pass" className="rounded-3xl bg-card p-4 text-card-foreground shadow-card">
+          <div className="flex items-start gap-3">
+            <Headphones className="mt-0.5 size-5 shrink-0 text-brand" aria-hidden />
+            <div className="min-w-0 flex-1">
+              <p className="font-semibold">{guide.title}</p>
+              <p className="text-sm text-muted-foreground">{Math.round(totalSeconds(guide) / 60)} min · {guide.summary}</p>
+            </div>
+            <button type="button" aria-label="Ta bort guidningen" className="grid size-10 shrink-0 place-items-center rounded-full hover:bg-muted"
+              onClick={() => setParams({}, { replace: true })}>
+              <X className="size-4" aria-hidden />
+            </button>
+          </div>
+          <GuidedTimeline workout={guide} className="mt-3" />
+          <p className="mt-2 text-xs text-muted-foreground">Rösten säger när du ska byta, även om rapporterna nedan är avstängda. Autopaus används inte i guidade pass.</p>
+        </section>
+      ) : params.get('guide') ? (
+        <p role="status" className="text-sm text-muted-foreground">Det guidade passet finns inte längre. Du kan köra ett fritt pass.</p>
+      ) : (
+        <Link to="/app/traning/guidat" className="flex min-h-14 items-center gap-3 rounded-3xl bg-card px-4 py-3 shadow-card">
+          <Headphones className="size-5 shrink-0 text-brand" aria-hidden />
+          <span className="flex-1">
+            <span className="block text-sm font-semibold">Guidat pass</span>
+            <span className="block text-xs text-muted-foreground">Intervaller och planer med röstcoach</span>
+          </span>
+          <ChevronRight className="size-4 shrink-0 text-muted-foreground" aria-hidden />
+        </Link>
+      )}
       <fieldset>
         <legend className="mb-2 font-semibold">Aktivitet</legend>
         <div className="grid grid-cols-3 gap-2">
@@ -216,22 +275,42 @@ function Recorder() {
         </div>
       </fieldset>
       <div className="space-y-3 rounded-3xl bg-card p-4 text-card-foreground shadow-card">
-        <label className="block text-sm font-medium">
-          Röstrapporter
-          <select className="mt-1 h-11 w-full rounded-xl border border-input bg-background px-3 text-foreground"
-            value={reports} onChange={(event) => setPreferences({ ...preferences, reports: event.target.value as ReportInterval })}>
-            <option value="km">Varje kilometer</option>
-            <option value="half">Varje halv kilometer</option>
-            <option value="time">Var femte minut i rörelse</option>
-            <option value="off">Av</option>
-          </select>
-        </label>
+        <div className="space-y-2">
+          <p id="report-every" className="text-sm font-medium">Röstrapporter</p>
+          <div role="radiogroup" aria-labelledby="report-every" className="flex flex-wrap gap-2">
+            {REPORT_INTERVALS.map(([value, label]) => (
+              <button key={value} type="button" role="radio" aria-checked={reports === value}
+                onClick={() => setPreferences({ ...preferences, reports: value })}
+                className={cn('min-h-10 rounded-full px-3.5 text-sm font-medium transition-colors', reports === value ? 'bg-brand text-primary-foreground' : 'bg-muted text-foreground')}>
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+        {reports !== 'off' && (
+          <div className="space-y-2">
+            <p id="report-stats" className="text-sm font-medium">Vad rösten säger</p>
+            <div role="group" aria-labelledby="report-stats" className="flex flex-wrap gap-2">
+              {REPORT_STATS.filter(([value]) => activity !== 'bike' || value !== 'splitPace').map(([value, label]) => {
+                const on = stats.includes(value);
+                return (
+                  <button key={value} type="button" aria-pressed={on}
+                    onClick={() => setPreferences({ ...preferences, stats: on ? stats.filter((s) => s !== value) : [...stats, value] })}
+                    className={cn('min-h-10 rounded-full border px-3.5 text-sm font-medium transition-colors', on ? 'border-brand bg-brand-soft text-brand' : 'border-border text-muted-foreground')}>
+                    {activity === 'bike' && value === 'avgPace' ? 'Snitthastighet' : label}
+                  </button>
+                );
+              })}
+            </div>
+            <p className="text-xs text-muted-foreground">Rösten säger alltid hur långt eller länge du har kommit.</p>
+          </div>
+        )}
         {!readVoiceSettings().enabled && <p className="text-xs text-muted-foreground">Rösten är avstängd i dina gemensamma röstinställningar.</p>}
-        <label className="flex min-h-11 items-center justify-between gap-3 text-sm font-medium">
+        {!guide && <label className="flex min-h-11 items-center justify-between gap-3 text-sm font-medium">
           Pausa automatiskt när du står still
           <input type="checkbox" className="size-5 shrink-0 accent-primary" checked={autoPause}
             onChange={(event) => setPreferences({ ...preferences, autoPause: event.target.checked })} />
-        </label>
+        </label>}
         <label className="flex min-h-11 items-center justify-between gap-3 text-sm font-medium">
           Håll skärmen tänd
           <input type="checkbox" className="size-5 shrink-0 accent-primary" checked={keepAwake}
@@ -253,7 +332,7 @@ export default function OutdoorPage() {
   const id = params.get('pass');
   return (
     <div className="mx-auto max-w-xl px-4 pb-8 pt-5">
-      {id ? <SavedSession key={`${user?.id}:${id}`} id={id} fromHistory={params.get('fran') === 'historik'} /> : <Recorder key={user?.id} />}
+      {id ? <SavedSession key={`${user?.id}:${id}`} id={id} fromHistory={params.get('fran') === 'historik'} /> : <Recorder key={`${user?.id}:${params.get('guide') ?? ''}`} />}
     </div>
   );
 }

@@ -1,6 +1,6 @@
 import { StarterProgramCard } from '@/components/training/starter-program-card';
 import { Link, useSearchParams } from 'react-router-dom';
-import { ArrowRight, Route } from 'lucide-react';
+import { ArrowRight, Route, Headphones } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { ActivityTab } from '@/components/training/activity-tab';
 import { NextSessionCard, ProgramTab, useActiveProgram } from '@/components/training/program-tab';
@@ -60,6 +60,14 @@ export default function TrainingPage() {
               <span className="block text-xs text-muted-foreground">Promenad, löpning eller cykling</span>
             </span>
             <ArrowRight className="size-5 shrink-0 text-brand" aria-hidden />
+          </Link>
+          <Link to="/app/traning/guidat" className="-mt-2 mb-4 flex min-h-14 items-center gap-3 rounded-3xl bg-card px-4 py-3 text-foreground shadow-card">
+            <Headphones className="size-5 shrink-0 text-brand" aria-hidden />
+            <span className="flex-1">
+              <span className="block text-sm font-semibold">Guidade pass och planer</span>
+              <span className="block text-xs text-muted-foreground">Intervaller med röst, planer och egna pass</span>
+            </span>
+            <ArrowRight className="size-4 shrink-0 text-muted-foreground" aria-hidden />
           </Link>
           {starter && userId ? (
             <StarterProgramCard key={starter.next_day} plan={starter} userId={userId} reload={reload} />

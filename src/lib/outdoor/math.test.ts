@@ -69,7 +69,13 @@ describe('matematik för utepass', () => {
     expect(reportStep('km', 1499, 60)).toBe(1);
     expect(reportStep('time', 0, 300)).toBe(1);
     expect(reportStep('off', 10000, 1200)).toBe(0);
-    expect(progressReport('km', 1, 'run', 1000, 372)).toBe('En kilometer. Tid 6 minuter 12 sekunder. Tempo 6 minuter 12 sekunder per kilometer.');
+    expect(progressReport('km', 1, 'run', 1000, 372)).toBe('En kilometer. Tid 6 minuter 12 sekunder. Snittempo 6 minuter 12 sekunder per kilometer.');
+    expect(reportStep('min1', 0, 125)).toBe(2);
+    expect(reportStep('min10', 0, 1199)).toBe(1);
+    expect(progressReport('min10', 2, 'run', 3500, 1200, ['distance'])).toBe('20 minuter. Distans 3,50 kilometer.');
+    expect(progressReport('km', 2, 'run', 2000, 700, ['splitPace'], [{ kilometer: 1, seconds: 360 }, { kilometer: 2, seconds: 340 }]))
+      .toBe('2 kilometer. Senaste kilometern 5 minuter 40 sekunder per kilometer.');
+    expect(progressReport('half', 1, 'walk', 500, 300, [])).toBe('En halv kilometer.');
     expect(progressReport('time', 1, 'bike', 2000, 300)).toContain('24,0 kilometer i timmen');
   });
 });
