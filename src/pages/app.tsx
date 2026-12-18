@@ -245,6 +245,7 @@ export default function DashboardPage() {
               foodLogged={logEntries.length > 0}
               activeMinutes={activeMinutes}
             />}
+            <Link href="/app/somn" className="mt-2 inline-flex min-h-11 items-center text-sm text-muted-foreground underline underline-offset-4">Sömn · nattläge och historik</Link>
           </div>
         </div>
       )}

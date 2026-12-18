@@ -23,6 +23,7 @@ export const PERSONAL_TABLES = [
   { table: 'meal_plans', owner: 'user_id', children: ['meal_plan_items'] },
   { table: 'shopping_lists', owner: 'user_id', children: ['shopping_list_items'] },
   { table: 'ingredient_mappings', owner: 'user_id' },
+  { table: 'sleep_sessions', owner: 'user_id' },
   { table: 'daily_checkins', owner: 'user_id' },
   { table: 'habits', owner: 'user_id' },
   { table: 'habit_logs', owner: 'user_id' },

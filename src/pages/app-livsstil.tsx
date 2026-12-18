@@ -98,6 +98,7 @@ export default function LifestylePage() {
       </Card>
 
       {/* Sleep */}
+      <Button variant="outline" className="mb-3 min-h-11 w-full rounded-2xl" onClick={() => router.push('/app/somn')}><Moon className="mr-2 size-4" />Nattläge och sömnhistorik</Button>
       <Card className="rounded-3xl border-0 shadow-card p-4 sm:p-6 mb-6">
         <div className="flex items-center gap-2 mb-3">
           <Moon className="h-4 w-4 text-muted-foreground" />

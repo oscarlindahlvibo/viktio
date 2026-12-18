@@ -56,6 +56,10 @@
 		<string>location</string>
 		<string>audio</string>
 	</array>
+	<key>NSMotionUsageDescription</key>
+	<string>Viktio använder telefonens rörelser i nattläget för att uppskatta din sömn.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Om du väljer ljudmätning använder Viktio mikrofonen för att mäta ljudnivåer under natten. Inget ljud spelas in eller sparas.</string>
 	<key>NSCameraUsageDescription</key>
 	<string>Viktio använder kameran för att skanna streckkoder på livsmedel.</string>
 	<key>NSHealthShareUsageDescription</key>

@@ -25,6 +25,8 @@ const Traning = lazy(() => import('@/pages/app-traning'));
 const TraningUte = lazy(() => import('@/pages/app-traning-ute'));
 const TraningPass = lazy(() => import('@/pages/app-traning-pass'));
 const Utveckling = lazy(() => import('@/pages/app-utveckling'));
+const Somn = lazy(() => import('@/pages/app-somn'));
+const SomnNatt = lazy(() => import('@/pages/app-somn-natt'));
 const Livsstil = lazy(() => import('@/pages/app-livsstil'));
 const Plan = lazy(() => import('@/pages/app-plan'));
 const Coach = lazy(() => import('@/pages/app-coach'));
@@ -67,6 +69,8 @@ export default function App() {
               <Route path="coach" element={<Coach />} />
               <Route path="utveckling" element={<Utveckling />} />
               <Route path="framsteg" element={<Utveckling />} />
+              <Route path="somn" element={<Somn />} />
+              <Route path="somn/natt" element={<SomnNatt />} />
               <Route path="livsstil" element={<Livsstil />} />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
