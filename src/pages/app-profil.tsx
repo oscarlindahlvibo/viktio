@@ -335,6 +335,7 @@ export default function ProfilePage() {
       <PointsPauseControl pause={pause} />
 
       <HealthSettings />
+      <Link href="/app/larm" className="inline-flex min-h-11 items-center text-sm font-medium text-brand underline underline-offset-4">Väckarklocka</Link>
       {user && !pause.pointsPaused && <ReminderSettings userId={user.id} pointsPaused={pause.pointsPaused} />}
       <AccountSettings />
     </div>
