@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { speak, stopSpeaking, writeVoiceSettings } from './index';
+import { listSwedishVoices, speak, stopSpeaking, writeVoiceSettings } from './index';
 
-const platform = vi.hoisted(() => ({ native: false, stop: vi.fn(), speak: vi.fn() }));
+const platform = vi.hoisted(() => ({ native: false, stop: vi.fn(), speak: vi.fn(), getSupportedVoices: vi.fn() }));
 vi.mock('@capacitor/core', () => ({ Capacitor: { isNativePlatform: () => platform.native } }));
 vi.mock('@capacitor-community/text-to-speech', () => ({ TextToSpeech: platform }));
 
@@ -21,7 +21,7 @@ beforeEach(async () => {
   });
   vi.stubGlobal('window', { speechSynthesis: web });
   vi.stubGlobal('SpeechSynthesisUtterance', Utterance);
-  writeVoiceSettings({ enabled: true, volume: 1, rate: 1 });
+  writeVoiceSettings({ enabled: true, volume: 1, rate: 1, voiceId: null });
   await stopSpeaking();
   vi.clearAllMocks();
   platform.speak.mockResolvedValue(undefined);
@@ -71,5 +71,19 @@ describe('shared voice', () => {
     web.speak.mock.calls[0][0].onend?.();
     await Promise.all([first, queued]);
     expect(web.speak).toHaveBeenCalledOnce();
+  });
+
+  it('lists Swedish voices best first and speaks with the chosen native voice', async () => {
+    platform.native = true;
+    platform.getSupportedVoices.mockResolvedValue({ voices: [
+      { name: 'Samantha', lang: 'en-US', voiceURI: 'com.apple.voice.compact.en-US.Samantha' },
+      { name: 'Alva', lang: 'sv-SE', voiceURI: 'com.apple.voice.compact.sv-SE.Alva' },
+      { name: 'Klara (Premium)', lang: 'sv-SE', voiceURI: 'com.apple.voice.premium.sv-SE.Klara' },
+    ] });
+    const voices = await listSwedishVoices();
+    expect(voices.map(({ name, quality, index }) => [name, quality, index])).toEqual([['Klara', 'Premium', 2], ['Alva', null, 1]]);
+    writeVoiceSettings({ voiceId: 'com.apple.voice.premium.sv-SE.Klara' });
+    await speak('Ett.');
+    expect(platform.speak).toHaveBeenCalledWith(expect.objectContaining({ text: 'Ett.', voice: 2 }));
   });
 });

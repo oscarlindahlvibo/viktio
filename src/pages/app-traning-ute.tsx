@@ -14,7 +14,8 @@ import { GPS_GAP_MS } from '@/lib/outdoor/tracker';
 import { useOutdoorRecorder } from '@/lib/outdoor/use-recorder';
 import { durationText, findWorkout, guidedState, stepLabel, totalSeconds, type GuidedWorkout } from '@/lib/outdoor/guided';
 import { GuidedTimeline, STEP_COLORS } from '@/components/training/outdoor/guided-timeline';
-import { readVoiceSettings } from '@/lib/voice';
+import { readVoiceSettings, voiceSupported } from '@/lib/voice';
+import { VoicePicker } from '@/components/voice-picker';
 import { cn } from '@/lib/utils';
 
 const RouteMap = lazy(() => import('@/components/training/outdoor/route-map'));
@@ -306,6 +307,14 @@ function Recorder() {
           </div>
         )}
         {!readVoiceSettings().enabled && <p className="text-xs text-muted-foreground">Rösten är avstängd i dina gemensamma röstinställningar.</p>}
+        {(reports !== 'off' || guide) && readVoiceSettings().enabled && voiceSupported() && (
+          <details className="group">
+            <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between text-sm font-medium">
+              Välj röst <span className="text-xs text-muted-foreground group-open:hidden">Visa</span>
+            </summary>
+            <div className="pt-1"><VoicePicker /></div>
+          </details>
+        )}
         {!guide && <label className="flex min-h-11 items-center justify-between gap-3 text-sm font-medium">
           Pausa automatiskt när du står still
           <input type="checkbox" className="size-5 shrink-0 accent-primary" checked={autoPause}

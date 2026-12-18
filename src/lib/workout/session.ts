@@ -40,6 +40,8 @@ export interface Workout {
   restMs: number;
   pausedMs: number;
   rest: { from: Position | null; leftMs: number; totalMs: number } | null;
+  /** The person's own rest between sets. Missing or null follows each exercise's program value. */
+  restSec?: number | null;
   run: { intervalMs: number; downMs?: number } | null;
   payload?: SessionPayload;
 }
@@ -48,6 +50,7 @@ export type WorkoutAction = { at: number } & (
   | { type: 'start' | 'tick' | 'restore' | 'pause' | 'resume' | 'stop-counter' | 'complete' | 'undo' | 'skip' | 'skip-rest' }
   | { type: 'start-set'; intervalMs?: number; downMs?: number }
   | { type: 'extend-rest'; seconds: number }
+  | { type: 'set-rest'; seconds: number | null }
   | { type: 'select'; position: Position }
   | { type: 'edit'; position: Position; count?: number; weight?: number | null }
   | { type: 'add-exercise'; exercise: SessionExercise }
@@ -100,7 +103,7 @@ function completeSet(state: Workout, at: number): Workout {
     ...row, endedAt: row.endedAt ?? at, status: 'done',
   }));
   const next = nextSet(work);
-  const restMs = state.exercises[state.position.exercise].restSec * 1000;
+  const restMs = (state.restSec ?? state.exercises[state.position.exercise].restSec) * 1000;
   if (!next || restMs <= 0) {
     return { ...work, position: next ?? state.position, run: null, phase: 'ready' };
   }
@@ -191,6 +194,8 @@ export function workoutReducer(state: Workout, action: WorkoutAction): Workout {
       }));
       return { ...skipped, position: nextSet(skipped) ?? skipped.position };
     }
+    case 'set-rest':
+      return (work.restSec ?? null) === action.seconds ? work : { ...work, restSec: action.seconds };
     case 'skip-rest':
       return work.rest && !work.paused ? endRest(work) : work;
     case 'extend-rest':

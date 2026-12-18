@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import * as Dialog from '@radix-ui/react-dialog';
 import { Check, ChevronLeft, ChevronRight, Clock3, Dumbbell, List, Loader2, Minus, Plus, SlidersHorizontal, Timer, Trophy } from 'lucide-react';
 import { ProactiveCoach } from '@/components/coach/coach-card';
@@ -183,6 +183,10 @@ export function FocusSession(props: FocusSessionProps) {
     setCounterView(counter.current);
   };
   const [counterView, setCounterView] = useState(counter.current);
+  // The chosen rest follows the workout, also when it was saved as a draft before the choice existed.
+  useEffect(() => {
+    if (state.phase !== 'finished' && (state.restSec ?? null) !== counterView.restSec) act({ type: 'set-rest', seconds: counterView.restSec });
+  }, [counterView.restSec, state.phase, state.restSec]); // eslint-disable-line react-hooks/exhaustive-deps
   const leave = () => {
     if (state.stoppedForPain && !state.exercises.some((exercise) => exercise.sets.some((set) => set.status === 'done'))) save(null);
     router.replace('/app/traning');
@@ -252,7 +256,7 @@ export function FocusSession(props: FocusSessionProps) {
                 <span className="flex shrink-0 items-center gap-1.5 rounded-full bg-muted px-2.5 py-1 text-sm font-semibold tabular-nums" aria-label={`Hela passet ${clockText(elapsed)}`}>
                   <Clock3 className="size-4 text-muted-foreground" aria-hidden />{clockText(elapsed)}
                 </span>
-                <Button variant="ghost" size="icon" className="size-12 shrink-0 rounded-xl" aria-label="Röst och tempo" onClick={() => setPanel('settings')}>
+                <Button variant="ghost" size="icon" className="size-12 shrink-0 rounded-xl" aria-label="Röst, vila och tempo" onClick={() => setPanel('settings')}>
                   <SlidersHorizontal className="size-5" aria-hidden />
                 </Button>
               </header>

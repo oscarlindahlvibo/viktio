@@ -11,11 +11,23 @@ const squat: SessionExercise = {
 const plank: SessionExercise = {
   ...squat, slug: 'plankan', name: 'Plankan', category: 'core', target: '20', timed: true, sets: [newSet('20')],
 };
-const counter: CounterSettings = { enabled: true, tempo: 'normal', lastThree: false };
+const counter: CounterSettings = { enabled: true, tempo: 'normal', lastThree: false, restSec: null };
 const initial = () => createWorkout('draft', [squat, plank], 0);
 const run = (...actions: WorkoutAction[]) => actions.reduce(workoutReducer, initial());
 
 describe('workoutReducer', () => {
+  it('uses the chosen rest between sets instead of the program value', () => {
+    const state = run(
+      { type: 'start', at: 1000 }, { type: 'set-rest', seconds: 30, at: 1500 },
+      { type: 'start-set', at: 3000 }, { type: 'complete', at: 8000 },
+    );
+    expect(state.rest).toMatchObject({ totalMs: 30000, leftMs: 30000 });
+    expect(workoutReducer(state, { type: 'tick', at: 38000 }).phase).toBe('ready');
+    const program = run({ type: 'start', at: 1000 }, { type: 'set-rest', seconds: null, at: 1500 },
+      { type: 'start-set', at: 3000 }, { type: 'complete', at: 8000 });
+    expect(program.rest?.totalMs).toBe(60000);
+  });
+
   it('starts on demand and records each completed set and rest', () => {
     const state = run(
       { type: 'start', at: 1000 },

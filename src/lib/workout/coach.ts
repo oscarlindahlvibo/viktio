@@ -1,9 +1,11 @@
 import { currentSet, type SessionExercise, type Workout, type WorkoutAction } from './session';
 
 export type Tempo = 'slow' | 'normal' | 'fast';
-export type CounterSettings = { enabled: boolean; tempo: Tempo; lastThree: boolean };
+/** restSec null follows the program's rest for each exercise. */
+export type CounterSettings = { enabled: boolean; tempo: Tempo; lastThree: boolean; restSec: number | null };
+export const REST_OPTIONS = [15, 30, 45, 60, 90, 120] as const;
 const KEY = 'viktio.training.counter';
-const DEFAULTS: CounterSettings = { enabled: true, tempo: 'normal', lastThree: false };
+const DEFAULTS: CounterSettings = { enabled: true, tempo: 'normal', lastThree: false, restSec: 30 };
 
 export function readCounterSettings(): CounterSettings {
   try {
@@ -12,6 +14,7 @@ export function readCounterSettings(): CounterSettings {
       enabled: saved?.enabled ?? DEFAULTS.enabled,
       tempo: ['slow', 'normal', 'fast'].includes(saved?.tempo) ? saved.tempo : DEFAULTS.tempo,
       lastThree: saved?.lastThree ?? DEFAULTS.lastThree,
+      restSec: saved?.restSec === null || REST_OPTIONS.includes(saved?.restSec) ? saved.restSec : DEFAULTS.restSec,
     };
   } catch {
     return DEFAULTS;
