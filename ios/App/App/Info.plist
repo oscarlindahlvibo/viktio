@@ -61,7 +61,7 @@
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Om du väljer ljudmätning använder Viktio mikrofonen för att mäta ljudnivåer under natten. Inget ljud spelas in eller sparas.</string>
 	<key>NSCameraUsageDescription</key>
-	<string>Viktio använder kameran för att skanna streckkoder på livsmedel.</string>
+	<string>Viktio använder kameran för att skanna streckkoder på livsmedel, fotografera förpackningar och för väckningsuppdrag. Bilderna i väckningsuppdragen stannar på telefonen.</string>
 	<key>NSHealthShareUsageDescription</key>
 	<string>Viktio hämtar de steg, viktmätningar och uppgifter om aktiv energi som du väljer att dela från Apple Hälsa. De visas i din aktivitets- och vikthistorik.</string>
 	<key>NSHealthUpdateUsageDescription</key>
