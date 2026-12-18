@@ -68,7 +68,7 @@ export function mapOFFProduct(
 
   return {
     name,
-    brand: (Array.isArray(p.brands) ? p.brands.map((b) => String(b).trim()).join(', ') : (p.brands as string)) || null,
+    brand: (Array.isArray(p.brands) ? p.brands.map((b) => String(b).trim().replace(/^[a-z]{2}:/, '')).filter(Boolean).join(', ') : String(p.brands ?? '').replace(/^[a-z]{2}:/, '')) || null,
     image_url: imageUrl,
     package_size: (p.quantity as string) || null,
     barcode,

@@ -45,3 +45,14 @@ it('falls back to the global search when the Sweden-filtered search fails',async
   expect(response.status).toBe(200);
   expect((await response.json()).results).toHaveLength(1);
 });
+it('finds brand plus name queries through a loose OFF search and cleans brand prefixes',async()=>{
+  const hit=(code:string,product_name:string,brands:string[])=>({code,product_name,brands,nutriments:{'energy-kcal_100g':70}});
+  const fetcher=vi.fn().mockImplementation(async(url:string)=>{
+    const q=new URL(url).searchParams.get('q')??'';
+    if(!q.includes(' OR ')) return Response.json({hits:[]});
+    return Response.json({hits:[hit('1','Fil Jordgubb',['xx:arla']),hit('2','Mjölk',['xx:arla']),hit('3','Jordgubbssylt',['xx:other'])]});
+  });
+  const body=await (await createFoodSearchHandler(async()=>[],fetcher)(request({q:'Arla fil jordgubb'}))).json();
+  expect(body.results.map((r:{name:string})=>r.name)).toEqual(['Fil Jordgubb']);
+  expect(body.results[0].brand).toBe('arla');
+});

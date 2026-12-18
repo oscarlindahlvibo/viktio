@@ -4,6 +4,16 @@ import { corsHeaders, json, readParams } from './http.ts';
 
 const SEARCH_FIELDS = 'code,product_name,brands,image_url,image_front_small_url,quantity,nutriments,serving_size,serving_quantity,serving_quantity_unit,last_modified_t';
 
+export function searchWords(query: string): string[] {
+  return [...new Set(query.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length >= 2))];
+}
+
+function wordHits(p: Record<string, unknown>, words: string[]): number {
+  const brands = Array.isArray(p.brands) ? p.brands.join(' ') : String(p.brands ?? '');
+  const hay = `${p.product_name ?? ''} ${brands}`.toLowerCase();
+  return words.filter((w) => hay.includes(w)).length;
+}
+
 export function createFoodSearchHandler(
   localSearch: (query: string, authorization: string | null) => Promise<Record<string, unknown>[]>,
   fetcher: typeof fetch = fetch,
@@ -51,6 +61,24 @@ export function createFoodSearchHandler(
     } catch (err) {
       if (local?.length) return json({ results: local, partial: true });
       throw err;
+    }
+
+    // OFF matches every word within one field, so "arla fil jordgubb" (brand plus name) finds nothing.
+    // With few hits, also ask for any of the words and keep products that match nearly all of them.
+    const words = searchWords(query);
+    if (products.length < 10 && words.length >= 2) {
+      try {
+        const seen = new Set(products.map((p) => p.code));
+        const loose = await searchOFF(words.map((w) => `"${w}"`).join(' OR '), 60);
+        const needed = words.length >= 3 ? words.length - 1 : words.length;
+        const ranked = loose
+          .filter((p) => !seen.has(p.code))
+          .map((p) => ({ p, hits: wordHits(p, words) }))
+          .filter(({ hits }) => hits >= needed)
+          .sort((a, b) => b.hits - a.hits)
+          .map(({ p }) => p);
+        products = products.concat(ranked);
+      } catch { /* keep what we have */ }
     }
 
     const results = products
