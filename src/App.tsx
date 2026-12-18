@@ -26,6 +26,10 @@ const TraningUte = lazy(() => import('@/pages/app-traning-ute'));
 const TraningPass = lazy(() => import('@/pages/app-traning-pass'));
 const Utveckling = lazy(() => import('@/pages/app-utveckling'));
 const Livsstil = lazy(() => import('@/pages/app-livsstil'));
+const AlarmList = lazy(() => import('@/pages/app-larm'));
+const AlarmRinger = lazy(() => import('@/pages/app-larm-ringer'));
+const AlarmRuntime = lazy(() => import('@/components/alarm/alarm-runtime'));
+const AlarmLink = lazy(() => import('@/components/alarm/alarm-link'));
 const Plan = lazy(() => import('@/pages/app-plan'));
 const Coach = lazy(() => import('@/pages/app-coach'));
 
@@ -40,6 +44,7 @@ function PageLoader() {
 export default function App() {
   return (
     <BrowserRouter>
+      <Suspense fallback={null}><AlarmRuntime /></Suspense>
       <AuthProvider>
         <Suspense fallback={<PageLoader />}>
           <Routes>
@@ -49,6 +54,7 @@ export default function App() {
             <Route path="/onboarding" element={<Onboarding />} />
             <Route path="/admin" element={<Admin />} />
             <Route path="/integritet" element={<Integritet />} />
+            <Route path="/app/larm/ringer" element={<AlarmRinger />} />
             <Route path="/app" element={<AppLayout />}>
               <Route index element={<Dashboard />} />
               <Route path="mat" element={<Mat />} />
@@ -67,7 +73,8 @@ export default function App() {
               <Route path="coach" element={<Coach />} />
               <Route path="utveckling" element={<Utveckling />} />
               <Route path="framsteg" element={<Utveckling />} />
-              <Route path="livsstil" element={<Livsstil />} />
+              <Route path="livsstil" element={<><Livsstil /><AlarmLink /></>} />
+              <Route path="larm" element={<AlarmList />} />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
