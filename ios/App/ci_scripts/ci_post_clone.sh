@@ -21,7 +21,17 @@ if command -v node >/dev/null 2>&1; then
   fi
 fi
 if [ "$NODE_OK" -ne 1 ]; then
-  brew install node@22
+  export HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_CLEANUP=1 HOMEBREW_NO_ENV_HINTS=1
+  attempt=1
+  until brew install node@22; do
+    if [ "$attempt" -ge 3 ]; then
+      echo "Installing Node 22 failed after $attempt attempts." >&2
+      exit 1
+    fi
+    attempt=$((attempt + 1))
+    echo "Node 22 install was interrupted. Trying again ($attempt of 3)..."
+    sleep 10
+  done
   export PATH="$(brew --prefix node@22)/bin:$PATH"
 fi
 echo "Node: $(node --version)"
