@@ -1,6 +1,7 @@
 import { Capacitor } from '@capacitor/core';
 import { LocalNotifications, type LocalNotificationSchema } from '@capacitor/local-notifications';
-import { alarmSound } from './sounds';
+import { alarmSound, SILENT_SOUND } from './sounds';
+import { alarmOutput } from './contract';
 import { noticeKey, planNotifications, readAlarmNotice } from './notification-plan';
 import { sameOccurrence, type AlarmState } from './storage';
 import { RING_GRACE } from './schedule';
@@ -62,17 +63,21 @@ export async function reconcileAlarmNotifications(state: AlarmState) {
     while (ids.has(id)) id++;
     ids.add(id);
     const sound = alarmSound(alarm.sound);
-    const channelId = `viktio-alarm-${sound.id}-v1`;
+    const output = alarmOutput(alarm);
+    const file = output === 'vibration' ? SILENT_SOUND : `${sound.id}.wav`;
+    const channelId = output === 'vibration' ? 'viktio-alarm-vibration-v1' : `viktio-alarm-${sound.id}-${output}-v1`;
     if (android && !channels.has(channelId)) {
       await LocalNotifications.createChannel({
-        id: channelId, name: `Väckarklocka – ${sound.label}`, sound: `${sound.id}.wav`,
-        importance: 4, visibility: 0, vibration: true,
+        id: channelId,
+        name: output === 'vibration' ? 'Väckarklocka – bara vibration' : `Väckarklocka – ${sound.label}${output === 'sound' ? ' utan vibration' : ''}`,
+        ...(output === 'vibration' ? {} : { sound: file }),
+        importance: 4, visibility: 0, vibration: output !== 'sound',
       });
       channels.add(channelId);
     }
     updates.push({
       id, title: alarm.label || 'Väckarklocka', body: 'Öppna väckarklockan',
-      sound: `${sound.id}.wav`, ...(android ? { channelId, group: `viktio-alarm:${JSON.stringify(notice)}` } : {}),
+      sound: file, ...(android ? { channelId, group: `viktio-alarm:${JSON.stringify(notice)}` } : {}),
       schedule: { at: new Date(notice.fireAt), allowWhileIdle: true },
       extra: notice,
     });

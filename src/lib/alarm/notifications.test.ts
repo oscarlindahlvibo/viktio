@@ -57,13 +57,21 @@ describe('lokala larmnotiser', () => {
     expect(native.pending).toHaveLength(11);
     expect(new Set(native.pending.map(({ id }) => id)).size).toBe(11);
     expect(native.pending[0]).toMatchObject({
-      channelId: 'viktio-alarm-daggry-v1',
+      channelId: 'viktio-alarm-daggry-both-v1',
       schedule: { at: new Date(2026, 11, 21, 7), allowWhileIdle: true },
       extra: { id: 'morgon', source: 'viktio-alarm', exact: true },
     });
     await reconcileAlarmNotifications(state);
     expect(native.schedule).toHaveBeenCalledTimes(1);
     expect(native.cancel).not.toHaveBeenCalled();
+  });
+
+  it('uses a silent, vibrating channel for vibration-only alarms', async () => {
+    await reconcileAlarmNotifications({ rows: [alarmRecord({ ...alarm, output: 'vibration' }, Date.now())] });
+    const channel = native.channel.mock.calls.at(-1)![0];
+    expect(channel).toMatchObject({ id: 'viktio-alarm-vibration-v1', vibration: true });
+    expect(channel.sound).toBeUndefined();
+    expect(native.schedule.mock.calls.at(-1)![0].notifications[0]).toMatchObject({ sound: 'tyst.wav', channelId: 'viktio-alarm-vibration-v1' });
   });
 
   it('cancels the completed chain and removes delivered alarm cards without touching other notifications', async () => {

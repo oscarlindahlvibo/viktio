@@ -2,7 +2,7 @@ import { BrandLogo } from '@/components/brand/brand-logo';
 
 import { readLogContext, withLogContext } from '@/lib/log-context';
 import { Link, usePathname, useSearchParams } from '@/lib/navigation';
-import { Home, UtensilsCrossed, BookOpen, CalendarDays, Dumbbell, ChartNoAxesCombined } from 'lucide-react';
+import { Home, UtensilsCrossed, BookOpen, CalendarDays, Dumbbell, ChartNoAxesCombined, Moon } from 'lucide-react';
 import { useAuth } from '@/components/providers/auth-provider';
 import { useMealReminderListener } from '@/components/food/meal-reminder-listener';
 import { cn } from '@/lib/utils';
@@ -11,8 +11,10 @@ const NAV_ITEMS = [
   { href: '/app', label: 'Idag', icon: Home },
   { href: '/app/mat', label: 'Mat', icon: UtensilsCrossed },
   { href: '/app/plan', label: 'Veckoplan', icon: CalendarDays, wideOnly: true },
-  { href: '/app/recept', label: 'Recept', icon: BookOpen },
+  // Recipes are one tap away from Mat on phones; wide screens keep the shortcut.
+  { href: '/app/recept', label: 'Recept', icon: BookOpen, wideOnly: true },
   { href: '/app/traning', label: 'Träning', icon: Dumbbell },
+  { href: '/app/somn', label: 'Sömn', icon: Moon, also: ['/app/larm'] },
   { href: '/app/utveckling', label: 'Framsteg', icon: ChartNoAxesCombined },
 ];
 
@@ -38,7 +40,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               const isActive =
                 item.href === '/app'
                   ? pathname === '/app'
-                  : pathname?.startsWith(item.href);
+                  : [item.href, ...(('also' in item && item.also) || [])].some((href) => pathname?.startsWith(href));
               const Icon = item.icon;
               return (
                 <Link

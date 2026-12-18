@@ -19,6 +19,7 @@ import { formatPoints } from '@/lib/points';
 import { AppSettings } from '@/components/theme/app-settings';
 import { LifestyleCard } from '@/components/lifestyle-card';
 import { Link } from '@/lib/navigation';
+import { DayRhythmCard } from '@/components/sleep/day-rhythm-card';
 import { shiftLocalDate, toLocalDate } from '@/lib/dates';
 import { MEALS, readLogDate } from '@/lib/log-context';
 import { mondayOf } from '@/lib/meal-plan';
@@ -245,7 +246,7 @@ export default function DashboardPage() {
               foodLogged={logEntries.length > 0}
               activeMinutes={activeMinutes}
             />}
-            <Link href="/app/somn" className="mt-2 inline-flex min-h-11 items-center text-sm text-muted-foreground underline underline-offset-4">Sömn · nattläge och historik</Link>
+            <DayRhythmCard />
           </div>
         </div>
       )}

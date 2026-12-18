@@ -25,7 +25,13 @@ export type Alarm = {
   snoozeMin: 0 | 5 | 9 | 10;
   /** Gradually raise volume over this many seconds. */
   rampSec: 0 | 30 | 60;
+  /** Sound, vibration or both. Missing means both (alarms saved before this option existed). */
+  output?: AlarmOutput;
 };
+
+export type AlarmOutput = 'both' | 'sound' | 'vibration';
+
+export const alarmOutput = (alarm: Pick<Alarm, 'output'>): AlarmOutput => alarm.output ?? 'both';
 
 export type MissionRunnerProps = {
   mission: AlarmMission;

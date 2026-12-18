@@ -1,3 +1,4 @@
+import { alarmOutput } from '@/lib/alarm/contract';
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
@@ -60,18 +61,20 @@ function Ringing({ alarm, active, onStop }: {
   const solved = useRef(false);
   const actionPending = useRef(false);
 
+  const output = alarmOutput(alarm);
   useEffect(() => {
+    if (output === 'vibration') return;
     return startAlarmSound(alarm, true, setPlaying);
-  }, [alarm, attempt]);
+  }, [alarm, attempt, output]);
 
   useEffect(() => {
-    const stopVibration = vibrateAlarm();
+    const stopVibration = output === 'sound' ? () => {} : vibrateAlarm();
     const allowSleep = keepAlarmScreenAwake();
     return () => {
       stopVibration();
       allowSleep();
     };
-  }, []);
+  }, [output]);
 
   useEffect(() => {
     if (alarm.mission.kind === 'none') return;

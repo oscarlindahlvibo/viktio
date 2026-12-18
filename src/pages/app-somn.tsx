@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowUpRight, Moon } from 'lucide-react';
+import { AlarmClock, Moon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useAuth } from '@/components/providers/auth-provider';
 import { supabase } from '@/lib/supabase/client';
@@ -33,9 +33,11 @@ export default function SleepPage() {
     setSaving(false);
   };
   return <main className="mx-auto max-w-lg space-y-6 px-5 pb-10 pt-7">
-    <Link to="/app/livsstil" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted-foreground"><ArrowLeft size={18} /> Livsstil</Link>
-    <header className="flex items-start justify-between gap-3"><div><p className="mb-1 text-xs uppercase tracking-[0.18em] text-muted-foreground">Vila & återhämtning</p><h1 className="text-3xl font-semibold tracking-tight">Din sömn</h1></div><Moon className="size-8 text-primary" /></header>
-    <Link to="/app/somn/natt" className="flex min-h-14 items-center justify-between rounded-2xl bg-primary px-5 py-4 font-medium text-primary-foreground">Starta nattläge <ArrowUpRight size={20} /></Link>
+    <header className="flex items-start justify-between gap-3"><div><p className="mb-1 text-xs uppercase tracking-[0.18em] text-muted-foreground">Vila & återhämtning</p><h1 className="text-3xl font-semibold tracking-tight">Sömn</h1></div><Moon className="size-8 text-primary" /></header>
+    <div className="grid grid-cols-2 gap-3">
+      <Link to="/app/somn/natt" className="flex min-h-24 flex-col justify-between rounded-3xl bg-[#172f28] p-4 font-semibold text-[#fff8e9] shadow-card"><Moon size={22} aria-hidden />Starta nattläge</Link>
+      <Link to="/app/larm" className="flex min-h-24 flex-col justify-between rounded-3xl bg-card p-4 font-semibold shadow-card"><AlarmClock size={22} className="text-brand" aria-hidden />Väckarklocka</Link>
+    </div>
     {loading && <p role="status" className="text-sm text-muted-foreground">Hämtar dina nätter…</p>}
     {message && <p role="alert" className="text-sm text-destructive">{message}</p>}
     {draft && <div className="space-y-3 rounded-2xl border p-4 text-sm"><p>{draft.completed ? 'En natt väntar på att sparas på servern.' : 'En pågående eller avbruten natt finns på enheten.'}</p>{draft.completed ? <Button disabled={saving} onClick={async () => { setSaving(true); try { await saveDraft(draft); clearDraft(draft.userId); setRows(await loadSessions(draft.userId)); setMessage('Natten är sparad.'); } catch { setMessage('Kunde inte spara. Natten finns kvar på enheten.'); } finally { setSaving(false); } }}>Försök spara igen</Button> : <Link className="underline" to="/app/somn/natt">Fortsätt eller avsluta natten</Link>}</div>}
