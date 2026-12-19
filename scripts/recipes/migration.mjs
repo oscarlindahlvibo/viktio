@@ -1,7 +1,7 @@
 // Generate only this job's migration. No database or server connection.
 import { readFile,writeFile } from 'node:fs/promises';
 import { readCorpus } from './compute.mjs';
-const corpus=await readCorpus();
+const corpus=await readCorpus({ includeV8: false });
 const snapshot=JSON.parse(await readFile('data/recipes/_reference/computed.json','utf8'));
 const audit=new Map(snapshot.recipes.map(r=>[r.slug,r]));
 const payload=corpus.flatMap(r=>['classic','lighter'].filter(k=>r[k]).map(kind=>({
