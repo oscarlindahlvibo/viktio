@@ -1,6 +1,10 @@
 # Fest och världsmat · v9-b
 
-Per portion enligt compute och matchIngredient med läsning från den publika katalogen. Fyra portioner per recept. Alla har noll omatchade ingredienser. Kryddor som parsern ignorerar bidrar inte till beräkningen. Bildstatus avser lokal WebP, 1024 × 1024, under 200 kB.
+Alla 100 rätter är klara. Inga ytterligare rätter är planerade i v9-b. Varje recept ger fyra portioner.
+
+Vid omkontrollen mot den publika katalogen gav `compute` och `matchIngredient` noll omatchade ingredienser. Per portion blev det 1,9–8,0 g kolhydrater, 13,1–51,5 g protein och 6,6–21,0 poäng. Kryddor som parsern ignorerar bidrar inte till beräkningen.
+
+Alla tabellrader har jämförts med receptfilerna och de omräknade värdena. Bildstatus avser lokala WebP-filer på 1024 × 1024 pixlar under 200 kB. Motiven har kontrollerats i en bildöversikt.
 
 | Slug | Namn | Kategori | Måltid | Kolhydrater (g) | Protein (g) | Poäng | Bild |
 |---|---|---|---|---:|---:|---:|---|
