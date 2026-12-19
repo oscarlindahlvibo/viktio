@@ -1,6 +1,8 @@
 # LCHF-recept för dagens måltider – v9-c
 
-Alla värden gäller en av fyra portioner. Beräknade med compute.mjs och den publika katalogen. Bilderna är granskade WebP-filer på 1024 × 1024 pixlar under 200 kB.
+Samtliga 100 rätter är klara. Vid kontrollen den 19 december 2026 gav `compute.mjs` mot den publika katalogen 0 omatchade ingredienser och 0,4–8,0 g kolhydrater per portion. Inga ytterligare rätter är planerade i v9-c.
+
+Värdena gäller en av fyra portioner. I stegen motsvarar ett helt ägg cirka 55 g utan skal. Alla 100 bilder har granskats och är i WebP-format, 1024 × 1024 pixlar och under 200 kB.
 
 | Slug | Namn | Kategori | Måltid | Kolhydrater (g) | Protein (g) | Poäng | Bild |
 |---|---|---|---|---:|---:|---:|---|
