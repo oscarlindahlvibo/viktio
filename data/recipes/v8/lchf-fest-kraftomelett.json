@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-kraftomelett",
+  "name": "Dillomelett med kräftstjärtar och krispig gurka",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g",
+        "note": "cirka 12 ägg utan skal"
+      },
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 360,
+        "weight_g": 360,
+        "unit": "g"
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 80,
+        "weight_g": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "steps": [
+      "Låt kräftstjärtarna rinna av ordentligt. Hacka dillen och skiva gurkan tunt. Dela kräftor och dill i fyra högar.",
+      "Knäck äggen i en kanna. Vispa ihop med grädden tills inga stråk av äggvita syns.",
+      "Smält en fjärdedel av smöret i en liten stekpanna på medelvärme. Häll i en fjärdedel av smeten och dra försiktigt in kanterna så att lös smet rinner ut.",
+      "Stek 3–4 minuter tills ytan precis stannat. Lägg en del kräftor och dill på ena halvan, vik över den andra och värm 1 minut under lock.",
+      "Låt omeletten glida över på en tallrik. Gör tre till på samma sätt och servera med gurkan."
+    ]
+  },
+  "lighter": null
+}

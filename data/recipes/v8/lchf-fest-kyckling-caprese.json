@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-kyckling-caprese",
+  "name": "Ugnskyckling med mozzarellatäcke, tomat och basilika",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 250,
+        "weight_g": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 360,
+        "weight_g": 360,
+        "unit": "g"
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "steps": [
+      "Värm ugnen till 210 °C. Skär tomat och avrunnen mozzarella i skivor. Dela kycklingen i fyra jämna portioner och salta.",
+      "Värm hälften av oljan i en panna på medelhög värme och bryn kycklingen 2 minuter per sida.",
+      "Lägg i en ugnsform, täck med tomat och mozzarella och baka mitt i ugnen 15–22 minuter tills osten fått färg och köttet nått 72 °C i mitten.",
+      "Vänd rucolan i resten av oljan. Lägg kycklingen ovanpå och riv färsk basilika över varje portion."
+    ]
+  },
+  "lighter": null
+}

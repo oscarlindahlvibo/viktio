@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-bakad-salladsost",
+  "name": "Grekisk ugnsost med oregano, oliver och tomat",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Oliver svarta m. olja avrunna",
+        "amount": 150,
+        "weight_g": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Oregano",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 22,
+    "steps": [
+      "Sätt ugnen på 210 °C. Skär tomaterna i klyftor och låt oliverna rinna av.",
+      "Dela salladsosten i fyra tjocka skivor. Lägg dem med mellanrum i en oljad form och fördela tomater och oliver runt om.",
+      "Smula oregano över osten och ringla över resten av oljan. Baka mitt i ugnen 18–22 minuter tills kanterna är gyllene och tomaterna börjat spricka.",
+      "Lyft upp en ostbit per tallrik med stekspade. Mosa några tomater i skyn och skeda den och grönsakerna över osten."
+    ]
+  },
+  "lighter": null
+}

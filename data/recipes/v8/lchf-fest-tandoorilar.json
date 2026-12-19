@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-tandoorilar",
+  "name": "Tandoorikryddade kycklinglår med gurka och mynta",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 760,
+        "weight_g": 760,
+        "unit": "g",
+        "note": "benfria lårfiléer"
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Mynta",
+        "amount": 15,
+        "weight_g": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Curry",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "steps": [
+      "Sätt ugnen på 225 °C. Rör ihop halva mängden yoghurt med paprikapulver, curry, finriven vitlök och salt.",
+      "Vänd de benfria lårfiléerna i kryddyoghurten. Bred ut dem i ett lager på en plåt med bakplåtspapper och kasta överbliven marinad.",
+      "Stek mitt i ugnen 20–28 minuter tills kanterna är rostade och den tjockaste delen nått 74 °C.",
+      "Tärna under tiden gurkan smått och hacka myntabladen. Blanda med den rena yoghurten i en ny skål. Fördela kycklingen på fyra tallrikar med kall gurksallad."
+    ]
+  },
+  "lighter": null
+}

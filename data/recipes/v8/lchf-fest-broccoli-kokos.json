@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-broccoli-kokos",
+  "name": "Kyckling och broccoli i grön kokossås med mynta",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Mynta",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 90,
+        "weight_g": 90,
+        "unit": "g"
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "weight_g": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "steps": [
+      "Dela broccolin i små buketter och skiva stammen tunt. Skölj spenaten och plocka myntabladen. Kärna ur chilin och skala ingefäran.",
+      "Mixa kokosmjölken med spenat, mynta, chili, riven ingefära och salt i en hög kanna tills såsen är jämnt grön.",
+      "Skär kycklingen i 2 cm stora bitar. Koka upp såsen i en vid kastrull under omrörning och lägg i kycklingen.",
+      "Sjud under lock på låg värme i 6 minuter. Rör ner broccolin och sjud ytterligare 5–7 minuter tills buketterna är mjuka med lite spänst och kycklingen nått 72 °C i mitten. Servera i fyra skålar."
+    ]
+  },
+  "lighter": null
+}

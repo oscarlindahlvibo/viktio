@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-aggcurry",
+  "name": "Äggcurry med tomat, grädde och spenat",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 650,
+        "weight_g": 650,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 280,
+        "weight_g": 280,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 220,
+        "weight_g": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Curry",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 22,
+    "steps": [
+      "Lägg äggen i en kastrull och täck med kallt vatten. Koka upp och sjud 9 minuter. Kyl i kallt vatten, skala och dela på längden.",
+      "Tärna tomaterna fint. Smält smöret i en vid panna och fräs curryn en halv minut på medelvärme.",
+      "Tillsätt tomater och salt och koka ihop i 6 minuter. Rör ner grädden och låt sjuda ytterligare 5 minuter tills såsen tjocknat.",
+      "Rör ner spenaten tills bladen mjuknar. Lägg i ägghalvorna med snittsidan upp och värm 2 minuter under lock. Fördela jämnt på fyra tallrikar."
+    ]
+  },
+  "lighter": null
+}

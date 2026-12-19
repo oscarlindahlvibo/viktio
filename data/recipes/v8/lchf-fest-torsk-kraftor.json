@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-torsk-kraftor",
+  "name": "Ugnstorsk med kräftstjärtar och dillgrädde på spenat",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 260,
+        "weight_g": 260,
+        "unit": "g"
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 3,
+        "weight_g": 3,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 24,
+    "steps": [
+      "Värm ugnen till 190 °C. Skölj spenaten och fräs i smöret på medelhög värme i 3 minuter tills vätskan kokat bort.",
+      "Bred ut spenaten i en form. Lägg fyra bitar torsk ovanpå och salta. Baka mitt i ugnen i 10 minuter.",
+      "Finhacka dillen. Sjud grädden i en vid kastrull 5–7 minuter tills den tjocknar lätt. Ta från värmen och rör ner dill och avrunna kräftstjärtar.",
+      "Häll över fisken och baka ytterligare 5–10 minuter tills torsken är 56 °C i mitten och lätt delar sig i skivor. Servera en bit per person med spenat och sås."
+    ]
+  },
+  "lighter": null
+}

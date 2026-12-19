@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-kycklingspett-sesam",
+  "name": "Sojarostade kycklingspett med sesamgurka",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g",
+        "note": "benfria lårfiléer"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 55,
+        "weight_g": 55,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 16,
+        "weight_g": 16,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 22,
+    "steps": [
+      "Värm ugnen till 225 °C. Riv ingefäran och blanda med soja och halva sesamoljan. Häll en tredjedel i en ren skål till gurkan.",
+      "Skär benfria kycklinglår i 3 cm stora bitar. Vänd i resten av marinaden och trä på åtta metallspett.",
+      "Lägg spetten över en form och stek högt i ugnen 16–22 minuter. Vänd efter halva tiden och kontrollera att största biten är minst 74 °C i mitten.",
+      "Hyvla gurkan i långa band och vänd med den sparade dressingen, resten av oljan och sesamfröna. Servera med två spett var."
+    ]
+  },
+  "lighter": null
+}

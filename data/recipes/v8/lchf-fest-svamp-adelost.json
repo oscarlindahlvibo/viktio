@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-svamp-adelost",
+  "name": "Ädelostgratinerade champinjoner med valnötter på spenat",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 500,
+        "weight_g": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Valnöt",
+        "amount": 50,
+        "weight_g": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "steps": [
+      "Sätt ugnen på 210 °C. Vrid av fötterna på åtta stora champinjoner och hacka dem. Lägg hattarna med öppningen nedåt på en plåt och förbaka 10 minuter.",
+      "Fräs svamphacket i halva smörmängden på medelhög värme 4–5 minuter tills det börjar få färg. Blanda med smulad ädelost.",
+      "Vänd hattarna, fördela ostblandningen i dem och lägg grovhackade valnötter ovanpå. Gratinera 10–12 minuter tills osten bubblar.",
+      "Vänd spenaten i resten av smöret på medelvärme 2 minuter tills bladen mjuknar. Lägg två hattar per person på spenaten."
+    ]
+  },
+  "lighter": null
+}

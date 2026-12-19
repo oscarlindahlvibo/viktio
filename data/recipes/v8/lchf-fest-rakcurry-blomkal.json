@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-rakcurry-blomkal",
+  "name": "Indisk räkcurry med kokos och blomkål",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 360,
+        "weight_g": 360,
+        "unit": "g"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Curry",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "weight_g": 15,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 18,
+    "steps": [
+      "Dela blomkålen i små jämnstora buketter och skiva stocken tunt. Skala och riv ingefäran.",
+      "Smält smöret på medelvärme i en gryta. Fräs curry och ingefära i 30 sekunder och rör ner blomkålen.",
+      "Häll på kokosmjölken, lägg på lock och sjud 10–13 minuter tills en gaffel går igenom kålen med lätt motstånd. Rör då och då.",
+      "Vänd ner avrunna skalade räkor och värm på låg värme 1–2 minuter utan att koka. Dela mellan fyra skålar."
+    ]
+  },
+  "lighter": null
+}

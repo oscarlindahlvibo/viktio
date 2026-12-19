@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-rakor-avokado",
+  "name": "Räksallad med avokado, lime och färsk chili",
+  "category": "sallad",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 560,
+        "weight_g": 560,
+        "unit": "g",
+        "note": "skalad vikt"
+      },
+      {
+        "name": "Avokado",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 220,
+        "weight_g": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 14,
+        "weight_g": 14,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "steps": [
+      "Låt de skalade räkorna rinna av och torka dem lätt med hushållspapper. Skölj salladen och riv den i munsbitar.",
+      "Dela chilin, skrapa bort fröna och finhacka fruktköttet. Rör ihop med limejuice och olja i en stor skål.",
+      "Dela avokadon, ta bort kärnan och lyft ur köttet med en sked. Skär i tärningar och vänd genast i limedressingen.",
+      "Blanda försiktigt ner räkorna så att tärningarna håller formen. Dela salladen mellan fyra tallrikar och skeda över räkor, avokado och all dressing."
+    ]
+  },
+  "lighter": null
+}

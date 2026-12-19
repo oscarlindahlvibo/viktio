@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-burritoskal",
+  "name": "Burritoskål med nötfärs, cheddar och avokado",
+  "category": "sallad",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Cheddar Lagrad 32%",
+        "amount": 140,
+        "weight_g": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Avokado",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "weight_g": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "steps": [
+      "Strimla salladen och tärna tomaterna. Riv osten grovt. Dela avokadon och ta bort kärnan. Skopa ur köttet och skär i små bitar.",
+      "Krossa spiskummin i en mortel. Dela chilin, ta bort kärnorna och finhacka fruktköttet.",
+      "Hetta upp en vid stekpanna på medelhög värme. Lägg i färsen och låt den få stekyta i 2 minuter innan du delar den med en stekspade.",
+      "Rör ner chili, salt och spiskummin. Stek vidare 5–7 minuter under omrörning tills färsen är brynt och genomstekt till 72 °C.",
+      "Fördela salladen i fyra skålar. Lägg färsen i mitten, strö ost över det varma köttet och lägg tomat och avokado intill."
+    ]
+  },
+  "lighter": null
+}

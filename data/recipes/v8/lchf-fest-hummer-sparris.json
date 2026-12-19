@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-hummer-sparris",
+  "name": "Ljummen hummer med sparris och citronmajonnäs",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Hummer kokt",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g",
+        "note": "plockat kött utan skal"
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 130,
+        "weight_g": 130,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 8,
+    "steps": [
+      "Plocka ut det kokta hummerköttet ur klor och stjärtar. Kontrollera att inga skalbitar följer med och skär i stora munsbitar.",
+      "Vispa ner citronsaften lite i taget i majonnäsen tills den är jämn. Ställ svalt.",
+      "Smält smöret i en vid panna på medelvärme. Vänd runt den kokta sparrisen i 3 minuter tills den är genomvarm och lägg upp på fyra tallrikar.",
+      "Sänk till låg värme. Vänd hummerbitarna i smöret i 1–2 minuter tills de är ljumma. Lägg ovanpå sparrisen med en klick citronmajonnäs bredvid."
+    ]
+  },
+  "lighter": null
+}

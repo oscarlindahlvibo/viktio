@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-fisktacos",
+  "name": "Torsktacos i salladsblad med rödkål och limemajonnäs",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 260,
+        "weight_g": 260,
+        "unit": "g"
+      },
+      {
+        "name": "Rödkål",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 140,
+        "weight_g": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 12,
+    "steps": [
+      "Skölj tolv hela salladsblad och torka dem. Strimla rödkålen fint och krama den med en tredjedel av limejuicen tills den mjuknar.",
+      "Rör ihop majonnäsen med resten av limejuicen. Skär torsken i tolv avlånga bitar, torka av och gnid in med paprikapulver och salt.",
+      "Hetta upp olja på medelhög värme och stek fisken i två omgångar 2–3 minuter per sida tills bitarna delar sig lätt och är 56 °C i mitten.",
+      "Bottna bladen med kål, lägg på fisk och klicka över limemajonnäsen. Servera tre tacos var."
+    ]
+  },
+  "lighter": null
+}

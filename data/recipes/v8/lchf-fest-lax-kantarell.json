@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-lax-kantarell",
+  "name": "Smörrostad lax med kantareller och grön sparris",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Kantarell",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 520,
+        "weight_g": 520,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "weight_g": 70,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 22,
+    "steps": [
+      "Värm ugnen till 190 °C. Lägg fyra laxbitar i en form, salta och hyvla 30 g smör över.",
+      "Baka 14–20 minuter tills laxen är 56 °C i mitten och lamellerna börjar dela sig.",
+      "Rensa under tiden kantarellerna och dela stora svampar. Stek i torr panna på medelhög värme 5–7 minuter tills vätskan kokat bort.",
+      "Tillsätt resterande smör och bryn i 3 minuter. Lägg ner den kokta sparrisen och vänd runt i 2 minuter tills varm. Fördela runt laxen och skeda steksmöret över."
+    ]
+  },
+  "lighter": null
+}

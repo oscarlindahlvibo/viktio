@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-lamm-moussaka",
+  "name": "Auberginemoussaka med lamm och äggstanning",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Lamm färs rå",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 80,
+        "weight_g": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 48,
+    "steps": [
+      "Sätt ugnen på 220 °C. Skiva auberginen på längden i halvcentimetertjocka skivor. Pensla med oljan och baka på plåt 15 minuter tills mjuk.",
+      "Bryn lammfärsen i en het panna 7–9 minuter. Dela klumparna och rör ner salt och tärnade tomater. Låt puttra 5 minuter tills vätskan nästan kokat bort.",
+      "Vispa ihop ägg och grädde. Finriv parmesanen och rör ner den. Varva aubergine och färs i en form och häll äggstanningen över.",
+      "Sänk till 190 °C och grädda 25–30 minuter tills ytan är gyllene och mitten fast och minst 72 °C. Låt vila 10 minuter före delning i fyra bitar."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-lyonsallad",
+  "name": "Lyonsallad med pocherade ägg och varm bacondressing",
+  "category": "sallad",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Isbergssallat",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Bacon",
+        "amount": 260,
+        "weight_g": 260,
+        "unit": "g"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Senap fransk",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "steps": [
+      "Riv sköljd sallad i bitar och fördela på fyra tallrikar. Strimla baconet och stek i torr panna på medelvärme 6–8 minuter tills det är sprött.",
+      "Lyft upp baconet. Ta pannan från värmen och vispa ner senap, citronsaft och olja i stekfettet tills dressingen går ihop.",
+      "Värm 6 cm vatten i en vid kastrull tills små bubblor precis bryter ytan. Knäck ett ägg i taget i en kopp och låt det glida ner nära vattenytan.",
+      "Sjud fyra ägg åt gången i 4–5 minuter tills vitan stelnat runt gulan. Lyft upp med hålslev och låt rinna av. Upprepa med resten.",
+      "Fördela bacon, två ägg per person och den ljumma dressingen över salladen."
+    ]
+  },
+  "lighter": null
+}

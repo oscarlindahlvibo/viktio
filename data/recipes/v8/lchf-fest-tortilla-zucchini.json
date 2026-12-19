@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-tortilla-zucchini",
+  "name": "Spansk zucchinitortilla med citronmajonnäs",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Squash",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 70,
+        "weight_g": 70,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 50,
+        "weight_g": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 28,
+    "steps": [
+      "Värm ugnen till 190 °C. Skär zucchini och skalad lök i tunna skivor. Rör ihop majonnäs och citronsaft och ställ kallt.",
+      "Stek löken och zucchinin i oljan i en ugnstålig stekpanna på medelvärme 10–12 minuter tills de är mjuka. Vänd ofta.",
+      "Vispa ihop ägg och salt och häll jämnt över grönsakerna. Stek på låg värme i 4 minuter tills kanten börjar stelna.",
+      "Ställ pannan mitt i ugnen 10–12 minuter tills mitten är fast. Lyft ut med grytlappar och låt stå 5 minuter. Skär fyra klyftor och servera med citronmajonnäs."
+    ]
+  },
+  "lighter": null
+}

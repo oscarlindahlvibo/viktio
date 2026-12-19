@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-lax-parmesan",
+  "name": "Parmesanbakad lax med citronsparris",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 65,
+        "weight_g": 65,
+        "unit": "g"
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 18,
+    "steps": [
+      "Värm ugnen till 210 °C. Lägg fyra jämntjocka bitar skinnfri lax i en ugnsform.",
+      "Riv parmesanen fint och blanda med majonnäs. Bred ett jämnt lager på varje laxbit.",
+      "Baka mitt i ugnen 12–18 minuter tills täcket är gyllene och laxen är 56 °C i mitten.",
+      "Lägg kokt sparris i en vid panna med citronsaften och värm under lock på medelvärme i 2–3 minuter. Vänd en gång och servera med laxen."
+    ]
+  },
+  "lighter": null
+}

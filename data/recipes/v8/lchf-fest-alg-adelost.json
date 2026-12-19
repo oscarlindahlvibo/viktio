@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-alg-adelost",
+  "name": "Älgfärsbiffar med ädelostsås och broccoli",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Älg färs rå",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "weight_g": 55,
+        "unit": "g"
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 120,
+        "weight_g": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 24,
+    "steps": [
+      "Blanda älgfärsen med ägget och saltet. Forma åtta lika stora, platta biffar med fuktade händer.",
+      "Hetta upp smöret på medelhög värme. Bryn biffarna 3 minuter per sida och lyft upp dem på ett fat.",
+      "Sänk värmen. Häll i grädden, smula ner ädelosten och vispa tills den smält. Lägg tillbaka biffarna och sjud 7–10 minuter till 72 °C i mitten.",
+      "Skär broccolin i små buketter och skiva stammen. Koka i vatten 4 minuter tills den har lätt tuggmotstånd. Häll av och servera med två biffar var och ostsåsen."
+    ]
+  },
+  "lighter": null
+}

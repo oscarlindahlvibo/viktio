@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-sesamfars",
+  "name": "Koreanska salladsknyten med sesamfärs och gurkstavar",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamolja",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 45,
+        "weight_g": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 18,
+        "weight_g": 18,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "steps": [
+      "Lossa tolv stora salladsblad, skölj och låt torka på en handduk. Skär gurkan i tunna stavar. Riv vitlök och skalad ingefära.",
+      "Rosta sesamfröna i en torr panna på medelvärme 2–3 minuter. Skaka pannan ofta och häll upp fröna när de börjar bli gyllene.",
+      "Höj till medelhög värme. Bryn färsen i två omgångar i halva oljan i 4–5 minuter per omgång. Dela klumparna med en stekspade.",
+      "Samla färsen i pannan och tillsätt vitlök, ingefära och soja. Stek under omrörning i 2–3 minuter tills vätskan nästan kokat in och färsen nått 72 °C.",
+      "Rör ner resten av oljan. Skeda färsen i bladen och toppa med gurka och rostade frön. Räkna tre knyten per person."
+    ]
+  },
+  "lighter": null
+}

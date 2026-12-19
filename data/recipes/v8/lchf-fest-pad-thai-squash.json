@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-pad-thai-squash",
+  "name": "Pad thai på zucchininudlar med räkor och ägg",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Squash",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 520,
+        "weight_g": 520,
+        "unit": "g"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 65,
+        "weight_g": 65,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 12,
+    "steps": [
+      "Hyvla zucchinin på längden och skär banden i smala nudlar. Hacka jordnötterna och rör ihop soja och limejuice.",
+      "Vispa upp äggen lätt. Värm halva oljan på medelvärme och rör i äggen 1–2 minuter tills de bildar mjuka fasta bitar. Lägg åt sidan.",
+      "Hetta upp resten av oljan på hög värme. Woka nudlarna 2–3 minuter tills de är böjliga. Häll bort vätska som samlats i pannan.",
+      "Vänd ner avrunna skalade räkor, ägg och limeblandning. Värm 1 minut, dela i fyra portioner och strö över jordnötter."
+    ]
+  },
+  "lighter": null
+}

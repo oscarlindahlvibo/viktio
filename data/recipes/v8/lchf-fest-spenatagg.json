@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-spenatagg",
+  "name": "Ugnsägg i gräddspenat med pinjenötter och salladsost",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Pinjefrö",
+        "amount": 50,
+        "weight_g": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 22,
+    "steps": [
+      "Värm ugnen till 200 °C. Skölj spenaten och fräs i smöret i en vid ugnstålig panna på medelvärme 4 minuter tills vätskan kokat bort.",
+      "Slå på grädden och sjud i 4 minuter tills den börjar tjockna. Dra pannan från värmen och gör åtta gropar med en sked.",
+      "Knäck ett ägg i varje grop. Smula salladsosten runt äggen och strö över pinjenötterna.",
+      "Baka mitt i ugnen 10–14 minuter tills vitan stelnat och nötterna är gyllene. Ta ut med grytlappar och servera två ägg per person med den gräddiga spenaten."
+    ]
+  },
+  "lighter": null
+}

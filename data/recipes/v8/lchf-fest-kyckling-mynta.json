@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-kyckling-mynta",
+  "name": "Thailändska kycklingknyten med mynta och rostad jordnöt",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Mynta",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 18,
+        "weight_g": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 60,
+        "weight_g": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 12,
+    "steps": [
+      "Skölj tolv hela salladsblad och torka dem. Hacka mynta, chili och jordnötter var för sig. Rör ihop chili, soja och limejuice.",
+      "Finhacka kycklingen på en separat skärbräda, först i tunna skivor och sedan tvärs över till små smulor.",
+      "Hetta upp oljan på medelhög värme. Stek kycklingen i två omgångar 5–6 minuter vardera under omrörning tills den är genomstekt till 72 °C.",
+      "Ta pannan från värmen och vänd ner dressingen och myntan i all kyckling. Fyll bladen och strö över jordnötterna. Servera tre per person."
+    ]
+  },
+  "lighter": null
+}

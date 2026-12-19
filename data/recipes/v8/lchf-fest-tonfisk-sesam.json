@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-tonfisk-sesam",
+  "name": "Sojapenslad tonfisk med sesam och avokado",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Tonfisk gulfenad rå",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Avokado",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamolja",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 8,
+    "steps": [
+      "Använd tonfisk som är avsedd att ätas rå om du vill ha rosa kärna. Torka av fyra jämntjocka skivor. Blanda soja och limejuice och lägg undan hälften i en ren skål till servering.",
+      "Dela och kärna ur avokadon. Lyft ut köttet med en sked, skiva och fördela på fyra tallrikar. Ringla den sparade dressingen över.",
+      "Pensla fisken med den andra halvan av sojablandningen och tryck fast sesamfrön på båda sidor.",
+      "Hetta upp oljan i en panna på medelhög värme. Stek 1–2 minuter per sida för rostad yta och rosa mitt eller vidare på lägre värme till 63 °C för genomstekt fisk.",
+      "Låt vila i 2 minuter. Skär tvärs över fibrerna i tjocka skivor och lägg intill avokadon."
+    ]
+  },
+  "lighter": null
+}

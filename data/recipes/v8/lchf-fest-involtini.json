@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-involtini",
+  "name": "Involtini med spenat, färskost och stekt svamp",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g",
+        "note": "åtta tunna skivor lövbiff"
+      },
+      {
+        "name": "Spenat",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Färskost cream cheese fett 27%",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "weight_g": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "steps": [
+      "Skölj spenaten och värm i torr panna 3 minuter på medelvärme tills den sjunker ihop. Krama ur vätskan när bladen svalnat, hacka och blanda med färskosten.",
+      "Lägg ut åtta tunna skivor innanlår, salta och bred på fyllningen. Rulla tätt från kortsidan och fäst varje rulle med en tandpetare.",
+      "Bryn rullarna runt om i halva smöret på medelhög värme 5 minuter. Sänk värmen och efterstek under lock 8–12 minuter till 70 °C i mitten.",
+      "Skiva under tiden svampen och bryn i en annan panna i resterande smör 6–8 minuter tills kanterna är bruna. Ta bort tandpetarna, dela rullarna på snedden och servera två per person med svampen."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-brie-timjan",
+  "name": "Ugnsbakad brie med timjan, valnötter och rucola",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Vitmögelost brie fett 30%",
+        "amount": 500,
+        "weight_g": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Timjan",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Valnöt",
+        "amount": 80,
+        "weight_g": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "steps": [
+      "Sätt ugnen på 190 °C. Lägg fyra små hela brieostar i var sin liten ugnsform. Skär grunda snitt i ovansidan så att sidorna förblir täta.",
+      "Bryt nötterna i mindre bitar. Fördela dem och timjanbladen över ostarna.",
+      "Baka mitt i ugnen 10–15 minuter tills osten ger efter för lätt tryck och nötterna doftar rostat.",
+      "Vispa ihop olja och citron, vänd ner rucolan och dela på fyra tallrikar. Lyft över ostarna med stekspade och servera medan mitten är mjuk."
+    ]
+  },
+  "lighter": null
+}

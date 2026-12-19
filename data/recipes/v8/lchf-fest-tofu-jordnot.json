@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-tofu-jordnot",
+  "name": "Tofu och broccoli i jordnötssås",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Tofu naturell",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 60,
+        "weight_g": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "vatten",
+        "amount": 140,
+        "weight_g": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "steps": [
+      "Pressa tofun mellan rena kökshanddukar i 10 minuter. Skär i tärningar och dela broccolin i små buketter.",
+      "Vispa ner ljummet vatten lite i taget i jordnötssmöret. Blanda ner soja och limejuice när såsen är slät.",
+      "Bryn tofun i oljan på medelhög värme 8–10 minuter tills bitarna fått gyllene kanter. Vänd då och då och lyft sedan upp på ett fat.",
+      "Koka broccolin i såsen under lock på svag värme i 4–6 minuter tills den är mjuk med lite motstånd. Rör om ofta.",
+      "Vänd ner tofun, värm 1 minut och dela mellan fyra skålar. Hacka jordnötterna och strö över."
+    ]
+  },
+  "lighter": null
+}

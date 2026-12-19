@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-halloumi-oliver",
+  "name": "Grillad halloumi på grekisk tomat- och gurksallad",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ost halloumi rå fett 22%",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Oliver svarta m. olja avrunna",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "steps": [
+      "Skär tomater och gurka i jämnstora tärningar. Låt oliverna rinna av och dela dem om de är stora.",
+      "Vispa ihop citronsaften och två tredjedelar av oljan. Vänd ner grönsakerna och oliverna och fördela på fyra tallrikar.",
+      "Torka av halloumin, skär den i centimetertjocka skivor och pensla med resten av oljan.",
+      "Hetta upp en grillpanna på medelhög värme. Grilla skivorna utan att flytta dem i 2 minuter per sida tills de fått mörka ränder. Lägg dem genast på salladen."
+    ]
+  },
+  "lighter": null
+}

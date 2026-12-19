@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-rostbiff-carpaccio",
+  "name": "Carpaccio på kall rostbiff med parmesan och pinjenötter",
+  "category": "sallad",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Nöt rostbiff tillagad ugnsrostad u. salt",
+        "amount": 520,
+        "weight_g": 520,
+        "unit": "g"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Pinjefrö",
+        "amount": 60,
+        "weight_g": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "weight_g": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 4,
+    "steps": [
+      "Rosta pinjenötterna i torr panna på medelvärme i 2–4 minuter. Skaka ofta och häll direkt upp på ett fat när de är gyllene.",
+      "Skär den kalla färdigstekta rostbiffen tvärs över fibrerna i så tunna skivor som möjligt. Lägg lätt överlappande på fyra tallrikar.",
+      "Skölj och torka rucolan. Vispa ihop oljan med citronjuicen och vänd bladen i hälften av dressingen.",
+      "Lägg rucolan mitt på köttet. Hyvla över parmesan med potatisskalare och avsluta med pinjenötter och återstående dressing."
+    ]
+  },
+  "lighter": null
+}

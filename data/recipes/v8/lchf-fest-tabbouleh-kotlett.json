@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-tabbouleh-kotlett",
+  "name": "Lammkotletter med blomkålstabbouleh",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Lamm kotlett rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g",
+        "note": "ätlig del utan ben"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Persilja",
+        "amount": 80,
+        "weight_g": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 50,
+        "weight_g": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 16,
+    "steps": [
+      "Riv rå blomkål grovt till små korn. Finhacka persiljan och skär gurka och tomat i mycket små tärningar.",
+      "Blanda grönsakerna med citronjuicen, halva oljan och en nypa av saltet. Låt stå medan du steker köttet.",
+      "Pensla kotletterna med resten av oljan och salta med återstående salt. Bryn i het panna 2 minuter per sida.",
+      "Sänk till medelvärme och stek ytterligare 2–5 minuter till 60 °C i mitten utan att termometern vidrör ben. Låt vila 5 minuter och servera med tabboulehn i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

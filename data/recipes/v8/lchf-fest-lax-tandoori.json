@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-lax-tandoori",
+  "name": "Tandoorilax med gurkslingor och mynta",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Curry",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 360,
+        "weight_g": 360,
+        "unit": "g"
+      },
+      {
+        "name": "Mynta",
+        "amount": 18,
+        "weight_g": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 18,
+    "steps": [
+      "Sätt ugnen på 220 °C. Blanda yoghurt med curry, salt och paprikapulver till en jämn marinad.",
+      "Lägg fyra laxbitar i en oljad form och bred kryddyoghurten över. Baka 12–18 minuter tills ytan fått färg och laxen håller 56 °C i mitten.",
+      "Hyvla gurkan på längden med potatisskalare. Lägg banden i en sil och låt rinna av några minuter.",
+      "Strimla myntan och blanda med limejuice och resterande olja. Vänd ner gurkbanden och lägg bredvid laxen."
+    ]
+  },
+  "lighter": null
+}

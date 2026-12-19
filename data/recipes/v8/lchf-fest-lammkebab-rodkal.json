@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-lammkebab-rodkal",
+  "name": "Lammkebab med persilja, rödkål och vitlökssås",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Lamm färs rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Persilja",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Rödkål",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "steps": [
+      "Värm ugnen till 225 °C. Riv vitlöken och rör ner hälften i yoghurten. Skär bort kålstocken och strimla kålen så tunt du kan.",
+      "Finhacka persiljan och krossa spiskummin i en mortel. Arbeta ihop med färsen, resterande vitlök och salt tills färsen håller ihop.",
+      "Fukta händerna och forma tolv avlånga kebaber av jämn tjocklek. Lägg med mellanrum på en plåt med bakplåtspapper.",
+      "Stek högt i ugnen 14–18 minuter, vänd efter halva tiden och kontrollera att mitten nått 72 °C. Servera tre per person med kålen och vitlökssåsen."
+    ]
+  },
+  "lighter": null
+}

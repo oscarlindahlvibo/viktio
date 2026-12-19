@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-sashimi",
+  "name": "Laxsashimi med avokado, gurka och sesam",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g",
+        "note": "skinnfri och avsedd att ätas rå"
+      },
+      {
+        "name": "Avokado",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamolja",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "steps": [
+      "Använd skinn- och benfri lax som är avsedd att ätas rå. Håll den kyld medan du gör i ordning tillbehören.",
+      "Skär gurkan i tunna halvmånar. Dela avokadon, ta bort kärnan och skeda ur köttet. Skiva tunt och fördela med gurkan i fyra skålar.",
+      "Rör ihop sojan och sesamoljan. Torka av laxen och skär den tvärs över fibrerna i halvcentimetertjocka skivor med en ren, vass kniv.",
+      "Lägg laxen i solfjädersform på grönsakerna. Ringla över dressingen, strö på sesamfrön och servera genast."
+    ]
+  },
+  "lighter": null
+}

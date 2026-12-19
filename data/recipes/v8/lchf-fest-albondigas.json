@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-albondigas",
+  "name": "Albóndigas i mandelsås med stekt zucchini",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 75,
+        "weight_g": 75,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Squash",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "weight_g": 55,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 28,
+    "steps": [
+      "Mixa mandeln mycket fint. Blanda färsen med ägget, saltet och hälften av den rivna vitlöken. Rulla till tjugo små bollar med fuktiga händer.",
+      "Bryn runt om i halva oljan på medelhög värme i 6 minuter. Lyft upp på ett fat.",
+      "Sänk till medelvärme och rör ner mandel och återstående vitlök i pannan. Fräs en minut och vispa sedan ner grädden lite i taget.",
+      "Lägg tillbaka bollarna och sjud under lock 8–12 minuter. Vänd ofta så att såsen inte fastnar. Kontrollera att mitten nått 72 °C.",
+      "Skiva zucchinin och stek i kvarvarande olja på medelhög värme 3 minuter per sida tills gyllene. Servera med fem köttbullar var och mandelsås."
+    ]
+  },
+  "lighter": null
+}

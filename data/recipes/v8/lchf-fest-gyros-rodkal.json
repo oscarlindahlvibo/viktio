@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-gyros-rodkal",
+  "name": "Fläskfilégyros med rödkål och gurkyoghurt",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Fläskfilé",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Rödkål",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Oregano",
+        "amount": 3,
+        "weight_g": 3,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "steps": [
+      "Riv gurkan, krama ur vattnet och rör ihop med yoghurt och finriven vitlök. Ställ svalt.",
+      "Strimla rödkålen tunt, strö på en fjärdedel av saltet och krama med händerna 1 minut tills den mjuknar.",
+      "Skär fläskfilén i smala strimlor. Blanda med olja, oregano, paprikapulver och resterande salt.",
+      "Stek i tre omgångar på medelhög värme 4–5 minuter vardera. Rör ofta tills köttet är brynt och genomstekt till 70 °C. Servera på kålen med gurkyoghurten."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-flask-sesam",
+  "name": "Chilifläsk med sesam och wokad vitkål",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Fläskfilé",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 18,
+    "steps": [
+      "Strimla vitkålen tunt. Hacka chili och vitlök fint och blanda med soja. Skär filén tvärs över i tunna skivor och sedan i strimlor.",
+      "Woka kålen i halva oljan på medelhög värme 5 minuter tills kanterna börjar få färg. Fördela på fyra tallrikar.",
+      "Bryn köttet i resten av oljan i två omgångar 3–4 minuter vardera. Vänd ofta så att alla sidor får färg.",
+      "Samla köttet i pannan och häll i chilisoja. Stek ytterligare 2 minuter tills köttet är genomstekt till 70 °C. Strö över sesamfrön och lägg på kålen."
+    ]
+  },
+  "lighter": null
+}

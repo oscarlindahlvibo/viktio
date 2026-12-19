@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-cilbir",
+  "name": "Turkiska ägg med paprikasmör och spenat",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "weight_g": 70,
+        "unit": "g"
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 3,
+        "weight_g": 3,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "steps": [
+      "Riv vitlöken och blanda med yoghurten och hälften av saltet. Bred ut på fyra tallrikar.",
+      "Fräs spenaten i 15 g smör på medelvärme i 3 minuter tills den mjuknat. Salta med resten av saltet och lägg på yoghurten.",
+      "Stek åtta ägg i 25 g smör på medelvärme i två omgångar. När vitan stelnat efter 3–4 minuter lägger du två ägg per tallrik.",
+      "Smält resten av smöret på låg värme. Ta av från plattan, rör ner paprikapulvret och skeda det röda smöret över äggen."
+    ]
+  },
+  "lighter": null
+}

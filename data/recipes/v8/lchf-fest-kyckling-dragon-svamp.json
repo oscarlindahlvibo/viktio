@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-kyckling-dragon-svamp",
+  "name": "Kycklinglår i fransk svampgryta med dragon",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 760,
+        "weight_g": 760,
+        "unit": "g",
+        "note": "benfria lårfiléer"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 520,
+        "weight_g": 520,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Dragon",
+        "amount": 3,
+        "weight_g": 3,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 28,
+    "steps": [
+      "Borsta av svampen och skär i kvartar. Skala och finhacka vitlöken. Salta de benfria kycklinglåren.",
+      "Bryn kycklingen i halva smöret i en gryta på medelhög värme 3 minuter per sida. Lyft upp på ett fat.",
+      "Stek svampen i resten av smöret i grytan i 6–8 minuter tills den är gyllene. Tillsätt vitlök och smulad dragon och fräs 30 sekunder.",
+      "Häll på grädden och lägg tillbaka kycklingen med saften från fatet. Sjud 10–14 minuter tills såsen tjocknat och kycklingen nått 74 °C i mitten. Dela grytan i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

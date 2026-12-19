@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-keema",
+  "name": "Lammkeema med spenat och sval yoghurt",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Lamm färs rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 220,
+        "weight_g": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Curry",
+        "amount": 9,
+        "weight_g": 9,
+        "unit": "g"
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 16,
+        "weight_g": 16,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 18,
+    "steps": [
+      "Mortla spiskummin och riv skalad ingefära och vitlök. Skölj spenaten och låt den rinna av.",
+      "Lägg lammfärsen i en het, vid panna. Bryn 7–9 minuter och dela den i små smulor med en träsked.",
+      "Sänk till medelvärme och tillsätt curry, spiskummin, ingefära, vitlök och salt. Rör runt 1 minut tills kryddorna doftar.",
+      "Vänd ner spenaten i nävar och stek ytterligare 4–6 minuter tills vätskan kokat bort och färsen nått 72 °C. Servera i fyra skålar med en klick yoghurt."
+    ]
+  },
+  "lighter": null
+}

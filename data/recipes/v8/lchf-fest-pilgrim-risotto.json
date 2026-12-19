@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-pilgrim-risotto",
+  "name": "Smörstekta pilgrimsmusslor med blomkålsrisotto",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Pilgrimsmussla",
+        "amount": 520,
+        "weight_g": 520,
+        "unit": "g",
+        "note": "rensat musselkött"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 140,
+        "weight_g": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "weight_g": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 3,
+        "weight_g": 3,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "steps": [
+      "Riv blomkålen på rivjärnets grova sida till små korn. Finriv parmesanen separat.",
+      "Fräs blomkålen i halva smörmängden på medelvärme i 3 minuter. Rör ner grädden och låt sjuda utan lock i 5–7 minuter tills kornen är mjuka med lite kärna kvar.",
+      "Lyft från värmen, rör ner parmesanen tills den smält och fördela den krämiga blomkålen på fyra tallrikar.",
+      "Lossa den sega sidomuskeln på musslorna. Torka och salta dem. Stek glest i resterande smör på medelhög värme i 1–2 minuter per sida tills gyllene och ogenomskinliga i mitten. Lägg ovanpå blomkålen."
+    ]
+  },
+  "lighter": null
+}
