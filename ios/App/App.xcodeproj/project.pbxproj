@@ -19,6 +19,12 @@
 		504EC3121FED79650016851F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC3101FED79650016851F /* LaunchScreen.storyboard */; };
 		50B271D11FEDC1A000F3C39B /* public in Resources */ = {isa = PBXBuildFile; fileRef = 50B271D01FEDC1A000F3C39B /* public */; };
 		A1B2C3D4E5F6A7B8C9D0E200 /* daggry.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E100 /* daggry.wav */; };
+		A1B2C3D4E5F6A7B8C9D0E400 /* morgonglimt-ramp30.caf in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E300 /* morgonglimt-ramp30.caf */; };
+		A1B2C3D4E5F6A7B8C9D0E401 /* morgonglimt-ramp60.caf in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E301 /* morgonglimt-ramp60.caf */; };
+		A1B2C3D4E5F6A7B8C9D0E402 /* daggry-ramp30.caf in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E302 /* daggry-ramp30.caf */; };
+		A1B2C3D4E5F6A7B8C9D0E403 /* daggry-ramp60.caf in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E303 /* daggry-ramp60.caf */; };
+		A1B2C3D4E5F6A7B8C9D0E404 /* klang-ramp30.caf in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E304 /* klang-ramp30.caf */; };
+		A1B2C3D4E5F6A7B8C9D0E405 /* klang-ramp60.caf in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E305 /* klang-ramp60.caf */; };
 		A1B2C3D4E5F6A7B8C9D0E201 /* klang.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E101 /* klang.wav */; };
 		A1B2C3D4E5F6A7B8C9D0E202 /* morgonglimt.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E102 /* morgonglimt.wav */; };
 		A1B2C3D4E5F6A7B8C9D0E203 /* tyst.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E103 /* tyst.wav */; };
@@ -40,6 +46,12 @@
 		50B271D01FEDC1A000F3C39B /* public */ = {isa = PBXFileReference; lastKnownFileType = folder; path = public; sourceTree = "<group>"; };
 		958DCC722DB07C7200EA8C5F /* debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = debug.xcconfig; path = ../debug.xcconfig; sourceTree = SOURCE_ROOT; };
 		A1B2C3D4E5F6A7B8C9D0E100 /* daggry.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = daggry.wav; sourceTree = "<group>"; };
+		A1B2C3D4E5F6A7B8C9D0E300 /* morgonglimt-ramp30.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = morgonglimt-ramp30.caf; sourceTree = "<group>"; };
+		A1B2C3D4E5F6A7B8C9D0E301 /* morgonglimt-ramp60.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = morgonglimt-ramp60.caf; sourceTree = "<group>"; };
+		A1B2C3D4E5F6A7B8C9D0E302 /* daggry-ramp30.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = daggry-ramp30.caf; sourceTree = "<group>"; };
+		A1B2C3D4E5F6A7B8C9D0E303 /* daggry-ramp60.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = daggry-ramp60.caf; sourceTree = "<group>"; };
+		A1B2C3D4E5F6A7B8C9D0E304 /* klang-ramp30.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = klang-ramp30.caf; sourceTree = "<group>"; };
+		A1B2C3D4E5F6A7B8C9D0E305 /* klang-ramp60.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = klang-ramp60.caf; sourceTree = "<group>"; };
 		A1B2C3D4E5F6A7B8C9D0E101 /* klang.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = klang.wav; sourceTree = "<group>"; };
 		A1B2C3D4E5F6A7B8C9D0E102 /* morgonglimt.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = morgonglimt.wav; sourceTree = "<group>"; };
 		A1B2C3D4E5F6A7B8C9D0E103 /* tyst.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = tyst.wav; sourceTree = "<group>"; };
@@ -91,6 +103,12 @@
 				50B271D01FEDC1A000F3C39B /* public */,
 				A1B2C3D4E5F6A7B8C9D0E100 /* daggry.wav */,
 				A1B2C3D4E5F6A7B8C9D0E101 /* klang.wav */,
+				A1B2C3D4E5F6A7B8C9D0E305 /* klang-ramp60.caf */,
+				A1B2C3D4E5F6A7B8C9D0E304 /* klang-ramp30.caf */,
+				A1B2C3D4E5F6A7B8C9D0E303 /* daggry-ramp60.caf */,
+				A1B2C3D4E5F6A7B8C9D0E302 /* daggry-ramp30.caf */,
+				A1B2C3D4E5F6A7B8C9D0E301 /* morgonglimt-ramp60.caf */,
+				A1B2C3D4E5F6A7B8C9D0E300 /* morgonglimt-ramp30.caf */,
 				A1B2C3D4E5F6A7B8C9D0E102 /* morgonglimt.wav */,
 				A1B2C3D4E5F6A7B8C9D0E103 /* tyst.wav */,
 				A1B2C3D4E5F6A7B8C9D0E104 /* PrivacyInfo.xcprivacy */,
@@ -176,6 +194,12 @@
 				2FAD9763203C412B000D30F8 /* config.xml in Resources */,
 				A1B2C3D4E5F6A7B8C9D0E200 /* daggry.wav in Resources */,
 				A1B2C3D4E5F6A7B8C9D0E201 /* klang.wav in Resources */,
+				A1B2C3D4E5F6A7B8C9D0E405 /* klang-ramp60.caf in Resources */,
+				A1B2C3D4E5F6A7B8C9D0E404 /* klang-ramp30.caf in Resources */,
+				A1B2C3D4E5F6A7B8C9D0E403 /* daggry-ramp60.caf in Resources */,
+				A1B2C3D4E5F6A7B8C9D0E402 /* daggry-ramp30.caf in Resources */,
+				A1B2C3D4E5F6A7B8C9D0E401 /* morgonglimt-ramp60.caf in Resources */,
+				A1B2C3D4E5F6A7B8C9D0E400 /* morgonglimt-ramp30.caf in Resources */,
 				A1B2C3D4E5F6A7B8C9D0E202 /* morgonglimt.wav in Resources */,
 				A1B2C3D4E5F6A7B8C9D0E203 /* tyst.wav in Resources */,
 				A1B2C3D4E5F6A7B8C9D0E204 /* PrivacyInfo.xcprivacy in Resources */,

@@ -3,7 +3,7 @@ vi.mock('@capacitor/core', () => ({
   Capacitor: { getPlatform: () => 'ios', isPluginAvailable: () => false },
   registerPlugin: () => ({}),
 }));
-import { nativeAlarmPlan } from './alarmkit';
+import { nativeAlarmPlan, nativeSound } from './alarmkit';
 import type { Alarm } from './contract';
 import type { AlarmState } from './storage';
 
@@ -17,7 +17,7 @@ describe('nativeAlarmPlan', () => {
   it('mirrors a weekly alarm with time, days, sound and mission', () => {
     const state: AlarmState = { rows: [{ alarm: { ...base, mission: { kind: 'math', difficulty: 1, count: 3 } }, version: 'v1', savedAt: now }] };
     expect(nativeAlarmPlan(state, now)).toEqual([{
-      key: 'a:v1:weekly', alarmId: 'a', title: 'Väckarklocka', sound: 'klang.wav', mission: true,
+      key: 'a:v1:klang.wav:weekly', alarmId: 'a', title: 'Väckarklocka', sound: 'klang.wav', mission: true,
       hour: 6, minute: 45, weekdays: [1, 2, 3, 4, 5],
     }]);
   });
@@ -30,7 +30,7 @@ describe('nativeAlarmPlan', () => {
     ] };
     const plan = nativeAlarmPlan(state, now);
     expect(plan.map(({ key, at }) => [key, at])).toEqual([
-      [`a:v1:snooze:${now + 9 * 60_000}`, now + 9 * 60_000], ['a:v1:weekly', undefined], ['b:v2:once', now + 3_600_000],
+      [`a:v1:klang.wav:snooze:${now + 9 * 60_000}`, now + 9 * 60_000], ['a:v1:klang.wav:weekly', undefined], ['b:v2:tyst.wav:once', now + 3_600_000],
     ]);
     expect(plan[2].sound).toBe('tyst.wav');
   });
@@ -45,5 +45,14 @@ describe('nativeAlarmPlan', () => {
       active: { id: 'd', version: 'v4', at: now, reason: 'scheduled', alarm: { ...base, id: 'd' }, startedAt: now },
     };
     expect(nativeAlarmPlan(state, now)).toEqual([]);
+  });
+});
+
+describe('nativeSound', () => {
+  it('uses the tone with built-in volume increase when the alarm ramps up', () => {
+    expect(nativeSound({ sound: 'klang', rampSec: 30, output: 'both' })).toBe('klang-ramp30.caf');
+    expect(nativeSound({ sound: 'daggry', rampSec: 60, output: 'sound' })).toBe('daggry-ramp60.caf');
+    expect(nativeSound({ sound: 'klang', rampSec: 0, output: 'both' })).toBe('klang.wav');
+    expect(nativeSound({ sound: 'klang', rampSec: 30, output: 'vibration' })).toBe('tyst.wav');
   });
 });

@@ -48,11 +48,18 @@ export async function requestAlarmKit(): Promise<Authorization> {
   return available ? authorization : 'unavailable';
 }
 
+/** iOS plays system alarms itself, so the volume increase is built into separate tones (see scripts/generate-alarm-ramps.mjs). */
+export function nativeSound(alarm: Pick<Alarm, 'sound' | 'output' | 'rampSec'>) {
+  if (alarmOutput(alarm) === 'vibration') return SILENT_SOUND;
+  const id = alarmSound(alarm.sound).id;
+  return alarm.rampSec ? `${id}-ramp${alarm.rampSec}.caf` : `${id}.wav`;
+}
+
 export function nativeSpec(alarm: Alarm, key: string, at?: number): NativeAlarmSpec {
   const [hour, minute] = alarm.time.split(':').map(Number);
   return {
     key, alarmId: alarm.id, title: alarm.label || 'Väckarklocka',
-    sound: alarmOutput(alarm) === 'vibration' ? SILENT_SOUND : `${alarmSound(alarm.sound).id}.wav`,
+    sound: nativeSound(alarm),
     mission: alarm.mission.kind !== 'none', hour, minute, weekdays: [...alarm.days], ...(at === undefined ? {} : { at }),
   };
 }
@@ -62,7 +69,8 @@ export function nativeAlarmPlan(state: AlarmState, now: number): NativeAlarmSpec
   const specs: NativeAlarmSpec[] = [];
   for (const row of state.rows) {
     if (!row.alarm.enabled || row.alarm.id === state.active?.id) continue;
-    const base = `${row.alarm.id}:${row.version}`;
+    // The tone is part of the key so a changed sound file replaces alarms scheduled by older builds.
+    const base = `${row.alarm.id}:${row.version}:${nativeSound(row.alarm)}`;
     if (row.snoozeAt !== undefined && row.snoozeAt > now) specs.push(nativeSpec(row.alarm, `${base}:snooze:${row.snoozeAt}`, row.snoozeAt));
     if (row.alarm.days.length) specs.push(nativeSpec(row.alarm, `${base}:weekly`));
     else if (row.onceAt !== undefined && row.onceAt > now && row.snoozeAt === undefined) {
