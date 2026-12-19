@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "keso-paron",
+  "name": "Keso med päron och rostade hasselnötter",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 4,
+    "ingredients": [
+      {
+        "name": "Färskost cottage cheese naturell fett 4%",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Päron",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Honung",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Rosta hasselnötterna i torr panna på medelvärme i 3–4 minuter. Skaka ofta och häll upp på en tallrik när de doftar nötigt.",
+      "Skölj päronen, dela på längden och skär bort kärnhusen. Skiva tunt med skalet kvar.",
+      "Fördela keson i fyra skålar och lägg päronskivorna i en solfjäder på varje portion.",
+      "Grovhacka de avsvalnade nötterna och strö över tillsammans med kanelen. Ringla honung över päronen."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "slug": "kottfarspaj-tomat",
+  "name": "Köttfärspaj med tomat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 55,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Tomat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär det kalla smöret i tärningar och nyp ihop med mjölet och 1 g salt till smulor i en bunke. Tillsätt 50 g kallt vatten och arbeta snabbt ihop till en deg. Tryck ut i botten och upp på kanterna i en pajform, cirka 26 cm i diameter. Kyl 30 minuter.",
+      "Sätt ugnen på 200 °C över- och undervärme. Nagga pajbotten med en gaffel och förgrädda mitt i ugnen 10 minuter tills ytan ser torr ut.",
+      "Skala och hacka löken. Värm oljan i en panna på medelhög värme och fräs löken 4 minuter. Tillsätt färsen och stek 6–8 minuter medan du delar den i smulor, tills ingen rå färs syns. Rör ner tomatpuré, oregano, 2 g salt och peppar och fräs 1 minut.",
+      "Vispa ihop ägg, mjölk och resten av saltet i en skål. Riv osten och skiva tomaterna. Lägg färsen i pajskalet, häll över äggblandningen och toppa med tomatskivor och ost.",
+      "Grädda mitt i ugnen 30–35 minuter tills fyllningen är fast även i mitten och osten är gyllene. Om mitten fortfarande skvalpar, grädda 5 minuter till. Vila 10 minuter innan pajen delas i fyra bitar."
+    ]
+  },
+  "lighter": null
+}

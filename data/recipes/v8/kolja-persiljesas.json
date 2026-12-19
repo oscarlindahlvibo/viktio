@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "kolja-persiljesas",
+  "name": "Kolja med persiljesås och potatis",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kolja rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Kontrollera att koljan är benfri och dela i fyra jämnstora bitar. Hacka persiljan fint. Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs under omrörning 1 minut utan att mjölet får färg.",
+      "Vispa ner mjölken lite i taget till en slät sås. Låt sjuda på låg värme 4 minuter under omrörning. Rör ner persilja, citronjuice, 1 g salt och peppar och håll varmt på lägsta värme.",
+      "Koka upp vatten i en vid kastrull så att det kommer täcka fisken. Tillsätt resterande salt, sänk värmen och lägg i fisken. Sjud utan att stormkoka 5–8 minuter tills koljan har 56 °C i mitten och lätt delar sig i skivor.",
+      "Lyft upp fisken med hålslev och låt rinna av. Fördela med potatis och persiljesås på fyra tallrikar."
+    ]
+  },
+  "lighter": null
+}

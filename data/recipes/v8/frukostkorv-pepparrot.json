@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "frukostkorv-pepparrot",
+  "name": "Frukostkorv med pepparrotssås",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Korv frukostkorv kokt fett 23% kött 52%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Färdigkokt frukostkorv."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Pepparrot",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Smält smöret i en kastrull på medelvärme. Vispa ner mjölet och fräs 1 minut utan att det bryns. Vispa ner mjölken lite i taget till en slät sås och sjud 4 minuter under omrörning.",
+      "Skala och finriv pepparroten. Ta såskastrullen från värmen och rör ner pepparrot, resten av saltet och peppar. Håll såsen ljummen på lägsta värme.",
+      "Lägg den färdigkokta korven i en annan kastrull och täck med vatten. Värm tills vattnet precis sjuder och låt korven bli genomvarm utan att stormkoka, cirka 8–10 minuter. Lyft upp och servera med potatis och pepparrotssås."
+    ]
+  },
+  "lighter": null
+}

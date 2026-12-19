@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "pasta-skinka-senap",
+  "name": "Pasta med skinka och senap",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken och strimla skinkan. Hetta upp oljan i en panna på medelvärme och fräs löken 4 minuter tills den mjuknat.",
+      "Lägg i skinkan, rör ner crème fraiche, mjölk och senap och tillsätt resten av saltet och peppar. Koka upp försiktigt och sjud på låg värme 4 minuter under omrörning tills skinkan är genomvarm.",
+      "Blanda ner den avrunna pastan i såsen och låt allt bli varmt tillsammans 1 minut. Fördela i fyra djupa tallrikar."
+    ]
+  },
+  "lighter": null
+}

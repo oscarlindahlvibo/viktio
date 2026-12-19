@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "dal-tadka",
+  "name": "Dal tadka med chili och rostad spiskummin",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Linser torkade",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "röda linser"
+      },
+      {
+        "name": "Vatten",
+        "amount": 1350,
+        "unit": "g",
+        "weight_g": 1350
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Skölj linserna och lägg dem i en kastrull med 900 g vatten och gurkmeja. Koka upp och skumma av. Sjud på svag värme i 20–25 minuter tills linserna faller sönder. Rör då och då.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Hacka tomaterna och rör ner i linserna med saltet. Sjud i 5 minuter till och mosa lätt med en slev.",
+      "Skiva vitlök och chili. Hetta upp oljan på medelvärme i en liten panna. Rosta spiskummin i oljan i 30 sekunder och tillsätt vitlök och chili. Stek 1 minut tills vitlöken är ljust gyllene.",
+      "Skeda kryddoljan över linserna vid bordet och servera med riset."
+    ]
+  },
+  "lighter": null
+}

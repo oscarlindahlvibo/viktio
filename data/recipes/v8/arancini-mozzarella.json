@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "slug": "arancini-mozzarella",
+  "name": "Arancini med mozzarella och tomatsås",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 75,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Koka upp vattnet i en kastrull. Rör ner riset och 3 g salt. Sjud på svag värme i cirka 20 minuter och rör ofta tills riset är mjukt och vätskan absorberad.",
+      "Rör ner finriven parmesan. Bred genast ut riset tunt på en ren plåt och kyl i kylskåp i 1 timme tills det är kallt och klibbigt.",
+      "Värm ugnen till 225 °C. Skär osten i tolv bitar. Dela riset i tolv högar. Platta ut varje hög med fuktiga händer, lägg ost i mitten och slut riset runt till en tät boll.",
+      "Häll mjöl, uppvispade ägg och ströbröd på var sitt fat. Rulla bollarna först i mjöl, sedan ägg och sist ströbröd. Lägg på bakplåtspapper och pensla runt om med rapsolja.",
+      "Baka mitt i ugnen i 20–25 minuter tills paneringen är gyllene och mitten rykande het. Vänd efter halva tiden.",
+      "Fräs under tiden hackad vitlök i olivolja på medelvärme i 30 sekunder. Tillsätt tomater och resterande salt. Sjud utan lock i 15 minuter tills såsen tjocknat. Riv ner basilikan och servera till risbollarna."
+    ]
+  },
+  "lighter": null
+}

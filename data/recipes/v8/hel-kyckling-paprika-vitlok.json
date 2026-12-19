@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "slug": "hel-kyckling-paprika-vitlok",
+  "name": "Hel kyckling med paprika och vitlök",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 95,
+    "ingredients": [
+      {
+        "name": "Kyckling kött rå m. skinn",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850,
+        "note": "Ätlig rå vikt från en hel kyckling på cirka 1,5 kg med ben."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vitlök",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Ta fram en hel kyckling på cirka 1,5 kg med ben och ta ur eventuell påse med inkråm. Skölj inte kycklingen. Torka skinnet med hushållspapper och lägg i en stor ugnsform.",
+      "Skala och finriv vitlöken. Blanda 15 g olja med paprikapulver, halva vitlöken, 4 g salt och peppar. Gnid in kycklingen med blandningen och häll vattnet i formen. Tvätta händer och redskap som rört kycklingen.",
+      "Stek mitt i ugnen 30 minuter. Skölj under tiden potatisen och skär i klyftor. Kärna ur paprikan och skär i stora bitar. Blanda potatis och paprika med resten av oljan och 1 g salt.",
+      "Lägg potatis och paprika runt kycklingen och stek ytterligare 50–65 minuter. Vänd potatisen efter halva tiden. Kontrollera att kycklingen når minst 72 °C i både tjockaste bröstdelen och innersta lårdelen, utan att termometern träffar ben. Potatisen ska vara mjuk rakt igenom.",
+      "Rör ihop yoghurt, resten av vitlöken, citronjuice och resterande salt till en kall sås. Låt kycklingen vila 10 minuter. Skär loss lår och vingar och skär bröstköttet från bröstbenet. Fördela allt kött i fyra portioner med potatis, paprika och vitlökssås."
+    ]
+  },
+  "lighter": null
+}

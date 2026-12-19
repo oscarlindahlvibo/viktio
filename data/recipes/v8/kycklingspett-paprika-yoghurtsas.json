@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "kycklingspett-paprika-yoghurtsas",
+  "name": "Kycklingspett med paprika och yoghurtsås",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 40,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Använd metallspett eller blötlägg träspett i vatten 30 minuter så att de inte bränns lika lätt. Skala och riv vitlöken. Rör ihop yoghurt, halva vitlöken, 15 g citronjuice och 1 g salt och ställ kallt.",
+      "Blanda olja, resterande vitlök och citronjuice, paprikapulver, 3 g salt och pepparn i en bunke. Skär kycklingen i jämnstora bitar cirka 3 cm och vänd i blandningen. Kärna ur paprikan och skär i lika stora bitar.",
+      "Trä kyckling och paprika växelvis på åtta spett. Lägg på en bakpappersklädd plåt med lite avstånd mellan spetten och tvätta händer och redskap som rört rå kyckling.",
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Stek spetten mitt i ugnen 18–22 minuter. Vänd efter 10 minuter. Mät i mitten av den största kycklingbiten; den ska nå minst 72 °C. Servera två spett per person med ris och yoghurtsås."
+    ]
+  },
+  "lighter": null
+}

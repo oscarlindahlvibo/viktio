@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "slug": "kofta-lamm",
+  "name": "Lammkofta med bulgur och tomatsallad",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Lamm färs rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Bulgur",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Tomat",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skala och riv lök och vitlök. Pressa ur överflödig vätska ur löken. Stöt spiskummin och blanda med färs, lök, vitlök, peppar och 4 g salt. Forma tolv avlånga järpar.",
+      "Koka upp vattnet med resten av saltet. Rör ner bulgur och sjud på låg värme under lock i 12–15 minuter tills kornen är mjuka. Häll av eventuell vätska.",
+      "Stek järparna i hälften av oljan på medelvärme i 10–12 minuter. Vänd flera gånger tills de är brynta runt om och når 72 °C i mitten.",
+      "Tärna tomater och hacka persilja. Vänd ihop med citron och resten av oljan. Luckra upp bulgurn och lägg järpar och sallad ovanpå."
+    ]
+  },
+  "lighter": null
+}

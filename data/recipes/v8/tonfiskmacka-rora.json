@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "tonfiskmacka-rora",
+  "name": "Tonfisksmörgås med gurka",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt tonfisken rinna av ordentligt i en sil och dela i mindre bitar med en gaffel. Skala och finhacka rödlöken.",
+      "Rör ihop yoghurt, majonnäs, citronjuice, salt och peppar i en skål. Vänd ner tonfisk och lök så att allt binds ihop till en röra.",
+      "Skölj och skiva gurkan. Lägg åtta skivor rågbröd på fyra tallrikar och fördela gurkskivorna på bröden.",
+      "Fördela tonfiskröran ovanpå och servera två smörgåsar per person. Förvara röran kall om den görs i förväg."
+    ]
+  },
+  "lighter": null
+}

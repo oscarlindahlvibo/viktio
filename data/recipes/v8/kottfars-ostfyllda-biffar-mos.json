@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "kottfars-ostfyllda-biffar-mos",
+  "name": "Ostfyllda färsbiffar med potatismos",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Blanda ströbröd och 50 g vatten i en skål och låt svälla 5 minuter. Tärna osten i åtta bitar. Blanda färs, ägg, 3 g salt och peppar med ströbrödet, bara tills färsen håller ihop.",
+      "Dela färsen i åtta delar med fuktiga händer. Platta ut varje del, lägg en ostbit i mitten och vik färsen runt. Nyp ihop skarven väl och forma till tjocka biffar så att osten är helt täckt.",
+      "Hetta upp oljan i en panna på medelhög värme och stek biffarna 3 minuter per sida. Sänk värmen, lägg på lock och efterstek 6–8 minuter. Mät i köttdelen intill osten; färsen ska nå minst 70 °C.",
+      "Värm mjölken i en liten kastrull. Pressa eller mosa den avrunna potatisen, rör ner smör och varm mjölk lite i taget till ett mjukt mos. Krydda med resterande salt och servera med de ostfyllda biffarna."
+    ]
+  },
+  "lighter": null
+}

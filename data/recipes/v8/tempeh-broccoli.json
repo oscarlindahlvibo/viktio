@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "tempeh-broccoli",
+  "name": "Sesamglaserad tempeh med broccoli",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Broccoli",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Honung",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skär tempehn i 2 cm stora tärningar. Dela broccolin i små buketter och skär morötterna i tunna sneda skivor. Rör ihop soja, honung och pressad vitlök.",
+      "Bryn tempehn i oljan på medelhög värme i en stor panna i 8 minuter. Vänd ofta så att flera sidor blir gyllene. Lägg åt sidan.",
+      "Stek broccoli och morötter i pannan med en skvätt vatten under lock i 4 minuter tills de mjuknat men har spänst kvar.",
+      "Lägg tillbaka tempehn och häll på såsen. Koka under omrörning i 2 minuter tills allt är hett och glansigt. Strö över sesamfrön och servera med ris."
+    ]
+  },
+  "lighter": null
+}

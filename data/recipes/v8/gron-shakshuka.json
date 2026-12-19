@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "gron-shakshuka",
+  "name": "Grön shakshuka med purjolök och fetaost",
+  "category": "vegetariskt",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Purjolök",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär purjolöken på längden, skölj bort eventuell jord och skiva tunt. Hacka vitlöken och stöt spiskummin i en mortel.",
+      "Fräs purjolöken i olja i en stor panna på medelvärme i 5 minuter tills mjuk. Rör ner vitlök och spiskummin i 30 sekunder.",
+      "Tillsätt fryst spenat. Lägg på lock i 5 minuter, rör sedan om och stek utan lock tills spenaten är het och överflödig vätska kokat bort.",
+      "Gör åtta gropar med en sked. Knäck ett ägg i varje grop. Sänk värmen och lägg på lock i 6–9 minuter tills vitorna stelnat och gulorna är krämiga.",
+      "Smula över fetaosten, peppra och fördela två ägg med spenat per person."
+    ]
+  },
+  "lighter": null
+}

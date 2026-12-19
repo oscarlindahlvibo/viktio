@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "hjortfile-palsternacka",
+  "name": "Hjortfilé med palsternackspuré och blåbärssky",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Hjort kronhjort kött rå",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640,
+        "note": "filé"
+      },
+      {
+        "name": "Palsternacka",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Blåbär",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 150 °C. Skala palsternackor och potatis. Dela i små bitar och koka i vatten som täcker i 18–22 minuter tills helt mjuka.",
+      "Salta köttet med 3 g salt och peppra. Bryn i 15 g smör i en het ugnstålig panna runt om i 4 minuter. Stek mitt i ugnen i 12–22 minuter tills kärnan når 60 °C. Låt vila i 8 minuter.",
+      "Häll av rotfrukterna och pressa dem i potatispress. Värm mjölken med 20 g smör tills smöret smält. Rör ner i purén med resten av saltet.",
+      "Koka vin, blåbär och honung i en liten kastrull i 10–12 minuter tills ungefär hälften återstår. Mosa några bär med en sked. Dra av värmen och vispa i resten av smöret.",
+      "Skiva köttet tvärs över fibrerna. Fördela över purén och skeda blåbärsskyn runt köttet."
+    ]
+  },
+  "lighter": null
+}

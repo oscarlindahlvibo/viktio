@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "slug": "spaghetti-kottfarssas-klassisk",
+  "name": "Spaghetti med vanlig köttfärssås",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "Välj spaghetti, torr vikt."
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10,
+        "note": "Tärning eller pulver."
+      },
+      {
+        "name": "Socker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finhacka löken. Hetta upp oljan på medelvärme i en stor stekpanna med höga kanter. Fräs löken 5 minuter under omrörning tills den är mjuk och genomskinlig.",
+      "Höj värmen något, lägg i färsen och dela den i små smulor med en stekspade. Stek 6–8 minuter tills ingen rå färs syns och vätskan har kokat bort.",
+      "Rör ner tomatpurén och stek 1 minut. Tillsätt krossad tomat, buljong, vatten, socker, 2 g salt och peppar. Låt puttra utan lock 20 minuter och rör om då och då; såsen ska bli sammanhängande och ganska tjock.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Fördela spaghettin på fyra tallrikar och skeda köttfärssåsen över. Såsen innehåller lök och tomat men inga extra grönsaker."
+    ]
+  },
+  "lighter": null
+}

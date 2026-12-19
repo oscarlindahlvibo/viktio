@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "kokostoppar-vardag",
+  "name": "Kokostoppar",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 20,
+    "yield_unit": "bitar",
+    "prep_time_min": 35,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Kokosflingor",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Socker",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme och klä en plåt med bakplåtspapper. Smält smöret på låg värme i en kastrull och låt svalna 5 minuter.",
+      "Rör ihop ägg och socker med en slev i en bunke utan att vispa fluffigt. Rör ner kokosflingor och smält smör och låt stå 10 minuter så att kokosen suger upp vätskan.",
+      "Fördela smeten i tjugo lika stora högar på plåten med hjälp av två skedar. Forma högarna till toppar med lätt fuktade fingrar och lämna ett par centimeter mellan dem.",
+      "Grädda mitt i ugnen 12–15 minuter tills topparna är gyllene och undersidorna håller ihop. Låt svalna på plåten 15 minuter innan de flyttas."
+    ]
+  },
+  "lighter": null
+}

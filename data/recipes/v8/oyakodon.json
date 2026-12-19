@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "oyakodon",
+  "name": "Oyakodon med kyckling och ägg",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330,
+        "note": "sex ägg"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Purjolök",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skala löken och skiva tunt. Dela och skölj purjolöken och skär i fina strimlor. Skär kycklingen i 2 cm stora bitar.",
+      "Koka upp resterande 200 g vatten med soja och honung i en traktörpanna. Sjud den gula löken under lock i 5 minuter tills mjuk.",
+      "Lägg ner kycklingen i ett lager och sjud under lock i 7–9 minuter tills den når 72 °C. Vänd bitarna efter halva tiden.",
+      "Vispa ihop äggen lätt och häll jämnt över kycklingen. Sänk värmen och lägg på lock i 3–4 minuter tills äggen stelnat mjukt. Skeda över riset med lite sky och toppa med purjolök."
+    ]
+  },
+  "lighter": null
+}

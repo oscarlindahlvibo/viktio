@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "slug": "kyckling-graddsas-artor",
+  "name": "Kyckling i gräddsås med ärtor och ris",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Skär kycklingen i jämnstora bitar, cirka 3 cm. Använd en separat skärbräda och tvätta sedan händer och redskap som rört rå kyckling.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner grädde och resterande 150 g vatten. Lägg i de frysta ärtorna så att de får sjuda med i såsen. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela kycklingen med sås och tillbehör i fyra portioner och servera varmt."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Skär kycklingen i jämnstora bitar, cirka 3 cm. Använd en separat skärbräda och tvätta sedan händer och redskap som rört rå kyckling.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner mini fraiche och resterande 150 g vatten. Lägg i de frysta ärtorna så att de får sjuda med i såsen. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela kycklingen med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "summary": "Mini fraiche ersätter grädden och stekoljan minskas. Samma mängd huvudråvara och tillbehör ger fortfarande fyra portioner."
+  }
+}

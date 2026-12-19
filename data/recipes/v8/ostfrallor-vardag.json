@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "ostfrallor-vardag",
+  "name": "Ostfrallor",
+  "category": "bakat",
+  "meal_type": "breakfast",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 110,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "jäst",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25,
+        "note": "Färsk jäst."
+      },
+      {
+        "name": "Socker",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      }
+    ],
+    "steps": [
+      "Smält smöret på låg värme, häll i mjölken och värm tills blandningen är fingervarm, högst 37 °C. Smula jästen i en stor bunke och rör ut med lite av vätskan. Tillsätt resten av vätskan, socker och salt.",
+      "Riv osten. Rör ner hälften av osten och mjölet lite i taget. Knåda degen 8–10 minuter för hand eller 5 minuter i maskin tills den är smidig och släpper bunkens kanter. Täck med en ren handduk och låt jäsa 40 minuter till ungefär dubbel storlek.",
+      "Dela degen i tolv lika delar och rulla till bullar. Lägg glest på en plåt med bakplåtspapper, täck och låt jäsa 30 minuter tills bullarna känns luftiga. Sätt ugnen på 225 °C över- och undervärme under jäsningen.",
+      "Pensla bullarnas yta lätt med vatten och strö resten av osten över. Grädda mitt i ugnen 12–15 minuter tills bullarna är gyllene och har cirka 96 °C i mitten. Låt svalna på galler 20 minuter."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "falukorv-ugn-senap-ost",
+  "name": "Ugnsfalukorv med senap, ost och potatismos",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Korv falukorv kött 58%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Tomat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Dra av skinnet från falukorven och lägg i en ugnsform. Skär djupa snitt med cirka 1,5 cm mellanrum utan att skära igenom korvens undersida.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala och skiva löken tunt och skiva tomater och ost. Bred senap i korvens snitt och stick ner ost, lök och tomat växelvis. Lägg det som blir över runt korven och krydda med peppar.",
+      "Baka mitt i ugnen 20–25 minuter tills korven är genomvarm och osten fått gyllenbrun färg. Värm under tiden mjölken i en liten kastrull.",
+      "Mosa den avrunna potatisen och rör ner smör, varm mjölk och resterande salt till ett slätt mos. Skär korven i fyra delar och servera med mos, tomat och lök."
+    ]
+  },
+  "lighter": null
+}

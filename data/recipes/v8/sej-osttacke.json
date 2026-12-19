@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "slug": "sej-osttacke",
+  "name": "Sej med osttäcke och potatis",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Kontrollera att fisken är benfri och dela i fyra bitar. Lägg i en ugnsform och krydda med 2 g salt och pepparn.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Riv osten. Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut och vispa ner mjölken lite i taget. Sjud 4 minuter under omrörning till en slät sås.",
+      "Ta såsen från värmen och rör ner hälften av osten och resten av saltet. Häll över fisken och strö återstående ost ovanpå. Gratinera mitt i ugnen 15–20 minuter tills osten är gyllene och fisken har 56 °C i mitten och lätt delar sig i skivor."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Kontrollera att fisken är benfri och dela i fyra bitar. Lägg i en ugnsform och krydda med 2 g salt och pepparn.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Riv osten. Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut och vispa ner mjölken lite i taget. Sjud 4 minuter under omrörning till en slät sås.",
+      "Ta såsen från värmen och rör ner hälften av osten och resten av saltet. Häll över fisken och strö återstående ost ovanpå. Gratinera mitt i ugnen 15–20 minuter tills osten är gyllene och fisken har 56 °C i mitten och lätt delar sig i skivor."
+    ],
+    "summary": "Lättmjölk, mindre smör och en mindre mängd ost med lägre fetthalt ger ett lättare osttäcke. Samma mängd fisk och potatis behålls."
+  }
+}

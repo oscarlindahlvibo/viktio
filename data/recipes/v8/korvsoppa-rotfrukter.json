@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "korvsoppa-rotfrukter",
+  "name": "Korvsoppa med potatis och rotfrukter",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Korv varmkorv kött 51-54%",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Palsternacka",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Purjolök",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "vatten",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatis, morot och palsternacka och skär i cirka 1,5 cm stora bitar. Dela purjolöken på längden, skölj bort eventuell jord mellan lagren och skiva tunt. Skär korven i slantar.",
+      "Värm oljan i en stor kastrull på medelvärme. Fräs purjolök och rotfrukter 3 minuter under omrörning utan att de behöver få färg.",
+      "Häll på vatten och tillsätt buljongen. Koka upp, sänk värmen och sjud under lock 15–20 minuter tills potatisen och morötterna är mjuka vid prov med sticka.",
+      "Lägg i korven och låt sjuda ytterligare 4 minuter tills korven är genomvarm. Tillsätt salt och peppar, rör om och fördela soppan i fyra djupa tallrikar."
+    ]
+  },
+  "lighter": null
+}

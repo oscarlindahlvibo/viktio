@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "slug": "kung-pao",
+  "name": "Kung pao-kyckling med jordnötter",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Rör ihop soja, vinäger och honung. Skär paprikan i tärningar, skiva chilin och hacka vitlök och skalad ingefära.",
+      "Skär kycklingen i 2 cm stora bitar. Hetta upp oljan i en stor panna och stek kycklingen i två omgångar på hög värme i 4 minuter per omgång tills den fått färg. Lyft upp.",
+      "Fräs paprika, chili, vitlök och ingefära i samma panna i 2 minuter. Lägg tillbaka kycklingen med såsen och låt bubbla i 3–4 minuter tills kycklingen når 72 °C.",
+      "Vänd ner jordnötterna precis före servering så att de förblir knapriga. Servera med riset."
+    ]
+  },
+  "lighter": null
+}

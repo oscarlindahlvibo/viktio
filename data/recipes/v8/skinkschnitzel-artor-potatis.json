@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "slug": "skinkschnitzel-artor-potatis",
+  "name": "Skinkschnitzel med ärtor och potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris skinka innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Fyra skivor."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110,
+        "note": "Två ägg utan skal."
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Lägg köttskivorna mellan två ark bakplåtspapper och banka med en kastrullbotten till cirka 5 mm tjocklek. Krydda med 2 g salt och pepparn.",
+      "Lägg mjöl, uppvispade ägg och ströbröd på tre separata tallrikar. Vänd köttet först i mjöl, sedan ägg och sist ströbröd. Tryck försiktigt så att paneringen fäster.",
+      "Värm smör och olja i en stor panna på medelhög värme. Stek schnitzlarna i två omgångar cirka 3 minuter per sida tills de är gyllenbruna och har minst 70 °C i mitten. Sänk värmen om paneringen mörknar för fort.",
+      "Koka ärtorna i vatten 2–3 minuter och häll av. Krydda med resterande salt. Fördela schnitzel, potatis och ärtor på fyra tallrikar och droppa citronjuicen över köttet."
+    ]
+  },
+  "lighter": null
+}

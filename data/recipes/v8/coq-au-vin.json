@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "slug": "coq-au-vin",
+  "name": "Coq au vin med champinjoner och mos",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "ätlig del av åtta kycklingben"
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Räkna med cirka 1,2 kg kycklingben med ben. Skala och klyfta löken, hacka vitlöken, dela svampen och strimla baconet.",
+      "Stek bacon och svamp i en rymlig gryta i 7 minuter på medelhög värme tills de fått färg. Lyft upp och spara på en tallrik.",
+      "Bryn kycklingen runt om i fettet i två omgångar, 5 minuter per omgång. Lägg tillbaka alla ben. Fräs med lök, vitlök och tomatpuré i 2 minuter.",
+      "Häll på vin och vatten. Tillsätt peppar och 2 g salt. Sjud under lock i 30 minuter och vänd kycklingen efter halva tiden.",
+      "Skala och tärna potatisen. Koka den i vatten som täcker i 15–20 minuter tills den är mjuk. Häll av och mosa. Värm mjölken med smöret tills det smält och rör ner i moset med resten av saltet.",
+      "Vänd ner svamp och bacon i grytan. Koka utan lock i 10 minuter tills skyn kokat ihop och kycklingen når minst 75 °C intill benet. Strö över hackad persilja och servera med mos."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "ätlig del av åtta kycklingben"
+      },
+      {
+        "name": "Gris bacon rå mager",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Räkna med cirka 1,2 kg kycklingben med ben. Skala och klyfta löken, hacka vitlöken, dela svampen och strimla baconet.",
+      "Stek bacon och svamp i en rymlig gryta i 7 minuter på medelhög värme tills de fått färg. Lyft upp och spara på en tallrik.",
+      "Bryn kycklingen runt om i fettet i två omgångar, 5 minuter per omgång. Lägg tillbaka alla ben. Fräs med lök, vitlök och tomatpuré i 2 minuter.",
+      "Häll på vin och vatten. Tillsätt peppar och 2 g salt. Sjud under lock i 30 minuter och vänd kycklingen efter halva tiden.",
+      "Skala och tärna potatisen. Koka den i vatten som täcker i 15–20 minuter tills den är mjuk. Häll av och mosa. Värm mjölken med smöret tills det smält och rör ner i moset med resten av saltet.",
+      "Vänd ner svamp och bacon i grytan. Koka utan lock i 10 minuter tills skyn kokat ihop och kycklingen når minst 75 °C intill benet. Strö över hackad persilja och servera med mos."
+    ],
+    "summary": "Mindre mängd magert bacon och vin används i grytan. Moset görs med lättmjölk och mindre smör."
+  }
+}

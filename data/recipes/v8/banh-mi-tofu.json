@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "slug": "banh-mi-tofu",
+  "name": "Bánh mì med tofu och snabbpicklad morot",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "fyra små baguetter"
+      },
+      {
+        "name": "Tofu naturell",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "fast"
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vatten",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mynta",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Rör ihop vinäger, vatten och honung i en skål. Skala och strimla moroten tunt. Vänd ner i lagen och låt dra i 15 minuter.",
+      "Skiva gurkan på längden och plocka myntabladen. Torka tofun och skär i centimetertjocka skivor.",
+      "Stek tofun i oljan på medelhög värme i 3–4 minuter per sida tills gyllene. Häll på sojan och vänd skivorna i den tills vätskan kokat in.",
+      "Skär en ficka längs varje bröd och bred majonnäs på insidan. Låt moroten rinna av och fyll bröden med tofu, gurka, morot och mynta."
+    ]
+  },
+  "lighter": null
+}

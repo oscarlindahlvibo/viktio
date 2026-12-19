@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "risgrynsmellanmal-hallon",
+  "name": "Risgrynsmellanmål med hallon",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Ris grötris rundkornigt okokt",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Socker",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Hallon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg ris, vatten och salt i en kastrull och koka upp. Sänk värmen, lägg på lock och sjud 10 minuter tills det mesta av vattnet sugits upp.",
+      "Häll i mjölken, rör om och värm försiktigt till sjudning. Låt sjuda på lägsta värme under lock 30–35 minuter och rör om var femte minut så att gröten inte bränner fast. Risgrynen ska vara helt mjuka.",
+      "Rör ner socker och vaniljsocker. Bred ut gröten i en grund skål, ställ skålen i kallt vattenbad och rör då och då cirka 20 minuter tills gröten är sval. Rör ner yoghurten.",
+      "Använd färska hallon eller koka frysta hallon 1 minut och låt kallna. Fördela risblandningen i fyra skålar och toppa med hallon. Förvara i kyl om den inte serveras direkt."
+    ]
+  },
+  "lighter": null
+}

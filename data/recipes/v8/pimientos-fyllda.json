@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "pimientos-fyllda",
+  "name": "Rostad paprika med tonfisk och vita bönor",
+  "category": "fisk",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Paprika röd",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700,
+        "note": "fyra stora"
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Dela paprikorna på längden och ta bort frön och vita hinnor. Pensla med 15 g olja.",
+      "Lägg med snittytan uppåt i en form. Rosta mitt i ugnen i 20–25 minuter tills paprikorna mjuknat och kanterna har mörka fläckar.",
+      "Skala och finhacka löken. Blanda med citron, resten av oljan, salt och peppar. Hacka persiljan och rör ner.",
+      "Låt tonfisken rinna av och dela med en gaffel. Vänd försiktigt ihop med bönor och dressing. Skeda fyllningen i de ljumma paprikorna och servera två halvor per person."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "pasta-rakor-citron-dill",
+  "name": "Räkpasta med citron och dill",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Låt de kokta räkorna rinna av väl. Hacka dillen. Smält smöret på låg värme i en stor panna och rör ner crème fraiche och mjölk.",
+      "Värm såsen försiktigt tills den börjar sjuda. Rör ner citronjuice, dill, resten av saltet och peppar och sjud 2 minuter.",
+      "Tillsätt räkor och avrunnen pasta och vänd ihop på låg värme 1 minut, bara tills räkorna är varma. Koka inte räkorna länge eftersom de då blir sega. Servera direkt."
+    ]
+  },
+  "lighter": null
+}

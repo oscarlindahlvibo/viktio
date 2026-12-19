@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "slug": "albondigas",
+  "name": "Albóndigas i kryddig tomatsås",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Blanda ströbröd och mjölk i en bunke och låt svälla 5 minuter. Hacka lök, vitlök, chili och persilja var för sig.",
+      "Stöt spiskummin i mortel. Rör ner färs, ägg, spiskummin, 3 g salt och hälften av både vitlöken och persiljan i bunken. Forma 20 jämna bollar med fuktade händer.",
+      "Bryn bollarna i oljan i en stor panna på medelhög värme i 5 minuter. Rulla dem då och då så att de får färg runt om. Lyft upp på ett fat.",
+      "Fräs lök, chili och resterande vitlök i pannan på medelvärme i 4 minuter. Rör ner tomater och resten av saltet. Koka upp.",
+      "Lägg ner bollarna och sjud under lock i 12–15 minuter tills de når 72 °C i mitten. Strö över resterande persilja."
+    ]
+  },
+  "lighter": null
+}

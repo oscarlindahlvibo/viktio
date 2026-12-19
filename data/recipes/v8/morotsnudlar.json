@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "morotsnudlar",
+  "name": "Morotsnudlar med edamame och jordnötssås",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 8,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Sojabönor färska förvällda u. skal",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skala morötterna och gör långa trådar med grönsakssvarv. Du kan också hyvla tunna band med potatisskalare och skära dem i smala strimlor.",
+      "Koka de skalade sojabönorna i vatten enligt paketet, vanligen 3–5 minuter tills genomheta. Häll av.",
+      "Riv ingefäran fint. Rör ihop jordnötssmör, lime, soja och ingefära. Vispa i det uppmätta varma vattnet lite i taget tills såsen är slät.",
+      "Fräs morotsstrimlorna i oljan i en stor panna på medelhög värme i 3 minuter tills de böjer sig men fortfarande har tuggmotstånd. Vänd ner bönor och sås. Toppa med hackade jordnötter."
+    ]
+  },
+  "lighter": null
+}

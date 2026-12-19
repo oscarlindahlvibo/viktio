@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hamburgare-svampstuvning",
+  "name": "Hamburgare med svampstuvning",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Champinjon",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Borsta svampen ren och skiva tunt. Stek i torr panna på medelhög värme 6–8 minuter tills vätskan kokat bort. Tillsätt smör och fräs 1 minut. Rör ner mjölet, tillsätt mjölken lite i taget och sjud 4 minuter tills stuvningen är tjock. Lägg i en skål och håll varm.",
+      "Skölj och torka sallaten. Dela bröden och rosta snittytorna i en torr panna på medelvärme cirka 1 minut. Dela färsen i fyra lika delar och forma till 1,5 cm tjocka biffar, något bredare än bröden.",
+      "Krydda biffarna med salt och peppar. Hetta upp oljan i en panna på medelhög värme och stek biffarna cirka 4 minuter per sida tills mitten har minst 70 °C.",
+      "Lägg sallat och färsbiffar på underdelarna av bröden. Skeda svampstuvningen ovanpå. Lägg på brödens överdelar och servera direkt."
+    ]
+  },
+  "lighter": null
+}

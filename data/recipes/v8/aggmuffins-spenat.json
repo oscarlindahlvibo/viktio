@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "aggmuffins-spenat",
+  "name": "Äggmuffins med fetaost och paprika",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 190 °C. Pensla tolv fördjupningar i en muffinsplåt noga med oljan.",
+      "Tina spenaten i en liten panna på medelvärme i 5–7 minuter. Rör tills vätskan kokat bort. Kärna ur och fintärna paprikan.",
+      "Fördela spenat, paprika och smulad fetaost i formarna. Vispa ägg med mjölk och peppar och häll över så att formarna fylls till tre fjärdedelar.",
+      "Grädda mitt i ugnen i 17–20 minuter tills muffinsen har rest sig och mitten är fast. Låt stå i 5 minuter och lossa försiktigt med en sked."
+    ]
+  },
+  "lighter": null
+}

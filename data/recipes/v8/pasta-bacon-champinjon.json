@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "pasta-bacon-champinjon",
+  "name": "Pasta med bacon och champinjoner",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Champinjon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Borsta svampen ren och skiva tunt. Skala och hacka löken och skär baconet i strimlor. Lägg baconet i en kall stor panna och värm till medelhög värme.",
+      "Stek baconet 5 minuter tills det börjar få färg. Tillsätt lök och svamp och stek ytterligare 7–8 minuter under omrörning tills svampens vätska kokat bort.",
+      "Häll i grädde och vatten och tillsätt peppar. Sjud på låg värme 4 minuter tills såsen är krämig. Håll såsen varm på lägsta värme medan pastan blir klar.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Vänd ner pastan och servera direkt. Saltet i ingredienslistan används till pastavattnet."
+    ]
+  },
+  "lighter": null
+}

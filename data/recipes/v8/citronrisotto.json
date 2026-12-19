@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "slug": "citronrisotto",
+  "name": "Citronrisotto med grön sparris",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "kokt vikt"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Bryt bort träiga sparrisändar. Koka sparrisen i vatten i 2–4 minuter tills en kniv går igenom med lätt motstånd. Häll av, skär i bitar och spara topparna.",
+      "Värm det uppmätta vattnet med saltet i en kastrull och håll det nära kokpunkten. Skala och finhacka löken. Riv parmesanen men spara några tunna flagor.",
+      "Mjukstek löken i halva smöret på medelvärme i en vid gryta i 4 minuter. Rör ner riset och fräs i 2 minuter tills kanterna blir genomskinliga.",
+      "Häll på vinet och rör tills det kokat in. Tillsätt det heta vattnet cirka 1 dl i taget. Rör ofta och vänta tills vätskan nästan sugits upp innan du fyller på.",
+      "Smaka efter 18 minuter. När riset är krämigt med en liten fast kärna, ta grytan från värmen. Vänd ner sparrisbitar, citron, riven ost, peppar och resterande smör.",
+      "Låt stå under lock i 2 minuter. Lägg upp på varma tallrikar och toppa med sparristoppar och ostflagor."
+    ]
+  },
+  "lighter": null
+}

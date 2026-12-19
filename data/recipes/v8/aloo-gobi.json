@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "slug": "aloo-gobi",
+  "name": "Aloo gobi med gröna ärtor",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Blomkål",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Skala potatisen och skär i 2 cm stora bitar. Dela blomkålen i små buketter. Hacka lök, tomat och vitlök och riv ingefäran.",
+      "Fräs spiskummin i het olja i en stor panna i 30 sekunder. Sänk till medelvärme och stek lök, vitlök och ingefära i 4 minuter tills löken mjuknar.",
+      "Tillsätt potatis, gurkmeja och salt. Vänd runt i 3 minuter. Tillsätt tomat och vatten och sjud under lock i 10 minuter.",
+      "Fördela blomkålen ovanpå. Lägg på locket igen och sjud 10 minuter till. Rör ner ärtor och stek utan lock i 4 minuter tills vätskan kokat in, ärtorna är heta och potatisen mjuk."
+    ]
+  },
+  "lighter": null
+}

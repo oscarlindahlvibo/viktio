@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lovbiff-pressad-potatis-pepparrot",
+  "name": "Lövbiff med pressad potatis och pepparrotskräm",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Tunna skivor lövbiff av innanlår."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Pepparrot",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Riv pepparroten fint. Blanda med crème fraiche, 1 g salt och hälften av pepparn i en skål. Låt stå svalt medan köttet steks.",
+      "Torka köttet med hushållspapper och krydda med resterande salt och peppar. Hetta upp olja och smör i en stekpanna på hög värme tills smöret tystnar.",
+      "Stek två lövbiffar åt gången 30–60 sekunder per sida, beroende på tjocklek, tills de fått färg på båda sidor. Lägg på en varm tallrik och vila 2 minuter.",
+      "Pressa den varma potatisen genom potatispress, eller mosa grovt med en gaffel. Fördela med lövbiff och pepparrotskräm på fyra tallrikar."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "slug": "hummerlinguine",
+  "name": "Hummerlinguine med vitt vin och tomat",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "linguine"
+      },
+      {
+        "name": "Hummer kokt",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "kokt rensat kött"
+      },
+      {
+        "name": "Tomat",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "till vinsåsen"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Skär hummern i munsbitar. Tärna tomaterna, finhacka vitlöken och hacka persiljan för sig.",
+      "Koka upp 3 liter vatten med 8 g salt. Lägg i pastan, rör om och koka i 9–11 minuter tills den har lätt tuggmotstånd. Gör såsen under tiden.",
+      "Fräs vitlöken i oljan på medelvärme i en vid panna i 30 sekunder. Häll i vinet och koka utan lock i 4–5 minuter tills ungefär hälften återstår.",
+      "Tillsätt grädde, tomat och resten av saltet. Sjud i 4 minuter tills såsen precis täcker baksidan av en sked.",
+      "Ta undan 1 dl kokvatten och häll av pastan. Vänd ner pasta och hummer. Värm försiktigt i 1–2 minuter tills köttet är varmt. Rör i lite kokvatten om pastan känns torr och strö över persilja."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "linguine"
+      },
+      {
+        "name": "Hummer kokt",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "kokt rensat kött"
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Olivolja",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110,
+        "note": "till vinsåsen"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g",
+        "note": "till redning"
+      }
+    ],
+    "steps": [
+      "Skär hummern i munsbitar. Tärna tomaterna, finhacka vitlöken och hacka persiljan för sig.",
+      "Koka upp 3 liter vatten med 8 g salt. Lägg i pastan, rör om och koka i 9–11 minuter tills den har lätt tuggmotstånd. Gör såsen under tiden.",
+      "Fräs vitlöken i oljan på medelvärme i en vid panna i 30 sekunder. Häll i vinet och koka utan lock i 4–5 minuter tills ungefär hälften återstår.",
+      "Vispa ihop vetemjölet med ett par matskedar kall matlagningsgrädde i en skål. När blandningen är slät, vispa ner resten av grädden.",
+      "Tillsätt gräddblandningen, tomat och resten av saltet. Sjud under omrörning i 4 minuter tills såsen precis täcker baksidan av en sked.",
+      "Ta undan 1 dl kokvatten och häll av pastan. Vänd ner pasta och hummer. Värm försiktigt i 1–2 minuter tills köttet är varmt. Rör i lite kokvatten om pastan känns torr och strö över persilja."
+    ],
+    "summary": "Matlagningsgrädde och mindre olivolja ger en lättare vinsås. Mer tomat och lite mindre pasta ger plats åt hummern."
+  }
+}

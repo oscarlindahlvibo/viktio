@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "slug": "morotslax",
+  "name": "Morotslax på rågbröd med dill och färskost",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "fyra stora skivor"
+      },
+      {
+        "name": "Färskost cream cheese fett 27%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C. Skala morötterna och hyvla dem på längden med potatisskalare till breda tunna band.",
+      "Blanda banden med oljan och lägg i en ugnsform. Täck med folie och baka mitt i ugnen i 10–12 minuter tills banden är mjuka och böjliga.",
+      "Vispa ihop soja och citron med hälften av dillen, finhackad. Vänd försiktigt ner de varma morötterna. Låt svalna och dra i 20 minuter.",
+      "Skala rödlöken och skär i tunna ringar. Bred osten på brödet. Låt banden rinna av och lägg dem i lösa veck ovanpå. Avsluta med lök, dill och peppar."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "fyra stora skivor"
+      },
+      {
+        "name": "Färskost cream cheese extra light fett 5%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C. Skala morötterna och hyvla dem på längden med potatisskalare till breda tunna band.",
+      "Blanda banden med oljan och lägg i en ugnsform. Täck med folie och baka mitt i ugnen i 10–12 minuter tills banden är mjuka och böjliga.",
+      "Vispa ihop soja och citron med hälften av dillen, finhackad. Vänd försiktigt ner de varma morötterna. Låt svalna och dra i 20 minuter.",
+      "Skala rödlöken och skär i tunna ringar. Bred osten på brödet. Låt banden rinna av och lägg dem i lösa veck ovanpå. Avsluta med lök, dill och peppar."
+    ],
+    "summary": "Morotsbanden bakas med mindre olja och läggs på ett lager lätt färskost."
+  }
+}

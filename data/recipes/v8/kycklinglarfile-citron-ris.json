@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "kycklinglarfile-citron-ris",
+  "name": "Kycklinglårfilé med citron och ris",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Skala och finriv vitlöken. Blanda olja, 30 g citronjuice, hälften av vitlöken, oregano, 3 g salt och pepparn i en bunke.",
+      "Vänd ner lårfiléerna i citronoljan och lägg i en ugnsform i ett lager. Tvätta händer och redskap som rört rå kyckling. Stek mitt i ugnen 20–25 minuter tills köttet fått färg och minst 72 °C i den tjockaste delen.",
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Rör ihop yoghurten med återstående vitlök, 15 g citronjuice och resterande salt. Låt kycklingen vila 3 minuter och servera med ris och den kalla såsen."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "slug": "skaldjursrisotto",
+  "name": "Saffransrisotto med räkor och musslor",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Saffran",
+        "amount": 0.5,
+        "unit": "g",
+        "weight_g": 0.5
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "skalade"
+      },
+      {
+        "name": "Blåmussla kokt m. vin avrunnen",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "utan skal"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Koka upp vattnet med salt och saffran. Sänk värmen och håll vätskan het. Låt de kokta skaldjuren rinna av.",
+      "Finhacka löken och fräs i hälften av smöret i en vid gryta på medelvärme i 4 minuter. Rör ner riset och stek i 2 minuter tills kornen är glansiga.",
+      "Häll på vinet och rör tills det kokat in. Tillsätt saffransvattnet cirka 1 dl i taget. Rör ofta och låt vätskan nästan absorberas innan du fyller på.",
+      "Smaka efter 18–20 minuter. När riset är krämigt med lätt tuggmotstånd, vänd ner räkor och musslor och värm i 2 minuter på låg värme tills skaldjuren är varma.",
+      "Dra från värmen och rör ner resten av smöret, citronjuice och hackad persilja. Servera direkt."
+    ]
+  },
+  "lighter": null
+}

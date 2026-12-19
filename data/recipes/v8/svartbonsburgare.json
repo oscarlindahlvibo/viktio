@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "slug": "svartbonsburgare",
+  "name": "Svartbönsburgare med avokado",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "fyra bröd"
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Skölj bönorna och torka dem väl. Skala och riv löken. Pressa ur överflödig vätska och stöt spiskummin i mortel.",
+      "Mosa bönorna grovt med en potatisstöt. Arbeta ihop med havregryn, ägg, lök, spiskummin och salt. Låt svälla i 15 minuter.",
+      "Forma fyra fasta biffar med fuktiga händer. Stek i oljan på medelvärme i 5–6 minuter per sida tills de har en fast stekyta och är genomvarma i mitten.",
+      "Skiva tomater och avokadokött. Droppa lime över avokadon. Dela bröden och rosta snittytorna i torr stekpanna i 1 minut.",
+      "Lägg sallat och tomat på brödbottnarna. Lyft på biffarna, lägg avokadon ovanpå och avsluta med brödlocken."
+    ]
+  },
+  "lighter": null
+}

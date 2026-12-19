@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "slug": "lax-dilltacke-potatis",
+  "name": "Lax med krämigt dilltäcke och potatis",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Kontrollera laxen med fingertopparna och dra ut eventuella ben med en ren pincett. Dela i fyra jämnstora bitar och lägg med skinnsidan nedåt i en ugnsform.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Hacka dillen. Rör ihop crème fraiche, senap, citronjuice, dill, resterande salt och peppar. Fördela krämen ovanpå laxbitarna.",
+      "Baka mitt i ugnen 15–20 minuter tills laxen har 56 °C i den tjockaste delen och lätt delar sig i skivor vid lätt tryck med en gaffel. Servera med den kokta potatisen och såsen från formen."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Kontrollera laxen med fingertopparna och dra ut eventuella ben med en ren pincett. Dela i fyra jämnstora bitar och lägg med skinnsidan nedåt i en ugnsform.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Hacka dillen. Rör ihop mini fraiche, senap, citronjuice, dill, resterande salt och peppar. Fördela krämen ovanpå laxbitarna.",
+      "Baka mitt i ugnen 15–20 minuter tills laxen har 56 °C i den tjockaste delen och lätt delar sig i skivor vid lätt tryck med en gaffel. Servera med den kokta potatisen och såsen från formen."
+    ],
+    "summary": "Mini fraiche ger ett lättare dilltäcke medan mängden lax och potatis är densamma."
+  }
+}

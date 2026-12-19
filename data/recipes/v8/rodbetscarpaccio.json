@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "rodbetscarpaccio",
+  "name": "Rödbetscarpaccio med fetaost och valnötter",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 4,
+    "ingredients": [
+      {
+        "name": "Rödbeta kokt u. salt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "valfria färdigkokta rödbetor"
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Valnötter",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Rosta nötterna i torr panna på medelvärme i 3–4 minuter. Skaka pannan ofta och ta av när nötterna doftar. Låt svalna och grovhacka.",
+      "Torka av de kalla skalade rödbetorna. Skär dem i millimetertunna skivor med en vass kniv.",
+      "Lägg skivorna omlott i cirklar på fyra tallrikar. Rör ut honungen i citronsaften och vispa ner oljan.",
+      "Ringla dressingen över betorna. Smula över osten, lägg på rucola och avsluta med nötter och svartpeppar."
+    ]
+  },
+  "lighter": null
+}

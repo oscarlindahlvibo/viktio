@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "slug": "gambas-mango",
+  "name": "Räktacos med mango och limekål",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "tolv små"
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "skalade"
+      },
+      {
+        "name": "Mango",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Rödkål",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Avokado",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Strimla rödkålen så tunt du kan. Krama i en skål med halva limejuicen och saltet i en minut tills kålen mjuknar.",
+      "Skala och tärna mangon utan kärnan. Finhacka chilin. Vänd ihop mango, chili, olja och resten av limejuicen med de avrunna räkorna.",
+      "Dela avokadorna, ta ut kärnorna och lyft ur köttet med en sked. Skär i tunna skivor.",
+      "Värm bröden i torr stekpanna på medelhög värme cirka 10 sekunder per sida tills de är mjuka. Håll varma i en ren kökshandduk.",
+      "Lägg kål, räkor, mango och avokado på bröden. Skeda över dressingen från räkskålen och servera tre tacos per person."
+    ]
+  },
+  "lighter": null
+}

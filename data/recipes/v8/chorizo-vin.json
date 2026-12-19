@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "chorizo-vin",
+  "name": "Chorizo i rödvin med rostat bröd",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Korv chorizo mager fett 9%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "värmebehandlad"
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Olivolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Skär korven i centimetertjocka slantar. Skala och skiva vitlöken tunt och hacka persiljan.",
+      "Bryn korven i oljan i en vid panna på medelhög värme i 4–5 minuter. Vänd efter halva tiden och lägg i vitlöken sista minuten.",
+      "Häll på vinet. Koka upp och sjud utan lock i 10–14 minuter tills vätskan reducerats till en blank sky som fäster på korven. Rör ofta mot slutet.",
+      "Skär brödet i skivor och rosta i torr panna i 2 minuter per sida på medelvärme tills gyllene. Strö persilja över korven och servera med brödet till skyn."
+    ]
+  },
+  "lighter": null
+}

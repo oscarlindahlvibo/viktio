@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "tostadas-tonfisk",
+  "name": "Tostadas med tonfisk och avokado",
+  "category": "fisk",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "åtta små"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Avokado",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C. Pensla bröden med olja på båda sidor och lägg glest på plåtar. Rosta en plåt i taget i 5–7 minuter tills bröden är gyllene och hårda.",
+      "Skala och skiva rödlöken. Finhacka chilin och blanda med lök, halva limejuicen och saltet. Tärna tomaterna.",
+      "Gröp ur avokadon och mosa lätt med resterande limejuice. Låt tonfisken rinna av och dela i flagor med gaffel.",
+      "Bred avokado på de svala bröden. Toppa med tonfisk, tomat och chililök. Servera direkt medan bröden är spröda."
+    ]
+  },
+  "lighter": null
+}

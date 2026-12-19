@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "slug": "enchiladas-bonor",
+  "name": "Enchiladas med svarta bönor och majs",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "åtta bröd"
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Hacka lök, vitlök och chili. Fräs i oljan på medelvärme i 4 minuter. Stöt spiskummin och rör ner med tomater och salt.",
+      "Sjud utan lock i 10 minuter tills såsen tjocknat. Låt bönor och majs rinna av. Mosa hälften av bönorna och blanda med övriga bönor, majs och en tredjedel av såsen.",
+      "Fördela fyllningen i en sträng mitt på varje bröd. Rulla ihop och lägg tätt med skarven ner i en ugnsform.",
+      "Häll på resten av såsen, riv osten och strö över. Gratinera mitt i ugnen i 15–18 minuter tills osten fått färg och fyllningen är het."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "åtta bröd"
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 95,
+        "unit": "g",
+        "weight_g": 95
+      },
+      {
+        "name": "Olivolja",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Hacka lök, vitlök och chili. Fräs i oljan på medelvärme i 4 minuter. Stöt spiskummin och rör ner med tomater och salt.",
+      "Sjud utan lock i 10 minuter tills såsen tjocknat. Låt bönor och majs rinna av. Mosa hälften av bönorna och blanda med övriga bönor, majs och en tredjedel av såsen.",
+      "Fördela fyllningen i en sträng mitt på varje bröd. Rulla ihop och lägg tätt med skarven ner i en ugnsform.",
+      "Häll på resten av såsen, riv osten och strö över. Gratinera mitt i ugnen i 15–18 minuter tills osten fått färg och fyllningen är het."
+    ],
+    "summary": "En mindre mängd mager ost gratineras över bröden och löken fräses i mindre olja."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "havrescones-russin",
+  "name": "Havrescones med russin",
+  "category": "bakat",
+  "meal_type": "breakfast",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 8,
+    "yield_unit": "bitar",
+    "prep_time_min": 20,
+    "cook_time_min": 16,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Russin",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "bakpulver",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme och klä en plåt med bakplåtspapper. Blanda mjöl, havregryn, bakpulver, salt och russin i en bunke.",
+      "Skär det kalla smöret i små tärningar och nyp ihop med mjölblandningen till smulor. Häll i mjölken och rör snabbt ihop till en kladdig deg. Sluta när inget torrt mjöl syns.",
+      "Dela degen i två delar och platta till runda kakor cirka 2 cm tjocka på plåten med fuktade händer. Skär ett kryss genom nästan hela varje kaka och nagga med gaffel.",
+      "Grädda mitt i ugnen 13–16 minuter tills ytan är gyllene och undersidan fast. Låt svalna på galler 10 minuter och bryt i åtta bitar."
+    ]
+  },
+  "lighter": null
+}

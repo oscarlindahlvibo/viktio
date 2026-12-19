@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "slug": "kikartsplattar",
+  "name": "Kikärtsplättar med gurkyoghurt",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "avrunna"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110,
+        "note": "två ägg"
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Riv gurkan grovt. Blanda med 1 g salt och låt stå i sil i 10 minuter. Krama ur vätskan och rör ihop gurkan med yoghurt och pressad vitlök.",
+      "Skölj kikärterna och låt dem rinna av väl. Mosa grovt med potatisstöt så att det finns små bitar kvar. Hacka persiljan och stöt spiskummin i mortel.",
+      "Rör ihop kikärter, ägg, mjöl, persilja, spiskummin och resten av saltet. Låt smeten svälla i 5 minuter.",
+      "Forma tolv plättar med fuktade händer, cirka 1 cm tjocka. Fördela oljan mellan två stekomgångar och stek på medelvärme i 3–4 minuter per sida tills plättarna är gyllene och fasta i mitten.",
+      "Skiva tomaterna och servera med tre plättar per person och en klick gurkyoghurt."
+    ]
+  },
+  "lighter": null
+}

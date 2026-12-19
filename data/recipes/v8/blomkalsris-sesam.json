@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "blomkalsris-sesam",
+  "name": "Sesamstekt blomkålsris med ägg och ärtor",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Blomkål",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330,
+        "note": "sex ägg"
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Morot",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Purjolök",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Dela blomkålen i buketter och riv dem och den ansade stammen på rivjärnets grova sida till riskornsstora smulor.",
+      "Skär morötterna i små tärningar. Dela purjolöken på längden, skölj noga och skär tunt. Vispa ihop äggen i en skål.",
+      "Värm en tredjedel av oljan i en stor panna på medelvärme. Häll i äggen och rör med en stekspade i 2 minuter tills de bildar mjuka fasta bitar. Lägg åt sidan.",
+      "Stek morot och purjolök i resten av oljan på medelhög värme i 4 minuter. Rör ner ärtor och blomkål och stek utan lock i 6–8 minuter tills ärtorna är heta och blomkålen har lite spänst kvar.",
+      "Blanda ner soja, ägg och sesamfrön. Vänd runt en minut tills allt är varmt."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "kvarg-kakao",
+  "name": "Chokladkvarg med banan, hallon och jordnötter",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Banan",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Hallon",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "färska"
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skala bananerna. Mosa hälften med en gaffel till en slät puré och skiva resten.",
+      "Sikta kakaon över purén och blanda med honungen tills alla kakaoklumpar är borta.",
+      "Rör först ner ett par skedar kvarg i chokladsmeten. Vänd sedan ner resten och rör tills färgen är jämn.",
+      "Grovhacka jordnötterna. Skeda upp kvargen i fyra skålar och lägg bananskivor, färska hallon och nötter ovanpå."
+    ]
+  },
+  "lighter": null
+}

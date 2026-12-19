@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "slug": "harira",
+  "name": "Harira med linser, kikärter och tomat",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Linser torkade",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "gröna linser"
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Stjälkselleri",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vatten",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80,
+        "note": "tunn spaghetti"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      }
+    ],
+    "steps": [
+      "Skölj linserna. Finhacka lök och selleri, riv den skalade ingefäran och stöt spiskummin i en mortel.",
+      "Fräs grönsakerna i olja i en stor gryta på medelvärme i 5 minuter tills mjuka. Tillsätt ingefära, spiskummin och kanel och rör i 30 sekunder.",
+      "Häll i vatten, linser och tomater. Koka upp och sjud under lock i 20–25 minuter tills linserna är nästan mjuka.",
+      "Bryt pastan i korta bitar. Rör ner med avrunna kikärter och salt. Sjud i 6–9 minuter enligt pastapaketet tills både linser och pasta är mjuka. Rör längs botten ibland.",
+      "Dra av från värmen och blanda ner citron och hackad persilja."
+    ]
+  },
+  "lighter": null
+}

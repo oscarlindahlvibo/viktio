@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "slug": "fiskgratang-rakor-dill",
+  "name": "Fiskgratäng med räkor och dill",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450,
+        "note": "150 g till mos, 300 g till sås."
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50,
+        "note": "25 g till mos, 25 g till sås."
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Skala och dela potatisen i bitar, täck med vatten och tillsätt 2 g salt. Koka 15–20 minuter tills den är helt mjuk och häll av. Mosa med 25 g smör och 150 g uppvärmd mjölk till ett fast mos.",
+      "Kontrollera att torsken är benfri, skär den i fyra bitar och lägg mitt i en ugnsform. Spritsa eller skeda potatismoset längs formens kanter.",
+      "Smält resterande 25 g smör i en kastrull på medelvärme. Vispa ner mjölet och fräs 1 minut. Tillsätt resterande 300 g mjölk lite i taget under vispning, följt av grädden. Sjud 4 minuter tills såsen tjocknat.",
+      "Hacka dillen. Ta såsen av värmen och rör ner dill, citronjuice, resten av saltet och pepparn. Häll såsen över torsken och gratinera mitt i ugnen 15–20 minuter tills fisken har 56 °C i tjockaste delen och moset börjar få färg.",
+      "Fördela de avrunna kokta räkorna över såsen och sätt in formen ytterligare 2 minuter så att de precis blir varma. Räkorna ska inte koka länge eftersom de då blir sega. Servera i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

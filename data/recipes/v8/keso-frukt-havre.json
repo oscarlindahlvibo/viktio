@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "keso-frukt-havre",
+  "name": "Keso med frukt och havre",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Färskost cottage cheese naturell fett 4%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Päron",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Valnötter",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Skölj äpplen och päron. Dela dem, skär bort kärnhusen och väg upp 300 g av varje frukt utan kärnhus.",
+      "Skär frukten i små tärningar och hacka valnötterna grovt med en kniv.",
+      "Fördela keson i fyra skålar och lägg frukttärningarna ovanpå.",
+      "Strö över havregryn och valnötter och servera direkt så att grynen och nötterna behåller sin konsistens."
+    ]
+  },
+  "lighter": null
+}

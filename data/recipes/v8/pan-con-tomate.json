@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "pan-con-tomate",
+  "name": "Pan con tomate med vitlök",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Tomat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "mogna"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Halvera tomaterna på tvären. Riv snittytorna mot den grova sidan av ett rivjärn över en skål tills bara skalen återstår. Kasta skalen.",
+      "Låt tomatmassan rinna av i en sil i 3 minuter. Blanda med saltet och hälften av oljan.",
+      "Rosta brödet i torr stekpanna på medelhög värme i cirka 2 minuter per sida tills ytan är knaprig och gyllenbrun.",
+      "Skala och halvera vitlöksklyftorna. Gnid snittytorna mot det varma brödet, skeda över tomatröran och ringla på resten av oljan. Servera direkt."
+    ]
+  },
+  "lighter": null
+}

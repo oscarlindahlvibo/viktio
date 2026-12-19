@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "chokladpudding-hemgjord",
+  "name": "Hemgjord chokladpudding",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 145,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Socker",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Majsstärkelse",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Blanda socker, kakao, majsstärkelse och salt i en kall kastrull. Vispa ner 100 g av mjölken till en slät blandning utan torra klumpar.",
+      "Vispa ner resten av mjölken. Värm på medelvärme under ständig vispning, särskilt längs botten och kanterna, tills blandningen börjar bubbla och tjocknar.",
+      "Sänk värmen och sjud under omrörning 2 minuter så att stärkelsen tillagas. Ta av värmen och rör ner vaniljsockret. Fördela i fyra portionsskålar.",
+      "Låt svalna cirka 20 minuter, täck och ställ i kyl minst 2 timmar tills puddingen är fast och kall. Servera som den är; extra grädde ingår inte i beräkningen."
+    ]
+  },
+  "lighter": null
+}

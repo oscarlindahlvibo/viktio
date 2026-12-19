@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "caponata",
+  "name": "Caponata på rostat bröd",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Stjälkselleri",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 105,
+        "unit": "g",
+        "weight_g": 105
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skär auberginen i 2 cm stora tärningar. Skiva sellerin tunt, hacka löken och halvera oliverna.",
+      "Stek auberginen i 30 g olja i en rymlig panna på medelhög värme i 8–10 minuter tills mjuk och brun. Lägg åt sidan.",
+      "Mjukstek selleri och lök i resten av oljan i 6 minuter. Rör ner tomat, oliver, salt, vinäger och honung. Sjud utan lock i 10 minuter tills blandningen tjocknat.",
+      "Vänd tillbaka auberginen och värm i 3 minuter. Dra från värmen och låt svalna något.",
+      "Rosta brödet i torr panna på medelhög värme i 2 minuter per sida tills gyllene. Skeda den ljumma röran över."
+    ]
+  },
+  "lighter": null
+}

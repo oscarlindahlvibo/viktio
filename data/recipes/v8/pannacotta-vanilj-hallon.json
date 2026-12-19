@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "pannacotta-vanilj-hallon",
+  "name": "Vaniljpannacotta med hallon",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 270,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Socker",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Gelatinblad el. gelatinpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6,
+        "note": "Gelatinpulver."
+      },
+      {
+        "name": "vatten",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Hallon",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Strö gelatinpulvret över 40 g kallt vatten i en liten skål. Låt svälla 5 minuter. Ställ fram fyra rena portionsglas som rymmer minst 2 dl.",
+      "Häll grädde, mjölk och socker i en kastrull. Värm på medelvärme under omrörning tills sockret lösts upp och blandningen precis börjar ryka. Ta av värmen innan den kokar.",
+      "Rör ner vaniljsocker och det svällda gelatinet i den varma gräddblandningen tills inga gelatinkorn syns. Fördela i glasen. Låt svalna cirka 20 minuter och ställ sedan övertäckt i kyl minst 4 timmar, tills pannacottan dallrar lätt men håller ihop.",
+      "Använd färska hallon eller koka frysta hallon 1 minut och låt kallna helt. Fördela bären ovanpå pannacottan strax före servering."
+    ]
+  },
+  "lighter": null
+}

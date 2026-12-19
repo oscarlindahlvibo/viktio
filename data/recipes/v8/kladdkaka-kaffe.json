@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "kladdkaka-kaffe",
+  "name": "Kladdkaka med kaffe",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 75,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Socker",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Kaffe bryggt",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Klä botten och kanterna i en rund springform, cirka 22 cm i diameter, med bakplåtspapper. Brygg kaffe och väg upp 50 g.",
+      "Smält smöret på låg värme i en kastrull. Ta av värmen, rör ner sockret och kaffet och låt svalna 5 minuter. Rör ner äggen ett i taget med en slev utan att vispa in mycket luft.",
+      "Blanda mjöl, kakao och salt i en skål. Sikta ner blandningen i kastrullen och vänd ihop med en slickepott till en jämn smet. Häll i formen och jämna till ytan.",
+      "Grädda mitt i ugnen 16–20 minuter. Kanterna ska vara fasta medan mitten fortfarande dallrar lätt när formen skakas försiktigt. Låt svalna i formen minst 60 minuter så att mitten sätter sig, och skär i tolv bitar."
+    ]
+  },
+  "lighter": null
+}

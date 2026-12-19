@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "kanelrutor-apple",
+  "name": "Äppelrutor med kanel",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 16,
+    "yield_unit": "bitar",
+    "prep_time_min": 50,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Socker",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "kanel",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme och klä en form, cirka 20 × 30 cm, med bakplåtspapper. Smält smöret på låg värme och låt svalna. Kärna ur äpplena och skär i tunna klyftor.",
+      "Vispa ägg och socker i en bunke 2 minuter tills blandningen är ljus. Rör ner mjölk och smör. Blanda mjöl, bakpulver, salt och hälften av kanelen i en skål och vänd ner i smeten.",
+      "Bred ut smeten i formen och tryck ner äppelklyftorna tätt. Strö resten av kanelen över äpplena.",
+      "Grädda mitt i ugnen 25–30 minuter tills ytan är gyllene och en provsticka i mitten kommer upp utan rå smet. Låt svalna 30 minuter och skär i sexton rutor."
+    ]
+  },
+  "lighter": null
+}

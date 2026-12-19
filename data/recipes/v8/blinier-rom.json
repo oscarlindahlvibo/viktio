@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "slug": "blinier-rom",
+  "name": "Boveteblinier med rom och rödlök",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Bovetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Vispa ihop bovetemjöl, bakpulver och salt med hälften av mjölken till en slät smet. Vispa i äggen och resten av mjölken. Låt vila i 10 minuter.",
+      "Finhacka rödlöken och plocka dillen i små vippor. Förvara rom och crème fraiche i kyl tills det är dags att lägga upp.",
+      "Smält lite smör i en stekpanna på medelvärme. Klicka ut små rundlar, cirka 2 matskedar smet per styck. Stek i 2 minuter tills bubblor syns på ytan.",
+      "Vänd och stek i ytterligare 1 minut tills gyllene och fasta. Fortsätt med smör och smet till tolv blinier. Låt svalna på galler.",
+      "Lägg tre blinier på varje tallrik. Toppa varje plätt med crème fraiche, rom, rödlök och dill."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Bovetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Vispa ihop bovetemjöl, bakpulver och salt med hälften av mjölken till en slät smet. Vispa i äggen och resten av mjölken. Låt vila i 10 minuter.",
+      "Finhacka rödlöken och plocka dillen i små vippor. Förvara rom och mini fraiche i kyl tills det är dags att lägga upp.",
+      "Smält lite smör i en stekpanna på medelvärme. Klicka ut små rundlar, cirka 2 matskedar smet per styck. Stek i 2 minuter tills bubblor syns på ytan.",
+      "Vänd och stek i ytterligare 1 minut tills gyllene och fasta. Fortsätt med smör och smet till tolv blinier. Låt svalna på galler.",
+      "Lägg tre blinier på varje tallrik. Toppa varje plätt med mini fraiche, rom, rödlök och dill."
+    ],
+    "summary": "Blinierna görs med lättmjölk och mindre steksmör och toppas med en magrare fraiche."
+  }
+}

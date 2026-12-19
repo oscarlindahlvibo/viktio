@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "slug": "bovetegalett",
+  "name": "Bovetegalett med ägg, spenat och ost",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Bovetemjöl",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 275,
+        "unit": "g",
+        "weight_g": 275,
+        "note": "fem ägg"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Vispa ihop mjöl, salt, ett ägg och halva vattnet till en slät smet. Vispa i resten av vattnet och låt stå i 30 minuter.",
+      "Värm spenaten i en panna på medelvärme i 6 minuter tills den tinat och vätskan kokat bort. Lägg åt sidan. Riv osten.",
+      "Smält en fjärdedel av smöret i en stor panna på medelvärme. Rör om smeten och häll i en fjärdedel. Vrid pannan så att smeten täcker botten. Stek i 2 minuter tills kanterna lossnar.",
+      "Vänd med bred stekspade. Lägg en fjärdedel av spenaten och osten i en ring och knäck ett ägg i mitten. Vik in fyra kanter mot fyllningen till en fyrkant.",
+      "Lägg på lock och stek på låg värme i 3–4 minuter tills vitan stelnat. Upprepa med resten till fyra galetter."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Bovetemjöl",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 275,
+        "unit": "g",
+        "weight_g": 275,
+        "note": "fem ägg"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Vispa ihop mjöl, salt, ett ägg och halva vattnet till en slät smet. Vispa i resten av vattnet och låt stå i 30 minuter.",
+      "Värm spenaten i en panna på medelvärme i 6 minuter tills den tinat och vätskan kokat bort. Lägg åt sidan. Riv osten.",
+      "Smält en fjärdedel av smöret i en stor panna på medelvärme. Rör om smeten och häll i en fjärdedel. Vrid pannan så att smeten täcker botten. Stek i 2 minuter tills kanterna lossnar.",
+      "Vänd med bred stekspade. Lägg en fjärdedel av spenaten och osten i en ring och knäck ett ägg i mitten. Vik in fyra kanter mot fyllningen till en fyrkant.",
+      "Lägg på lock och stek på låg värme i 3–4 minuter tills vitan stelnat. Upprepa med resten till fyra galetter."
+    ],
+    "summary": "Magrare ost och mindre smör ger en lättare galett med samma mängd ägg och spenat."
+  }
+}

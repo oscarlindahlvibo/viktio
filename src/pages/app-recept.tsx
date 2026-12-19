@@ -1,3 +1,4 @@
+import { recipeSearch } from '@/lib/recipe-synonyms';
 import { useDiet } from '@/components/diet/use-diet';
 import { recipeSuitability } from '@/lib/diet';
 import { usePointsPause } from '@/components/safety/use-points-pause';
@@ -71,32 +72,48 @@ export default function RecipesPage() {
 
   useEffect(() => {
     let active = true;
-    supabase
-      .from('recipes')
-      .select('*')
-      .neq('visibility', 'hidden')
-      .order('created_at', { ascending: false })
-      .order('id')
-      .then(({ data, error }) => {
+    async function loadCatalog() {
+      const rows: CatalogRecipe[] = [];
+      const size = 250;
+      for (;;) {
+        const { data, error } = await supabase.from('recipes')
+          .select('*, recipe_ingredients(raw_text)')
+          .neq('visibility', 'hidden')
+          .order('created_at', { ascending: false })
+          .order('id')
+          .range(rows.length, rows.length + size - 1);
         if (!active) return;
-        setRecipes((data ?? []) as CatalogRecipe[]);
-        setLoadError(Boolean(error));
+        if (error) throw error;
+        rows.push(...data as CatalogRecipe[]);
+        if (data.length < size) break;
+      }
+      setRecipes(rows);
+      setLoadError(false);
+      setLoading(false);
+    }
+    void loadCatalog().catch(() => {
+      if (active) {
+        setLoadError(true);
         setLoading(false);
-      });
+      }
+    });
     return () => { active = false; };
   }, []);
 
   const catalog = useMemo(() => preferredRecipes(recipes), [recipes]);
   const sort = pointsPaused && activeSort === 'points_asc' ? 'name_asc' : activeSort;
   const filtered = useMemo(() => {
-    const term = query.trim().toLocaleLowerCase('sv-SE');
+    const score = recipeSearch(query);
+    const ranks = new Map(catalog.map(({ recipe, classic }) => [recipe.id, score(recipe, classic)]));
     const result = catalog.filter(({ recipe, classic }) => (
       (dietFilter === 'all' || (dietFilter === 'fits' ? recipeSuitability(recipe, diet).fits : dietFilter === 'lchf' ? recipeSuitability(recipe, diet).lchf : recipeSuitability(recipe, diet).highProtein))
       && (activeFilter === 'all' || (recipe.category ?? classic?.category) === activeFilter)
-      && (!term || [recipe.name, classic?.name].some((name) => name?.toLocaleLowerCase('sv-SE').includes(term)))
+      && ranks.get(recipe.id)! >= 0
     ));
 
     result.sort(({ recipe: a, classic: ac }, { recipe: b, classic: bc }) => {
+      const relevance = ranks.get(b.id)! - ranks.get(a.id)!;
+      if (relevance) return relevance;
       const byMeal = sort === 'name_asc' ? 0 : mealRank(a, ac) - mealRank(b, bc);
       if (byMeal) return byMeal;
       switch (sort) {
@@ -171,7 +188,7 @@ export default function RecipesPage() {
           <Input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Sök recept"
+            placeholder="Sök recept eller ingrediens"
             aria-label="Sök recept"
             className="h-12 rounded-xl pl-10"
           />

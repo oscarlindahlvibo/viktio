@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "broccolisoppa-ostsmorgas",
+  "name": "Broccolisoppa med ostsmörgås",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Broccoli",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "vatten",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "grönsaksbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Skala potatisen och skär i små tärningar. Dela broccolin i små buketter och skär den skalade stammen i tunna skivor.",
+      "Smält smöret i en stor kastrull på medelvärme och fräs löken 4 minuter. Tillsätt potatis, vatten och buljong. Koka upp och sjud under lock 10 minuter.",
+      "Lägg i broccoli och sjud ytterligare 6–8 minuter tills både broccoli och potatis är helt mjuka. Ta från värmen och mixa försiktigt med stavmixer med mixerhuvudet under ytan.",
+      "Rör ner mjölk, salt och peppar och värm 2 minuter på låg värme. Lägg ostskivor på rågbrödet och servera smörgåsarna till fyra skålar soppa."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "slug": "lax-purjograddsas",
+  "name": "Lax med purjolöksgräddsås och potatis",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Purjolök",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Dela purjolöken längs med och skölj noga mellan lagren. Skär i tunna skivor. Kontrollera att laxen är benfri och dela i fyra jämnstora bitar.",
+      "Värm oljan i en stor panna på medelvärme och fräs purjolöken 4 minuter tills den är mjuk.",
+      "Rör ner grädde och 150 g vatten. Rör om tills såsen är jämn. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg laxen i såsen och ös lite sås över. Sänk värmen och sjud under lock 8–12 minuter tills laxen har 56 °C i mitten och lätt delar sig i skivor.",
+      "Fördela laxen med sås och tillbehör i fyra portioner och servera varmt."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Purjolök",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Dela purjolöken längs med och skölj noga mellan lagren. Skär i tunna skivor. Kontrollera att laxen är benfri och dela i fyra jämnstora bitar.",
+      "Värm oljan i en stor panna på medelvärme och fräs purjolöken 4 minuter tills den är mjuk.",
+      "Rör ner mini fraiche och 150 g vatten. Rör om tills såsen är jämn. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg laxen i såsen och ös lite sås över. Sänk värmen och sjud under lock 8–12 minuter tills laxen har 56 °C i mitten och lätt delar sig i skivor.",
+      "Fördela laxen med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "summary": "Mini fraiche ersätter grädden och stekoljan minskas. Samma mängd huvudråvara och tillbehör ger fortfarande fyra portioner."
+  }
+}

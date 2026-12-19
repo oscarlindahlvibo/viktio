@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "sill-loksas-potatis",
+  "name": "Stekt sill med löksås och potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Sill rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650,
+        "note": "Benfria färska sillfiléer, inte saltsill."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala och skiva löken tunt. Smält 20 g smör i en kastrull på medelvärme och stek löken 10 minuter under omrörning tills den är mjuk och svagt gyllene.",
+      "Rör ner mjölet och häll i mjölken lite i taget under omrörning. Sjud på låg värme 5 minuter tills såsen tjocknat. Tillsätt 1 g salt och hälften av pepparn och håll varmt.",
+      "Torka sillfiléerna med hushållspapper och krydda med resterande salt och peppar. Hetta upp olja och resten av smöret i en stekpanna på medelhög värme. Stek filéerna i två omgångar cirka 2–3 minuter per sida tills de är brynta och har 63 °C i tjockaste delen. Servera med potatis och löksås."
+    ]
+  },
+  "lighter": null
+}

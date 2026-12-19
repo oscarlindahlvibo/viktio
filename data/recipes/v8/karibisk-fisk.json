@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "slug": "karibisk-fisk",
+  "name": "Karibisk torsk med syrliga paprikastrimlor",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök röd",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vatten",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala morötter och rödlök. Skär dem och urkärnad paprika i mycket tunna strimlor. Skiva chilin fint.",
+      "Koka upp vatten, vinäger, honung, chili och 2 g salt i en kastrull. Lägg i grönsakerna och sjud i 3 minuter så att de behåller lite spänst. Dra från värmen.",
+      "Torka fyra torskbitar. Blanda mjöl, peppar och resterande salt på ett fat och vänd fisken i blandningen. Skaka av överflödigt mjöl.",
+      "Stek i oljan på medelhög värme i 3–5 minuter per sida tills gyllenbrun och 63 °C i mitten. Lyft upp grönsakerna med hålslev och lägg ovanpå. Skeda över lite av den syrliga lagen."
+    ]
+  },
+  "lighter": null
+}

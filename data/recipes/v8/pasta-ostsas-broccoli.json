@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "pasta-ostsas-broccoli",
+  "name": "Pasta med ostsås och broccoli",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Broccoli",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Dela broccolin i små buketter och skär den skalade stammen i tunna skivor. Riv osten. Koka upp 3 liter vatten med 3 g av saltet i en stor kastrull.",
+      "Lägg i pastan, rör om och koka enligt förpackningens tid, vanligen 8–12 minuter. Lägg i broccolin när 4 minuter återstår. Häll av när pastan är mjuk med lite tuggmotstånd och broccolin precis mjuknat.",
+      "Smält smöret på medelvärme i en annan kastrull. Vispa ner mjölet och fräs 1 minut. Vispa ner mjölken lite i taget till en slät sås och sjud 4 minuter under omrörning.",
+      "Ta såsen från värmen och rör ner osten tills den smält. Tillsätt resterande salt och peppar. Blanda med pasta och broccoli och servera direkt."
+    ]
+  },
+  "lighter": null
+}

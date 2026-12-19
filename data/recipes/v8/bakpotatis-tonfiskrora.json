@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "bakpotatis-tonfiskrora",
+  "name": "Bakad potatis med tonfiskröra",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 80,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1400,
+        "unit": "g",
+        "weight_g": 1400,
+        "note": "Fyra stora bakpotatisar."
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Tvätta potatisarna och stick flera hål i skalen med en gaffel. Lägg direkt på ugnsgallret med en plåt under och baka 60–80 minuter tills en sticka utan motstånd når mitten.",
+      "Låt tonfisk och majs rinna av väl i en sil. Skala och finhacka rödlöken och dela tonfisken i mindre bitar med en gaffel.",
+      "Rör ihop yoghurt, majonnäs, citronjuice, salt och peppar. Vänd ner tonfisk, majs och lök och förvara kallt medan potatisen blir klar.",
+      "Skär ett kryss genom skalet på varje potatis och tryck försiktigt ihop från sidorna med händerna skyddade av en ren handduk. Akta ångan. Luckra upp inkråmet med en gaffel, fyll med röran och servera."
+    ]
+  },
+  "lighter": null
+}

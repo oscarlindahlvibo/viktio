@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "slug": "shawarma-kyckling",
+  "name": "Kycklingshawarma med vitlöksyoghurt",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      }
+    ],
+    "steps": [
+      "Stöt spiskummin i mortel. Blanda med kanel, gurkmeja, olja, halva citronsaften, halva mängden pressad vitlök och 4 g salt.",
+      "Skär kycklingen i centimeterbreda strimlor. Blanda med kryddoljan och låt dra i kyl i 25 minuter.",
+      "Rör ihop yoghurt med resten av vitlöken, citronen och saltet. Skiva tomater och skalad rödlök tunt.",
+      "Hetta upp en vid panna. Stek kycklingen i två omgångar på medelhög värme i 6–7 minuter per omgång tills den har brynta kanter och når 72 °C i mitten.",
+      "Värm bröden 15 sekunder per sida i torr panna. Fördela yoghurt, tomat, rödlök och kyckling på bröden och vik ihop."
+    ]
+  },
+  "lighter": null
+}

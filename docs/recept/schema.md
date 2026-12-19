@@ -19,7 +19,7 @@
 | `prep_time_min` | Förberedelse inklusive uttrycklig jäsning, blötläggning eller kylning. Uppskattning. |
 | `cook_time_min` | Tillagning i minuter; 0 för kalla rätter. Total uppskattad tid är summan av förberedelse och tillagning. |
 | `ingredients` | Ordnad lista med `name`, `amount`, `unit`, `weight_g` och valfri `note`. Alla mängder anges i gram, alltså `unit: "g"` och `amount = weight_g > 0`. `note` skiljer exempelvis socker till botten från socker till vaniljkräm. |
-| `steps` | 4–8 egna korta steg. |
+| `steps` | 4–8 egna korta steg i grundkatalogen, 4–12 i v8. |
 | `summary` | Endast lättare variant: 1–2 meningar om konkreta ändringar, högst 600 tecken. |
 
 Zod-schemat och TypeScript-typerna finns i `src/lib/recipes.ts`. Receptvyn behöver inte läsa hela korpusen i webbpaketet; databasen har recept och ingredienser efter 0017.
@@ -45,10 +45,10 @@ Parsern tar också bort ordet färsk, så färskpotatis väljs som `Potatis rå`
 ## Beräkning och revisionsunderlag
 
 ```sh
-node scripts/recipes/author.mjs          # återskapa 200 egna JSON-filer
+# author.mjs återskapar äldre texter och skriver över rättelserna i v8-c.
 node scripts/recipes/compute.mjs --live # endast läsning från riktig foods/RPC, uppdaterar cache och rapport
 node scripts/recipes/compute.mjs        # reproducera från sparad ögonblicksbild, ingen nättrafik
-node scripts/recipes/migration.mjs      # återskapa endast 0017 från JSON och aktuell beräkning
+# migration.mjs avser historiska 0017. Kör inte om den vid import av v8.
 ```
 
 Kör från worktreens rot. Inga paket installeras i projektet. `compute` läser anon-nyckeln internt från befintlig `.env` eller `VITE_SUPABASE_ANON_KEY` och skriver aldrig ut den. Endast den fasta Supabase-adressen används. `.env` ändras inte.
@@ -72,3 +72,16 @@ Näring för de SLV-märkta raderna: **Källa: Livsmedelsverket (CC BY 4.0), ver
 `instructions` finns också kvar som steg med radbrytningar. `tags` innehåller kategori, serveringsroll och `bitar`/`portioner`; för bakverk kan gränssnittet därmed visa rätt portionsenhet utan ytterligare kolumn. Totala poängen gäller hela satsen och behöver delas med `servings`. `recipeImageUrl` tar grundslugen, inte variantens suffix.
 
 Migrationen lägger in de beräknade närings-/poängvärdena som startvärden och markerar alla nya ingredienser omatchade. Claude måste ommatcha just de 382 nya raderna efter driftsättning innan receptvyn publiceras. Vid omkörning uppdateras texterna men matchade vikter, beräkningar och ingrediens-ID:n bevaras, inklusive kopplingar till personliga rättningar. Ändringar av receptmängder efter den första driftsättningen behöver en separat granskad datamigration; en återkörning av oförändrad 0017 är inget verktyg för att ändra redan matchade portionsvikter.
+
+## Tillägg från v8
+
+Lägg en fil per rätt i `data/recipes/v8/<slug>.json`. Utelämna `nr` helt. Använd version 1 med befintliga kategorier och måltider, 4–12 steg per variant och 4 portioner för mat. Sluggen består av grupper av a–z med enkla bindestreck mellan grupperna. Även bildnamnet och den lättare variantens suffix måste vara lediga. Kontrollera namn och bildfiler mellan jobben före sammanslagning. Bilden ligger i `media/recipes/<slug>.webp`.
+
+`readCorpus()` läser grundlistan följd av v8-filerna i filnamnsordning. `readCorpus({ includeV8: false })` läser grundlistan. Kommandot `compute.mjs` behåller den fasta korpusens revisionsfiler separat. V8-generatorn validerar alla steg, återanvänder version 1 för övriga fält och beräknar enbart tilläggen i minnet. Den kräver Node 22.18 eller senare med stöd för direkt TypeScript-import.
+
+1. Slå ihop båda receptjobben och stegändringarna innan 0035 tillämpas. Behåll 0017 oförändrad som jämförelse för stegen.
+2. Kör `node scripts/recipes/migration-v8.mjs --live` från roten. Anon används för läsning av katalogen och matchning. Utan flaggan används den äldre cachen som bara fungerar om samtliga råtexter redan finns där. Saknade träffar stoppar genereringen.
+3. Kontrollera antalet nya varianter och ändrade steg i utskriften. Granska `supabase/migrations/20261228200000_0035_recept_v8.sql` och prova den två gånger lokalt. En tom v8-katalog ger endast bildkopplingar och stegändringar.
+4. Ladda upp bilderna med `node scripts/media/upload.mjs recipes` i driftsmiljön. Tillämpa den granskade 0035 en gång. Ommatcha ingredienser för de nya sluggarna inklusive eventuella `-lattare` och kontrollera poäng, näring, bildåtkomst och att inga ingredienser återstår omatchade innan publicering.
+
+Nya rader får beräknade startvärden och ingredienser med status `unmatched` enligt samma modell som 0017. Vid omkörning lämnas redan införda v8-rader orörda. En krock med en främmande slug avbryter transaktionen. Äldre Viktio-rader från 0017 får endast uppdaterade `steps` vid textskillnad. Det äldre fältet `instructions` behåller då sin ursprungliga text. Receptvyn prioriterar `steps`. Ändra aldrig en redan driftsatt migration för senare tillägg.

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "slug": "ratatouille-bonor",
+  "name": "Ratatouille med vita bönor och basilika",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Squash",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär aubergine och zucchini i 2 cm stora bitar. Kärna ur och tärna paprikan. Skala och hacka lök och vitlök.",
+      "Bryn auberginen i halva oljan i en vid gryta på medelhög värme i 6–8 minuter. Lyft upp när den fått färg.",
+      "Fräs lök och paprika i resten av oljan på medelvärme i 5 minuter. Lägg i zucchini och vitlök och stek i 3 minuter till.",
+      "Lägg tillbaka auberginen och tillsätt tomater, salt och peppar. Låt puttra utan lock i 15 minuter tills grönsakerna är mjuka men håller formen.",
+      "Vänd ner bönorna, sjud i 4 minuter tills de är varma och riv över basilikabladen."
+    ]
+  },
+  "lighter": null
+}

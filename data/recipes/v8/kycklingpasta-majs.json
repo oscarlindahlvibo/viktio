@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "slug": "kycklingpasta-majs",
+  "name": "Kycklingpasta med majs",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Låt majsen rinna av. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap som rört den.",
+      "Hetta upp oljan i en stor panna på medelhög värme och stek kycklingen i två omgångar cirka 4 minuter per omgång. Samla all kyckling i pannan, lägg i lök och paprikapulver och stek 3 minuter till under omrörning.",
+      "Rör ner mjölk, crème fraiche, majs, resten av saltet och peppar. Sjud på låg värme 5–7 minuter tills kycklingen har minst 72 °C i mitten. Blanda ner den avrunna pastan och servera i fyra portioner."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Låt majsen rinna av. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap som rört den.",
+      "Hetta upp oljan i en stor panna på medelhög värme och stek kycklingen i två omgångar cirka 4 minuter per omgång. Samla all kyckling i pannan, lägg i lök och paprikapulver och stek 3 minuter till under omrörning.",
+      "Rör ner mjölk, mini fraiche, majs, resten av saltet och peppar. Sjud på låg värme 5–7 minuter tills kycklingen har minst 72 °C i mitten. Blanda ner den avrunna pastan och servera i fyra portioner."
+    ],
+    "summary": "Mini fraiche och lättmjölk används i såsen. Kyckling, pasta och majs behålls i samma mängd."
+  }
+}

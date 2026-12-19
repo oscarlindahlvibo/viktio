@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "snabb-korvpasta-tomat",
+  "name": "Snabb korvpasta med tomatsås",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Korv varmkorv kött 51-54%",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken medan pastavattnet kokar upp. Skär korven i centimetertjocka skivor. Värm oljan i en stor stekpanna på medelhög värme.",
+      "Fräs lök och korv 4–5 minuter under omrörning tills löken mjuknat och korven fått lite färg. Rör ner tomatpurén och fräs 30 sekunder.",
+      "Häll i krossad tomat, oregano, resterande salt och peppar. Sänk värmen och låt puttra 6–8 minuter tills såsen tjocknat något och korven är genomvarm.",
+      "Vänd ner den avrunna pastan i korvsåsen och värm tillsammans 1 minut. Fördela i fyra djupa tallrikar."
+    ]
+  },
+  "lighter": null
+}

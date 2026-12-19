@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "rakpaj-dill",
+  "name": "Räkpaj med dill",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 55,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Purjolök",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skär det kalla smöret i tärningar och nyp ihop med mjölet och 1 g salt till smulor. Tillsätt 50 g kallt vatten och arbeta snabbt ihop till en deg. Tryck ut i botten och upp på kanterna i en pajform, cirka 26 cm i diameter, och kyl 30 minuter.",
+      "Sätt ugnen på 200 °C över- och undervärme. Nagga botten med en gaffel och förgrädda mitt i ugnen 10 minuter tills ytan ser torr ut.",
+      "Låt de kokta räkorna rinna av väl. Dela purjolöken på längden, skölj noga och skiva tunt. Lägg purjolöken i kokande vatten 2 minuter, häll av och pressa bort vätskan i en sil. Riv osten. Hacka dillen och blanda med räkor och purjolök.",
+      "Vispa ihop ägg, mjölk, resterande salt och peppar i en skål. Fördela fyllningen i pajskalet, häll över äggblandningen och strö över den rivna osten.",
+      "Grädda mitt i ugnen 30–35 minuter tills fyllningen är fast även i mitten och ytan är gyllene. Vila 10 minuter och skär i fyra bitar."
+    ]
+  },
+  "lighter": null
+}

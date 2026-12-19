@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "ceviche-rakor",
+  "name": "Ceviche på kokta räkor med majs och avokado",
+  "category": "fisk",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "skalade"
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Avokado",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skala löken och skär i tunna bågar. Kärna ur och finhacka chilin. Rör ihop med limejuice och salt i en skål.",
+      "Låt räkor och majs rinna av i en sil. Blanda med limedressingen och låt stå övertäckt i kylskåp i 10 minuter.",
+      "Skär tomaterna i små klyftor. Dela avokadorna, lyft ur kärnorna och skär fruktköttet i tärningar. Grovhacka persiljan.",
+      "Vänd ner tomat och avokado bland räkorna precis före servering. Skeda upp med lite av lagen i varje skål och strö över persiljan."
+    ]
+  },
+  "lighter": null
+}

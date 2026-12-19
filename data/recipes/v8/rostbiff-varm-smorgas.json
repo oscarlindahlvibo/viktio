@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "rostbiff-varm-smorgas",
+  "name": "Varm rostbiffsmörgås med lök",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt rostbiff tillagad ugnsrostad u. salt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Lök gul",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Använd färdiglagad rostbiff och skär i tunna skivor. Skala löken och skiva tunt. Riv osten och skiva tomaterna.",
+      "Smält smöret i en panna på medelvärme och stek löken 12–15 minuter under omrörning tills den är mjuk och gyllene. Tillsätt salt och peppar.",
+      "Lägg åtta skivor rågbröd på en bakpappersklädd plåt och bred senap på dem. Fördela rostbiff och lök ovanpå och strö över osten.",
+      "Gratinera mitt i ugnen 6–8 minuter tills osten har smält och fått färg och köttet är varmt. Servera två mackor per person med skivad tomat."
+    ]
+  },
+  "lighter": null
+}

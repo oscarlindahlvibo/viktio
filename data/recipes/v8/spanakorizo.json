@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "spanakorizo",
+  "name": "Spanakorizo med citron och fetaost",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 28,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vatten",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finhacka löken. Fräs den i oljan på medelvärme i en gryta i 4 minuter tills den blir genomskinlig.",
+      "Lägg i spenaten och rör om i 5–7 minuter tills den tinat och blivit het. Rör ner riset och saltet.",
+      "Tillsätt vattnet, koka upp och sänk värmen. Låt puttra under lock i 18–20 minuter. Rör då och då så att inget fastnar och späd med lite vatten om riset blir torrt innan det mjuknat.",
+      "När kornen är mjuka med lite tuggmotstånd, dra av från värmen. Rör ner citronsaft, peppar och finhackad dill. Smula fetaosten över."
+    ]
+  },
+  "lighter": null
+}

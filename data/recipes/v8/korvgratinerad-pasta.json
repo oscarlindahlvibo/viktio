@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "korvgratinerad-pasta",
+  "name": "Korv- och pastagratäng",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Korv falukorv kött 58%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp 3 liter vatten med 3 g salt. Koka pastan 2 minuter kortare än förpackningens tid, häll av och lägg i en ugnsform.",
+      "Dra av skinnet från falukorven och skär i små tärningar. Riv osten. Blanda korven med pastan.",
+      "Vispa ihop ägg, mjölk, senap, resterande salt och peppar tills allt är jämnt blandat. Häll över pastan och strö osten ovanpå.",
+      "Grädda mitt i ugnen 25–30 minuter tills äggblandningen stelnat även i mitten och osten fått färg. Låt stå 5 minuter före servering."
+    ]
+  },
+  "lighter": null
+}

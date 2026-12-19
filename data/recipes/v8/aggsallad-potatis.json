@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "aggsallad-potatis",
+  "name": "Äggsallad med potatis",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330,
+        "note": "Sex ägg utan skal."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Lägg äggen med skal i en kastrull och täck med kallt vatten. Koka upp, sänk värmen och sjud 9 minuter. Spola i kallt vatten, skala och dela i klyftor.",
+      "Skär potatisen i bitar och låt svalna utspridd på ett fat 15 minuter. Skölj sallat och gurka, riv sallaten i bitar och tärna gurkan.",
+      "Blanda yoghurt, majonnäs, senap, resten av saltet och peppar till en dressing. Fördela potatis, sallat och gurka på fyra tallrikar. Lägg på äggklyftorna och skeda över dressingen."
+    ]
+  },
+  "lighter": null
+}

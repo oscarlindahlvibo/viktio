@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "torsk-kaviargraddsas",
+  "name": "Torsk med kaviargräddsås och potatis",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Påläggskaviar original",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "dill",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Hacka dillen. Häll grädde och mjölk i en vid gryta och rör ner kaviaren och pepparn. Värm på medelvärme tills såsen börjar sjuda och rör om så att kaviaren fördelas jämnt.",
+      "Kontrollera att torsken är benfri och dela i fyra bitar. Lägg i såsen, ös lite sås över och sänk värmen. Sjud under lock 6–10 minuter utan att stormkoka tills fisken har 56 °C i mitten och lätt delar sig i skivor.",
+      "Strö dillen över fisken och servera med den kokta potatisen. Kaviar ger redan sälta åt såsen; saltet i ingredienslistan används till potatisvattnet."
+    ]
+  },
+  "lighter": null
+}

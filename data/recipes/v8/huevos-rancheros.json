@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "huevos-rancheros",
+  "name": "Huevos rancheros med svarta bönor",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "fyra bröd"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Tomat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Tärna tomaterna och finhacka lök och chili. Fräs lök och chili i 10 g olja på medelvärme i 3 minuter. Tillsätt tomater och salt och sjud utan lock i 10 minuter till en grov salsa.",
+      "Skölj bönorna och värm dem i en kastrull med en skvätt vatten på låg värme i 4 minuter. Häll av. Skiva avokadoköttet och vänd med lime.",
+      "Värm bröden i torr panna i 20 sekunder per sida tills de är mjuka. Lägg ett på varje tallrik och fördela bönorna över.",
+      "Stek äggen i resten av oljan i två omgångar på medelvärme i 3–5 minuter tills vitorna stelnat. Lägg två ägg på varje bröd och toppa med tomatsalsa och avokado."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "prinskorvspytt",
+  "name": "Prinskorvspytt med ägg",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Korv prinskorv kött 61%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och skär i cirka 1 cm stora tärningar. Lägg i kokande vatten med 2 g salt och sjud 5 minuter. Häll av och låt ånga av 2 minuter. Skala och hacka löken och skär korven i 2 cm långa bitar.",
+      "Hetta upp oljan i en stor panna på medelhög värme. Stek potatisen 10–12 minuter under omrörning tills den är gyllene och mjuk rakt igenom.",
+      "Tillsätt lök och korv och stek 6–8 minuter till tills löken mjuknat och korven fått färg. Krydda med resten av saltet och pepparn.",
+      "Smält smöret i en annan panna på medelvärme. Knäck i fyra ägg och stek 3–4 minuter tills vitan stelnat och gulan har önskad fasthet. Fördela pytten i fyra portioner och lägg ett ägg på varje."
+    ]
+  },
+  "lighter": null
+}

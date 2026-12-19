@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "slug": "hel-kyckling-apple-graddsas",
+  "name": "Hel kyckling med äpple och gräddsås",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 95,
+    "ingredients": [
+      {
+        "name": "Kyckling kött rå m. skinn",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850,
+        "note": "Ätlig rå vikt från en hel kyckling på cirka 1,5 kg med ben."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "kycklingbuljong",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Ta fram en hel kyckling på cirka 1,5 kg och avlägsna eventuell påse med inkråm. Skölj inte kycklingen. Torka ytan med hushållspapper och lägg i en ugnsform med bröstet uppåt.",
+      "Skala och klyfta löken. Kärna ur och klyfta äpplena. Lägg lök och äpple runt kycklingen. Gnid kycklingens skinn med smöret, timjan, 4 g salt och pepparn. Häll 150 g vatten i formen och tvätta händer och redskap som rört rå kyckling.",
+      "Stek mitt i ugnen 75–95 minuter. Ös med skyn två gånger under stekningen. Kontrollera med termometer i både tjockaste bröstdelen och innersta lårdelen utan att träffa ben; båda ska vara minst 72 °C. Lägg över kycklingen på ett rent fat och låt vila 10 minuter.",
+      "Börja med potatisen när kycklingen har cirka 25 minuter kvar i ugnen. Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Sila stekskyn ner i en kastrull och spara äpple och lök till servering. Vispa ut mjölet i resterande 100 g kallt vatten till en slät redning. Vispa ner redning, grädde och buljong i skyn.",
+      "Koka upp såsen under omrörning och sjud 5 minuter tills den tjocknat. Skär loss lår och vingar och skär bröstköttet från bröstbenet. Fördela allt kött i fyra portioner och servera med potatis, äpple, lök och sås."
+    ]
+  },
+  "lighter": null
+}

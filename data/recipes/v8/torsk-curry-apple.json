@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "torsk-curry-apple",
+  "name": "Torsk i curry med äpple och ris",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "curry",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och hacka löken. Kärna ur äpplena och skär i tunna klyftor. Smält smöret i en vid gryta på medelvärme och fräs lök och curry 4 minuter tills löken är mjuk.",
+      "Lägg i äppelklyftorna, häll i grädde och resterande 150 g vatten och tillsätt resten av saltet och pepparn. Sjud försiktigt 4 minuter.",
+      "Kontrollera att torsken är benfri och skär i fyra till åtta bitar. Lägg i såsen och ös lite sås över. Sjud under lock på låg värme 6–10 minuter tills fisken har 56 °C i mitten och lätt delar sig i skivor. Servera med riset."
+    ]
+  },
+  "lighter": null
+}

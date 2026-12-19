@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "slug": "dadlar-bacon",
+  "name": "Baconlindade dadlar",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Dadlar torkade",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "sexton stora urkärnade"
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "åtta långa skivor"
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Lägg bakplåtspapper på en plåt med kant så att baconfettet stannar på plåten.",
+      "Kontrollera att alla dadlar är urkärnade. Dela baconskivorna på tvären så att du får sexton remsor.",
+      "Linda en remsa runt varje dadel med lite överlapp. Lägg med skarven neråt och några centimeters mellanrum.",
+      "Stek mitt i ugnen i 15–18 minuter tills baconet är brynt och genomstekt. Vänd försiktigt efter 10 minuter. Låt svalna i 5 minuter eftersom frukten blir mycket varm."
+    ]
+  },
+  "lighter": null
+}

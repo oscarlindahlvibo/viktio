@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "sesamnudlar",
+  "name": "Kalla sesamnudlar med jordnötter och gurka",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Nudlar äggnudlar okokta",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Vatten",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Gurka",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Rosta sesamfröna i en torr panna på medelvärme i 2 minuter tills de doftar. Stöt hälften i mortel.",
+      "Rör ihop jordnötssmör, stötta frön, soja, lime, honung och pressad vitlök. Vispa i det ljumma vattnet lite i taget till en krämig sås.",
+      "Koka upp rikligt med vatten. Koka nudlarna enligt förpackningen, vanligen 3–5 minuter, tills de är mjuka med lite spänst. Häll av och skölj i kallt vatten. Låt rinna av.",
+      "Skär gurkan i tunna stavar och grovhacka jordnötterna. Vänd nudlarna i såsen och toppa med gurka, jordnötter och resten av sesamfröna."
+    ]
+  },
+  "lighter": null
+}

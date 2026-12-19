@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "bun-rakor",
+  "name": "Vietnamesisk nudelsallad med räkor och mynta",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Nudlar risnudlar okokta",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "skalade"
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mynta",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Fisksås",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vatten",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Lägg risnudlarna i kokande vatten och ta kastrullen från värmen. Låt stå enligt paketet, vanligen 3–5 minuter, tills mjuka men spänstiga. Häll av, skölj kalla och låt rinna av.",
+      "Finhacka chilin. Rör ut honungen i det uppmätta ljumma vattnet och tillsätt fisksås, chili och limejuice.",
+      "Skala morötterna och skär dem och gurkan i tunna stavar. Plocka myntabladen och grovhacka jordnötterna.",
+      "Fördela nudlarna i skålar. Lägg på grönsaker och avrunna räkor i grupper. Skeda över dressingen och avsluta med mynta och nötter."
+    ]
+  },
+  "lighter": null
+}

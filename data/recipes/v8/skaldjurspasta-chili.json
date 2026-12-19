@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "slug": "skaldjurspasta-chili",
+  "name": "Spaghetti med kräftor, räkor och chili",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350,
+        "note": "spaghetti"
+      },
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "skalade"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Vitlök",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Låt kräftstjärtar och räkor rinna av. Skala och skiva vitlöken tunt. Finhacka chili och persilja var för sig.",
+      "Koka upp 3 liter vatten med saltet. Rör ner spaghettin och koka enligt paketet, cirka 9 minuter tills den har lätt tuggmotstånd. Spara 2 dl kokvatten och häll av pastan.",
+      "Värm oljan i en stor panna på medellåg värme. Fräs chili och vitlök i 2 minuter tills det doftar utan att vitlöken mörknar.",
+      "Vänd ner pasta och 1 dl kokvatten. Rör kraftigt i 1 minut så att olja och vatten bildar en blank sås. Späd med mer kokvatten vid behov.",
+      "Tillsätt skaldjur, citron och persilja och värm på låg värme i 1–2 minuter tills skaldjuren är varma."
+    ]
+  },
+  "lighter": null
+}

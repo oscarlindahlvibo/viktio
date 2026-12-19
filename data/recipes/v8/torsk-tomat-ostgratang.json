@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "torsk-tomat-ostgratang",
+  "name": "Torskgratäng med tomat och ost",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Kontrollera att torsken är benfri och dela i fyra bitar. Lägg i en ugnsform och krydda med 2 g salt och pepparn. Skiva tomaterna och lägg ovanpå fisken.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Riv osten. Smält smöret på medelvärme i en kastrull. Vispa ner mjölet, fräs 1 minut utan att det bryns och tillsätt mjölken lite i taget under vispning så att inga klumpar bildas.",
+      "Sjud såsen på låg värme 4 minuter under omrörning. Ta av värmen och rör ner hälften av osten, oreganon och resterande salt. Häll såsen över fisken och strö resten av osten ovanpå.",
+      "Gratinera mitt i ugnen 18–23 minuter tills ytan är gyllenbrun och fisken har 56 °C i tjockaste delen och lätt delar sig i skivor. Servera med potatisen."
+    ]
+  },
+  "lighter": null
+}

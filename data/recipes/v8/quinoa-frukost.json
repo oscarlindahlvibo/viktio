@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "quinoa-frukost",
+  "name": "Quinoagröt med blåbär och hasselnötter",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Mjölmålla quinoa okokt",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Banan",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Blåbär",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skölj quinoan noggrant i en finmaskig sil. Koka upp med vatten och salt och sjud på svag värme under lock i 12 minuter.",
+      "Häll i mjölken och sjud utan lock i 8–10 minuter tills kornen är mjuka och gröten krämig. Rör längs botten ofta.",
+      "Rosta nötterna i torr panna på medelvärme i 3 minuter tills de doftar. Låt svalna och hacka grovt.",
+      "Skala och skiva bananerna. Fördela gröten i fyra skålar och toppa med banan, blåbär och nötter."
+    ]
+  },
+  "lighter": null
+}

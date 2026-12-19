@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "sotpotatis-tahini",
+  "name": "Bakad sötpotatis med kikärter och tahini",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Sötpotatis rå",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200,
+        "note": "fyra jämnstora"
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Tahini",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vatten",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Skrubba sötpotatisarna, stick några hål med en gaffel och baka på plåt mitt i ugnen i 45–55 minuter tills en kniv glider lätt genom mitten.",
+      "Skölj kikärterna och torka dem väl. Stöt spiskummin och blanda med olja, kikärter och halva saltet. Sprid ut bredvid potatisarna de sista 20 minuterna. Vänd efter 10 minuter.",
+      "Vispa tahini med citronsaft, pressad vitlök och resten av saltet. Vispa i det kalla vattnet lite i taget tills såsen är ljus och rinnig.",
+      "Skär ett längsgående snitt i varje potatis. Tryck försiktigt ihop ändarna så att potatisen öppnar sig. Fyll med rostade kikärter, ringla över såsen och toppa med hackad persilja."
+    ]
+  },
+  "lighter": null
+}

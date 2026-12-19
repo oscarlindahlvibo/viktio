@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "slug": "plankstek-vardag-bearnaise",
+  "name": "Vardagsplankstek med potatismos och bearnaise",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Fyra jämntjocka skivor."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "30 g till mos, 120 g till sås."
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 54,
+        "unit": "g",
+        "weight_g": 54,
+        "note": "Tre äggulor."
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "vatten",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Lök gul",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "dragon",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2,
+        "note": "Torkad dragon."
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Använd fyra ugnsfasta portionsformar om du saknar planksteksplankor; vanligt trä får inte användas. Skala potatisen, dela i bitar och koka i vatten med 2 g salt 15–20 minuter tills den är helt mjuk.",
+      "Häll av potatisen och låt ånga av 2 minuter. Pressa eller mosa den fint. Värm mjölken och rör ner med 30 g smör och 1 g salt till ett fast mos. Spritsa eller skeda moset längs formarnas kanter. Halvera tomaterna och lägg dem i formarna.",
+      "Gratinera mos och tomater mitt i ugnen 15–20 minuter, tills mosets toppar är gyllenbruna. Smält samtidigt resterande 120 g smör på låg värme i en liten kastrull. Håll det flytande och ljummet, omkring 50 °C.",
+      "Skala och finhacka löken. Koka lök, vinäger, 40 g vatten, hälften av dragonen och hälften av pepparn utan lock i en liten kastrull 3–5 minuter tills ungefär 30 g vätska återstår. Sila ner vätskan i en värmetålig skål, pressa lätt på löken och kasta det avsilade.",
+      "Rör ner äggulor och resterande 20 g vatten i skålen. Ställ över en kastrull med lätt sjudande vatten utan att skålens botten når vattnet. Vispa hela tiden 3–5 minuter tills blandningen är fluffig och vispen lämnar spår; den får inte koka.",
+      "Lyft bort skålen från värmen. Vispa ner det ljumma smöret först droppvis och sedan i en tunn stråle tills såsen är krämig. Rör ner resten av dragonen och 1 g salt. Blir såsen för tjock, vispa i en tesked ljummet vatten. Håll ljummen bredvid spisen utan direkt värme.",
+      "Torka köttet. Värm oljan i en stekpanna på hög värme, krydda köttet med återstående salt och peppar och stek cirka 2–3 minuter per sida. Mät i mitten: 60 °C ger rosa kärna, stek längre för mer genomstekt kött. Låt vila 5 minuter.",
+      "Lägg köttet i formarna först efter gratineringen. Skeda bearnaisesås bredvid köttet och servera genast. Såsen ska inte följa med in i ugnen."
+    ]
+  },
+  "lighter": null
+}

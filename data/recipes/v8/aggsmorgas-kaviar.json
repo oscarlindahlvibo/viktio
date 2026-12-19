@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "slug": "aggsmorgas-kaviar",
+  "name": "Äggsmörgås med kaviar",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "Fyra ägg utan skal."
+      },
+      {
+        "name": "Påläggskaviar original",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Lägg fyra ägg med skal i en kastrull och täck med kallt vatten. Koka upp, sänk värmen och sjud 9 minuter tills gulan är fast.",
+      "Spola äggen i kallt vatten tills de är hanterbara. Knacka skalen lätt mot arbetsbänken, skala och skiva äggen.",
+      "Skölj och skiva gurkan. Fördela smöret tunt på åtta skivor rågbröd.",
+      "Fördela gurka och äggskivor på bröden och klicka kaviar ovanpå. Servera två smörgåsar per person."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "slug": "hel-kyckling-citron-oregano",
+  "name": "Hel kyckling med citron och oregano",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 95,
+    "ingredients": [
+      {
+        "name": "Kyckling kött rå m. skinn",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850,
+        "note": "Ätlig rå vikt från en hel kyckling på cirka 1,5 kg med ben."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Ta fram en hel kyckling på cirka 1,5 kg med ben och ta ur eventuell påse med inkråm. Skölj inte kycklingen. Torka skinnet med hushållspapper och lägg i en stor ugnsform.",
+      "Skala och finriv vitlöken. Blanda 20 g olja, 45 g citronjuice, hälften av vitlöken, oregano, 4 g salt och peppar. Gnid in kycklingen, häll vattnet i formen och tvätta händer och redskap som rört rå kyckling.",
+      "Stek kycklingen mitt i ugnen 30 minuter. Skala under tiden potatis och morötter och skär i jämnstora bitar, cirka 3 cm. Blanda med resterande olja och 1 g salt och lägg runt kycklingen.",
+      "Stek ytterligare 50–65 minuter och vänd rotfrukterna efter halva tiden. Kontrollera minst 72 °C i både tjockaste bröstdelen och innersta lårdelen, utan att träffa ben. Rotfrukterna ska vara mjuka rakt igenom.",
+      "Blanda yoghurt med resterande vitlök, citronjuice och salt till en kall sås. Låt kycklingen vila 10 minuter, skär loss lår och vingar och skär bröstköttet från bröstbenet. Fördela allt kött i fyra portioner och servera med rotfrukter och yoghurtsås."
+    ]
+  },
+  "lighter": null
+}

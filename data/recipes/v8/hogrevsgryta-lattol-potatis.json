@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "slug": "hogrevsgryta-lattol-potatis",
+  "name": "Högrevsgryta med lättöl och potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 180,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Öl lättöl vol. % 2,3",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "lagerblad",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär köttet i cirka 3 cm stora tärningar och torka ytan. Skala lök och morötter, klyfta löken och skär morötterna i tjocka slantar. Hetta upp olja och smör i en gryta på medelhög värme.",
+      "Bryn köttet i tre omgångar 3–4 minuter per omgång så att flera sidor får färg. Lägg det brynta köttet på ett fat. Fräs löken i grytan 4 minuter och rör sedan ner tomatpurén.",
+      "Lägg tillbaka köttet, pudra över mjölet och rör väl. Häll i lättöl och vatten lite i taget under omrörning. Tillsätt buljong, lagerblad, timjan, 3 g salt och peppar.",
+      "Koka upp och sänk sedan värmen tills grytan bara småbubblar. Lägg på lock och sjud 1,5 timme; rör om var 30:e minut och tillsätt lite vatten om köttet inte längre täcks till ungefär hälften.",
+      "Lägg i morötterna och sjud ytterligare 30–60 minuter. Köttet är klart när en gaffel lätt delar en bit. Koka utan lock sista 10 minuterna om såsen är tunn.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Plocka upp lagerbladet och servera grytan med potatisen. Lättöl ingår för smaken; rätten är inte beskriven som alkoholfri."
+    ]
+  },
+  "lighter": null
+}

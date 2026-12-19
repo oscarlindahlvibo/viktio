@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "pilgrimsmusslor-artor",
+  "name": "Pilgrimsmusslor med ärtpuré och brynt smör",
+  "category": "fisk",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Pilgrimsmussla",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "tolv rensade musslor"
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Tina frysta musslor i kyl i förväg. Lossa den lilla sega sidomuskeln och torka musslorna ordentligt med hushållspapper.",
+      "Koka ärtorna i vatten i 3 minuter tills genomheta. Häll av men spara en kopp kokvatten. Mixa ärtorna med 15 g smör, hälften av citronen och 2 g salt. Späd med lite kokvatten till slät puré. Håll varm under lock.",
+      "Smält resten av smöret på medelvärme i en liten kastrull. Vispa i 3–5 minuter tills skummet sjunker, smöret doftar nötigt och bottensatsen är ljust brun. Häll i en skål direkt.",
+      "Hetta upp oljan i en stor panna. Salta och peppra musslorna med resterande kryddor. Stek 1–2 minuter per sida tills gyllenbruna och fasta med ogenomskinlig kärna, cirka 63 °C.",
+      "Bred ut purén på fyra tallrikar. Lägg på tre musslor var och skeda över brynt smör och resterande citron."
+    ]
+  },
+  "lighter": null
+}

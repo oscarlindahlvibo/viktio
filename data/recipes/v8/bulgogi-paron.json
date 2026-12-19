@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "slug": "bulgogi-paron",
+  "name": "Bulgogi med päron och sesamgurka",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Päron",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Purjolök",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 260,
+        "unit": "g",
+        "weight_g": 260
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Riv päronet grovt utan kärnhuset och finriv skalad vitlök. Blanda med honung och 50 g soja. Skär biffen i mycket tunna skivor tvärs över fibrerna och vänd ner. Marinera i kyl i 20 minuter.",
+      "Skölj riset i sil. Koka upp med vattnet, sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet är borta. Låt stå av värmen med lock i 5 minuter.",
+      "Rosta sesamfröna i en torr panna på medelvärme i 2 minuter tills de doftar. Skiva gurkan tunt och blanda med vinäger, resten av sojan och halva mängden sesam.",
+      "Skölj purjolöken mellan bladen och skiva tunt. Låt köttet rinna av och kasta marinaden.",
+      "Hetta upp en vid panna och fördela oljan mellan tre stekomgångar. Stek köttet på hög värme i 2–3 minuter per omgång tills skivorna är brynta och genomstekta.",
+      "Vänd ner purjolöken med allt kött i pannan i 1 minut. Strö över resterande sesam och servera med ris och gurka."
+    ]
+  },
+  "lighter": null
+}

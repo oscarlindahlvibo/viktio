@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "rodspatta-citron-potatis",
+  "name": "Rödspätta med citronsmör och potatis",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Rödspätta rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Känn över fiskfiléerna och ta bort eventuella ben med en ren pincett. Torka fisken med hushållspapper och krydda med 2 g salt och pepparn.",
+      "Hetta upp oljan och 20 g smör i en stor panna på medelhög värme. Stek filéerna i två omgångar cirka 2 minuter per sida tills de är lätt gyllene och har 56 °C i tjockaste delen. Vänd varsamt med en bred stekspade.",
+      "Koka ärtorna i vatten 2–3 minuter, häll av och krydda med resterande salt. Smält resten av smöret på låg värme i en liten kastrull och rör ner citronjuicen.",
+      "Servera rödspättan med potatis och ärtor. Skeda det varma citronsmöret över fisken precis före servering."
+    ]
+  },
+  "lighter": null
+}

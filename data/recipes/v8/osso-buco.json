@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "slug": "osso-buco",
+  "name": "Osso buco med krämig polenta",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 135,
+    "ingredients": [
+      {
+        "name": "Kalv lägg rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "ätlig del"
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Morot",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Stjälkselleri",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vatten",
+        "amount": 1150,
+        "unit": "g",
+        "weight_g": 1150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 7,
+        "unit": "g",
+        "weight_g": 7
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Polenta",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "snabbpolenta"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Köp fyra skivor kalvlägg med ben, totalt cirka 1,3 kg. Klipp några snitt i hinnan runt varje skiva. Krydda med 4 g salt och peppar och vänd i mjölet.",
+      "Bryn skivorna i olja i en bred gryta på medelhög värme i 3 minuter per sida. Lyft upp. Skala lök och morötter och tärna fint tillsammans med sellerin.",
+      "Fräs tärningarna i grytan i 5 minuter. Hacka vitlöken och tillsätt hälften tillsammans med vin, tomater och 250 g vatten. Lägg tillbaka köttet i ett lager.",
+      "Sjud på låg värme under lock i cirka 2 timmar. Vänd försiktigt efter en timme. Köttet är klart när det lossnar lätt från benet.",
+      "Koka upp resterande 900 g vatten med resten av saltet. Vispa i snabbpolentan i en tunn stråle. Sjud på låg värme under omrörning i 5 minuter eller enligt paketet tills gröten är mjuk. Rör i riven parmesan.",
+      "Hacka persiljan och blanda med citronjuice och resterande vitlök. Lägg köttet på polentan med grönsakssky och strö örtblandningen över."
+    ]
+  },
+  "lighter": null
+}

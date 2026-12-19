@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "slug": "bonstroganoff",
+  "name": "Stroganoff på vita bönor och champinjoner",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Borsta svampen och skär i skivor. Skala och strimla löken. Stek svampen i en vid torr panna på hög värme i 5 minuter tills vätskan kokat bort.",
+      "Sänk till medelvärme. Tillsätt olja och lök och stek i 4 minuter tills löken är mjuk. Fräs med tomatpurén i ytterligare 1 minut.",
+      "Rör ner grädde, senap, soja, peppar och bönor. Sjud i 5 minuter tills bönorna är heta och såsen täcker baksidan av en sked. Servera med riset."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 130,
+        "unit": "g",
+        "weight_g": 130
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 210,
+        "unit": "g",
+        "weight_g": 210
+      },
+      {
+        "name": "Vatten",
+        "amount": 390,
+        "unit": "g",
+        "weight_g": 390
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g",
+        "note": "till redning"
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 390 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Borsta svampen och skär i skivor. Skala och strimla löken. Stek svampen i en vid torr panna på hög värme i 5 minuter tills vätskan kokat bort.",
+      "Sänk till medelvärme. Tillsätt olja och lök och stek i 4 minuter tills löken är mjuk. Fräs med tomatpurén i ytterligare 1 minut.",
+      "Vispa ihop vetemjölet med ett par matskedar kall matlagningsgrädde i en skål. När blandningen är slät, vispa ner resten av grädden.",
+      "Rör ner gräddblandningen, senap, soja, peppar och bönor. Sjud under omrörning i 5 minuter tills bönorna är heta och såsen täcker baksidan av en sked. Servera med riset."
+    ],
+    "summary": "Matlagningsgrädde ger en lättare sås och mer svamp kombineras med lite mindre ris och olja."
+  }
+}

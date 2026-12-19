@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "blomkalsgratang-skinka",
+  "name": "Blomkålsgratäng med skinka och potatis",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Blomkål",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Skala potatisen och skär i 5 mm tjocka skivor. Dela blomkålen i små buketter. Koka potatisen i vatten med 2 g salt 8 minuter och lägg i blomkålen sista 3 minuterna. Häll av väl.",
+      "Strimla skinkan och riv osten. Lägg potatis, blomkål och skinka i en ugnsform. Smält smöret på medelvärme i en kastrull och vispa ner mjölet.",
+      "Fräs mjölet 1 minut utan att det bryns. Vispa ner mjölken lite i taget till en slät sås och sjud 4 minuter under omrörning. Ta av värmen, rör ner hälften av osten, resten av saltet och peppar.",
+      "Häll såsen över formen och strö återstående ost ovanpå. Gratinera mitt i ugnen 20–25 minuter tills ytan är gyllene och potatisen är helt mjuk vid prov med sticka."
+    ]
+  },
+  "lighter": null
+}

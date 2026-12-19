@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "havrekakor-vardag",
+  "name": "Havrekakor",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 20,
+    "yield_unit": "bitar",
+    "prep_time_min": 45,
+    "cook_time_min": 24,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Socker",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "bakpulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Lägg bakplåtspapper på två plåtar. Låt smöret mjukna i rumstemperatur cirka 20 minuter.",
+      "Rör smör och socker mjukt i en bunke med en slev. Rör ner ägget. Blanda havregryn, mjöl, bakpulver och salt i en annan skål och arbeta ner till en jämn deg.",
+      "Dela degen i tjugo lika delar. Rulla till bollar och lägg glest på plåtarna. Platta till varje boll till cirka 5 mm tjocklek med handflatan.",
+      "Grädda en plåt i taget mitt i ugnen 10–12 minuter tills kanterna är gyllene. Kakorna är mjuka direkt ur ugnen; låt dem stelna på plåten 10 minuter och flytta sedan till galler."
+    ]
+  },
+  "lighter": null
+}

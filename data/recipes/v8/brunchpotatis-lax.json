@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "brunchpotatis-lax",
+  "name": "Brunchpotatis med varmrökt lax och stekt ägg",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lax varmrökt urtagen",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350,
+        "note": "benfritt kött"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "fyra ägg"
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skrubba potatisen och skär i 1,5 cm stora tärningar. Koka i vatten i 6–8 minuter tills nästan mjuka. Häll av och låt ånga torra.",
+      "Hetta upp 25 g olja i en stor panna och stek potatisen på medelhög värme i 10–12 minuter tills gyllene och mjuk inuti. Rör bara då och då så att den får stekyta.",
+      "Hacka rödlöken och låt den steka med de sista 3 minuterna. Dela laxen i flagor och ta bort skinn och ben. Vänd ner i potatisen och värm i 2 minuter.",
+      "Knäck äggen i en annan panna med resten av oljan. Stek på medelvärme i 3–4 minuter tills vitan stelnat. Lägg ett ägg på varje portion och avsluta med hackad dill och peppar."
+    ]
+  },
+  "lighter": null
+}

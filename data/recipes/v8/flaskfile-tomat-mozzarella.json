@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "flaskfile-tomat-mozzarella",
+  "name": "Fläskfilé med tomat och mozzarella",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Skala och hacka lök och vitlök. Putsa filén från senor och skär i 2 cm tjocka skivor. Skär mozzarellan i tunna skivor.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Värm oljan i en stekpanna på medelhög värme och bryn köttet cirka 1 minut per sida i två omgångar. Lägg i en ugnsform. Fräs lök och vitlök i samma panna på medelvärme 4 minuter tills löken är mjuk.",
+      "Häll krossad tomat i pannan och tillsätt oregano, resterande salt och peppar. Sjud 5 minuter och häll såsen över köttet. Fördela mozzarellan ovanpå.",
+      "Baka mitt i ugnen 15–20 minuter tills osten smält och fått lite färg och köttet har 70 °C i mitten. Servera med den kokta potatisen."
+    ]
+  },
+  "lighter": null
+}

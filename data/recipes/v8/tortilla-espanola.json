@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "tortilla-espanola",
+  "name": "Tortilla española med grönsallad",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Lök gul",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Olivolja",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Skala potatis och lök. Skiva potatisen 3 mm tunt och skär löken i tunna halvmånar.",
+      "Värm 50 g olja i en släppbelagd panna på cirka 24 cm. Lägg i potatis och lök. Stek under lock på medellåg värme i 18–22 minuter tills skivorna är mjuka. Vänd varsamt flera gånger.",
+      "Vispa ihop ägg och salt i en stor skål. Vänd ner potatis och lök med hålslev. Häll tillbaka blandningen i den oljiga pannan och jämna till ytan.",
+      "Stek på låg värme i 7–9 minuter tills kanterna är fasta. Lägg en stor platt tallrik över pannan, håll fast med grytlappar och vänd försiktigt upp omeletten.",
+      "Låt omeletten glida tillbaka med den ostekta sidan nedåt. Stek 4–6 minuter tills mitten stelnat. Skär i tårtbitar. Riv sallaten och vänd med resten av oljan och vinägern."
+    ]
+  },
+  "lighter": null
+}

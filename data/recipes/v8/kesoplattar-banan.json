@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "kesoplattar-banan",
+  "name": "Bananplättar med keso och blåbär",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Färskost cottage cheese naturell fett 4%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Banan",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "fyra ägg"
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Kanel",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Blåbär",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      }
+    ],
+    "steps": [
+      "Mixa havregrynen till ett grovt mjöl i matberedare. Skala bananerna och bryt i bitar.",
+      "Tillsätt banan, keso, ägg och kanel. Mixa till en tjock smet och låt svälla i 5 minuter.",
+      "Hetta upp lite av oljan i en panna på medelvärme. Klicka ut fyra plättar med cirka 0,5 dl smet i varje. Stek 2–3 minuter tills kanterna är fasta.",
+      "Vänd med tunn stekspade och stek i ytterligare 2 minuter tills plättarna är gyllene och fasta i mitten. Använd resten av oljan till följande omgångar. Servera med blåbären."
+    ]
+  },
+  "lighter": null
+}

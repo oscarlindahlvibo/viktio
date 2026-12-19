@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "mapo-tofu",
+  "name": "Mapo-inspirerad tofu med nötfärs och chili",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Tofu naturell",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Purjolök",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skär tofun i 2 cm stora tärningar. Skölj och skiva purjolöken tunt. Hacka vitlök, chili och skalad ingefära fint.",
+      "Bryn färsen i oljan i en vid panna på medelhög värme i 6 minuter. Dela klumparna med stekspade tills färsen är smulig och genomstekt.",
+      "Fräs med chili, ingefära, vitlök och tomatpuré i 2 minuter. Häll i soja och resterande 150 g vatten. Låt sjuda i 4 minuter.",
+      "Vänd försiktigt ner tofun och sjud ytterligare 4 minuter tills den är varm. Strö över purjolök och servera med ris."
+    ]
+  },
+  "lighter": null
+}

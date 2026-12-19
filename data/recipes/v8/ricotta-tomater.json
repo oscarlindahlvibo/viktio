@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "ricotta-tomater",
+  "name": "Vispad ricotta med rostade tomater",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ricotta",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "körsbärstomater"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 220 °C. Lägg tomaterna i en liten ugnsform med skivad vitlök, 20 g olja och 2 g salt.",
+      "Rosta mitt i ugnen i 18–20 minuter tills skalen spricker och det bildas en sky i formen. Låt svalna något.",
+      "Mixa ricotta, citronsaft, resterande olja och salt med stavmixer i 1 minut till en luftig kräm. Bred ut på fyra små tallrikar med baksidan av en sked.",
+      "Skiva brödet och rosta i torr panna på medelvärme i 2 minuter per sida tills gyllene. Fördela tomater och sky över krämen, peppra och riv över basilika. Servera med brödet."
+    ]
+  },
+  "lighter": null
+}

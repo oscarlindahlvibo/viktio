@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "chevre-toast",
+  "name": "Chèvre chaud med valnötter och honung",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "åtta små skivor"
+      },
+      {
+        "name": "Chèvre",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Valnötter",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skär getosten i åtta skivor. Lägg bröden på en plåt med bakplåtspapper och pensla med halva oljan.",
+      "Lägg en ostskiva på varje bröd. Gratinera i övre delen av ugnen i 6–8 minuter tills osten mjuknat och börjar få färg.",
+      "Bryt nötterna i mindre bitar, strö på osten och ringla över honung. Ställ tillbaka plåten i 1–2 minuter tills nötterna är lätt rostade.",
+      "Vispa ihop vinäger och resterande olja. Vänd rucolan i dressingen och servera med två varma toast per person."
+    ]
+  },
+  "lighter": null
+}

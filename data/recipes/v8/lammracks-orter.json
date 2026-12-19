@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lammracks-orter",
+  "name": "Örtbakade lammracks med rostade morötter",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Lamm kotlett rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700,
+        "note": "ätlig del av hela racks"
+      },
+      {
+        "name": "Morot",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Köp hela lammracks med tolv revben, cirka 1,2 kg med ben. Värm ugnen till 210 °C. Skala morötterna och dela på längden. Vänd med 20 g olja och 2 g salt i en långpanna och rosta i 15 minuter.",
+      "Hacka persiljan och blanda med pressad vitlök, ströbröd och 10 g olja. Torka köttet och krydda med peppar och resterande salt.",
+      "Bryn lammet i resten av oljan i en het panna i 2 minuter per sida. Pensla köttsidan med senap och tryck fast örtblandningen ovanpå.",
+      "Lägg köttet bland morötterna med örtsidan uppåt. Stek i 15–25 minuter tills temperaturen i tjockaste delen mellan benen är 60 °C för rosa kött och morötterna mjuka.",
+      "Låt lammet vila 8 minuter. Skär mellan benen med vass kniv och servera tre kotletter per person med morötterna."
+    ]
+  },
+  "lighter": null
+}

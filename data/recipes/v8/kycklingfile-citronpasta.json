@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "kycklingfile-citronpasta",
+  "name": "Kycklingfilé med citronpasta",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Skär kycklingen i jämnstora bitar, cirka 3 cm. Använd en separat skärbräda och tvätta sedan händer och redskap som rört rå kyckling.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner grädde och 150 g vatten. Rör ner citronjuicen. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Ta pannan från värmen och rör ner den rivna osten tills den smält. Blanda med den avrunna pastan och servera i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

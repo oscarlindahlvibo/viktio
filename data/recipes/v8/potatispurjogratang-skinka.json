@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "slug": "potatispurjogratang-skinka",
+  "name": "Potatis- och purjolöksgratäng med skinka",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1100,
+        "unit": "g",
+        "weight_g": 1100
+      },
+      {
+        "name": "Purjolök",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Skala potatisen och skiva tunt, cirka 3 mm. Dela purjolöken längs med, skölj noga mellan lagren och skiva tunt. Strimla skinkan och riv osten.",
+      "Lägg potatis, purjolök, mjölk, grädde, salt och peppar i en stor kastrull. Koka upp försiktigt och sjud på låg värme 8 minuter under tät omrörning så att mjölken inte bränner fast.",
+      "Varva potatisblandning och skinka i en ugnsform. Häll över all vätska från kastrullen och strö osten ovanpå.",
+      "Grädda mitt i ugnen 35–45 minuter tills potatisen är helt mjuk vid prov med sticka och ytan är gyllene. Täck löst med folie om osten mörknar för fort. Låt vila 10 minuter innan gratängen delas i fyra portioner."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1100,
+        "unit": "g",
+        "weight_g": 1100
+      },
+      {
+        "name": "Purjolök",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Skala potatisen och skiva tunt, cirka 3 mm. Dela purjolöken längs med, skölj noga mellan lagren och skiva tunt. Strimla skinkan och riv osten.",
+      "Lägg potatis, purjolök, mjölk, mini fraiche, salt och peppar i en stor kastrull. Koka upp försiktigt och sjud på låg värme 8 minuter under tät omrörning så att mjölken inte bränner fast.",
+      "Varva potatisblandning och skinka i en ugnsform. Häll över all vätska från kastrullen och strö osten ovanpå.",
+      "Grädda mitt i ugnen 35–45 minuter tills potatisen är helt mjuk vid prov med sticka och ytan är gyllene. Täck löst med folie om osten mörknar för fort. Låt vila 10 minuter innan gratängen delas i fyra portioner."
+    ],
+    "summary": "Lättmjölk och mini fraiche används i gratängen, tillsammans med mindre ost med lägre fetthalt. Potatis, purjolök och skinka behålls."
+  }
+}

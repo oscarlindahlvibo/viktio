@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "slug": "biryani-kyckling",
+  "name": "Kycklingbiryani med mandel och russin",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vatten",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Russin",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Skär kycklingen i 3 cm stora bitar. Blanda yoghurt med pressad vitlök, riven ingefära, gurkmeja, kardemumma, stött spiskummin och salt. Vänd ner kycklingen och marinera i kylen i 20 minuter.",
+      "Skiva löken tunt. Stek i oljan i en tjockbottnad gryta på medelvärme i 12–15 minuter tills mörkt gyllene. Lyft upp hälften till servering.",
+      "Lägg kyckling och marinad i grytan. Koka under omrörning i 6 minuter. Skölj riset i en sil tills vattnet klarnar.",
+      "Fördela ris och russin ovanpå kycklingen och häll försiktigt över kokande vatten. Sänk värmen och sjud under tätt lock i 18–22 minuter tills riset är mjukt och kycklingen når 72 °C.",
+      "Ta av plattan och låt vila i 5 minuter. Hacka mandeln grovt. Luckra upp riset och toppa med lök och mandel."
+    ]
+  },
+  "lighter": null
+}

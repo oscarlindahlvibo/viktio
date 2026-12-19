@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "arepas-ost",
+  "name": "Arepas med ost och avokado",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 28,
+    "ingredients": [
+      {
+        "name": "Majsmjöl gult u. groddar",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "förkokt vitt majsmjöl för arepas"
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Avokado",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Rör ut saltet i ljummet vatten. Strö ner det förkokta majsmjölet under omrörning. Knåda till en mjuk deg och låt vila i 8 minuter. Fukta händerna om den spricker.",
+      "Forma åtta bollar och platta till runda kakor cirka 1,5 cm tjocka. Släta till kanterna med fuktiga fingrar.",
+      "Värm ugnen till 200 °C. Bryn kakorna i oljan i en stor panna på medelvärme i 4 minuter per sida. Efterbaka på plåt mitt i ugnen i 10 minuter tills kakorna låter ihåliga när du knackar på dem.",
+      "Skiva osten och avokadoköttet. Stänk lime över avokadon. Skär en ficka i varje varm kaka, lägg in osten och låt den mjukna i 2 minuter. Fyll på med avokado."
+    ]
+  },
+  "lighter": null
+}

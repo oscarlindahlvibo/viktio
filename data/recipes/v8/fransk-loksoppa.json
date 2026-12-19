@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "slug": "fransk-loksoppa",
+  "name": "Fransk löksoppa med ostgratinerat bröd",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 65,
+    "ingredients": [
+      {
+        "name": "Lök gul",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "fyra skivor"
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180,
+        "note": "lagrad"
+      }
+    ],
+    "steps": [
+      "Skala och halvera löken och skär i tunna skivor. Smält smöret i en stor tjockbottnad gryta. Lägg ner löken och saltet.",
+      "Stek på medellåg värme i 35–40 minuter tills löken är mörkt gyllene och söt. Rör regelbundet och tillsätt en sked vatten om det börjar fastna.",
+      "Tillsätt hackad vitlök och fräs i 1 minut. Häll på vinet och skrapa loss de brynta smakerna från botten. Låt koka i 4 minuter.",
+      "Tillsätt vatten, soja och peppar och sjud utan lock i 15 minuter. Värm ugnen till 225 °C och rosta brödskivorna i brödrost tills frasiga.",
+      "Häll soppan i fyra ugnsfasta skålar på en plåt. Lägg ett bröd ovanpå varje och strö över riven ost. Gratinera högt i ugnen i 5–8 minuter tills osten bubblar och fått färg. Hantera skålarna med grytlappar."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 65,
+    "ingredients": [
+      {
+        "name": "Lök gul",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "fyra skivor"
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 130,
+        "unit": "g",
+        "weight_g": 130,
+        "note": "lagrad"
+      }
+    ],
+    "steps": [
+      "Skala och halvera löken och skär i tunna skivor. Smält smöret i en stor tjockbottnad gryta. Lägg ner löken och saltet.",
+      "Stek på medellåg värme i 35–40 minuter tills löken är mörkt gyllene och söt. Rör regelbundet och tillsätt en sked vatten om det börjar fastna.",
+      "Tillsätt hackad vitlök och fräs i 1 minut. Häll på vinet och skrapa loss de brynta smakerna från botten. Låt koka i 4 minuter.",
+      "Tillsätt vatten, soja och peppar och sjud utan lock i 15 minuter. Värm ugnen till 225 °C och rosta brödskivorna i brödrost tills frasiga.",
+      "Häll soppan i fyra ugnsfasta skålar på en plåt. Lägg ett bröd ovanpå varje och strö över riven ost. Gratinera högt i ugnen i 5–8 minuter tills osten bubblar och fått färg. Hantera skålarna med grytlappar."
+    ],
+    "summary": "Löken får lång tid i grytan med mindre smör. Brödet gratineras med en mindre mängd mager ost."
+  }
+}

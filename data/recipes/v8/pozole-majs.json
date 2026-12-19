@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "slug": "pozole-majs",
+  "name": "Pozole-inspirerad fläsksoppa med majs",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 95,
+    "ingredients": [
+      {
+        "name": "Gris fläskkarré rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vitkål",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rädisa",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skär karrén i 2 cm stora tärningar. Hacka lök, vitlök och chili. Stöt spiskummin i mortel.",
+      "Bryn köttet i oljan i två omgångar på hög värme i 4 minuter per omgång. Lägg tillbaka allt och fräs med lök, vitlök, chili och spiskummin på medelvärme i 4 minuter.",
+      "Tillsätt tomater, vatten och salt. Koka upp och sjud under lock i 70–85 minuter tills köttet går att dela med gaffel.",
+      "Strimla kålen fint och skiva rädisorna. Häll av majsen och sjud den i soppan i 5 minuter. Rör ner limejuice och toppa med kål och rädisor."
+    ]
+  },
+  "lighter": null
+}

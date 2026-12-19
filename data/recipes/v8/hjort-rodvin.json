@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "slug": "hjort-rodvin",
+  "name": "Hjortgryta med rödvin och potatismos",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 135,
+    "ingredients": [
+      {
+        "name": "Hjort dovhjort bog rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Champinjon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      }
+    ],
+    "steps": [
+      "Putsa bort hinnor och skär hjortbogen i 3 cm stora bitar. Skala och hacka löken, skär morötterna i slantar och dela svampen.",
+      "Bryn köttet i två omgångar i totalt 15 g smör i en het gryta, cirka 4 minuter per omgång. Lägg på en tallrik. Mjukstek löken i grytan på medelvärme i 4 minuter och fräs med tomatpurén sista minuten.",
+      "Lägg tillbaka köttet med vin, vatten, peppar och 4 g salt. Koka upp, sänk värmen och låt småbubbla under lock i 90 minuter. Rör om då och då.",
+      "Stek svampen i 10 g smör på medelhög värme 6 minuter tills den fått färg. Lägg svamp och morötter i grytan. Sjud ytterligare 25–40 minuter tills köttet lätt kan delas med gaffel.",
+      "Skala under tiden potatisen, dela i mindre bitar och koka täckt av vatten i 15–20 minuter tills mjuk. Häll av och mosa med potatisstöt.",
+      "Värm mjölken i en kastrull tills den ryker. Vispa ihop moset kort med mjölken, resten av smöret och saltet. Servera till grytan."
+    ]
+  },
+  "lighter": null
+}

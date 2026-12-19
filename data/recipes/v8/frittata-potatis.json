@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "slug": "frittata-potatis",
+  "name": "Potatisfrittata med spenat och parmesan",
+  "category": "vegetariskt",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "små tomater"
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C. Skala potatisen och skär i 5 mm tunna skivor. Koka i vatten i 6–8 minuter tills de är nästan mjuka. Häll av.",
+      "Värm spenaten i en ugnstålig panna med hälften av oljan på medelvärme i 6 minuter. Rör om tills spenaten tinat och vätskan kokat bort.",
+      "Vispa ihop ägg, mjölk, salt, peppar och riven parmesan. Tillsätt resten av oljan i pannan och fördela potatisen bland spenaten.",
+      "Häll över äggsmeten. Stek på låg värme i 3 minuter tills kanten börjar stelna. Grädda sedan mitt i ugnen i 12–15 minuter tills mitten är fast.",
+      "Lyft ut med grytlappar och låt vila 5 minuter. Skär i åtta klyftor och servera med halverade tomater."
+    ]
+  },
+  "lighter": null
+}

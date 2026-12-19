@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "banangrot-kanel",
+  "name": "Banangröt med kanel",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Banan",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "Vikt utan skal."
+      },
+      {
+        "name": "kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg havregryn, mjölk, vatten och salt i en kastrull. Koka upp på medelvärme under omrörning.",
+      "Sänk värmen och sjud 3–4 minuter. Rör ofta längs botten tills gröten är mjuk och krämig.",
+      "Skala bananerna, väg upp 360 g fruktkött och mosa hälften med en gaffel. Rör ner det mosade fruktköttet i gröten och värm 1 minut.",
+      "Skiva resten av bananen. Fördela gröten i fyra skålar och toppa med bananskivor och kanel. Servera varm."
+    ]
+  },
+  "lighter": null
+}

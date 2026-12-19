@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "slug": "flaskfile-apple-timjan-ris",
+  "name": "Fläskfilé med äpple och timjan",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750,
+        "note": "600 g till ris, 150 g till sås."
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och skiva löken. Kärna ur äpplena och skär i klyftor med skalet kvar. Putsa bort senor från filén och skär köttet i 2 cm tjocka skivor.",
+      "Smält smöret i en stor panna på medelhög värme. Bryn köttet 1 minut per sida i två omgångar. Krydda med 2 g salt och pepparn och flytta till ett fat.",
+      "Fräs löken i samma panna 3 minuter. Tillsätt äpple och timjan, fräs 2 minuter och rör ner crème fraiche, senap och 150 g vatten.",
+      "Lägg tillbaka köttet och sjud på låg värme 8–10 minuter tills köttet har 70 °C i mitten och äppelklyftorna mjuknat men håller formen. Tillsätt resterande salt och servera med riset."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750,
+        "note": "600 g till ris, 150 g till sås."
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och skiva löken. Kärna ur äpplena och skär i klyftor med skalet kvar. Putsa bort senor från filén och skär köttet i 2 cm tjocka skivor.",
+      "Smält smöret i en stor panna på medelhög värme. Bryn köttet 1 minut per sida i två omgångar. Krydda med 2 g salt och pepparn och flytta till ett fat.",
+      "Fräs löken i samma panna 3 minuter. Tillsätt äpple och timjan, fräs 2 minuter och rör ner mini fraiche, senap och 150 g vatten.",
+      "Lägg tillbaka köttet och sjud på låg värme 8–10 minuter tills köttet har 70 °C i mitten och äppelklyftorna mjuknat men håller formen. Tillsätt resterande salt och servera med riset."
+    ],
+    "summary": "Mini fraiche ersätter crème fraiche och steksmöret minskas. Fyra portioner med samma mängd kött, äpple och ris."
+  }
+}

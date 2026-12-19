@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "ostbricka-paron",
+  "name": "Ostbricka med päron, vindruvor och valnötter",
+  "category": "buffe",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "lagrad hårdost"
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Päron",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vindruvor röda",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Valnötter",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Hårt bröd fullkorn råg fibrer ca 16% typ sport",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      }
+    ],
+    "steps": [
+      "Ta ut ostarna ur kylen 20 minuter före servering så att de hinner mjukna något. Skär hårdosten i tunna klyftor och dela blåmögelosten i fyra bitar.",
+      "Skölj druvorna, låt torka och klipp i små klasar. Dela päronen på längden, skär bort kärnhusen och skiva frukten tunt.",
+      "Bryt knäckebrödet i mindre bitar. Kontrollera valnötterna så att inga hårda skalrester finns kvar.",
+      "Fördela båda ostarna på fyra tallrikar. Lägg päronskivor och vindruvor mellan ostarna och servera med valnötter och knäckebröd."
+    ]
+  },
+  "lighter": null
+}

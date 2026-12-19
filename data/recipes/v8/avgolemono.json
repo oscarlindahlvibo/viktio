@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "avgolemono",
+  "name": "Avgolemono med kyckling och ris",
+  "category": "soppa",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vatten",
+        "amount": 1400,
+        "unit": "g",
+        "weight_g": 1400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Morot",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165,
+        "note": "tre ägg"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 7,
+        "unit": "g",
+        "weight_g": 7
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skala och halvera löken och moroten. Lägg i en gryta med kyckling, vatten och salt. Koka upp och skumma av med en sked.",
+      "Sjud under lock i 15–20 minuter tills kycklingen når 72 °C i tjockaste delen. Lyft upp kyckling och grönsaker. Mixa grönsakerna med lite kokspad och rör tillbaka i grytan.",
+      "Skölj riset och lägg i grytan. Sjud under lock i 12–15 minuter tills riset är mjukt. Dra isär kycklingen med två gafflar och lägg tillbaka.",
+      "Vispa ägg och citronsaft i en skål. Ta grytan av värmen. Vispa långsamt ner 3 dl het buljong i äggen så att de värms gradvis.",
+      "Häll tillbaka äggblandningen i en tunn stråle under omrörning. Värm försiktigt under omrörning till 72 °C tills soppan tjocknar lätt. Undvik kokning så att äggen inte grynar sig. Toppa med peppar och hackad dill."
+    ]
+  },
+  "lighter": null
+}

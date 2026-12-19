@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "slug": "havregryn-morot",
+  "name": "Ugnsbakad morotsgröt med valnötter",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Kanel",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Honung",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Valnötter",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C. Smörj en form på cirka 20 × 25 cm med oljan. Skala och finriv morötterna och grovhacka valnötterna.",
+      "Vispa ihop mjölk, ägg, honung och kanel. Rör ner havregryn, morötter och hälften av nötterna.",
+      "Häll smeten i formen och jämna till ytan. Strö över resten av nötterna. Grädda mitt i ugnen i 25–30 minuter tills mitten är fast och ytan gyllene.",
+      "Låt vila i 5 minuter så att gröten håller ihop. Skär i fyra rutor och lägg en klick yoghurt på varje."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Kanel",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Valnötter",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C. Smörj en form på cirka 20 × 25 cm med oljan. Skala och finriv morötterna och grovhacka valnötterna.",
+      "Vispa ihop mjölk, ägg, honung och kanel. Rör ner havregryn, morötter och hälften av nötterna.",
+      "Häll smeten i formen och jämna till ytan. Strö över resten av nötterna. Grädda mitt i ugnen i 25–30 minuter tills mitten är fast och ytan gyllene.",
+      "Låt vila i 5 minuter så att gröten håller ihop. Skär i fyra rutor och lägg en klick yoghurt på varje."
+    ],
+    "summary": "Lättmjölk och magrare yoghurt kombineras med mindre honung och valnötter."
+  }
+}

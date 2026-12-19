@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "filmjolkslimpa-havre",
+  "name": "Filmjölkslimpa med havre",
+  "category": "bakat",
+  "meal_type": "breakfast",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 20,
+    "yield_unit": "bitar",
+    "prep_time_min": 75,
+    "cook_time_min": 70,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vetemjöl fullkorn grahamsmjöl",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Filmjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ljus sirap",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "bikarbonat",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Klä en avlång brödform på cirka 2 liter med bakplåtspapper så att även långsidorna täcks.",
+      "Blanda vetemjöl, grahamsmjöl, havregryn, bikarbonat och salt noga i en stor bunke. Rör ihop filmjölk och sirap i en annan skål.",
+      "Häll vätskan över mjölblandningen och rör med en slev bara tills inget torrt mjöl syns. Smeten ska vara kladdig och ska inte knådas. Skeda ner i formen och jämna till ytan.",
+      "Grädda i nedre delen av ugnen 60–70 minuter tills brödet har 96 °C i mitten och känns fast. Täck med folie om ytan mörknar. Lyft ur formen och låt svalna på galler minst 60 minuter innan limpan skärs i tjugo skivor."
+    ]
+  },
+  "lighter": null
+}

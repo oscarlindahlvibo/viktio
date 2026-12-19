@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "slug": "souvlaki-lamm",
+  "name": "Lammsouvlaki med tzatziki och tunnbröd",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Lamm stek rå",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Skär lammsteken i jämna kuber på 2–3 cm. Blanda olja, citron, hälften av den pressade vitlöken, 3 g salt och peppar. Vänd ner köttet och marinera i kylen i 25 minuter.",
+      "Riv gurkan grovt, blanda med resten av saltet och låt rinna av i sil i 10 minuter. Pressa ur vätskan och rör ihop gurkan med yoghurt och resterande pressad vitlök.",
+      "Trä köttet på åtta korta metallspett. Hetta upp en grillpanna på medelhög värme. Grilla spetten i 8–12 minuter och vrid ett kvarts varv var tredje minut tills köttet har grillyta och når 65 °C i mitten.",
+      "Låt vila i 4 minuter. Skär tomater i skivor och tunnbröd i trekanter. Lägg upp två spett per person med tzatziki, bröd och tomat."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Lamm stek rå",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Skär lammsteken i jämna kuber på 2–3 cm. Blanda olja, citron, hälften av den pressade vitlöken, 3 g salt och peppar. Vänd ner köttet och marinera i kylen i 25 minuter.",
+      "Riv gurkan grovt, blanda med resten av saltet och låt rinna av i sil i 10 minuter. Pressa ur vätskan och rör ihop gurkan med yoghurt och resterande pressad vitlök.",
+      "Trä köttet på åtta korta metallspett. Hetta upp en grillpanna på medelhög värme. Grilla spetten i 8–12 minuter och vrid ett kvarts varv var tredje minut tills köttet har grillyta och når 65 °C i mitten.",
+      "Låt vila i 4 minuter. Skär tomater i skivor och tunnbröd i trekanter. Lägg upp två spett per person med tzatziki, bröd och tomat."
+    ],
+    "summary": "Marinaden innehåller mindre olja och tzatzikin görs på yoghurt med 3 % fett."
+  }
+}

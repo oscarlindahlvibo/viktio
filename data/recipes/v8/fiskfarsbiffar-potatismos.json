@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "fiskfarsbiffar-potatismos",
+  "name": "Fiskfärsbiffar med potatismos",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "80 g till smet, 200 g till mos."
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Blanda ströbröd med 80 g mjölk i en bunke och låt svälla 5 minuter. Kontrollera att fisken är benfri, skär i bitar och pulsa kort i en matberedare till grov färs, eller finhacka med kniv.",
+      "Blanda fisken med ströbrödet, ägget, 2 g salt och pepparn. Forma åtta biffar cirka 1,5 cm tjocka med fuktiga händer. Hetta upp oljan på medelvärme och stek i två omgångar cirka 4 minuter per sida tills biffarna är gyllene och har minst 70 °C i mitten.",
+      "Värm resterande 200 g mjölk. Mosa den avrunna potatisen och rör ner smör, varm mjölk och resten av saltet till ett mjukt mos. Servera två biffar per person med moset och droppa citronjuicen över fisken."
+    ]
+  },
+  "lighter": null
+}

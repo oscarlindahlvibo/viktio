@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "broccoli-miso",
+  "name": "Misorostad broccoli med tofu och ris",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Broccoli",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Tofu naturell",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Miso sojabönspasta fermenterad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Tahini",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 510,
+        "unit": "g",
+        "weight_g": 510
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Skär broccolin i små buketter och skiva den skalade stammen. Torka tofun och skär i 2 cm stora kuber.",
+      "Vispa ut halva misopastan i oljan. Vänd broccoli och tofu i blandningen. Sprid ut på en plåt med bakplåtspapper och rosta i 20–25 minuter tills gyllene. Vänd efter halva tiden.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Rör ihop resten av mison med tahini och citron. Vispa ner återstående 60 g vatten till en slät dressing. Lägg broccoli och tofu på riset och toppa med dressing och sesam."
+    ]
+  },
+  "lighter": null
+}

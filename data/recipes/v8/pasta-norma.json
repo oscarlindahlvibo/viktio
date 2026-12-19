@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "pasta-norma",
+  "name": "Pasta alla Norma med aubergine",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 340,
+        "unit": "g",
+        "weight_g": 340,
+        "note": "rigatoni"
+      },
+      {
+        "name": "Aubergine",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 14,
+        "unit": "g",
+        "weight_g": 14
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Tärna auberginen i 2 cm stora bitar och blanda med 30 g olja och 2 g salt. Rosta på en plåt mitt i ugnen i 25 minuter tills bitarna mjuknat och fått bruna kanter.",
+      "Skiva vitlöken tunt. Fräs i resten av oljan i en stor panna på medelvärme i 1 minut utan att den mörknar. Tillsätt tomater och 2 g salt. Sjud utan lock i 18 minuter tills såsen tjocknar.",
+      "Koka upp 3 liter vatten med resterande salt. Lägg i pastan, rör om och koka enligt paketet, cirka 11 minuter. Häll av när en provbit har lätt tuggmotstånd.",
+      "Blanda pasta och aubergine med såsen och värm i 1 minut. Riv över parmesanen och fördela basilikabladen ovanpå."
+    ]
+  },
+  "lighter": null
+}

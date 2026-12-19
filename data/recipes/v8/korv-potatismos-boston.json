@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "korv-potatismos-boston",
+  "name": "Korv med mos och gurkröra",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Korv varmkorv kött 51-54%",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Gurka inlagd",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Lök röd",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Finhacka den inlagda gurkan. Skala och finhacka rödlöken och blanda med gurka, senap och yoghurt till en kall röra.",
+      "Värm mjölken på låg värme i en kastrull. Mosa den avrunna potatisen och rör ner smör, varm mjölk, resten av saltet och peppar tills moset är mjukt och jämnt.",
+      "Lägg korven i en kastrull och täck med vatten. Värm till strax under kokpunkten och låt stå på låg värme 5–7 minuter tills korven är genomvarm. Servera med potatismos och gurkröra."
+    ]
+  },
+  "lighter": null
+}

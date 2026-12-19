@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "slug": "lovbiff-tunnbrod-senapskram",
+  "name": "Lövbiff i tunnbröd med senapskräm",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 8,
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "Lövbiff i tunna skivor."
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "Fyra stora mjuka tunnbröd."
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Tomat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Blanda yoghurt och senap till en sås. Skölj sallat och tomater. Strimla sallaten, skiva tomaterna och skala och skiva rödlöken tunt.",
+      "Torka lövbiffen och skär tvärs över köttfibrerna i strimlor cirka 1 cm breda. Värm oljan i en stekpanna på hög värme.",
+      "Stek köttet i två omgångar cirka 2 minuter per omgång under omrörning, tills strimlorna fått brun yta och ingen rå yta återstår. Krydda med salt och peppar.",
+      "Värm tunnbröden ett i taget i en torr panna på medelvärme, cirka 15 sekunder per sida, så att de blir böjliga. Fördela sallat, tomat, lök och kött mitt på bröden.",
+      "Skeda över senapskrämen. Vik in nederkanten och rulla ihop från sidan så att fyllningen hålls på plats. Servera direkt."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "slug": "flaskfile-senap-pasta",
+  "name": "Fläskfilé i senapssås med pasta",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Skär bort senor och skär fläskfilén i 2 cm tjocka skivor.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner grädde och 150 g vatten. Rör ner senapen. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills köttet har 70 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela köttet med sås och tillbehör i fyra portioner och servera varmt."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Skär bort senor och skär fläskfilén i 2 cm tjocka skivor.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner mini fraiche och 150 g vatten. Rör ner senapen. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills köttet har 70 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela köttet med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "summary": "Mini fraiche ersätter grädden och stekoljan minskas. Samma mängd huvudråvara och tillbehör ger fortfarande fyra portioner."
+  }
+}

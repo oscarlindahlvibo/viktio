@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "slug": "jollof-ris",
+  "name": "Jollofris med rostade kycklingben",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "ätlig del"
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Curry",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Räkna med cirka 1,2 kg kycklingben med ben. Gnid in med 15 g olja, halva curryn och hälften av saltet.",
+      "Stek benen i form mitt i ugnen i 35–45 minuter tills skinnet är brynt och temperaturen intill benet är minst 75 °C. Vänd efter 20 minuter.",
+      "Mixa urkärnad paprika, krossade tomater, skalad lök, vitlök och chili slätt. Fräs tomatpuré och resten av curryn i återstående olja i en gryta i 2 minuter på medelvärme.",
+      "Häll i den mixade såsen. Koka utan lock i cirka 15 minuter under omrörning tills cirka 4 dl tjock sås återstår.",
+      "Skölj riset. Rör ner i såsen med vattnet och resten av saltet. Sjud under tätt lock på låg värme i 18–22 minuter tills kornen mjuknat. Späd med lite vatten om det behövs. Låt vila 5 minuter och servera med kycklingen."
+    ]
+  },
+  "lighter": null
+}

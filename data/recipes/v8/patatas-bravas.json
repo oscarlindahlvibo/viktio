@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "slug": "patatas-bravas",
+  "name": "Patatas bravas med chili och vitlöksmajonnäs",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skala potatisen, skär i 2 cm stora kuber och torka torra. Vänd i 25 g olja och 3 g salt på en plåt.",
+      "Sprid ut i ett lager och rosta mitt i ugnen i 30–35 minuter tills insidan är mjuk och ytan krispig. Vänd efter 20 minuter.",
+      "Hacka chilin och hälften av vitlöken fint. Fräs i resterande olja i en kastrull på medelvärme i en minut. Rör ner tomatpuré och fräs en minut till.",
+      "Tillsätt krossad tomat, vinäger och resterande salt. Låt puttra utan lock i 15 minuter tills såsen är tjock. Mixa slät med stavmixer i kastrullen av värmen.",
+      "Pressa resten av vitlöken i majonnäsen och rör om. Fördela tomatsås och vitlöksmajonnäs i stråk över den nyrostade potatisen."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skala potatisen, skär i 2 cm stora kuber och torka torra. Vänd i 15 g olja och 3 g salt på en plåt.",
+      "Sprid ut i ett lager och rosta mitt i ugnen i 30–35 minuter tills insidan är mjuk och ytan krispig. Vänd efter 20 minuter.",
+      "Hacka chilin och hälften av vitlöken fint. Fräs i resterande olja i en kastrull på medelvärme i en minut. Rör ner tomatpuré och fräs en minut till.",
+      "Tillsätt krossad tomat, vinäger och resterande salt. Låt puttra utan lock i 15 minuter tills såsen är tjock. Mixa slät med stavmixer i kastrullen av värmen.",
+      "Pressa resten av vitlöken i majonnäsen och rör om. Fördela tomatsås och vitlöksmajonnäs i stråk över den nyrostade potatisen."
+    ],
+    "summary": "Lättmajonnäs smaksätts med vitlök och potatisen rostas med mindre olja."
+  }
+}

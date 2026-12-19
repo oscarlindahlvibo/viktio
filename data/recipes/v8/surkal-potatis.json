@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "surkal-potatis",
+  "name": "Potatisplättar med surkål och dill",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Surkål konserv. m. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt surkålen rinna av i en sil och pressa ur vätskan. Hacka kålen grovt. Skala och grovriv potatisen och krama ur den i en ren kökshandduk.",
+      "Vispa ihop ägg och mjöl i en bunke. Rör ner kål, potatis och peppar. Dela smeten i åtta högar.",
+      "Värm halva oljan i en stor panna på medelvärme. Lägg i fyra högar och platta till knappt 1 cm tjocklek. Stek 4–5 minuter per sida tills gyllene och potatisen mjuk i mitten.",
+      "Stek resten på samma sätt med återstående olja. Hacka dillen och rör ner i yoghurten. Servera två plättar var med dillkrämen."
+    ]
+  },
+  "lighter": null
+}

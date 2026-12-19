@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "slug": "oxfile-gorgonzola",
+  "name": "Oxfilé med gorgonzolasås och rostad potatis",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "gorgonzola"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skrubba och tärna potatisen i 3 cm stora bitar. Blanda med olja och 2 g salt på en plåt. Rosta mitt i ugnen i 30–35 minuter tills mjuk med gyllene kanter. Vänd efter halva tiden.",
+      "Skär filén i fyra jämntjocka biffar. Torka av och krydda med resterande salt och peppar. Hetta upp smöret tills det skummar i en stekpanna.",
+      "Bryn köttet 2 minuter per sida på medelhög värme. Sänk värmen och stek till 58 °C i mitten för rosa kött. Lyft upp på ett fat och låt vila i 5 minuter.",
+      "Häll grädden i pannan och skrapa loss stekskyn. Sjud i 3 minuter. Sänk till låg värme, smula i osten och rör tills den smält. Servera såsen med oxfilén och potatisen."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Olivolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55,
+        "note": "gorgonzola"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g",
+        "note": "till redning"
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skrubba och tärna potatisen i 3 cm stora bitar. Blanda med olja och 2 g salt på en plåt. Rosta mitt i ugnen i 30–35 minuter tills mjuk med gyllene kanter. Vänd efter halva tiden.",
+      "Skär filén i fyra jämntjocka biffar. Torka av och krydda med resterande salt och peppar. Hetta upp smöret tills det skummar i en stekpanna.",
+      "Bryn köttet 2 minuter per sida på medelhög värme. Sänk värmen och stek till 58 °C i mitten för rosa kött. Lyft upp på ett fat och låt vila i 5 minuter.",
+      "Vispa ihop vetemjölet med ett par matskedar kall matlagningsgrädde i en skål. När blandningen är slät, vispa ner resten av grädden.",
+      "Häll gräddblandningen i pannan och skrapa loss stekskyn. Sjud under omrörning i 3 minuter. Sänk till låg värme, smula i osten och rör tills den smält. Servera såsen med oxfilén och potatisen."
+    ],
+    "summary": "Såsen får sin smak av en mindre mängd gorgonzola i matlagningsgrädde. Potatisen rostas med mindre olja."
+  }
+}

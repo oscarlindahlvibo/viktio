@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "sill-graddfil-knackebrod",
+  "name": "Sill med gräddfil, potatis och knäckebröd",
+  "category": "husman",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Sill inlagd u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Gräddfil fett 12%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "gräslök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Hårt bröd fullkorn råg fibrer ca 16% typ sport",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Låt sillen rinna av i en sil. Vik ut stora bitar och skär dem i munsbitar. Lägg på ett serveringsfat.",
+      "Skala och skiva rödlöken tunt. Skölj och finhacka gräslöken och rör ner hälften i gräddfilen.",
+      "Fördela den nykokta potatisen, sill och gräddfil i fyra portioner. Lägg rödlöken ovanpå sillen och strö återstående gräslök över gräddfilen. Servera med knäckebrödet."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "hummersallad",
+  "name": "Hummersallad med mango, gurka och lime",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Hummer kokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "rensat kött"
+      },
+      {
+        "name": "Mango",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Avokado",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skala mangon och skär loss fruktköttet längs den platta kärnan. Skär mango och gurka i små tärningar.",
+      "Dela avokadorna, lyft ur kärnorna med en sked och gröp ur fruktköttet. Skär i skivor och stänk över lite limejuice.",
+      "Vispa ihop resten av limejuicen med honung och salt. Vispa ner oljan i en tunn stråle tills dressingen går ihop.",
+      "Skär det kalla hummerköttet i grova bitar. Vänd försiktigt ihop med gurka, mango och dressing. Fördela på fyra tallrikar och lägg till avokadon."
+    ]
+  },
+  "lighter": null
+}
