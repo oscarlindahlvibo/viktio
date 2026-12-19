@@ -4,6 +4,10 @@
 
 ## Kontroller den 19 december 2026
 
+Vid uppföljningen fanns redan 150 rätter. I ägg Benedict och ägg Florentine förtydligades pocheringen. Hummerlinguine och puttanesca fick tydligare instruktioner för att laga pasta och sås samtidigt. I de lättare varianterna av hummerlinguine, bönstroganoff och oxfilé med gorgonzola respektive pepparsås står det nu hur man vispar ihop redningen och när den ska tillsättas.
+
+Efter ändringarna kontrollerades alla 180 varianter på nytt mot schemat och den aktuella livsmedelskatalogen. Samtliga poäng i tabellerna var oförändrade. Alla 150 bilder avkodades igen och jämfördes med respektive slug i en miniatyröversikt.
+
 - De sex omgångarna innehåller 25 rätter var. Samtliga dokument är i format 1 utan `nr`. Vid Zod-kontrollen fick varje dokument ett tillfälligt giltigt nummer i minnet. Alla varianter har 4–8 steg.
 - Ingen slugkrock med de 218 befintliga rätterna eller de 150 filerna i v8-a vid kontrollen. Kategorier och måltider följer appens befintliga värden. Även festkött ligger under `vardag` eftersom det saknas en särskild festkategori.
 - Poängen per portion beräknades med produktionskodens `matchIngredient`, skrivskyddad `match_food`, katalogens näringsrader och `aggregate` med V2. Matchningsresultat fångades lokalt. Av 1 711 ingrediensrader i 180 varianter matchades 1 515. Parsern ignorerade avsiktligt 196 rader med vatten, kryddor, örter eller bakpulver. **0 omatchade**. Alla 30 lättare varianter gav minst 20 % lägre poäng med denna katalog.
