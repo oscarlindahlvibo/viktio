@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-sej-dill-fankal",
+  "name": "Dillbakad sej med fänkål",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Fänkål",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "dill",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Dela fänkålen och skär bort den hårda rotbiten. Skiva resten tunt.",
+      "Smält 20 g smör i en vid panna på medelvärme. Fräs fänkålen 7–8 minuter under omrörning tills den börjar mjukna. Krydda med 2 g salt och hälften av pepparn.",
+      "Smörj en låg ugnsform med resterande 10 g smör. Bred ut grönsakerna. Dela den benfria fisken i fyra jämnstora portioner, kontrollera noga med fingrarna att inga ben finns kvar och lägg ovanpå. Krydda fisken med 3 g salt och resten av pepparn.",
+      "Häll grädden i en liten kastrull och värm på låg värme. Rör ner finhackad dill och citronjuice. Häll blandningen runt fisken.",
+      "Baka mitt i ugnen 18–25 minuter tills fisken når 63 °C i den tjockaste delen och lätt delar sig i skivor. Kontrollera efter 15 minuter eftersom tunna bitar blir färdiga snabbare. Låt vila 2 minuter.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-paprika-fars-spenat",
+  "name": "Färsfyllda paprikor med spenat och ost",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 6–9 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Dela fyra små paprikor på längden, ta bort kärnor och stjälkar och väg upp 400 g ätlig paprika. Riv osten.",
+      "Smält smöret i en stor panna på medelhög värme. Bryn färsen under omrörning 7–8 minuter tills den är smulig och fått färg. Tillsätt spenaten och fräs 2 minuter.",
+      "Rör ner grädde, oregano, salt och peppar. Sjud utan lock i 4 minuter tills fyllningen är krämig men inte rinnig.",
+      "Lägg paprikahalvorna i en ugnsform och fördela fyllningen i dem. Strö osten över och baka mitt i ugnen 25–30 minuter tills paprikan är mjuk med lite tuggmotstånd och osten gyllene. Servera två halvor per portion.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

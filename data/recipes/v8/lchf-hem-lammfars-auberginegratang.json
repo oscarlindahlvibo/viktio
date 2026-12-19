@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-lammfars-auberginegratang",
+  "name": "Lammfärsgratäng med aubergine",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Lamm stek rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Aubergine",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "rosmarin",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C över- och undervärme. Skär auberginen i 1 cm tjocka skivor. Vänd med 15 g olivolja och 1 g salt på en plåt med bakplåtspapper. Rosta 15 minuter och vänd efter halva tiden. Sänk sedan ugnen till 200 °C.",
+      "Putsa lammköttet och mal fint, eller be kötthandlaren mala den angivna mängden. Värm resterande 10 g olja i en stor panna på medelhög värme och bryn färsen i 7–8 minuter medan du delar den i smulor.",
+      "Tillsätt tomat, finhackad rosmarin, 3 g salt och peppar. Låt småkoka utan lock 10 minuter tills färsen är genomkokt och såsen tjock. Riv osten.",
+      "Värm grädden försiktigt och rör ner hälften av osten och resterande salt tills såsen är slät. Varva aubergine, lammfärs och ostsås i en ugnsform på cirka 20 × 30 cm. Avsluta med sås och resterande ost.",
+      "Grädda mitt i ugnen 25–30 minuter tills gratängen bubblar i mitten och ytan fått gyllene färg. Låt vila 10 minuter före servering.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-lammgryta-zucchini",
+  "name": "Lammgryta med zucchini och rosmarin",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 120,
+    "ingredients": [
+      {
+        "name": "Lamm stek rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Squash",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "rosmarin",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Putsa lammköttet och skär i 3 cm stora bitar. Smält smöret i en tjockbottnad gryta på medelhög värme och bryn köttet i två omgångar, cirka 4 minuter per omgång.",
+      "Tillsätt tomat, 300 g vatten, finhackad rosmarin, 4 g salt och peppar. Koka upp, sänk värmen och lägg på lock.",
+      "Sjud på låg värme i 75–100 minuter tills köttet lätt går att dela med en gaffel. Rör om då och då och fyll på lite vatten om botten riskerar att bli torr.",
+      "Skär zucchinin i 2 cm stora bitar och rör ner i grytan tillsammans med crème fraiche och resten av saltet. Sjud utan lock i 10–12 minuter tills zucchinin är mjuk och såsen krämig.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

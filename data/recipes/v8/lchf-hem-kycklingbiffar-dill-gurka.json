@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kycklingbiffar-dill-gurka",
+  "name": "Kycklingbiffar med dillkräm och gurksallad",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Gurka",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "dill",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär kycklingen i små bitar och mal i köttkvarn, eller be kötthandlaren mala den angivna mängden. Blanda med ägg, 3 g salt, hälften av dillen och peppar. Forma åtta biffar med fuktade händer. Rengör händer och redskap.",
+      "Skölj gurkan och skär i tunna halvmånar. Blanda med citronjuice och 1 g salt i en skål. Rör crème fraichen med resten av den finhackade dillen och 1 g salt.",
+      "Smält smöret i en stor panna på medelvärme. Stek biffarna i två omgångar 4 minuter per sida tills de är gyllene. Sänk värmen om de får färg för fort.",
+      "Lägg tillbaka alla biffar i pannan och efterstek under lock på låg värme i 4–6 minuter. Kontrollera att minst 72 °C nås i mitten. Häll av eventuell vätska från gurksalladen och servera.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

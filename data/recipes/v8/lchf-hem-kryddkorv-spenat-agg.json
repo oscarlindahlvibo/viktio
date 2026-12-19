@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kryddkorv-spenat-agg",
+  "name": "Kryddkorv med spenat och ägg",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Korv kryddkorv kött ca 75%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 8–12 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Skär korven i centimetertjocka skivor.",
+      "Värm 15 g smör i en stor panna på medelhög värme. Stek korvskivorna 4–5 minuter tills de fått färg och är genomvarma. Använd färdig värmebehandlad kryddkorv enligt katalogvaran.",
+      "Tillsätt spenat, crème fraiche, 2 g salt och peppar. Värm under omrörning på medelvärme i 3–4 minuter tills allt är rykande varmt.",
+      "Stek samtidigt fyra ägg i resterande 10 g smör i en andra panna på medelvärme i 3–4 minuter tills vitorna stelnat. Strö 1 g salt över och lägg ett ägg på varje portion korv och spenat.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

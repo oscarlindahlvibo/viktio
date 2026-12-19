@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kotlett-svampmos",
+  "name": "Kotletter med svampigt blomkålsmos",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskkotlett rå fettkant 2 mm",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Blomkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär blomkålen i små buketter och stammen i tunna skivor. Koka i en kastrull med vatten som precis täcker i 10–12 minuter tills allt är mjukt. Häll av noga, låt ånga av 2 minuter och mixa med 30 g av smöret och 1 g av saltet till ett slätt mos.",
+      "Skiva svampen. Torka av fyra benfria kotletter och krydda med 3 g salt och peppar.",
+      "Smält 15 g smör i en stor panna på medelhög värme. Stek svampen 6–8 minuter under omrörning tills vätskan är borta och svampen fått färg. Vänd ner svampen och crème fraichen i blomkålsmoset och värm varsamt.",
+      "Smält resterande 15 g smör i pannan. Bryn kotletterna 3 minuter per sida, sänk sedan värmen och efterstek 6–10 minuter tills köttet når 70 °C. Låt vila 3 minuter.",
+      "Strö resterande 1 g salt över moset och rör om. Fördela mos och kotletter i fyra portioner och skeda över steksaften.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

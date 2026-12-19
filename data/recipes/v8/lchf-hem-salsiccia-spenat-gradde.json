@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-salsiccia-spenat-gradde",
+  "name": "Salsicciapanna med gräddspenat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Korv salsiccia rå kött 73%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 8–12 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Snitta skinnet på den råa salsiccian och dra bort det.",
+      "Smält 15 g smör i en stor panna på medelhög värme. Lägg i korvfärsen och dela den i små bitar med en träslev. Stek under omrörning 8–10 minuter tills bitarna är brynta och når minst 72 °C.",
+      "Smält samtidigt resterande 15 g smör i en annan panna på medelvärme. Fräs spenaten 2 minuter. Tillsätt grädde, timjan, salt och peppar och sjud 4 minuter tills spenaten är krämig.",
+      "Vänd ner den genomstekta salsiccian och all steksaft i spenaten. Blanda försiktigt och fördela jämnt i fyra djupa tallrikar.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kycklinglar-rosmarin-zucchini",
+  "name": "Rosmarinrostade kycklinglår med zucchini",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Squash",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "rosmarin",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C över- och undervärme. Skär zucchinin i 2 cm tjocka halvmånar. Lägg grönsakerna i en rymlig ugnsform. Vänd med 15 g olivolja och 2 g salt.",
+      "Använd benfria kycklingbitar av ungefär samma storlek. Gnid in dem med resterande olja, 3 g salt, peppar och rosmarin. Lägg i formen i ett lager mellan grönsakerna. Tvätta händer och redskap som rört rå kyckling.",
+      "Rosta mitt i ugnen 25–35 minuter. Vänd grönsakerna och kycklingen efter cirka 15 minuter. Kontrollera att den tjockaste köttbiten är minst 72 °C och att grönsakerna är mjuka med brynta kanter. Om köttet blir klart först, lyft upp det och fortsätt rosta grönsakerna.",
+      "Rör crème fraichen slät med citronjuicen i en skål. Håll såsen kall fram till servering.",
+      "Låt kycklingen vila i 3 minuter. Dela köttet och grönsakerna jämnt i fyra portioner och servera med den angivna såsen.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-karre-rosmarin-blomkal",
+  "name": "Rosmarinkarré med rostad blomkål och gräddsky",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskkarré rå",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Blomkål",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "rosmarin",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C över- och undervärme. Dela blomkålen i små buketter och skär stammen i 5 mm tjocka skivor. Lägg i en ugnsform med 15 g smör i små klickar och 1 g salt. Rosta 25–30 minuter, vänd halvvägs, tills den är mjuk med bruna kanter.",
+      "Skär karrén i fyra benfria skivor om cirka 2 cm tjocklek. Krydda med 3 g salt, peppar och finhackad rosmarin.",
+      "Smält resterande 20 g smör i en stor panna på medelhög värme. Bryn köttet 3 minuter per sida. Häll grädden runt köttet och tillsätt resterande salt.",
+      "Sänk värmen och sjud försiktigt 10–12 minuter, vänd en gång, tills karrén når 75 °C. Lyft upp köttet och låt vila 3 minuter medan såsen sjuder och tjocknar något. Servera med blomkålen.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kyckling-dill-spenat",
+  "name": "Dillkyckling med krämig spenat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "dill",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skär den benfria kycklingen i jämnstora bitar, cirka 3 cm. Använd separat skärbräda och rengör händer och redskap som rört rå kyckling. Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 8–12 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked.",
+      "Smält 20 g av smöret i en stor panna på medelhög värme. Krydda kycklingen med 3 g salt och hälften av pepparn. Bryn i två omgångar cirka 3 minuter per omgång, vänd så att bitarna får färg på flera sidor. Lägg på ett fat.",
+      "Smält resterande 15 g smör i samma panna. Fräs spenaten 2 minuter under omrörning.",
+      "Häll i grädden och tillsätt resterande salt och peppar. Rör ner finhackad dill och citronjuice.",
+      "Lägg tillbaka kycklingen med saften från fatet. Sjud på låg värme i 10–12 minuter och rör varsamt några gånger. Kontrollera att den tjockaste kycklingbiten når minst 72 °C och att såsen täcker en sked tunt.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

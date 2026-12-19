@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kycklingjarpar-rosmarin-spenat",
+  "name": "Kycklingjärpar med rosmarin och gräddspenat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "rosmarin",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 8–12 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Putsa den benfria kycklingen och mal fint, eller be kötthandlaren mala samma mängd. Blanda färsen med ägg, finhackad rosmarin, 3 g salt och peppar. Forma tolv järpar med fuktade händer och rengör redskapen.",
+      "Smält 10 g smör i en kastrull på medelvärme och fräs spenaten 2 minuter. Tillsätt grädde och 2 g salt och sjud på låg värme 8–10 minuter under omrörning tills det blir krämigt.",
+      "Värm resterande 20 g smör i en stor panna på medelvärme. Bryn järparna runt om i två omgångar, cirka 6 minuter per omgång.",
+      "Lägg tillbaka alla järpar och efterstek under lock på låg värme 5–7 minuter. Vänd någon gång och kontrollera att den tjockaste järpen når minst 72 °C. Fördela spenaten och tre järpar per portion.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

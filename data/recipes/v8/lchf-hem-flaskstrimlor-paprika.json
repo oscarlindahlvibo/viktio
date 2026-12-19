@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-flaskstrimlor-paprika",
+  "name": "Snabba fläskstrimlor med paprika och zucchini",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Squash",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Putsa fläskfilén och skär tvärs över fibrerna i 5 mm tjocka strimlor. Tärna zucchinin smått och skär paprikan i tunna strimlor utan kärnor och stjälk.",
+      "Värm 15 g smör i en panna på medelhög värme. Stek zucchini och paprika 5 minuter under omrörning tills de börjar mjukna och fått lite färg. Krydda med 2 g salt.",
+      "Hetta samtidigt upp resterande 15 g smör i en andra stor panna på hög värme. Bryn köttet i två omgångar 2 minuter per omgång. Krydda med 3 g salt, peppar och paprikapulver.",
+      "Häll grädden över köttet och tillsätt grönsakerna. Sjud på medelvärme 4–5 minuter tills köttet når 70 °C och såsen är krämig. Fördela jämnt i fyra portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

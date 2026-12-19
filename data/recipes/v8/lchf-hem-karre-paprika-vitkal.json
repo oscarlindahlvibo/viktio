@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-karre-paprika-vitkal",
+  "name": "Paprikabräserad karré med vitkål",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 155,
+    "ingredients": [
+      {
+        "name": "Gris fläskkarré rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 150 °C över- och undervärme. Skär karrén i fyra grova benfria bitar. Gnid in med paprikapulver, pressad vitlök, 4 g salt och peppar.",
+      "Smält 20 g smör i en ugnstålig gryta på medelhög värme. Bryn köttet runt om i cirka 8 minuter. Häll i 300 g vatten, lägg på lock och ställ grytan mitt i ugnen.",
+      "Tillaga 2–2,5 timmar. Vänd efter halva tiden och kontrollera att vätska finns kvar. Köttet är klart när det lätt kan dras isär med två gafflar. Riv det grovt och vänd runt i skyn.",
+      "Strimla vitkålen tunt. Stek i återstående 25 g smör och 2 g salt på medelvärme i 12–15 minuter under omrörning tills den är mjuk och gyllene.",
+      "Servera det saftiga köttet med kålen och crème fraichen i fyra lika stora portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

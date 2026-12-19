@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-pepparbiff-zucchinigratang",
+  "name": "Pepparbiff med zucchinigratäng",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Squash",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C över- och undervärme. Skär zucchinin i 5 mm tjocka skivor. Smörj en låg ugnsform med 5 g smör och lägg i zucchinin.",
+      "Blanda grädden med 2 g salt och 1 g peppar och häll över zucchinin. Riv osten över. Grädda 25–30 minuter tills zucchinin är mjuk och ytan gyllene.",
+      "Skär ryggbiffen i fyra lika stora skivor. Torka av och gnid in med resterande salt och peppar. Hetta upp resterande 15 g smör i en panna på medelhög värme.",
+      "Stek köttet 2–3 minuter per sida och sedan på lägre värme tills önskad stekgrad nås, exempelvis 60 °C i mitten. Låt vila 5 minuter på ett fat.",
+      "Låt gratängen stå 5 minuter så att den sätter sig. Skär köttet tvärs över fibrerna om det serveras i skivor.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

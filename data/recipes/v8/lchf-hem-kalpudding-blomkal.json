@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kalpudding-blomkal",
+  "name": "Kålpudding med blomkål och grädde",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Vitkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Blomkål",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Strimla kålen tunt och riv blomkålen grovt. Smält 25 g smör i en stor panna på medelvärme och stek kålen 10–12 minuter under omrörning tills den är mjuk och lätt brynt. Låt svalna 5 minuter.",
+      "Blanda färs, ägg, rå riven blomkål, grädde, salt och peppar i en stor skål. Vänd ner hälften av den stekta kålen. Blandningen ska vara jämn men inte arbetas seg.",
+      "Smörj en form på cirka 20 × 25 cm med resterande 10 g smör. Bred ut färsblandningen och täck med resten av kålen. Tryck till ytan lätt.",
+      "Grädda mitt i ugnen 35–45 minuter tills puddingen är gyllene och når minst 72 °C i mitten. Låt vila 5 minuter och dela i fyra delar. Skeda vätskan från formen över portionerna.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-timjanbiffar-svamp-blomkalsmos",
+  "name": "Timjanbiffar med svampsås och blomkålsmos",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Blomkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Champinjon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär blomkålen i små buketter och stammen i tunna skivor. Koka i en kastrull med vatten som precis täcker i 10–12 minuter tills allt är mjukt. Häll av noga, låt ånga av 2 minuter och mixa med 30 g av smöret och 1 g av saltet till ett slätt mos.",
+      "Skiva svampen. Blanda färsen med ägget, timjan, 3 g salt och hälften av pepparn. Forma åtta lika stora, cirka 2 cm tjocka biffar med fuktade händer.",
+      "Smält resterande 20 g smör i en stor panna på medelhög värme. Stek biffarna 3 minuter per sida i två omgångar och lägg dem på ett fat.",
+      "Stek svampen i samma panna 5–6 minuter tills vätskan har kokat bort. Häll i grädden, resterande salt och peppar och rör upp stekresterna från botten.",
+      "Lägg tillbaka biffarna med köttsaften. Sjud på låg värme i 7–9 minuter tills såsen täcker en sked tunt och biffarna når 72 °C i mitten.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

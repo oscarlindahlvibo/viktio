@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kyckling-bacon-vitkalspanna",
+  "name": "Kyckling- och baconpanna med vitkål",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "timjan",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Strimla kålen tunt och skär bacon i små bitar. Skär kycklingen i jämnstora bitar på cirka 3 cm. Använd separat skärbräda till köttet och rengör den efteråt.",
+      "Värm en stor panna på medelvärme. Stek baconet 4–5 minuter tills det fått färg. Lyft upp det på ett fat och behåll allt stekfett i pannan.",
+      "Tillsätt smöret och bryn kycklingen i två omgångar i 3 minuter per omgång. Krydda med 3 g salt och peppar och lägg på ett fat.",
+      "Fräs kålen i pannan 7–8 minuter under omrörning tills den mjuknat lätt. Tillsätt grädde, timjan och resten av saltet. Lägg tillbaka kyckling och bacon med saften från faten.",
+      "Sjud på låg värme 10–12 minuter tills kålen är mjuk och den tjockaste kycklingbiten når minst 72 °C. Fördela även all sås jämnt mellan fyra portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

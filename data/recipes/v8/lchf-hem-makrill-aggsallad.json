@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-makrill-aggsallad",
+  "name": "Makrill med ägg och gurksallad",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Makrill filé i tomatsås konserv.",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg kokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "dill",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Använd 240 g skalade hårdkokta ägg, ungefär fyra stora. Om du kokar själv: lägg äggen i en kastrull, täck med vatten, koka upp och sjud 9 minuter. Spola kallt tills de går att hålla i, skala och dela i klyftor.",
+      "Skär gurkan i små tärningar medan äggen kokar. Blanda crème fraiche, citronjuice, finhackad dill, salt och peppar och vänd ner gurkan.",
+      "Öppna makrillkonserverna och väg upp 500 g fisk och tomatsås tillsammans. Fördela i fyra djupa tallrikar; innehållet är färdiglagat och serveras kallt.",
+      "Lägg äggklyftorna bredvid makrillen och fördela gurksalladen över portionerna. Servera direkt eller förvara väl kylt fram till måltiden."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-ostfyllda-biffar-broccoli",
+  "name": "Ostfyllda nötfärsbiffar med smörbroccoli",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Broccoli",
+        "amount": 375,
+        "unit": "g",
+        "weight_g": 375
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär osten i åtta lika stora stavar. Blanda färs, ägg, 4 g salt och peppar. Dela färsen i åtta delar, platta ut och slut varje del tätt runt en oststav. Forma 2 cm tjocka biffar.",
+      "Skär broccolin i små buketter och stammen i tunna skivor. Koka i vatten som precis täcker i 4–5 minuter tills den är mjuk med lite tuggmotstånd. Häll av och vänd med 20 g av smöret och 1 g av saltet.",
+      "Smält resterande 30 g smör i en panna på medelvärme. Stek biffarna i två omgångar 3–4 minuter per sida tills de har en brun yta.",
+      "Lägg alla biffar i pannan, sänk värmen och lägg på lock. Efterstek 6–8 minuter tills färsen, mätt från sidan intill ostkärnan, är 72 °C. Skeda steksmöret över biffarna.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

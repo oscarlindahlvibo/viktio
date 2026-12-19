@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kycklingrullar-spenat-ost",
+  "name": "Spenatfyllda kycklingrullar med zucchinipanna",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Squash",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 4–6 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Riv osten och blanda med spenaten, 1 g salt och hälften av pepparn.",
+      "Dela kycklingfiléerna så att du får åtta tunna skivor. Lägg mellan två ark bakplåtspapper och banka försiktigt till cirka 5 mm tjocklek med undersidan av en liten kastrull. Fördela fyllningen, rulla ihop och fäst varje rulle med en tandpetare.",
+      "Smörj en ugnsform med 10 g smör. Lägg rullarna med skarven neråt och krydda med 3 g salt. Baka 25–30 minuter tills den tjockaste rullen är minst 72 °C i mitten.",
+      "Skär zucchinin i halvmånar. Stek i resterande 25 g smör i en stor panna på medelhög värme i två omgångar, 4–5 minuter per omgång. Krydda med resterande salt och peppar.",
+      "Ta bort samtliga tandpetare. Servera två rullar per person med zucchini och crème fraiche.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

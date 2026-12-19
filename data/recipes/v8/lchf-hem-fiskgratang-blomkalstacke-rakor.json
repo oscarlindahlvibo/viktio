@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-fiskgratang-blomkalstacke-rakor",
+  "name": "Fiskgratäng med blomkålstäcke och räkor",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Blomkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "dill",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Dela blomkålen i små buketter och skär stammen tunt. Koka 10–12 minuter tills allt är mjukt. Häll av noga, låt ånga av och mixa med 25 g smör, 60 g grädde och 1 g salt.",
+      "Smörj en låg ugnsform med resterande 15 g smör. Kontrollera att fisken är benfri och dela i jämnstora 3 cm stora bitar. Lägg fisken och de skalade kokta avrunna räkorna i formen.",
+      "Blanda resten av grädden med finhackad dill, resterande salt och peppar. Häll över fisken. Bred blomkålsmoset ovanpå och strö över finriven ost.",
+      "Baka mitt i ugnen 25–30 minuter tills gratängen bubblar, täcket fått färg och fisken når 63 °C i mitten. Låt vila 5 minuter och dela i fyra lika stora portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

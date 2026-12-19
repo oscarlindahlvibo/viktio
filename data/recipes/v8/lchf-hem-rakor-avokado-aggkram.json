@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-rakor-avokado-aggkram",
+  "name": "Räkor med avokado och äggkräm",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg kokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "dill",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Använd 240 g skalade hårdkokta ägg, ungefär fyra stora. Om du kokar själv: täck äggen med vatten i en kastrull, koka upp och sjud 9 minuter. Spola kallt tills de går att skala och ta bort skalen.",
+      "Låt de skalade kokta kylda räkorna rinna av. Dela avokadon, ta bort kärna och skal och väg upp 250 g fruktkött. Skär i skivor och vänd med citronjuice.",
+      "Mosa äggen grovt med en gaffel och rör ner crème fraiche, finhackad dill, salt och peppar. Krämen ska ha synliga små äggbitar.",
+      "Fördela räkor, avokado och äggkräm jämnt mellan fyra tallrikar. Servera direkt eller håll väl kylt. Använd kylda räkor, inte frysta som först behöver tinas."
+    ]
+  },
+  "lighter": null
+}

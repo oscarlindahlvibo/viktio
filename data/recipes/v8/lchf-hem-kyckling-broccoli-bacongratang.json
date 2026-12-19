@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kyckling-broccoli-bacongratang",
+  "name": "Kycklinggratäng med broccoli och bacon",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Broccoli",
+        "amount": 325,
+        "unit": "g",
+        "weight_g": 325
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Skär broccolin i små buketter och stammen tunt. Koka 3 minuter, häll av och låt ånga av. Riv hårdosten. Skär kycklingen i jämna 3 cm stora bitar och håll rått kött åtskilt från övriga ingredienser.",
+      "Smält 10 g smör i en panna på medelhög värme. Bryn kycklingen i två omgångar i 3 minuter per omgång. Krydda med 3 g salt och hälften av pepparn. Kycklingen tillagas färdigt i ugnen.",
+      "Smörj en ugnsform på cirka 20 × 30 cm med resterande smör. Lägg grönsaker och kyckling i formen.",
+      "Värm grädden försiktigt i en kastrull tillsammans med resten av saltet och pepparn. Skär baconet i små bitar och stek det i den använda kycklingpannan 4–5 minuter tills det fått färg. Rör ner baconet i grädden. Häll såsen över formen och strö hårdosten ovanpå.",
+      "Grädda mitt i ugnen 25–30 minuter tills ytan är gyllene och kycklingen når minst 72 °C i mitten av den tjockaste biten. Låt vila 5 minuter före servering.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

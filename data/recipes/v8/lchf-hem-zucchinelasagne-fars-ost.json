@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-zucchinelasagne-fars-ost",
+  "name": "Zucchinelasagne med köttfärs och ostkräm",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Squash",
+        "amount": 425,
+        "unit": "g",
+        "weight_g": 425
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C över- och undervärme. Hyvla zucchinin på längden i 3 mm tjocka skivor. Lägg på bakplåtspapper, strö över 1 g salt och förbaka 10 minuter så att en del vätska avdunstar. Sänk ugnen till 200 °C.",
+      "Finhacka vitlöken. Värm oljan i en stor stekpanna på medelhög värme och bryn färsen 6–8 minuter medan du delar den i små smulor. Fräs med vitlöken sista minuten.",
+      "Rör ner tomat, oregano, 3 g salt och peppar. Låt småkoka utan lock 10 minuter tills såsen är tjock och färsen genomkokt.",
+      "Riv osten. Blanda crème fraichen med hälften av osten och resterande salt till en tjock ostkräm, som används utan mjöl och utan separat kokning.",
+      "Varva färssås, zucchiniskivor och ostkräm i en ugnsform på cirka 20 × 25 cm. Avsluta med ostkräm och resten av osten. Grädda 25–30 minuter tills det bubblar i mitten och ytan är gyllene.",
+      "Låt formen vila 10 minuter före servering så att lagren håller ihop bättre. Dela i fyra lika stora delar.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

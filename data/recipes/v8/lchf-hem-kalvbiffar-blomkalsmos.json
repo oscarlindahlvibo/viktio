@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kalvbiffar-blomkalsmos",
+  "name": "Gräddiga kalvbiffar med blomkålsmos",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kalv innanlår rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Blomkål",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Putsa kalvköttet fritt från senor och skär i små bitar. Kyl kött och grädde ordentligt. Mal köttet fint i köttkvarn, eller be kötthandlaren mala den angivna mängden innan tillagningen.",
+      "Skär blomkålen i små buketter och stammen i tunna skivor. Koka i en kastrull med vatten som precis täcker i 10–12 minuter tills allt är mjukt. Häll av noga, låt ånga av 2 minuter och mixa med 30 g av smöret och 1 g av saltet till ett slätt mos.",
+      "Arbeta snabbt ihop det kalla malda köttet med ägg, 4 g salt och peppar. Rör ner den kalla grädden i tre omgångar tills färsen håller ihop. Forma åtta biffar med fuktade händer utan panering.",
+      "Smält resterande 30 g smör i en stor panna på medelvärme. Stek biffarna i två omgångar i 4 minuter per sida. Sänk värmen om smöret mörknar.",
+      "Lägg tillbaka alla biffar och efterstek under lock på låg värme i 5–7 minuter tills de når 72 °C i mitten. Skeda det ljusbruna steksmöret över vid servering.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

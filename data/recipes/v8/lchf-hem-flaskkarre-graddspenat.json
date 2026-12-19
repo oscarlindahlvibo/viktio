@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-flaskkarre-graddspenat",
+  "name": "Stekt fläskkarré med gräddspenat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskkarré rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 8–12 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Skala och finhacka vitlöken. Skär karrén i fyra jämntjocka benfria skivor. Krydda med 3 g salt och hälften av pepparn.",
+      "Smält 15 g smör i en kastrull på medelvärme. Fräs vitlöken 30 sekunder utan att den får färg. Tillsätt spenat, grädde, resterande salt och peppar.",
+      "Sjud spenaten utan lock på låg värme 8–10 minuter under omrörning tills den är krämig och rykande varm. Håll varm under lock.",
+      "Hetta upp resten av smöret i en panna på medelhög värme. Bryn karrén 3 minuter per sida, sänk till medelvärme och stek ytterligare 7–10 minuter. Vänd då och då tills köttet når 75 °C.",
+      "Låt köttet vila 3 minuter innan det läggs över spenaten. Fördela steksaften över portionerna.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

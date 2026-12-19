@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kassler-broccoli-adelost",
+  "name": "Kasslergratäng med broccoli och ädelost",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Broccoli",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C över- och undervärme. Skär broccolin i små buketter och stammen i tunna skivor. Koka 3 minuter i vatten, häll av och låt ånga av ordentligt.",
+      "Smörj en ugnsform med smöret. Skär kasslern i tunna skivor och varva med broccolin i formen.",
+      "Värm grädden försiktigt i en kastrull. Smula ner ädelosten och rör tills den smält till en jämn sås. Krydda med peppar.",
+      "Häll såsen jämnt över kassler och broccoli. Grädda mitt i ugnen 20–25 minuter tills såsen bubblar i mitten, allt är rykande varmt och ytan fått gyllene fläckar.",
+      "Låt gratängen stå 5 minuter före servering och dela sedan i fyra lika stora portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

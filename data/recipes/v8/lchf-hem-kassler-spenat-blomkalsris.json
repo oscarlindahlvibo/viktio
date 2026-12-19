@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kassler-spenat-blomkalsris",
+  "name": "Kasslerpanna med spenat och blomkålsris",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Blomkål",
+        "amount": 375,
+        "unit": "g",
+        "weight_g": 375
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 4–6 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Riv blomkålen grovt, även stammen, till riskornsstora smulor. Tärna kasslern i cirka 2 cm stora bitar och riv osten.",
+      "Smält 15 g smör i en stor panna på medelhög värme. Stek kasslern i 3–4 minuter tills den fått lätt brynta kanter.",
+      "Tillsätt spenat, grädde och peppar. Sjud på låg värme 5 minuter tills allt är rykande varmt. Ta pannan från värmen och rör i osten tills den smält.",
+      "Smält återstående 15 g smör i en annan vid panna på medelhög värme. Fräs blomkålsriset 5–6 minuter under omrörning tills det är mjukt men inte mosigt. Servera riset under kasslerpannan.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

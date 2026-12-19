@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kaldolmar-blomkal",
+  "name": "Kåldolmar med blomkål och gräddsky",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Vitkål",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Blomkål",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Lossa åtta vitkålsblad med sammanlagd ätlig vikt 300 g och skär bort den grövsta mittnerven. Koka i vatten 6–8 minuter tills de är böjliga. Låt rinna av.",
+      "Riv blomkålen grovt. Blanda den med färs, ägg, 3 g salt och peppar. Fördela fyllningen över bladen, vik in sidorna och rulla ihop till täta dolmar.",
+      "Smörj en låg ugnsform med 10 g smör. Lägg dolmarna med skarven neråt och fördela resterande 25 g smör i små klickar ovanpå. Häll 150 g vatten runt om.",
+      "Baka 40–50 minuter, ös med vätskan efter 25 minuter. Dolmarna är klara när de är lätt brynta och fyllningen når minst 72 °C i mitten.",
+      "Häll försiktigt stekskyn i en liten kastrull. Tillsätt grädden och resterande salt och sjud 5–7 minuter tills såsen tjocknat något. Servera två dolmar per person med lika mycket sås.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

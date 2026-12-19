@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-entrecote-persiljesmor-broccoli",
+  "name": "Entrecôte med persiljesmör och broccoli",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt entrecôte rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Broccoli",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Ta fram smöret så att det blir mjukt. Finhacka persiljan och blanda med 60 g av smöret, citronjuice och 1 g salt. Ställ svalt medan resten tillagas.",
+      "Dela köttet i fyra lika stora skivor, cirka 2–3 cm tjocka. Torka torrt och krydda med 3 g salt och peppar.",
+      "Skär broccolin i små buketter och stammen i tunna skivor. Koka i vatten som precis täcker i 4–5 minuter tills den är mjuk med lite tuggmotstånd. Häll av och vänd med 20 g av smöret och 1 g av saltet.",
+      "Hetta upp en torr tjockbottnad panna på hög värme. Lägg i köttet, i två omgångar om det behövs, och stek 2–3 minuter per sida till brun yta. Sänk till medelvärme och stek ytterligare 2–4 minuter, vänd ofta, till önskad stekgrad, exempelvis 60 °C i mitten.",
+      "Låt köttet vila på ett varmt fat i 5 minuter. Fördela persiljesmöret på de varma köttskivorna och servera broccolin bredvid.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

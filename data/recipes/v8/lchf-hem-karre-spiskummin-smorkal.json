@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-karre-spiskummin-smorkal",
+  "name": "Spiskumminstekt fläskkarré med smörkål",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskkarré rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Vitkål",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "spiskummin",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär karrén i fyra jämntjocka benfria skivor, cirka 2 cm tjocka. Strimla kålen tunt. Krydda köttet med 3 g salt, peppar och hälften av spiskumminen.",
+      "Smält 25 g smör i en stor panna på medelvärme. Stek kålen med resterande kummin och 2 g salt i 12–15 minuter under omrörning tills den är mjuk med lätt brynta kanter.",
+      "Flytta kålen till en skål och håll varm. Tillsätt resten av smöret i pannan. Bryn karrén 3 minuter per sida på medelhög värme.",
+      "Sänk värmen och stek vidare 7–10 minuter, vänd ett par gånger, tills köttet når 75 °C och är genomstekt. Låt vila 3 minuter.",
+      "Rör crème fraichen slät och fördela den kall bredvid karrén och kålen. Skeda steksaften över köttet.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

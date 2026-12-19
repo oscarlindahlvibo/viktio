@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-fisklasagne-zucchini-rakor",
+  "name": "Fisklasagne med zucchini och räkor",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Squash",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "dill",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C över- och undervärme. Hyvla zucchinin i 3 mm tjocka skivor på längden. Lägg på bakplåtspapper, strö över 1 g salt och förbaka 10 minuter. Sänk ugnen till 200 °C.",
+      "Kontrollera att torsken är benfri och skär i 2 cm stora tärningar. Använd skalade kokta avrunna räkor. Riv osten och finhacka dillen.",
+      "Värm grädde och crème fraiche försiktigt i en kastrull under omrörning. Rör ner hälften av osten, dillen, 4 g salt och peppar tills såsen är jämn. Den ska inte redas med mjöl.",
+      "Smörj en form på cirka 20 × 25 cm med smöret. Varva zucchiniskivor, rå torsk, kokta räkor och ostsås. Avsluta med sås och resterande riven ost.",
+      "Grädda mitt i ugnen i 25–30 minuter tills ytan är gyllene och torsken når 63 °C i mitten av formen. Låt vila 5 minuter och skär i fyra delar.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kyckling-dragon-zucchini",
+  "name": "Dragonkyckling med zucchini och citron",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Squash",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "dragon",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skär den benfria kycklingen i jämnstora bitar, cirka 3 cm. Använd separat skärbräda och rengör händer och redskap som rört rå kyckling. Skär zucchinin i 1 cm tjocka halvmånar.",
+      "Smält 20 g av smöret i en stor panna på medelhög värme. Krydda kycklingen med 3 g salt och hälften av pepparn. Bryn i två omgångar cirka 3 minuter per omgång, vänd så att bitarna får färg på flera sidor. Lägg på ett fat.",
+      "Smält resterande 15 g smör i samma panna. Stek zucchinin i 3–4 minuter tills den fått lätt färg.",
+      "Häll i grädden och tillsätt resterande salt och peppar. Rör ner dragon och citronjuice.",
+      "Lägg tillbaka kycklingen med saften från fatet. Sjud på låg värme i 10–12 minuter och rör varsamt några gånger. Kontrollera att den tjockaste kycklingbiten når minst 72 °C och att såsen täcker en sked tunt.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

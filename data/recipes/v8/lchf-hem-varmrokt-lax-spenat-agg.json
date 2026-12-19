@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-varmrokt-lax-spenat-agg",
+  "name": "Varmrökt lax med spenat och ägg",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Lax varmrökt urtagen",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "dill",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 8–12 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Ta bort skinn och ben från laxen och väg upp 650 g ätligt fiskkött. Dela det i stora flagor.",
+      "Smält smöret i en vid panna på medelvärme. Fräs spenaten 2 minuter. Häll i grädden och tillsätt 2 g salt och peppar. Sjud 2 minuter.",
+      "Gör fyra gropar i spenaten och knäck ett ägg i varje. Strö 1 g salt över äggen och lägg på lock. Låt gå på låg värme i 6–8 minuter tills äggvitorna stelnat.",
+      "Lägg laxflagorna mellan äggen under de sista 2 minuterna så att de blir genomvarma. Strö över finhackad dill och servera ett ägg med lika mycket lax och spenat per portion.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

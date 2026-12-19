@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-vitkalslasagne-fars",
+  "name": "Vitkålslasagne med köttfärs",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Vitkål",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Lossa 300 g stora vitkålsblad och skär bort den grövsta mittnerven. Koka bladen i en stor kastrull med vatten i 6–8 minuter tills de är böjliga. Häll av och torka dem lätt.",
+      "Smält 15 g smör i en stor panna på medelhög värme. Bryn färsen under omrörning 7–8 minuter tills den är smulig och fått färg. Rör ner tomat, oregano, 3 g salt och peppar och sjud utan lock i 8 minuter.",
+      "Riv osten. Värm grädden försiktigt i en kastrull. Ta från värmen och rör ner hälften av osten och 2 g salt till en enkel ostsås utan mjöl.",
+      "Smörj en form på cirka 20 × 25 cm med resterande 5 g smör. Varva kålblad, färssås och ostsås. Avsluta med sås och strö över resten av osten.",
+      "Grädda mitt i ugnen 30–35 minuter tills kålen är helt mjuk och formen bubblar i mitten. Låt vila 10 minuter innan den delas i fyra delar.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

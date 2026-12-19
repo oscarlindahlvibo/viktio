@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-farslimpa-bacon-kal",
+  "name": "Baconlindad färslimpa med gräddkokt vitkål",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vitkål",
+        "amount": 425,
+        "unit": "g",
+        "weight_g": 425
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Blanda färs, ägg, 3 g salt och hälften av pepparn. Forma en jämn limpa, cirka 25 cm lång, i en ugnsform.",
+      "Lägg baconskivorna över limpan med ändarna instoppade undertill. Baka mitt i ugnen 35–45 minuter tills limpan har minst 72 °C i mitten och baconet fått färg.",
+      "Strimla kålen tunt medan limpan är i ugnen. Smält smöret i en kastrull på medelvärme och fräs kålen 5 minuter under omrörning.",
+      "Tillsätt grädde, resterande salt och peppar. Sjud under lock på låg värme 10 minuter. Ta av locket och låt koka 3–5 minuter tills kålen är mjuk och grädden krämig.",
+      "Låt färslimpan vila 5 minuter och skär i åtta jämna skivor. Häll eventuell köttsaft i kålen och rör om.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

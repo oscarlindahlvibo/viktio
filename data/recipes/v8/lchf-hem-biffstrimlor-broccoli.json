@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-biffstrimlor-broccoli",
+  "name": "Biffstrimlor med broccoli och ostsås",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Broccoli",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär köttet tvärs över fibrerna i 5 mm tjocka strimlor. Dela broccolin i små buketter och skär stammen tunt. Riv osten.",
+      "Koka broccolin i vatten 4 minuter tills den har lite tuggmotstånd. Häll av noga. Värm samtidigt 15 g smör och grädden i en liten kastrull och sjud 2 minuter. Ta från värmen och rör ner ost och 2 g salt tills såsen är jämn.",
+      "Hetta upp resterande 20 g smör i en stor panna på hög värme. Krydda köttet med 3 g salt och peppar och bryn i två omgångar cirka 2 minuter per omgång. Vänd strimlorna så att flera sidor får färg.",
+      "Sänk värmen och vänd ner broccoli och ostsås i köttpannan. Värm tillsammans 1–2 minuter utan kraftig kokning och servera i fyra lika stora portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

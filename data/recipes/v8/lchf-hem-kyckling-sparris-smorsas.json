@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kyckling-sparris-smorsas",
+  "name": "Kyckling med sparris och citronsmörsås",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Använd färdigkokt avrunnen grön sparris enligt ingrediensvikten. Om du utgår från rå sparris: bryt av de träiga ändarna, koka 3–5 minuter tills stjälkarna är mjuka med lite tuggmotstånd, häll av och väg upp 650 g kokt sparris.",
+      "Dela kycklingen på längden i åtta tunna filéer. Krydda med 3 g salt och peppar. Värm 20 g smör i en stor panna på medelhög värme och stek kycklingen i två omgångar 3–4 minuter per sida.",
+      "Lägg alla bitar i pannan och tillsätt grädden och resterande salt. Sjud på låg värme i 5–8 minuter tills kycklingen är minst 72 °C i den tjockaste delen. Lyft upp köttet.",
+      "Ta pannan från värmen. Vispa ner resterande 30 g smör i små kuber och citronjuicen tills såsen är jämn. Lägg sparrisen i såsen och värm på låg värme 2 minuter utan att koka kraftigt. Lägg tillbaka kycklingen och servera.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

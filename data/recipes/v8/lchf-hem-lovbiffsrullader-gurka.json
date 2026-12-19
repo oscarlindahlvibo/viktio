@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-lovbiffsrullader-gurka",
+  "name": "Lövbiffsrullader med gurka och gräddsås",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 80,
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Gurka inlagd",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Squash",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär eller be kötthandlaren skära nötköttet i åtta tunna lövbiffsskivor. Lägg mellan bakplåtspapper och banka försiktigt till cirka 3 mm tjocklek med undersidan av en liten kastrull. Skär den inlagda gurkan i åtta smala stavar.",
+      "Bred senapen tunt över köttskivorna, strö på 3 g salt och hälften av pepparn och lägg en gurkstav på varje. Vik in långsidorna, rulla ihop och fäst varje rullad med en tandpetare.",
+      "Smält 20 g smör i en gryta på medelhög värme. Bryn rulladerna runt om i cirka 6 minuter. Häll i 200 g vatten, lägg på lock och sjud på låg värme i 45–60 minuter tills en gaffel lätt går genom köttet. Kontrollera vätskan och tillsätt lite vatten vid behov.",
+      "Häll i grädden och tillsätt 1 g salt och resten av pepparn. Sjud utan lock 8–10 minuter tills såsen är krämig.",
+      "Skär zucchinin i halvmånar. Stek i resterande 20 g smör på medelhög värme i två omgångar, 4–5 minuter per omgång. Krydda med resterande salt. Ta bort samtliga tandpetare och servera två rullader med zucchini och sås per portion.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

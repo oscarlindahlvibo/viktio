@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-lammjarpar-rosmarin-aubergine",
+  "name": "Rosmarinjärpar av lamm med aubergine",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Lamm stek rå",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Aubergine",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "rosmarin",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C över- och undervärme. Tärna auberginen i 2 cm stora bitar. Vänd med 25 g olivolja och 2 g salt i en ugnsform. Rosta i 25 minuter, vänd efter halva tiden, tills bitarna är mjuka med bruna kanter.",
+      "Putsa lammköttet och mal fint i köttkvarn, eller be kötthandlaren mala samma mängd. Blanda med ägg, finhackad rosmarin, hälften av den pressade vitlöken, 3 g salt och peppar. Forma tolv avlånga järpar.",
+      "Värm resterande 15 g olja i en stor panna på medelvärme. Stek järparna i två omgångar 8–10 minuter per omgång och vänd dem flera gånger tills de är brynta och når 72 °C i mitten.",
+      "Rör crème fraichen med återstående pressad vitlök. Lägg den rostade auberginen bredvid järparna och fördela såsen över fyra portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

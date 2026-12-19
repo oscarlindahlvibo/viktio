@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-zucchinibatar-fars",
+  "name": "Zucchinibåtar med köttfärs och ost",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Squash",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Använd två jämnstora zucchini med sammanlagd vikt 650 g. Dela dem på längden och gröp ur mitten med en sked så att ett cirka 1 cm tjockt skal återstår. Hacka det urgröpta fruktköttet.",
+      "Smält smöret i en stor panna på medelhög värme. Bryn färsen 6–8 minuter under omrörning. Tillsätt det hackade zucchiniköttet och fräs ytterligare 3 minuter.",
+      "Rör ner tomat, grädde, oregano, 4 g salt och peppar. Sjud utan lock 8–10 minuter tills fyllningen är tjock och färsen genomkokt.",
+      "Lägg zucchiniskalen i en ugnsform och strö resterande salt inuti. Fyll dem med färsblandningen och lägg eventuell extra fyllning runt om. Riv osten över.",
+      "Baka mitt i ugnen 30–35 minuter tills zucchiniskalen är mjuka och osten gyllene. Servera en fylld halva med lika stor andel av eventuell fyllning från formen per person.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

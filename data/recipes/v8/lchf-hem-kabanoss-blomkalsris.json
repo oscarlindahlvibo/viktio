@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kabanoss-blomkalsris",
+  "name": "Kabanoss med krämigt blomkålsris",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 7,
+    "cook_time_min": 11,
+    "ingredients": [
+      {
+        "name": "Korv kabanoss tillagad kryddig kött 90%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Blomkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Riv blomkålen grovt, även stammen, till riskornsstora smulor. Skär den färdiglagade kabanossen i centimetertjocka skivor.",
+      "Smält smöret i en stor vid panna på medelhög värme. Stek korven 3 minuter tills skivorna fått färg på båda sidor.",
+      "Tillsätt blomkålsriset och fräs i 5 minuter under omrörning tills det mjuknat men inte blivit mosigt. Strö över paprikapulver, salt och peppar.",
+      "Häll i grädden och låt sjuda utan lock i 3 minuter tills allt är genomvarmt och grädden krämig. Fördela även såsen jämnt mellan fyra portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

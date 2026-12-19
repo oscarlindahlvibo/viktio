@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-skinka-zucchiniband",
+  "name": "Skinka och zucchiniband i ostgrädde",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 7,
+    "cook_time_min": 11,
+    "ingredients": [
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Squash",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Hyvla zucchinin till breda band med potatisskalare och skär den sista mittdelen tunt med kniv. Strimla skinkan och riv osten.",
+      "Smält smöret i en stor vid panna på medelhög värme. Stek skinkan 2 minuter. Tillsätt zucchini och stek ytterligare 4 minuter under försiktig omrörning.",
+      "Häll i grädden, salt och peppar och låt småkoka 3–4 minuter tills zucchinin är mjuk men håller formen.",
+      "Ta pannan från värmen och rör ner osten i två omgångar tills den smält. Låt inte såsen koka kraftigt efter att osten tillsatts. Fördela jämnt i fyra portioner och servera direkt.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

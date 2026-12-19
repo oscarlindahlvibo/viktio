@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kycklingben-vitlok-kramkal",
+  "name": "Vitlöksrostade kycklingben med krämig vitkål",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C över- och undervärme. Ingrediensvikten avser cirka 850 g ätligt rått kycklingkött med skinn; köp cirka 1,3 kg kycklingben med ben. Lägg dem i en ugnsform utan att tränga ihop dem.",
+      "Pressa vitlöken och blanda med olja, paprikapulver, 3 g salt och hälften av pepparn. Gnid in kycklingbenen och rengör sedan händer och redskap. Rosta 35–45 minuter, vänd efter halva tiden, tills skinnet har färg och köttet når minst 72 °C nära benet utan att termometern nuddar ben.",
+      "Strimla vitkålen tunt. Smält smöret i en kastrull på medelvärme och fräs kålen 5 minuter under omrörning. Tillsätt grädde, resten av saltet och pepparn.",
+      "Sjud kålen på låg värme under lock i 10 minuter, sedan utan lock i 3–5 minuter tills kålen är mjuk och såsen krämig. Låt kycklingen vila 3 minuter. Fördela ben och kål jämnt i fyra portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

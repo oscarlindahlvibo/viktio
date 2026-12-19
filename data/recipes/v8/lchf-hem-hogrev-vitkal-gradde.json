@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-hogrev-vitkal-gradde",
+  "name": "Högrevsgryta med vitkål och grädde",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 175,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Lök gul",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "timjan",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Putsa högreven och skär i 3 cm stora tärningar. Skala och finhacka löken. Smält smöret i en tjockbottnad gryta på medelhög värme och bryn köttet i två omgångar i cirka 4 minuter per omgång.",
+      "Fräs löken med köttet i 2 minuter. Häll i 400 g vatten och tillsätt timjan, 5 g salt och peppar. Skrapa botten med en träslev så att stekresterna löser sig.",
+      "Koka upp, lägg på lock och sjud på låg värme 2–2,5 timmar tills en gaffel lätt delar en köttbit. Kontrollera vätskan varje halvtimme och fyll på lite vatten om det behövs.",
+      "Strimla vitkålen tunt och lägg i grytan med grädde och resten av saltet. Sjud först under lock i 10 minuter och sedan utan lock i 5–10 minuter tills kålen är mjuk och såsen krämig. Fördela jämnt i fyra portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

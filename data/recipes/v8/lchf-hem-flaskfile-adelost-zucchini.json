@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-flaskfile-adelost-zucchini",
+  "name": "Fläskfilé i ädelostsås med zucchiniband",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Squash",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Putsa bort den blanka senan på fläskfilén och skär köttet i 2 cm tjocka skivor. Hyvla zucchinin till breda band med potatisskalare. Skär den mjuka mittdelen tunt med kniv.",
+      "Värm 20 g smör i en panna på medelhög värme. Krydda köttet med 3 g salt och peppar. Bryn skivorna i två omgångar 2 minuter per sida och lägg på ett fat.",
+      "Häll grädden i pannan och smula ner ädelosten. Rör på låg värme tills osten smält. Lägg tillbaka köttet och sjud 5–7 minuter tills köttet når 70 °C.",
+      "Smält återstående 10 g smör i en annan vid panna. Vänd runt zucchinibanden med resterande salt på medelhög värme i 2–3 minuter. De ska mjukna men fortfarande hålla formen. Häll av eventuell vätska.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

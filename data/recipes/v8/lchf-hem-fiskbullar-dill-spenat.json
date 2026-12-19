@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-fiskbullar-dill-spenat",
+  "name": "Hemrullade fiskbullar i dillgrädde med spenat",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "dill",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 8–12 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Kontrollera att torsken är benfri och skär den i små bitar. Mixa den kalla fisken med ägg, 3 g salt och peppar i matberedare till en sammanhängande färs. Pulsera i 70 g kall grädde tills färsen är jämn.",
+      "Forma 20 bullar med två blöta skedar. Koka upp en vid kastrull med vatten, sänk till sjudning och lägg ner bullarna i två omgångar. Låt sjuda utan att stormkoka i 7–9 minuter tills den största bullen når 63 °C i mitten. Lyft upp med hålslev.",
+      "Smält smöret i en vid panna på medelvärme. Fräs spenaten 3 minuter under omrörning. Tillsätt resterande grädde, 2 g salt och finhackad dill. Sjud 3–4 minuter tills såsen är krämig.",
+      "Lägg fiskbullarna i såsen och värm försiktigt 2 minuter. Ta från värmen och rör ner citronjuice. Servera fem bullar per portion med spenat och sås.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

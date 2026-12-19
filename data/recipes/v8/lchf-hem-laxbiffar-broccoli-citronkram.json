@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-laxbiffar-broccoli-citronkram",
+  "name": "Laxbiffar med broccoli och citronkräm",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Broccoli",
+        "amount": 225,
+        "unit": "g",
+        "weight_g": 225
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "dill",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Kontrollera att laxen är benfri och utan skinn. Skär i bitar och pulsera kort i en matberedare till grov färs. Blanda med ägg, finhackad dill, 3 g salt och peppar. Forma åtta lika stora biffar med fuktade händer.",
+      "Rör crème fraichen med citronjuice och 1 g salt. Ställ svalt. Dela broccolin i små buketter och skär stammen tunt.",
+      "Koka broccolin i vatten 4–5 minuter tills den är mjuk med lite tuggmotstånd. Häll av och vänd med 15 g smör och 1 g salt.",
+      "Smält resterande 25 g smör i en stor panna på medelvärme. Stek laxbiffarna i två omgångar 4–5 minuter per sida tills de är gyllene och når 63 °C i mitten. Servera två biffar per person med broccoli och citronkräm.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

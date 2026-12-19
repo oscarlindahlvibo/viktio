@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kottfarssas-zucchiniband",
+  "name": "Långsam köttfärssås med zucchiniband",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Squash",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Champinjon",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Hacka svampen smått och skala och finhacka vitlöken. Värm 20 g olja i en vid gryta på medelhög värme. Bryn färsen i två omgångar och dela den med en träslev tills den är smulig och fått färg.",
+      "Tillsätt svamp och vitlök och fräs i 4 minuter under omrörning. Häll i krossad tomat, grädde, oregano, 4 g salt och peppar.",
+      "Låt småputtra utan lock på låg värme i 25 minuter. Rör var femte minut. Såsen ska bli tjock och färsen helt genomkokt. Tillsätt någon sked vatten om den börjar fastna.",
+      "Hyvla zucchinin till långa breda band med potatisskalare. Skär den sista mittdelen tunt med kniv. Värm resten av oljan i en stor panna och vänd banden med 1 g salt i 2–3 minuter tills de mjuknat lätt. Häll av eventuell vätska.",
+      "Fördela zucchinibanden i fyra djupa tallrikar och lägg köttfärssåsen ovanpå.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

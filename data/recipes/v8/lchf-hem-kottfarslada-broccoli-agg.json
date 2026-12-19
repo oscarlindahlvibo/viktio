@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kottfarslada-broccoli-agg",
+  "name": "Köttfärslåda med broccoli och äggstanning",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Broccoli",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Dela broccolin i små buketter och skär stammen tunt. Koka 3 minuter i vatten, häll av och låt ånga av.",
+      "Värm 10 g smör i en stor panna på medelhög värme. Bryn färsen i 6–8 minuter medan du delar den i smulor. Krydda med 3 g salt och hälften av pepparn.",
+      "Smörj en ugnsform på cirka 20 × 30 cm med resterande smör. Blanda färs och broccoli i formen. Riv osten.",
+      "Vispa ihop ägg och grädde med resten av saltet och pepparn. Rör ner hälften av osten. Häll blandningen jämnt över färsen och strö resterande ost ovanpå.",
+      "Grädda mitt i ugnen i 30–35 minuter tills ytan är gyllene och äggstanningen stelnat även i mitten. Innertemperaturen ska vara minst 72 °C. Låt vila 5 minuter och dela i fyra delar.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

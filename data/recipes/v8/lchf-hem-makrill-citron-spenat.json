@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-makrill-citron-spenat",
+  "name": "Makrill med citronkräm och smörspenat",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Makrill rå",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 8–12 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Värm med 15 g smör och 1 g salt i en kastrull 5 minuter under omrörning tills den är rykande varm.",
+      "Dela den benfria fisken i fyra portioner och kontrollera att inga småben finns kvar. Torka av ytan och krydda med 3 g salt och peppar.",
+      "Värm 20 g smör i en stor panna på medelhög värme. Lägg i fisken med skinnsidan neråt om den har skinn. Stek 4–5 minuter. Vänd varsamt, sänk värmen och stek 2–5 minuter på andra sidan tills fisken når 63 °C i den tjockaste delen. Tunna bitar blir klara snabbare. Lägg på ett varmt fat.",
+      "Rör crème fraichen med citronjuice och 1 g salt. Smält resterande 30 g smör i fiskpannan på låg värme och fördela över fisken.",
+      "Fördela fisk, tillbehör, sås och crème fraiche jämnt mellan fyra portioner. Servera direkt.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

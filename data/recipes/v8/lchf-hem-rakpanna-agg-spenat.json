@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-rakpanna-agg-spenat",
+  "name": "Räkpanna med ägg och gräddspenat",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "dill",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 8–12 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Använd skalade kokta kylda räkor och låt dem rinna av. Finhacka dillen.",
+      "Smält smöret i en stor vid panna på medelvärme. Fräs spenaten under omrörning i 2 minuter. Häll i grädde och tillsätt 3 g salt och peppar. Sjud 3 minuter tills det är krämigt.",
+      "Gör fyra gropar i spenaten och knäck ett ägg i varje. Strö resterande salt över äggen. Lägg på lock och låt gå på låg värme i 5–7 minuter tills vitorna stelnat.",
+      "Lägg räkorna mellan äggen, lägg på lock igen och värm 1–2 minuter tills räkorna är genomvarma. Strö över dill och servera ett ägg med lika mycket räkor och spenat per person.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

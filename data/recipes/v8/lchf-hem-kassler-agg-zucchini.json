@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kassler-agg-zucchini",
+  "name": "Kasslerpytt med zucchini och stekt ägg",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 7,
+    "cook_time_min": 11,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Squash",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Tärna kassler och zucchini i cirka 1 cm stora bitar. Riv osten och ta fram fyra ägg.",
+      "Värm 20 g smör i en stor panna på medelhög värme. Stek zucchinin i 6 minuter och rör då och då så att den får gyllene kanter. Tillsätt kassler och peppar och stek 3 minuter tills allt är rykande varmt.",
+      "Smält samtidigt resterande 15 g smör i en annan panna på medelvärme. Knäck i äggen och stek 3–4 minuter tills vitorna stelnat. Strö saltet över äggen.",
+      "Ta pyttpannan från värmen och vänd ner den rivna osten så att den precis smälter. Fördela pytten i fyra portioner och lägg ett stekt ägg ovanpå varje.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

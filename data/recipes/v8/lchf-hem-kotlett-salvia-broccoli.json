@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kotlett-salvia-broccoli",
+  "name": "Salviakotletter i grädde med broccoli",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskkotlett rå fettkant 2 mm",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Broccoli",
+        "amount": 325,
+        "unit": "g",
+        "weight_g": 325
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "salvia",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Använd fyra benfria kotletter om 200 g styck. Torka av köttet och krydda med 3 g salt och peppar. Smula salvian fint.",
+      "Skär broccolin i små buketter och stammen i tunna skivor. Koka i vatten som precis täcker i 4–5 minuter tills den är mjuk med lite tuggmotstånd. Häll av och vänd med 20 g av smöret och 1 g av saltet.",
+      "Smält återstående 20 g smör i en vid panna på medelhög värme. Bryn kotletterna i två omgångar i 2–3 minuter per sida. Lägg tillbaka alla i pannan.",
+      "Häll grädden runt köttet, tillsätt salvia och resterande salt. Sänk värmen så att såsen bara småbubblar. Sjud 8–12 minuter och vänd en gång tills köttet når 70 °C i mitten.",
+      "Lyft upp kotletterna och låt dem vila 3 minuter. Låt såsen småkoka lika länge tills den fäster tunt på en sked. Lägg tillbaka köttet och ös med sås.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

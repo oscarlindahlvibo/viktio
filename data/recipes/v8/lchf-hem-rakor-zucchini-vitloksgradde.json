@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-rakor-zucchini-vitloksgradde",
+  "name": "Räkor med zucchini i vitlöksgrädde",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 7,
+    "cook_time_min": 11,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Squash",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "dill",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Använd skalade kokta kylda räkor, inte frysta. Låt dem rinna av. Hyvla zucchinin till breda band med potatisskalare och skär den sista mittdelen tunt med kniv. Pressa vitlöken och finhacka dillen.",
+      "Smält smöret i en stor vid panna på medelhög värme. Fräs zucchinin 3 minuter under försiktig omrörning. Tillsätt vitlöken och fräs ytterligare 30 sekunder utan att den bryns.",
+      "Häll i grädde och tillsätt salt och peppar. Sjud på medelvärme i 4–5 minuter tills såsen tjocknat något och zucchinin är mjuk med lite tuggmotstånd.",
+      "Sänk värmen och vänd ner räkorna. Värm 1–2 minuter tills de är genomvarma utan att såsen stormkokar. Ta från värmen och rör ner citronjuice och dill. Servera direkt i fyra lika stora portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

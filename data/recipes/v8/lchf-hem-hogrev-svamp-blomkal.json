@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-hogrev-svamp-blomkal",
+  "name": "Långkokt högrev med svamp och blomkål",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 170,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Blomkål",
+        "amount": 275,
+        "unit": "g",
+        "weight_g": 275
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Lök gul",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär köttet i 3 cm stora bitar. Skala och finhacka löken, dela svampen i fjärdedelar. Bryn köttet i 20 g smör i två omgångar i en tjockbottnad gryta på medelhög värme, cirka 4 minuter per omgång.",
+      "Tillsätt lök och svamp och fräs ytterligare 5 minuter under omrörning. Häll i 450 g vatten, timjan, 5 g salt och peppar. Skrapa botten med en träsked.",
+      "Koka upp och sänk till svag värme. Lägg på lock och sjud försiktigt 2–2,5 timmar tills en gaffel lätt delar en köttbit. Kontrollera var 30:e minut och tillsätt lite extra vatten om botten riskerar att bli torr.",
+      "Ta av locket, häll i grädden och låt småkoka 10–15 minuter tills såsen har önskad tjocklek. Rör då och då så att den inte fastnar.",
+      "Skär blomkålen i små buketter och stammen i tunna skivor. Koka i en kastrull med vatten som precis täcker i 10–12 minuter tills allt är mjukt. Häll av noga, låt ånga av 2 minuter och mixa med 30 g av smöret och 1 g av saltet till ett slätt mos.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

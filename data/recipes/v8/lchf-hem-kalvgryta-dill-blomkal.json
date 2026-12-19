@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kalvgryta-dill-blomkal",
+  "name": "Kalvgryta med dill och blomkål",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 95,
+    "ingredients": [
+      {
+        "name": "Kalv innanlår rå",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Blomkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Lök gul",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "vatten",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "dill",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Putsa kalvköttet och skär i 3 cm stora bitar. Skala och finhacka löken. Smält smöret i en tjockbottnad gryta på medelvärme och fräs löken 2 minuter utan att bryna den.",
+      "Lägg i kött, 350 g vatten, 4 g salt och peppar. Koka upp och skumma bort det grå skum som samlas på ytan med en sked. Sänk värmen och lägg på lock.",
+      "Sjud försiktigt i 60–80 minuter tills en gaffel lätt delar en köttbit. Kontrollera vätskan regelbundet och fyll på lite vatten om det behövs så att grytan inte kokar torr.",
+      "Dela blomkålen i små buketter och skär stammen tunt. Lägg i grytan tillsammans med grädden och sjud utan lock i 10–12 minuter tills blomkålen är mjuk och såsen har tjocknat något.",
+      "Ta grytan från värmen. Rör ner citronjuice, finhackad dill och resterande salt. Fördela kött, blomkål och sås lika mellan fyra portioner.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

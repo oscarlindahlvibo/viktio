@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-lovbiff-peppar-svamp",
+  "name": "Snabb lövbiff med peppargrädde och svamp",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Champinjon",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skiva svampen och skär nötköttet tvärs över fibrerna i högst 5 mm tjocka strimlor. Har du färdig lövbiff, strimla den till cirka 2 cm bredd. Krydda köttet med 3 g salt och hälften av pepparn.",
+      "Smält 20 g smör i en stor panna på medelhög värme. Stek svampen 6 minuter under omrörning tills vätskan dunstat. Häll i grädde och resten av saltet och pepparn. Sjud 3 minuter.",
+      "Värm samtidigt resterande 20 g smör i en andra panna på hög värme. Bryn köttet i två omgångar cirka 1 minut per sida tills strimlorna är brynta och genomvarma. Lägg dem direkt i svampsåsen.",
+      "Vänd ihop kött, steksaft och svampsås på låg värme i 1 minut. Koka inte vidare eftersom tunna köttstrimlor lätt blir torra. Fördela jämnt i fyra djupa tallrikar.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

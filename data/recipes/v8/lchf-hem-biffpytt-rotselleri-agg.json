@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-biffpytt-rotselleri-agg",
+  "name": "Biffpytt med rotselleri, svamp och stekt ägg",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Rotselleri",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Squash",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Champinjon",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala rotsellerin och skär i tärningar på 1 cm. Skär zucchini, svamp och kött i ungefär lika stora bitar. Håll det råa köttet separat.",
+      "Smält 20 g smör i en stor panna på medelvärme. Stek rotsellerin med 2 g salt i 10 minuter under omrörning. Tillsätt svamp och zucchini och stek ytterligare 7–8 minuter tills sellerin är mjuk och grönsakerna fått färg. Håll varmt.",
+      "Värm 15 g smör i pannan på medelhög värme. Bryn köttet i två omgångar 3–4 minuter per omgång. Krydda med 2 g salt och peppar, vänd ner grönsakerna och värm tillsammans 2 minuter.",
+      "Stek fyra ägg i resterande 10 g smör på medelvärme 3–4 minuter tills vitorna stelnat. Strö resterande salt över äggen. Lägg ett ägg på varje portion pytt.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

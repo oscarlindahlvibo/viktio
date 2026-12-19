@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-bacon-blomkalslada",
+  "name": "Blomkålslåda med bacon och äggstanning",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Gris bacon rå",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Blomkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C över- och undervärme. Dela blomkålen i små buketter och skär stammen tunt. Koka 4 minuter i vatten, häll av och låt ånga av ordentligt. Riv osten.",
+      "Skär baconet i små bitar och stek i en torr panna på medelvärme i 5–6 minuter tills det fått färg. Behåll allt stekfett.",
+      "Smörj en ugnsform på cirka 20 × 25 cm med smöret. Blanda blomkål och bacon inklusive stekfettet i formen.",
+      "Vispa ihop ägg, grädde, salt och peppar. Rör ner hälften av osten och häll jämnt över formen. Strö resten av osten ovanpå.",
+      "Grädda mitt i ugnen i 30–35 minuter tills äggstanningen stelnat även i mitten och når minst 72 °C. Låt vila 5 minuter och skär i fyra delar.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

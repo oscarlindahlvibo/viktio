@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kalvjarpar-citron-zucchini",
+  "name": "Kalvjärpar med citronkräm och stekt zucchini",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kalv innanlår rå",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Squash",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Putsa kalvköttet och mal fint i köttkvarn, eller be kötthandlaren mala samma mängd. Finhacka persiljan och blanda hälften med färs, ägg, 3 g salt och peppar. Forma tolv avlånga järpar.",
+      "Rör ihop crème fraiche, citronjuice, resterande persilja och 1 g salt till en kall kräm. Ställ i kylskåpet medan resten tillagas.",
+      "Skär zucchinin i 1 cm tjocka halvmånar. Stek i 20 g smör i en stor panna på medelhög värme i två omgångar, 4–5 minuter per omgång, tills den får gyllene yta. Krydda med 1 g salt och håll varm.",
+      "Smält resterande 20 g smör i pannan på medelvärme. Stek järparna i två omgångar 8–10 minuter per omgång och vänd flera gånger tills de är brynta och når 72 °C i mitten.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

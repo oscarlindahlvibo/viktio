@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-lax-citronsmor-broccoli",
+  "name": "Stekt lax med citronsmör och broccoli",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Broccoli",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Dela broccolin i buketter och skär stammen tunt. Koka 4–5 minuter i vatten tills den är mjuk med lite tuggmotstånd. Häll av och vänd med 15 g smör och 1 g salt.",
+      "Dela den benfria fisken i fyra portioner och kontrollera att inga småben finns kvar. Torka av ytan och krydda med 3 g salt och peppar.",
+      "Värm 20 g smör i en stor panna på medelhög värme. Lägg i fisken med skinnsidan neråt om den har skinn. Stek 4–5 minuter. Vänd varsamt, sänk värmen och stek 2–5 minuter på andra sidan tills fisken når 63 °C i den tjockaste delen. Tunna bitar blir klara snabbare. Lägg på ett varmt fat.",
+      "Sänk till låg värme och smält resterande 30 g smör i fiskpannan. Rör ner citronjuicen och 1 g salt. Såsen ska bara bli varm. Servera crème fraichen kall bredvid.",
+      "Fördela fisk, tillbehör, sås och crème fraiche jämnt mellan fyra portioner. Servera direkt.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

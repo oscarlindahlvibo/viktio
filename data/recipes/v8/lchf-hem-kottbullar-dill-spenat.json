@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-kottbullar-dill-spenat",
+  "name": "Köttbullar i dillgrädde med smörstekt vitkål",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Blandfärs rå nöt 50% gris 50%",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "dill",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg spenaten i en mikrosäker skål och tina på medelhög effekt i mikrovågsugn i cirka 4–6 minuter. Rör om varannan minut tills inga isklumpar finns kvar. Häll i en sil och pressa ur vätskan med en sked. Strimla vitkålen tunt. Blanda färs, ägg, 3 g salt och peppar och rulla till 24 jämnstora köttbullar.",
+      "Värm 20 g smör i en vid stekpanna på medelvärme. Stek kålen med 1 g salt i 10–12 minuter under omrörning tills den är mjuk och fått gyllene kanter. Håll varm på ett fat.",
+      "Smält resten av smöret i pannan. Bryn köttbullarna runt om i två omgångar i 6 minuter per omgång. Vänd varsamt med en sked.",
+      "Häll grädden över köttbullarna och tillsätt spenat, finhackad dill och resten av saltet. Sjud sakta 8–10 minuter och vänd någon gång, tills den största köttbullen når 72 °C i mitten.",
+      "Om såsen känns tunn, lyft upp köttbullarna och låt såsen småkoka 2 minuter under omrörning innan de läggs tillbaka.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}

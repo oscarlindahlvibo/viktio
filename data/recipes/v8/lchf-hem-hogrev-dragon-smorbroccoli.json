@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-hem-hogrev-dragon-smorbroccoli",
+  "name": "Högrevsgryta med dragon och smörbroccoli",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 170,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Broccoli",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lök gul",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "dragon",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Putsa köttet och skär i 3 cm stora tärningar. Skala och finhacka löken. Smält 20 g smör i en tjockbottnad gryta på medelhög värme. Bryn köttet i två omgångar, cirka 4 minuter per omgång.",
+      "Fräs löken med köttet i 2 minuter. Häll i 400 g vatten och tillsätt 5 g salt och peppar. Skrapa loss stekresterna från botten.",
+      "Koka upp, sänk till låg värme och lägg på lock. Sjud 2–2,5 timmar tills köttet lätt går att dela med en gaffel. Kontrollera vätskan regelbundet och fyll på lite vatten om det behövs.",
+      "Rör ner grädde, senap och dragon. Sjud utan lock 10–15 minuter tills såsen tjocknat något. Rör försiktigt så att köttbitarna håller formen.",
+      "Skär broccolin i små buketter och stammen i tunna skivor. Koka i vatten som precis täcker i 4–5 minuter tills den är mjuk med lite tuggmotstånd. Häll av och vänd med 20 g av smöret och 1 g av saltet.",
+      "Fördela hela rätten och tillbehöret jämnt mellan fyra tallrikar. Kyl eventuella matlådor snabbt i grunda kärl och ställ i kylskåp."
+    ]
+  },
+  "lighter": null
+}
