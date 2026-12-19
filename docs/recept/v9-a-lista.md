@@ -4,9 +4,9 @@
 
 ## Beräkning och kontroll
 
-Katalog och matchning lästes 2026-12-19T12:00:34.942Z. Produktionskodens oförändrade matchIngredient och compute/aggregate används, inklusive v2-poäng per ingrediensrad. apply_ingredient_match fångas lokalt av compute och skickas aldrig till servern. Endast publika läsningar mot https://supabase.viktio.vibogruppen.se. Ingen provlagning har gjorts. Råvikter avser ätlig del; kokvatten hälls av. Samtliga angivna mängder stekfett räknas med. Kryddor och vatten som produktionsparsern avsiktligt ignorerar bidrar inte till näringen. Näringsvärden och poäng är uppskattningar. Kolhydrater avser katalogens carbohydrate_g, utan ytterligare fiberavdrag.
+Katalog och matchning lästes 2026-12-19T12:03:29.451Z. Produktionskodens oförändrade matchIngredient och compute/aggregate används, inklusive v2-poäng per ingrediensrad. apply_ingredient_match fångas lokalt av compute och skickas aldrig till servern. Endast publika läsningar mot https://supabase.viktio.vibogruppen.se. Ingen provlagning har gjorts. Råvikter avser ätlig del; kokvatten hälls av. Samtliga angivna mängder stekfett räknas med. Kryddor och vatten som produktionsparsern avsiktligt ignorerar bidrar inte till näringen. Näringsvärden och poäng är uppskattningar. Kolhydrater avser katalogens carbohydrate_g, utan ytterligare fiberavdrag.
 
-Korpus SHA-256: `726e6432abec2a97d1f8d697971fba7a68eb12c1b02404ebcae42b8b5d869818`. Reproducera med `node scripts/recipes/v9-a-check.mjs --live`; revisionsbild i `/tmp/v9-a-audit.json`. Utan --live används samma bild och korpushashen kontrolleras. Revisionsbilden ligger utanför git; valda UUID:n bevaras även nedan.
+Korpus SHA-256: `ee7858cd85dfb5b196e9e9e7c9429b9772f3e2df267c1abd498a88b154c6e862`. Reproducera med `node scripts/recipes/v9-a-check.mjs --live`; revisionsbild i `/tmp/v9-a-audit.json`. Utan --live används samma bild och korpushashen kontrolleras. Revisionsbilden ligger utanför git; valda UUID:n bevaras även nedan.
 
 Källa för SLV-rader: Livsmedelsverket (CC BY 4.0), version saknas där katalogen inte anger den. [Livsmedelsdatabasen](https://www.livsmedelsverket.se/livsmedel-och-innehall/naringsamne/livsmedelsdatabasen), [licens](https://creativecommons.org/licenses/by/4.0/). Befintliga Viktio-rader har Viktio, egna uppgifter som källa. Viktios poäng beräknas separat. Recepttexter och mängder är egna formuleringar och uppskattningar.
 
@@ -380,19 +380,28 @@ Källa för SLV-rader: Livsmedelsverket (CC BY 4.0), version saknas där katalog
 | 55b8463a-edba-46fc-8cf8-a1baf17e0d2f | Sparris grön kokt m. salt | livsmedelsverket | Saknas |
 | a01fcd04-3f86-405a-9f66-d29e663b055f | Korv kabanoss tillagad kryddig kött 90% | livsmedelsverket | Saknas |
 | 1ba8debe-6216-4117-b1c6-6e2a446f0f83 | Korv kryddkorv kött ca 75% | livsmedelsverket | Saknas |
-| 5b9b5b65-4d98-4146-99ea-7353bb976f09 | Avokado | viktio | Saknas |
-| f5573701-835e-42c5-b65d-6cbced2f0848 | Gurka inlagd | livsmedelsverket | Saknas |
-| 5032d96a-aa5c-4e21-9b62-38562f247e1c | Nöt innanlår rå | livsmedelsverket | Saknas |
-| f10231c5-0531-4df7-b495-b6e4e1f67b70 | Gris skinka rökt fett 6% | livsmedelsverket | Saknas |
-| ad91d9a0-3608-428c-87e1-e1c26d38dca8 | Sej rå | livsmedelsverket | Saknas |
 | 10c62ce0-3767-409c-8c93-03e2c9538909 | Röding rå | livsmedelsverket | Saknas |
-| 97e8fef2-8211-40a8-ae53-b0c8fc01030a | Makrill rå | livsmedelsverket | Saknas |
-| 471b77f9-a46e-4ad3-b2ee-a82915757116 | Lax varmrökt urtagen | livsmedelsverket | Saknas |
 | 33477465-67f1-4f82-ae52-42b7de75b9b9 | Makrill filé i tomatsås konserv. | livsmedelsverket | Saknas |
-| e3e6cf90-f65d-48bb-92fd-da6d092dbcc0 | Korv salsiccia rå kött 73% | livsmedelsverket | Saknas |
 | 3863fac1-9490-436b-8413-cf3d69940609 | Ägg kokt | livsmedelsverket | Saknas |
+| 471b77f9-a46e-4ad3-b2ee-a82915757116 | Lax varmrökt urtagen | livsmedelsverket | Saknas |
+| 5032d96a-aa5c-4e21-9b62-38562f247e1c | Nöt innanlår rå | livsmedelsverket | Saknas |
+| 5b9b5b65-4d98-4146-99ea-7353bb976f09 | Avokado | viktio | Saknas |
+| 97e8fef2-8211-40a8-ae53-b0c8fc01030a | Makrill rå | livsmedelsverket | Saknas |
+| ad91d9a0-3608-428c-87e1-e1c26d38dca8 | Sej rå | livsmedelsverket | Saknas |
+| e3e6cf90-f65d-48bb-92fd-da6d092dbcc0 | Korv salsiccia rå kött 73% | livsmedelsverket | Saknas |
+| f10231c5-0531-4df7-b495-b6e4e1f67b70 | Gris skinka rökt fett 6% | livsmedelsverket | Saknas |
+| f5573701-835e-42c5-b65d-6cbced2f0848 | Gurka inlagd | livsmedelsverket | Saknas |
 
 <!-- EDITORIAL -->
+
+## Fortsättningskontroll 2026-12-19
+
+Vid starten fanns redan 100 recept och 100 bilder med jobbets prefix. Därför tillkom inga ytterligare rätter eller bilder. Samtliga 100 ingredienslistor och tillagningsbeskrivningar lästes igenom. Samtliga 100 bilder granskades på fyra nya kontaktark; inga ersättningsbilder bedömdes behövas. Granskning på kontaktark är inte en detaljgranskning av varje bild i full upplösning.
+
+Nio egna receptfiler rättades: spiskummin benämns konsekvent i karrén, dubblerad peppar togs bort i fänkålskycklingen, allt stekfett förs uttryckligen över i kycklinggratängen med bacon, köttfärssåsen fick bryntid per omgång och 45 minuters uppskattad tillagningstid, rödingens smör skedas över endast en gång och fyra soppor fick ett avslut utan den felaktiga dubblerade tallriksserveringen. Inga ingredienser eller mängder ändrades.
+
+Slutversionen har kontrollerats på nytt med den riktiga katalogen och produktionsmatchningen, endast med publika läsningar. Resultat: 100 recept, 0 omatchade ingredienser, 0 oväntade råvaruträffar, högst 8,0 g kolhydrater per portion samt 100 tekniskt godkända bildfiler. Tabellen och korpushashen ovan avser de rättade filerna. Inga namn- eller slugdubbletter hittades i den lokala korpusen eller mot den lästa publika receptlistan; tematisk likhet mellan vardagsrätter förekommer.
+
 
 ## Leverans och bildgranskning
 
@@ -409,22 +418,26 @@ Namn har kontrollerats mot samtliga lokala grund- och v8-recept och den publika 
 - `node scripts/recipes/v9-a-check.mjs --live`: 100 recept, 0 omatchade ingredienser, 0 oväntade råvaruträffar, högst 8,0 g kolhydrater/portion, 0 saknade bilder. Kontrollerar också schema, namn- och slugkrockar, fyra portioner och WebP-filerna.
 - `node scripts/recipes/v9-a-check.mjs`: samma kontroll från revisionsbilden, med kontroll av korpusens hash.
 - `npm run typecheck`: godkänd.
-- `PGLITE_MODULE=/tmp/pglite-viktio-k1/node_modules/@electric-sql/pglite/dist/index.js npm test -- --config /tmp/v9-a-vite.config.mjs`: 1470 godkända tester i 76 testfiler. Det egna kontrollskriptet har 20 tester, inklusive fel råvara trots giltigt UUID, fel vikt, okänd näring och levererade bildfiler. Befintliga PGlite-tester kördes med den redan installerade tempmodulen. Ingen ny SQL eller migration ingår.
-- `npx vite build --config /tmp/v9-a-vite.config.mjs`: godkänd, med befintlig varning om stora JavaScript-paket.
+- `PGLITE_MODULE=/tmp/pglite-viktio-k1/node_modules/@electric-sql/pglite/dist/index.js node scripts/verify-data.mjs test`: 1470 godkända tester i 76 testfiler efter receptändringarna. Det egna kontrollskriptet har 20 tester, inklusive fel råvara trots giltigt UUID, fel vikt, okänd näring och levererade bildfiler. Befintliga PGlite-tester kördes med den redan installerade tempmodulen. Ingen ny SQL eller migration ingår.
+- `node scripts/verify-data.mjs build`: godkänd Vite-produktionsbyggnad, med befintlig varning om stora JavaScript-paket. Bygget och typkontrollen återkördes efter de sista receptändringarna.
 
 Test- och byggkonfigurationen speglar projektets React-plugin och `@`-alias, men håller cache under `/tmp`. Inga paket har installerats i projektet och `node_modules` har inte ändrats. Den temporära konfigurationen kan återskapas med samma upplägg som `scripts/verify-data.mjs`; kommandona `node scripts/verify-data.mjs test` respektive `node scripts/verify-data.mjs build` är repoalternativen. Revisionsbilden och fullständiga körloggar ligger i `/tmp` och versionshanteras inte. UUID:n, källmetadata och näringstabell bevaras i detta dokument.
 
-## Ändrade filer
+## Ändrade filer i fortsättningen
 
-Endast nya filer i jobbets område, inga befintliga filer ändrade:
+Nio befintliga egna receptfiler har ändrats under `data/recipes/v8/`:
 
-- `data/recipes/v8/lchf-hem-*.json`: 100 receptfiler utan `nr`.
-- `media/recipes/lchf-hem-*.webp`: 100 rättbilder.
-- `scripts/recipes/v9-a-check.mjs`: kontroll och rapport från produktionsberäkning, endast publika läsningar.
-- `scripts/recipes/v9-a-check.test.mjs`: 20 Vitest-tester.
-- `docs/recept/v9-a-lista.md`: denna lista, råvaruträffar, källor och bildprompter.
+- `lchf-hem-karre-spiskummin-smorkal.json`
+- `lchf-hem-kottfarssas-zucchiniband.json`
+- `lchf-hem-kyckling-broccoli-bacongratang.json`
+- `lchf-hem-kyckling-fankalsplat.json`
+- `lchf-hem-kycklingsoppa-curry-blomkal.json`
+- `lchf-hem-kycklingsoppa-svamp-gradde.json`
+- `lchf-hem-laxsoppa-saffran-fankal.json`
+- `lchf-hem-roding-dillkram-zucchini.json`
+- `lchf-hem-torsksoppa-rakor-curry.json`
 
-Samtliga ändringar ligger ocommittade. Ingen push, konto­registrering, databas- eller serverskrivning har gjorts.
+Dessutom har `docs/recept/v9-a-lista.md` uppdaterats med ny kontrolltid, korpushash och denna rapport. Bildfiler, kontrollskript, tester och andra jobbs filer är oförändrade. Ingen produktionslogik har ändrats; befintliga 20 egna Vitest-tester återkördes i hela testsviten. Ändringarna är ocommittade. Ingen push, kontoregistrering, databas- eller serverskrivning har gjorts.
 
 ## Fortsättning, migrationer och driftsättning
 
@@ -434,7 +447,8 @@ Inga recept återstår inom denna leverans om 100. Ingen ny migration har skapat
 2. Köra den publika läskontrollen igen och använda det befintliga v8-importflödet, som läser `data/recipes/v8`. Kör inte `author.mjs`, som skriver om äldre recept.
 3. Kontrollera om migration 0035 redan har driftsatts. Om den redan är körd ska en ny granskad datamigration skapas för v9-tilläggen; ändra inte en driftsatt migration. Befintliga `migration-v8.mjs` skriver till den fasta 0035-sökvägen, så körningen måste hanteras i ett separat integrationsjobb som äger migrationsfilerna.
 4. Validera den nya datamigrationen idempotent med PGlite före driftsättning. Ladda därefter upp `media/recipes/lchf-hem-*.webp` med det befintliga mediaflödet, tillämpa granskad migration och ommatcha just de nya sluggarna enligt importflödets kontrakt.
-5. Kontrollera bildåtkomst, fyra portioner, poäng, näring, LCHF-filter och 0 omatchade ingredienser i appen före publicering. Importen har inte provats av detta jobb och inga produktionsdata har skrivits.
+5. Om de nio rättade recepten redan har importerats måste den nya datamigrationen även uppdatera deras steg och köttfärssåsens uppskattade tillagningstid till 45 minuter. V8-importens återkörning lämnar redan införda v8-rader orörda.
+6. Kontrollera bildåtkomst, fyra portioner, poäng, näring, LCHF-filter och 0 omatchade ingredienser i appen före publicering. Importen har inte provats av detta jobb och inga produktionsdata har skrivits.
 
 Öppna frågor inför integration: status för 0035 och eventuella innehållsöverlapp med de andra v9-jobbens worktrees. Provlagning, verkligt svinn, appimport, bildpublicering och driftsatt LCHF-filter är inte verifierade här. Katalogens näring och matchningsordning kan ändras, så den aktuella matchningen ska granskas vid import.
 
