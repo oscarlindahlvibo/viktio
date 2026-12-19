@@ -1,0 +1,10 @@
+[
+  {"code":"7310865004703","countries_tags":["en:sweden","en:finland"],"product_name_sv":"Svenskt testnamn","product_name":"Other name","brands":"Test A, Test B","quantity":"6 x 250 ml","ingredients_text_sv":"Vatten, havre.","categories_tags":["en:beverages"],"nutriments":{"energy-kj_100g":418.4,"proteins_100g":"1,2","carbohydrates_100g":10,"sugars_100g":0,"fat_100g":3,"saturated-fat_100g":0.4,"fiber_100g":2,"sodium_100g":0.04}},
+  {"code":"036000291452","countries_tags":["en:sweden"],"product_name":"Fallback name","quantity":"0,5 kg","nutriments":{"energy-kcal_100g":0,"energy-kj_100g":99,"proteins_100g":0,"carbohydrates_100g":0,"fat_100g":0,"salt_100g":0,"sodium_100g":9}},
+  {"code":"96385074","countries_tags":["en:sweden"],"product_name_sv":"Endast salt","nutriments":{"salt_100g":0.1}},
+  {"code":"123","countries_tags":["en:sweden"],"product_name_en":"Invalid barcode, partial nutrition","quantity":"1 liter ungefär","nutriments":{"energy-kcal_100g":-1,"proteins_100g":"NaN","fat_100g":false,"fiber_100g":1}},
+  {"code":"00013029","countries_tags":["en:sweden"],"product_name":" ","nutriments":{"fat_100g":1}},
+  {"code":"00013029","countries_tags":["en:sweden"],"product_name":"Saknar näring","nutriments":{"energy-kcal_100g":"","proteins_100g":null,"fat_100g":-2}},
+  {"code":"00013029","countries_tags":["en:denmark"],"product_name":"Ej Sverige","nutriments":{"fat_100g":1}},
+  {"code":"00013029","countries_tags":["en:sweden-extra"],"product_name":"Fel landstagg","nutriments":{"fat_100g":1}}
+]
