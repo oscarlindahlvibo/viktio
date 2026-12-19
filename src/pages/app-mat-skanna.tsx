@@ -128,7 +128,12 @@ export default function ScannerPage() {
     setSearching(true);
     setNotFound(false);
 
-    // Search internal database
+    // GTIN-8/UPC-A are zero-padded in the register. Keep the original for shared products.
+    const normalized = /^(?:\d{8}|\d{12,14})$/.test(code)
+      ? code.padStart(13, '0').replace(/^0(?=\d{13}$)/, '') : code;
+    const codes = [code, normalized];
+    if (normalized.length === 13) codes.push('0' + normalized);
+
     const { data, error: localError } = await supabase
       .from('foods')
       .select(`
@@ -136,7 +141,7 @@ export default function ScannerPage() {
         category:food_categories(name, slug),
         nutrition:food_nutrition(*)
       `)
-      .eq('barcode', code)
+      .in('barcode', codes)
       .order('created_at', { referencedTable: 'nutrition', ascending: false })
       .limit(1)
       .maybeSingle();

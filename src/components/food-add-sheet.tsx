@@ -16,6 +16,53 @@ import { FavoriteButton, type useFoodFavorites } from '@/components/food/favorit
 import { PortionPresets } from '@/components/food/portion-presets';
 import { usePointsPause } from '@/components/safety/use-points-pause';
 
+type Origin = { image?: boolean; source: string; license: string | null; source_url: string | null };
+const sourceNames: Record<string, string> = {
+  openfoodfacts: 'Open Food Facts', dabas: 'Dabas', validoo: 'GS1 Validoo', livsmedelsverket: 'Livsmedelsverket',
+};
+
+function FoodOrigins({ food }: { food: LogFood }) {
+  const [origins, setOrigins] = useState<Origin[] | null>(null);
+  useEffect(() => {
+    let active = true;
+    const off = { image: true, source: 'openfoodfacts', license: 'ODbL 1.0',
+      source_url: food.barcode ? 'https://world.openfoodfacts.org/product/' + encodeURIComponent(food.barcode) : 'https://world.openfoodfacts.org/' };
+    if (food.id.startsWith('off_')) {
+      setOrigins([off]);
+      return;
+    }
+    void supabase.from('foods').select('field_sources, source:food_sources(slug,name,license,homepage_url)')
+      .eq('id', food.id).maybeSingle().then(({ data }) => {
+        if (!active) return;
+        const records = data?.field_sources?.records;
+        const source = Array.isArray(data?.source) ? data.source[0] : data?.source;
+        if (Array.isArray(records) && records.length) setOrigins(records.map((record: Origin, i: number) => ({
+          ...record, image: data?.field_sources?.image_url === i,
+        })));
+        else if (source?.slug === 'open_food_facts') setOrigins([off]);
+        else setOrigins(source ? [{ source: source.slug === 'livsmedelsverket' ? source.slug : source.name,
+          license: source.license, source_url: source.homepage_url }] : []);
+      });
+    return () => { active = false; };
+  }, [food.id, food.barcode]);
+
+  if (!origins) return null;
+  return <div className="mt-1 text-xs text-muted-foreground">
+    {!origins.length && 'Okänd källa'}
+    {origins.map(({ source, source_url, license, image }, i) => {
+      const name = sourceNames[source] ?? source;
+      return <p key={i}>Källa {source_url && /^https?:\/\//i.test(source_url)
+        ? <a className="underline" href={source_url} target="_blank" rel="noreferrer">{name}</a> : name}
+        {source === 'openfoodfacts' ? <>, <a className="underline" href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>
+          {' och '}<a className="underline" href="https://opendatacommons.org/licenses/dbcl/1-0/">DbCL 1.0</a>
+          {image && food.image_url && <>, bild <a className="underline" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></>}
+        </> : source === 'livsmedelsverket' ? <>, <a className="underline" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+          {food.source_version ? ', version ' + food.source_version : ', version saknas'}</> : license && ', ' + license}
+      </p>;
+    })}
+  </div>;
+}
+
 interface FoodAddSheetProps {
   food: LogFood;
   context: LogContext;
@@ -208,6 +255,7 @@ export function FoodAddSheet({ food, context, favorites, onClose, onAdded }: Foo
             )}
           </div>
           {food.brand && <p className="text-sm text-muted-foreground">{food.brand}</p>}
+          <FoodOrigins key={food.id} food={food} />
           {food.package_size && <p className="text-xs text-muted-foreground">{food.package_size}</p>}
         </div>
 
