@@ -23,8 +23,9 @@ export default function AlarmRuntime() {
     if (pathname + search !== url) navigate(url, { replace: true });
   }, [state?.active, pathname, search, navigate]);
 
-  // Viktio's ring screen owns the sound. A mission alarm keeps a system alarm armed two minutes ahead,
-  // so leaving the app before the mission is done makes it ring again. Ending the ring silences everything.
+  // Viktio's ring screen owns the sound. For a mission alarm a system alarm stays armed one minute after the
+  // latest activity in the app (touch, key or movement). Lying still, locking the phone or muting the media
+  // volume lets the system alarm ring again at alarm volume. Ending the ring silences everything.
   const active = state?.active;
   const activeKey = active ? `${active.id}:${active.version}:${active.at}` : '';
   useEffect(() => {
@@ -33,11 +34,27 @@ export default function AlarmRuntime() {
       void finishNativeAlarm();
       return;
     }
-    const arm = () => { void armAlarmRepeat(active.alarm, Date.now() + 2 * MINUTE); };
+    let armedAt = 0;
+    const arm = () => {
+      const now = Date.now();
+      if (now - armedAt < 10_000) return;
+      armedAt = now;
+      void armAlarmRepeat(active.alarm, now + MINUTE);
+    };
+    const onMotion = (event: DeviceMotionEvent) => {
+      const a = event.acceleration ?? event.accelerationIncludingGravity;
+      if (!a) return;
+      const force = Math.hypot(a.x ?? 0, a.y ?? 0, a.z ?? 0);
+      // Without gravity, small numbers are noise; with gravity, a still phone reads about 9.8.
+      if (event.acceleration ? force > 2.5 : Math.abs(force - 9.81) > 3) arm();
+    };
     arm();
-    const timer = window.setInterval(arm, MINUTE);
+    const events = ['pointerdown', 'keydown', 'touchstart'] as const;
+    for (const name of events) document.addEventListener(name, arm, { passive: true });
+    window.addEventListener('devicemotion', onMotion);
     return () => {
-      window.clearInterval(timer);
+      for (const name of events) document.removeEventListener(name, arm);
+      window.removeEventListener('devicemotion', onMotion);
       void finishNativeAlarm();
     };
   }, [activeKey]); // eslint-disable-line react-hooks/exhaustive-deps -- re-arm per occurrence, not per state reload

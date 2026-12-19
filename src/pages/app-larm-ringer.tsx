@@ -62,10 +62,12 @@ function Ringing({ alarm, active, onStop }: {
   const actionPending = useRef(false);
 
   const output = alarmOutput(alarm);
+  // When the system alarm already rang before Viktio opened, its volume increase is done: continue at full volume.
+  const alreadyRinging = Date.now() - active.at > 15_000;
   useEffect(() => {
     if (output === 'vibration') return;
-    return startAlarmSound(alarm, true, setPlaying);
-  }, [alarm, attempt, output]);
+    return startAlarmSound(alreadyRinging ? { ...alarm, rampSec: 0 } : alarm, true, setPlaying);
+  }, [alarm, attempt, output]); // eslint-disable-line react-hooks/exhaustive-deps -- decided once per ring
 
   useEffect(() => {
     const stopVibration = output === 'sound' ? () => {} : vibrateAlarm();
