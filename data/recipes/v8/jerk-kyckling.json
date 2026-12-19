@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "slug": "jerk-kyckling",
+  "name": "Jerk-inspirerad kyckling med ananassalsa",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 40,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Kryddnejlika torkad malen",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ananas",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Mixa hälften av chilin med skalad ingefära, vitlök, kanel, nejlika, halva limejuicen, soja, honung och olja till en kryddpasta.",
+      "Gnid in kycklingen med pastan och marinera övertäckt i kyl i 30 minuter. Sätt ugnen på 220 °C.",
+      "Lägg kycklingen i en ugnsform och stek mitt i ugnen i 20–25 minuter tills ytan är mörkt brynt och innertemperaturen 72 °C.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Tärna ananasen utan skal och stock. Finhacka rödlök och resterande chili. Vänd ihop med ananas och resten av limejuicen. Skiva kycklingen och servera med ris och salsa."
+    ]
+  },
+  "lighter": null
+}

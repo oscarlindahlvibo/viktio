@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "slug": "laxrullar-pepparrot",
+  "name": "Laxrullar med pepparrot och dill",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 45,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Lax kallrökt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "tunna skivor"
+      },
+      {
+        "name": "Färskost cream cheese fett 27%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Pepparrot",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skala och finriv pepparroten. Finhacka dillen och blanda med färskosten, pepparroten och citronjuicen till en jämn kräm.",
+      "Lägg ut laxskivorna lite omlott på bakplåtspapper i två rektanglar på ungefär 15 × 25 cm. Se till att det inte finns några hål.",
+      "Bred krämen i ett tunt lager över laxen men lämna en centimeter fri längs ena långsidan. Rulla tätt från motsatt långsida med hjälp av papperet utan att rulla in det.",
+      "Linda papperet runt rullarna och kyl i 30 minuter. Ta av papperet och skär varje rulle i tio bitar med en vass kniv. Lägg med snittytan uppåt."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 45,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Lax kallrökt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "tunna skivor"
+      },
+      {
+        "name": "Färskost cream cheese extra light fett 5%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Pepparrot",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skala och finriv pepparroten. Finhacka dillen och blanda med färskosten, pepparroten och citronjuicen till en jämn kräm.",
+      "Lägg ut laxskivorna lite omlott på bakplåtspapper i två rektanglar på ungefär 15 × 25 cm. Se till att det inte finns några hål.",
+      "Bred krämen i ett tunt lager över laxen men lämna en centimeter fri längs ena långsidan. Rulla tätt från motsatt långsida med hjälp av papperet utan att rulla in det.",
+      "Linda papperet runt rullarna och kyl i 30 minuter. Ta av papperet och skär varje rulle i tio bitar med en vass kniv. Lägg med snittytan uppåt."
+    ],
+    "summary": "En lättare färskost med 5 % fett bär smaken av dill och pepparrot."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "matvete-paron",
+  "name": "Matvetesallad med päron och blåmögelost",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 4,
+    "ingredients": [
+      {
+        "name": "Matvete kokt m. salt",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700,
+        "note": "färdigkokt"
+      },
+      {
+        "name": "Päron",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Valnötter",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Rosta valnötterna i en torr panna på medelvärme i 3–4 minuter tills de doftar. Låt svalna och bryt i bitar.",
+      "Vispa ihop citronsaft, olja och honung i en stor skål. Kärna ur päronen, skiva tunt och vänd genast i dressingen.",
+      "Luckra upp det kalla färdigkokta matvetet med en gaffel så att kornen separeras. Vänd ner bland päronen tillsammans med rucolan.",
+      "Fördela på tallrikar. Bryt osten i små bitar över salladen och avsluta med nötterna."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "tabbouleh",
+  "name": "Tabbouleh med mynta och mycket persilja",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Bulgur",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "finkornig"
+      },
+      {
+        "name": "Vatten",
+        "amount": 260,
+        "unit": "g",
+        "weight_g": 260
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Mynta",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Tomat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Olivolja",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Koka upp vattnet och häll över bulgurn. Täck och låt svälla i 15 minuter tills mjuk. Häll av överflödig vätska och bred ut på ett fat för att svalna.",
+      "Skölj örterna och torka dem väl i en ren kökshandduk. Ta bort grova stjälkar och finhacka bladen med vass kniv.",
+      "Tärna tomaterna smått och finhacka den skalade löken. Rör ihop i en skål med citron, olja och salt.",
+      "Luckra upp bulgurn med gaffel och vänd ner i tomaterna. Blanda sist i örterna och låt stå i 5 minuter före servering."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "slug": "moqueca",
+  "name": "Moqueca med torsk, paprika och kokos",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skär fisken i 4 cm stora bitar. Blanda med lime, pressad vitlök och salt och låt stå i kylen i 15 minuter.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skala löken och skär den och paprikan i strimlor. Tärna tomaterna. Fräs lök och paprika i oljan i en vid gryta på medelvärme i 5 minuter.",
+      "Tillsätt tomat och kokosmjölk. Sjud utan lock i 10 minuter tills paprikan är mjuk. Lägg ner fisk och marinad.",
+      "Sjud försiktigt under lock i 5–8 minuter tills fisken delar sig i skivor och når 63 °C. Servera med ris."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kokosmjölk fett ca 6%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Olivolja",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skär fisken i 4 cm stora bitar. Blanda med lime, pressad vitlök och salt och låt stå i kylen i 15 minuter.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skala löken och skär den och paprikan i strimlor. Tärna tomaterna. Fräs lök och paprika i oljan i en vid gryta på medelvärme i 5 minuter.",
+      "Tillsätt tomat och kokosmjölk. Sjud utan lock i 10 minuter tills paprikan är mjuk. Lägg ner fisk och marinad.",
+      "Sjud försiktigt under lock i 5–8 minuter tills fisken delar sig i skivor och når 63 °C. Servera med ris."
+    ],
+    "summary": "Lätt kokosmjölk ersätter den fetare sorten och grönsakerna fräses i mindre olja."
+  }
+}

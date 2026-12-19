@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "surkal-apple",
+  "name": "Ljummen surkål med äpple och vita bönor",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Surkål konserv. m. lag",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Valnötter",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      }
+    ],
+    "steps": [
+      "Grovhacka valnötterna och rosta i torr panna på medelvärme i 3 minuter tills de doftar. Lägg åt sidan.",
+      "Skala och skiva löken. Kärna ur äpplena och skär i tunna klyftor. Fräs löken i oljan i 4 minuter på medelvärme tills mjuk.",
+      "Vänd ner äpple, bönor och surkål med lag. Låt sjuda utan lock i 5 minuter tills allt är varmt men äpplena har lite motstånd kvar.",
+      "Rör ner senapen och strö över nötterna och finhackad persilja. Servera ljummen."
+    ]
+  },
+  "lighter": null
+}

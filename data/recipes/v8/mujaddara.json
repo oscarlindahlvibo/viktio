@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "mujaddara",
+  "name": "Mujaddara med mörkstekt lök och yoghurt",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 260,
+        "unit": "g",
+        "weight_g": 260
+      },
+      {
+        "name": "Gröna linser konserv. u. lag",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480,
+        "note": "avrunna"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Olivolja",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Skala löken och skiva i tunna halvmånar. Hetta upp oljan i en bred stekpanna. Stek löken med 2 g salt på medelvärme i 25–30 minuter. Rör ofta och sänk värmen om kanterna svartnar.",
+      "Skölj under tiden riset i en sil tills vattnet är klart. Stöt spiskummin i mortel och rosta i en torr kastrull på medelvärme i 30 sekunder tills det doftar.",
+      "Rör ner ris, vatten och resten av saltet. Koka upp och sänk till lägsta värme. Sjud under tätt lock i 12 minuter tills vattnet sugits upp.",
+      "Vänd ner linserna och hälften av den mjuka, mörkbruna löken med stekoljan. Värm på låg värme i 4 minuter. Ta av från plattan och låt vila under lock i 5 minuter.",
+      "Luckra upp riset med en gaffel. Toppa med resten av löken och servera med sval yoghurt."
+    ]
+  },
+  "lighter": null
+}

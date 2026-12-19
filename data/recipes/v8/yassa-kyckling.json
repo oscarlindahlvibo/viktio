@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "slug": "yassa-kyckling",
+  "name": "Yassakyckling med citronlök och oliver",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 40,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "ätlig del"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      }
+    ],
+    "steps": [
+      "Skiva löken tunt och blanda med citron, senap, pressad vitlök, salt och peppar. Vänd ner cirka 1,2 kg kycklingben med ben och marinera i kylen i 30 minuter.",
+      "Lyft upp kycklingen och skrapa av löken. Bryn benen runt om i oljan i en gryta på medelhög värme i 8 minuter. Lägg åt sidan.",
+      "Stek löken med marinaden i grytan i 12–15 minuter tills vätskan kokat in och löken blivit gyllene. Rör ofta.",
+      "Lägg tillbaka kycklingen med 250 g vatten och oliver. Koka upp och sjud under lock i 30–35 minuter tills köttet når minst 75 °C intill benet.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Fördela riset på tallrikar. Lägg på kycklingen och skeda över rikligt med lök, oliver och sky."
+    ]
+  },
+  "lighter": null
+}

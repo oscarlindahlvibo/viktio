@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "zucchini-pesto",
+  "name": "Zucchinispaghetti med pesto och mozzarella",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Squash",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Pesto hemlagad",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140,
+        "note": "färdig grön pesto"
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "avrunnen"
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "små tomater"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär bort ändarna på zucchinin. Gör långa trådar med grönsakssvarv eller hyvla breda band med potatisskalare och skär banden i tunna remsor. Lämna den mjuka kärnan.",
+      "Halvera tomaterna och riv mozzarellan i mindre bitar. Låt osten rinna av på hushållspapper.",
+      "Värm oljan i en vid stekpanna på hög värme. Fräs zucchinitrådarna i två omgångar i 1–2 minuter vardera tills de är böjliga men fortfarande spänstiga.",
+      "Låt trådarna rinna av en kort stund i durkslag. Vänd ihop med peston och tomaterna i en stor skål. Toppa med mozzarella och peppar."
+    ]
+  },
+  "lighter": null
+}

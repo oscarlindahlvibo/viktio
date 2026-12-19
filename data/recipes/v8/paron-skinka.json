@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "paron-skinka",
+  "name": "Päronklyftor med lufttorkad skinka och parmesan",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Päron",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Gris skinka lufttorkad italiensk",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "tolv tunna skivor"
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skölj päronen och skär i tolv stora klyftor totalt. Skär bort kärnhusen och pensla snittytorna med hälften av citronjuicen.",
+      "Lossa skinkskivorna försiktigt från varandra. Vira en skiva diagonalt runt varje päronklyfta så att ändarna på päronet syns.",
+      "Vispa ihop resten av citronen med olja och peppar i en skål. Vänd ner rucolan så att bladen täcks lätt.",
+      "Fördela rucolan på fyra tallrikar. Lägg tre klyftor ovanpå varje portion och hyvla tunna flagor parmesan över."
+    ]
+  },
+  "lighter": null
+}

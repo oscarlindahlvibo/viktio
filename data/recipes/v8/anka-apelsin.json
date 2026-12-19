@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "slug": "anka-apelsin",
+  "name": "Ankbröst med apelsinglaze och rödkål",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Anka bröst rå",
+        "amount": 720,
+        "unit": "g",
+        "weight_g": 720,
+        "note": "med skinn"
+      },
+      {
+        "name": "Apelsin",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Rödkål",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Honung",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 150 °C. Strimla kålen tunt. Skär ut hinnfria klyftor ur hälften av apelsinerna och pressa resten.",
+      "Skär ett rutmönster genom ankans skinn utan att skära i köttet. Gnid in med peppar och 3 g salt. Lägg med skinnet nedåt i en kall ugnstålig panna.",
+      "Ställ på medelvärme och stek 8–10 minuter tills skinnet är gyllenbrunt. Vänd och stek 1 minut. Häll försiktigt av fettet i en värmetålig skål.",
+      "Stek klart mitt i ugnen med skinnet uppåt i cirka 15–25 minuter tills temperaturen i tjockaste delen är 74 °C. Låt vila 5 minuter.",
+      "Fräs under tiden kålen i en matsked ankfett i en gryta i 3 minuter. Tillsätt vinäger, resten av saltet och halva juicen. Sjud under lock 15 minuter tills kålen mjuknat.",
+      "Koka resterande juice med honungen i en liten kastrull i 5–8 minuter tills vätskan blir sirapslik. Värm klyftorna i glazen i en minut. Skiva ankan och servera med kål, klyftor och glaze."
+    ]
+  },
+  "lighter": null
+}

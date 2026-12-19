@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "slug": "krafttoast",
+  "name": "Kräfttoast med dill och stenbitsrom",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "fyra skivor"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "avrunna"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Låt kräftstjärtarna rinna av i en sil och badda torra med hushållspapper så att röran håller ihop.",
+      "Spara fyra små dillkvistar och finhacka resten. Rör ihop majonnäs, citronsaft och hackad dill. Vänd ner kräftorna.",
+      "Smält smöret i en stekpanna på medelvärme. Stek brödskivorna 1–2 minuter på varje sida tills de är gyllene och frasiga.",
+      "Låt brödet svalna en minut på galler. Fördela kräftröran ovanpå och toppa varje toast med rom och en dillkvist precis före servering."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "fyra skivor"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "avrunna"
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Låt kräftstjärtarna rinna av i en sil och badda torra med hushållspapper så att röran håller ihop.",
+      "Spara fyra små dillkvistar och finhacka resten. Rör ihop majonnäs, citronsaft och hackad dill. Vänd ner kräftorna.",
+      "Smält smöret i en stekpanna på medelvärme. Stek brödskivorna 1–2 minuter på varje sida tills de är gyllene och frasiga.",
+      "Låt brödet svalna en minut på galler. Fördela kräftröran ovanpå och toppa varje toast med rom och en dillkvist precis före servering."
+    ],
+    "summary": "Lättmajonnäs binder kräftröran och brödet steks i mindre smör."
+  }
+}

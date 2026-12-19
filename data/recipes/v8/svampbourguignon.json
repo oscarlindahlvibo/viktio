@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "slug": "svampbourguignon",
+  "name": "Svamp bourguignon med potatispuré",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "små champinjoner"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "små lökar"
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Borsta svampen och dela stora exemplar. Skala smålökarna och låt dem vara hela. Skär morötterna i tjocka slantar och hacka vitlöken.",
+      "Stek svampen i två omgångar i totalt 25 g smör på medelhög värme i 6 minuter per omgång tills vätskan försvunnit och svampen brynts. Lägg åt sidan.",
+      "Fräs lök och morötter i samma gryta i 5 minuter. Rör ner vitlök, tomatpuré och mjöl. Fräs i 1 minut. Häll i vinet lite i taget under omrörning.",
+      "Tillsätt vatten, soja, peppar och svamp. Sjud med locket på glänt i 25 minuter tills löken är mjuk och såsen fyllig.",
+      "Skala och dela under tiden potatisen i mindre bitar. Koka i vatten i 15–20 minuter tills mjuk. Häll av och pressa genom potatispress.",
+      "Värm mjölken med resten av smöret tills det smält. Rör ner i potatisen med saltet och servera till svampgrytan."
+    ]
+  },
+  "lighter": null
+}

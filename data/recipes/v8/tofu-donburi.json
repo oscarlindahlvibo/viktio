@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "tofu-donburi",
+  "name": "Donburi med glaserad tofu och broccoli",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Tofu naturell",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "fast"
+      },
+      {
+        "name": "Broccoli",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 260,
+        "unit": "g",
+        "weight_g": 260
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Honung",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skölj riset i kallt vatten i en sil. Koka upp med det uppmätta vattnet. Sjud på lägsta värme under lock i 12–15 minuter tills vattnet sugits upp. Ta av från värmen och låt vila i 5 minuter.",
+      "Torka tofun med hushållspapper och skär i 2 cm stora kuber. Dela broccolin i små buketter och skiva den skalade stammen.",
+      "Koka broccolin i vatten i 3 minuter tills den är klargrön med lite tuggmotstånd. Låt rinna av i durkslag.",
+      "Stek tofun i oljan på medelhög värme i en stor panna i 8–10 minuter. Vänd när undersidan är gyllene så att flera sidor blir frasiga.",
+      "Rör ihop pressad vitlök, soja och honung. Häll över tofun, vänd ner broccolin och låt bubbla 1–2 minuter tills såsen fäster. Lägg ovanpå riset i skålar och strö över sesam."
+    ]
+  },
+  "lighter": null
+}

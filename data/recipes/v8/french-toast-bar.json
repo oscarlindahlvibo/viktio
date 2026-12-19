@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "slug": "french-toast-bar",
+  "name": "French toast med mascarpone och bär",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165,
+        "note": "tre ägg"
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Mascarpone",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Hallon",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "färska"
+      },
+      {
+        "name": "Blåbär",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Honung",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Vispa ägg, mjölk och kanel i en vid form tills äggvitan blandats ordentligt med mjölken.",
+      "Rör mascarponen mjuk med honungen. Skölj bären försiktigt och låt rinna av.",
+      "Vänd brödskivorna i äggblandningen cirka 10 sekunder per sida. Lyft försiktigt så att brödet håller ihop.",
+      "Stek i smöret i omgångar på medelvärme i 2–3 minuter per sida tills ytan är gyllene och äggsmeten stelnat i mitten. Servera två skivor per person med bär och mascarpone."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165,
+        "note": "tre ägg"
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Hallon",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "färska"
+      },
+      {
+        "name": "Blåbär",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Honung",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Vispa ägg, mjölk och kanel i en vid form tills äggvitan blandats ordentligt med mjölken.",
+      "Rör kvargen slät med honungen. Skölj bären försiktigt och låt rinna av.",
+      "Vänd brödskivorna i äggblandningen cirka 10 sekunder per sida. Lyft försiktigt så att brödet håller ihop.",
+      "Stek i smöret i omgångar på medelvärme i 2–3 minuter per sida tills ytan är gyllene och äggsmeten stelnat i mitten. Servera två skivor per person med bär och kvarg."
+    ],
+    "summary": "Naturell kvarg med honung ersätter mascarponen och brödet doppas i en smet med lättmjölk."
+  }
+}

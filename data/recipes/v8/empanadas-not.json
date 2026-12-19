@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "slug": "empanadas-not",
+  "name": "Empanadas med nötfärs och oliver",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 50,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vatten",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Nyp ihop nästan allt mjöl, 3 g salt och kallt tärnat smör. Tillsätt kallt vatten lite i taget och arbeta snabbt ihop till en smidig deg. Spara lite mjöl till utbakningen. Täck och kyl i 30 minuter.",
+      "Hacka gul lök och oliver. Mjukstek löken i oljan på medelvärme i 4 minuter. Höj värmen och bryn färsen under omrörning i 6 minuter tills genomstekt.",
+      "Stöt spiskummin och blanda i med oliver, tomatpuré och resten av saltet. Fräs i 2 minuter. Bred ut på ett fat och låt svalna. Sätt ugnen på 210 °C.",
+      "Dela degen i åtta bollar och kavla ut varje till en rundel på 16 cm. Lägg fyllning på ena halvan med 2 cm fri kant. Fukta kanten med vatten, vik ihop och tryck till med gaffel.",
+      "Lägg på plåt med bakplåtspapper och pensla med uppvispat ägg. Grädda mitt i ugnen i 20–23 minuter tills gyllenbruna.",
+      "Finhacka tomater och rödlök. Vänd ihop med limejuice och servera salsan till de varma pirogerna."
+    ]
+  },
+  "lighter": null
+}

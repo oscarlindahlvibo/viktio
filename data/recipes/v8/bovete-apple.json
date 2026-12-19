@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "slug": "bovete-apple",
+  "name": "Bovetegröt med kaneläpple och mandel",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Bovete hela el. krossade korn",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "hela korn"
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Lägg bovetet i en finmaskig sil. Häll över en liter kokande vatten och skölj sedan med kallt vatten. Låt rinna av.",
+      "Koka upp kornen med det uppmätta vattnet och saltet. Sjud på låg värme i 10 minuter under lock.",
+      "Rör ner mjölken och sjud utan lock i 12–15 minuter tills kornen är mjuka och gröten krämig. Rör ofta längs botten.",
+      "Kärna ur äpplena och skär i små tärningar med skalet kvar. Stek i smör på medelvärme i 5 minuter tills de fått färg och mjuknat. Rör ner kanelen.",
+      "Grovhacka mandeln. Fördela gröten i skålar och toppa med varma äpplen och mandel."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Bovete hela el. krossade korn",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "hela korn"
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Lägg bovetet i en finmaskig sil. Häll över en liter kokande vatten och skölj sedan med kallt vatten. Låt rinna av.",
+      "Koka upp kornen med det uppmätta vattnet och saltet. Sjud på låg värme i 10 minuter under lock.",
+      "Rör ner mjölken och sjud utan lock i 12–15 minuter tills kornen är mjuka och gröten krämig. Rör ofta längs botten.",
+      "Kärna ur äpplena och skär i små tärningar med skalet kvar. Stek i smör på medelvärme i 5 minuter tills de fått färg och mjuknat. Rör ner kanelen.",
+      "Grovhacka mandeln. Fördela gröten i skålar och toppa med varma äpplen och mandel."
+    ],
+    "summary": "Gröten kokas med lättmjölk. Äpplena steks i mindre smör och toppas med lite mindre mandel."
+  }
+}

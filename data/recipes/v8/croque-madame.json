@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "slug": "croque-madame",
+  "name": "Croque madame med béchamel och stekt ägg",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "fyra ägg"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Riv osten. Smält 25 g smör i en kastrull på medelvärme. Vispa ner mjölet och fräs i 1 minut utan att det blir brunt.",
+      "Vispa ner mjölken lite i taget. Sjud i 5 minuter under ständig omrörning tills såsen är slät och tjock. Krydda med salt och peppar.",
+      "Bred senap på fyra brödskivor. Lägg på skinka och halva osten. Täck med resterande bröd och lägg på en plåt med bakplåtspapper.",
+      "Bred béchamelsåsen på ovansidan och strö på resten av osten. Gratinera i övre delen av ugnen i 10–12 minuter tills ytan är gyllene.",
+      "Smält resterande smör i en panna på medelvärme. Knäck i äggen och stek 3–4 minuter tills vitorna stelnat. Lägg ett ägg på varje varm smörgås."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "fyra ägg"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Riv osten. Smält 15 g smör i en kastrull på medelvärme. Vispa ner mjölet och fräs i 1 minut utan att det blir brunt.",
+      "Vispa ner mjölken lite i taget. Sjud i 5 minuter under ständig omrörning tills såsen är slät och tjock. Krydda med salt och peppar.",
+      "Bred senap på fyra brödskivor. Lägg på skinka och halva osten. Täck med resterande bröd och lägg på en plåt med bakplåtspapper.",
+      "Bred béchamelsåsen på ovansidan och strö på resten av osten. Gratinera i övre delen av ugnen i 10–12 minuter tills ytan är gyllene.",
+      "Smält resterande smör i en panna på medelvärme. Knäck i äggen och stek 3–4 minuter tills vitorna stelnat. Lägg ett ägg på varje varm smörgås."
+    ],
+    "summary": "Béchamelsåsen görs med lättmjölk och mindre smör. En mindre mängd mager ost används i och på smörgåsen."
+  }
+}

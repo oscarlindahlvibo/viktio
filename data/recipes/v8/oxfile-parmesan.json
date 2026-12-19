@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "oxfile-parmesan",
+  "name": "Oxfilé med parmesan, rucola och klyftpotatis",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640,
+        "note": "mittbit"
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Skrubba potatisen och skär i 2 cm tjocka klyftor. Blanda med 20 g olja och hälften av saltet på en plåt.",
+      "Sprid ut klyftorna med snittytan nedåt. Rosta mitt i ugnen 30–35 minuter. Vänd efter halva tiden och kontrollera att mitten är mjuk med en gaffel.",
+      "Skär köttet tvärs över fibrerna i åtta lika tjocka skivor. Torka av dem, salta med resten av saltet och peppra.",
+      "Hetta upp 5 g olja i en stor panna på hög värme. Bryn köttet i 2 minuter per sida. Sänk till medelvärme och stek tills en termometer från sidan visar 58 °C i mitten för rosa kött.",
+      "Låt köttet vila på en tallrik i 5 minuter. Vänd rucolan i citron och resterande olja. Lägg upp med potatis och kött och hyvla parmesanen över."
+    ]
+  },
+  "lighter": null
+}

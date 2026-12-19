@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "slug": "vitello-tonnato",
+  "name": "Vitello tonnato med gröna oliver",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 75,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kalv innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "hel bit"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40,
+        "note": "finhackade"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 150 °C. Torka kalvköttet, salta och peppra. Bryn runt om i het olja i en ugnstålig panna i 4 minuter.",
+      "Stek mitt i ugnen i 30–45 minuter tills en termometer visar 63 °C i mitten. Låt vila 10 minuter. Skär i tunna skivor och kyl på ett övertäckt fat i 1 timme.",
+      "Låt tonfisken rinna av. Mixa med majonnäs, citronsaft och hälften av de hackade oliverna till en slät sås. Späd med en sked kallt vatten om såsen är för tjock för att ringla.",
+      "Lägg de kalla skivorna omlott på tallrikar. Skeda såsen över mitten och strö på resterande oliver och hackad persilja."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 75,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kalv innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "hel bit"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40,
+        "note": "finhackade"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 150 °C. Torka kalvköttet, salta och peppra. Bryn runt om i het olja i en ugnstålig panna i 4 minuter.",
+      "Stek mitt i ugnen i 30–45 minuter tills en termometer visar 63 °C i mitten. Låt vila 10 minuter. Skär i tunna skivor och kyl på ett övertäckt fat i 1 timme.",
+      "Låt tonfisken rinna av. Mixa med majonnäs, citronsaft och hälften av de hackade oliverna till en slät sås. Späd med en sked kallt vatten om såsen är för tjock för att ringla.",
+      "Lägg de kalla skivorna omlott på tallrikar. Skeda såsen över mitten och strö på resterande oliver och hackad persilja."
+    ],
+    "summary": "Lättmajonnäs ersätter den vanliga majonnäsen i den kalla tonfisksåsen."
+  }
+}

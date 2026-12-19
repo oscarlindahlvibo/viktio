@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "linsbolognese",
+  "name": "Linsbolognese med fullkornsspaghetti",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Pasta fullkorn okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "spaghetti"
+      },
+      {
+        "name": "Gröna linser konserv. u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Morot",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Stjälkselleri",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Skala lök och morötter. Finhacka lök, selleri och vitlök och riv morötterna grovt.",
+      "Fräs hacket och morötterna i oljan i en gryta på medelvärme i 7 minuter tills mjukt. Rör ner tomatpuré och låt steka i 1 minut.",
+      "Tillsätt tomater, 4 g salt och avrunna linser. Låt småkoka utan lock i 20 minuter. Mosa en del av linserna mot grytans kant så att såsen blir fyllig.",
+      "Koka upp 3 liter vatten med resten av saltet. Koka spaghettin enligt paketet i cirka 10 minuter tills den har lätt tuggmotstånd. Häll av och servera med såsen och rivna basilikablad."
+    ]
+  },
+  "lighter": null
+}

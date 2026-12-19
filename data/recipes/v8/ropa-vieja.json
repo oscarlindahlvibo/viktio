@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "ropa-vieja",
+  "name": "Ropa vieja med långkokt högrev",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 160,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vatten",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Dela köttet i fyra stora bitar. Bryn runt om i oljan i en het gryta i 6 minuter. Skala och skiva lök och vitlök och stöt spiskummin i mortel.",
+      "Fräs lök, vitlök och spiskummin med köttet på medelvärme i 4 minuter. Tillsätt tomater, salt och 400 g vatten.",
+      "Koka upp och sjud under lock i 2–2,5 timmar tills köttet lätt kan dras isär med gafflar. Vänd då och då och späd med vatten om grytan kokar torr.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Lyft upp köttet och dra isär längs fibrerna med två gafflar. Kärna ur och strimla paprikan. Sjud den i såsen utan lock i 10 minuter tills mjuk.",
+      "Vänd tillbaka köttet i såsen och värm i 3 minuter. Servera med riset."
+    ]
+  },
+  "lighter": null
+}

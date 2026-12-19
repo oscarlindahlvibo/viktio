@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "quinoa-mango",
+  "name": "Quinoaskål med mango och edamame",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Mjölmålla quinoa okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Sojabönor färska förvällda u. skal",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mango",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Pumpafrö",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skölj quinoan i en finmaskig sil. Koka upp med 480 g vatten och sjud under lock på svag värme i 15 minuter tills kornen är mjuka och de vita groddarna syns. Låt vila under lock i 5 minuter.",
+      "Koka de skalade sojabönorna enligt förpackningen, vanligen 3–5 minuter i kokande vatten tills genomheta. Häll av och kyl i kallt vatten.",
+      "Skala mangon och skär loss fruktköttet från kärnan. Tärna mango, gurka och urgröpt avokado. Vispa ihop lime, soja och olja.",
+      "Rosta pumpafröna i torr panna på medelvärme i 2–3 minuter tills de börjar knäppa. Häll upp på ett fat.",
+      "Fördela quinoa i skålar och lägg bönor, mango, avokado och gurka i grupper ovanpå. Skeda över dressingen och avsluta med fröna."
+    ]
+  },
+  "lighter": null
+}

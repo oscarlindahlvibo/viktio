@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "chiabowl-mango",
+  "name": "Chiafrukost med mango, kvarg och kokos",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 190,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Chiafrö",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Mango",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Pumpafrö",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Vispa ihop mjölk och kvarg i en skål. Rör ner chiafröna lite i taget så att de sprids jämnt.",
+      "Låt stå i 10 minuter och rör om igen ända ner i botten. Täck över och ställ i kyl i minst 3 timmar tills blandningen är tjock.",
+      "Skala mangon och skär loss fruktköttet utmed kärnan. Tärna en tredjedel och mixa resten till slät puré.",
+      "Fördela chiablandningen i fyra skålar. Bred mangopurén ovanpå och toppa med mangotärningar, kokos och pumpafrön."
+    ]
+  },
+  "lighter": null
+}

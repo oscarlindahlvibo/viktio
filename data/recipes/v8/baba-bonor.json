@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "baba-bonor",
+  "name": "Vit bönkräm med rostad paprika",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Olivolja",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Dela paprikorna och ta bort frön och vita hinnor. Lägg med skalet uppåt på en plåt och rosta i 20–25 minuter tills skalet bubblar och mörknar.",
+      "Lägg paprikorna i en skål och täck med en tallrik i 10 minuter. Dra av skalen och skär fruktköttet i remsor.",
+      "Mixa bönor, pressad vitlök, citron, salt och 35 g olja till en slät kräm. Tillsätt någon sked vatten om krämen är för fast.",
+      "Skär bröden i klyftor och rosta i samma ugn i 3–4 minuter tills de får färg. Bred ut bönkrämen på tallrikar, toppa med paprikan och resten av oljan och servera med brödet."
+    ]
+  },
+  "lighter": null
+}

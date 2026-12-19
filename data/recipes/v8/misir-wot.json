@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "slug": "misir-wot",
+  "name": "Misir wot med tunnbröd och tomatsallad",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Linser torkade",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "röda linser"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vatten",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Skala och finhacka gul lök och vitlök. Riv ingefäran, finhacka chilin och stöt spiskummin. Skölj linserna.",
+      "Stek den gula löken i oljan på medellåg värme i 10 minuter tills mjuk och gyllene. Tillsätt vitlök, ingefära, chili, kryddor och tomatpuré. Fräs i 2 minuter.",
+      "Rör ner linser, vatten och salt. Koka upp och sjud på låg värme i 20–25 minuter tills linserna kokat sönder till en tjock röra. Rör ofta mot slutet.",
+      "Tärna tomaterna, skiva rödlöken tunt och blanda med citronjuice. Värm tunnbröden i torr panna 15 sekunder per sida. Rulla ihop och servera med linser och sallad."
+    ]
+  },
+  "lighter": null
+}

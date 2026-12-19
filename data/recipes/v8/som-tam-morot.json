@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "som-tam-morot",
+  "name": "Som tam på morot med jordnötter",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Haricots verts",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "gröna bönor"
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "små tomater"
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Fisksås",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Koka bönorna i vatten i 8–10 minuter tills de är mjuka. Häll av, kyl i kallt vatten och skär i korta bitar.",
+      "Skala morötterna och skär i tunna strimlor eller riv grovt. Halvera tomaterna och grovhacka nötterna.",
+      "Stöt skalad vitlök och chili till en pasta i mortel. Rör ner lime, fisksås och honung tills honungen lösts upp.",
+      "Blanda morötter, bönor och tomater med dressingen. Tryck lätt med en träsked så att tomaterna släpper lite saft. Toppa med jordnötter."
+    ]
+  },
+  "lighter": null
+}

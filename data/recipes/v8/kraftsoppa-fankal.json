@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "slug": "kraftsoppa-fankal",
+  "name": "Kräftsoppa med fänkål och dill",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "avrunna"
+      },
+      {
+        "name": "Fänkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär bort den hårda rotplattan från fänkålen. Skala morot och lök och skär alla grönsaker i små tärningar.",
+      "Fräs grönsakerna i smör på medelvärme i 6 minuter utan att de tar färg. Rör ner tomatpuré och låt fräsa 1 minut till.",
+      "Häll på vin och koka utan lock i 4 minuter. Tillsätt vatten, salt och peppar. Sjud under lock i 15 minuter tills moroten är helt mjuk.",
+      "Tillsätt grädde och en fjärdedel av kräftorna. Mixa försiktigt med stavmixer av värmen tills soppan är slät. Värm till strax under kokpunkten.",
+      "Vänd ner resterande kräftor och låt bli varma i 1–2 minuter utan att koka. Häll upp och toppa med hackad dill."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "avrunna"
+      },
+      {
+        "name": "Fänkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär bort den hårda rotplattan från fänkålen. Skala morot och lök och skär alla grönsaker i små tärningar.",
+      "Fräs grönsakerna i smör på medelvärme i 6 minuter utan att de tar färg. Rör ner tomatpuré och låt fräsa 1 minut till.",
+      "Häll på vin och koka utan lock i 4 minuter. Tillsätt vatten, salt och peppar. Sjud under lock i 15 minuter tills moroten är helt mjuk.",
+      "Tillsätt grädde och en fjärdedel av kräftorna. Mixa försiktigt med stavmixer av värmen tills soppan är slät. Värm till strax under kokpunkten.",
+      "Vänd ner resterande kräftor och låt bli varma i 1–2 minuter utan att koka. Häll upp och toppa med hackad dill."
+    ],
+    "summary": "Soppan får sin fyllighet av mixade grönsaker och matlagningsgrädde. Grönsakerna fräses i mindre smör."
+  }
+}

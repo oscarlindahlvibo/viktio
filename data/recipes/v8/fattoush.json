@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "fattoush",
+  "name": "Fattoush med rädisor och rostat tunnbröd",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 7,
+    "ingredients": [
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Tomat",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Gurka",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Rädisa",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C. Skär brödet i trekanter, pensla med 15 g olja och sprid ut på en plåt med bakplåtspapper.",
+      "Rosta mitt i ugnen i 5–7 minuter. Ta ut när kanterna är gyllene och låt svalna så att brödet blir sprött.",
+      "Skär tomater och gurka i grova tärningar. Skiva rädisor och skalad rödlök tunt. Riv sallaten och grovhacka persiljan.",
+      "Riv den skalade vitlöken i en stor skål. Vispa ihop med citron, salt och återstående olja. Blanda ner grönsaker och persilja.",
+      "Bryt några brödbitar över salladen strax före servering. Lägg de övriga längs kanten så att de håller sig knapriga."
+    ]
+  },
+  "lighter": null
+}

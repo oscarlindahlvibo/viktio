@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "mathavre-betor",
+  "name": "Mathavre med rödbetor och krispig grönkål",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Mathavre kokt m. salt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650,
+        "note": "färdigkokt"
+      },
+      {
+        "name": "Rödbeta kokt u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Grönkål",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Pumpafrö",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 220 °C. Skär de kokta rödbetorna i klyftor. Blanda med halva oljan och saltet och rosta mitt i ugnen i 20–25 minuter tills kanterna mörknar.",
+      "Repa grönkålen från de grova stjälkarna och riv i munsbitar. Massera in lite av oljan och lägg på plåten de sista 5 minuterna tills bladkanterna blir frasiga.",
+      "Värm den färdigkokta mathavren i en kastrull med två matskedar vatten på medelvärme i 4 minuter under omrörning tills den är het.",
+      "Rör ihop honung, citron och resten av oljan. Vänd ner i mathavren. Lägg på rödbetor och kål och toppa med smulad fetaost och pumpafrön."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "slug": "koshari",
+  "name": "Koshari med tomatsås och brynt lök",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "makaroner"
+      },
+      {
+        "name": "Gröna linser konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      }
+    ],
+    "steps": [
+      "Skala och skiva löken tunt. Stek i 35 g olja på medelvärme i 20–25 minuter tills mörkt gyllene. Rör ofta och lyft upp på hushållspapper.",
+      "Skölj riset. Koka upp med det uppmätta vattnet och 2 g salt. Sjud på låg värme under lock i 12 minuter tills vattnet sugits upp. Vänd ner avrunna linser och kikärter och värm under lock i 5 minuter.",
+      "Hacka vitlöken och stöt spiskummin. Fräs i resterande olja i en kastrull i 1 minut. Rör ner tomater, vinäger och 2 g salt. Sjud utan lock i 15 minuter till en tjock sås.",
+      "Koka upp 1,5 liter vatten med resten av saltet. Koka makaronerna enligt paketet, cirka 7 minuter, tills de är mjuka med lätt tuggmotstånd. Häll av.",
+      "Blanda makaronerna med ris och baljväxter. Skeda tomatsåsen över och toppa med löken."
+    ]
+  },
+  "lighter": null
+}

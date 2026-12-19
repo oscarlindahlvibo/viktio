@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "slug": "elote-sallad",
+  "name": "Elotesallad med rostad majs och lime",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Låt majsen rinna av och torka den noga med hushållspapper. Finhacka chili och persilja var för sig.",
+      "Hetta upp en vid panna. Stek majsen i två omgångar i oljan på hög värme i 5–6 minuter per omgång. Låt kornen ligga stilla mellan omrörningarna så att de får rostade fläckar.",
+      "Vispa ihop majonnäs, chili och limejuice i en skål. Låt majsen svalna i 3 minuter och vänd ner i dressingen.",
+      "Smula över fetaosten och strö över persiljan. Servera salladen ljummen."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Låt majsen rinna av och torka den noga med hushållspapper. Finhacka chili och persilja var för sig.",
+      "Hetta upp en vid panna. Stek majsen i två omgångar i oljan på hög värme i 5–6 minuter per omgång. Låt kornen ligga stilla mellan omrörningarna så att de får rostade fläckar.",
+      "Vispa ihop majonnäs, chili och limejuice i en skål. Låt majsen svalna i 3 minuter och vänd ner i dressingen.",
+      "Smula över fetaosten och strö över persiljan. Servera salladen ljummen."
+    ],
+    "summary": "Dressingen görs med lättmajonnäs och salladen toppas med lite mindre fetaost."
+  }
+}

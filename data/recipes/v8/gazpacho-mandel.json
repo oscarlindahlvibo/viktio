@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "gazpacho-mandel",
+  "name": "Gazpacho med rostad mandel",
+  "category": "soppa",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 75,
+    "cook_time_min": 4,
+    "ingredients": [
+      {
+        "name": "Tomat",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Gurka",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      }
+    ],
+    "steps": [
+      "Dela tomaterna och skär bort stjälkfästena. Kärna ur paprikan och skala vitlöken. Tärna gurkan och spara en näve till servering.",
+      "Riv brödet i en stor skål och häll på vattnet och vinägern. Låt stå i 5 minuter så att brödet mjuknar.",
+      "Mixa bröd och vätska med grönsaker och salt i omgångar till en slät soppa. Vispa ner 35 g olja och kyl under lock i minst 1 timme.",
+      "Grovhacka mandeln och rosta i torr panna på medelvärme i 3–4 minuter tills den doftar och fått färg. Låt svalna.",
+      "Rör om soppan och häll upp i skålar. Toppa med gurka, mandel och resterande olja."
+    ]
+  },
+  "lighter": null
+}

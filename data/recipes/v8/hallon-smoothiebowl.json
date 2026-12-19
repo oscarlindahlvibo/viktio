@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "hallon-smoothiebowl",
+  "name": "Smoothieskål med hallon, banan och chia",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Hallon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "färska"
+      },
+      {
+        "name": "Banan",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Chiafrö",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Skala bananerna och skiva en tredjedel till garnering. Bryt resten i mindre bitar.",
+      "Spara några hallon till toppen. Lägg bananbitar, resten av hallonen, mjölk och kvarg i en kannmixer. Mixa i 45 sekunder tills blandningen är slät.",
+      "Tillsätt hälften av havregrynen och mixa i 20 sekunder till. Låt stå i 3 minuter så att grynen hinner tjockna.",
+      "Häll upp i fyra skålar. Lägg bananskivorna längs ena kanten och strö resten av havregrynen och chiafröna bredvid. Toppa med de sparade hallonen."
+    ]
+  },
+  "lighter": null
+}

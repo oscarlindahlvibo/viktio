@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "tempeh-jordnot",
+  "name": "Tempeh med jordnötssås och quinoa",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Mjölmålla quinoa okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 560,
+        "unit": "g",
+        "weight_g": 560
+      },
+      {
+        "name": "Rödkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skölj quinoan i en finmaskig sil. Koka upp med 480 g vatten och sjud under lock på svag värme i 15 minuter tills kornen är mjuka och de vita groddarna syns. Låt vila under lock i 5 minuter.",
+      "Strimla rödkålen fint och krama med halva limejuicen i en skål i 1 minut tills den mjuknar.",
+      "Riv ingefäran och vispa ihop med jordnötssmör, soja och resten av limejuicen. Späd med resterande 80 g varmt vatten till en slät sås.",
+      "Skär tempehn i 1 cm tjocka skivor. Stek i olja på medelvärme i 4–5 minuter per sida tills gyllenbrun och genomvarm. Följ förpackningen om längre tillagning behövs.",
+      "Fördela quinoa, kål och tempeh i skålar. Ringla över den ljumma såsen."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "saganaki-feta",
+  "name": "Panerad fetaost med honung och sesam",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 8,
+    "ingredients": [
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "fyra tjocka skivor"
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Honung",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Torka av fetaosten försiktigt med hushållspapper. Häll mjöl och ströbröd på var sitt fat och vispa upp ägget i en djup tallrik.",
+      "Vänd ostskivorna i mjöl, sedan ägg och sist ströbröd. Tryck försiktigt så att även kanterna täcks.",
+      "Rosta sesamfröna i en torr panna på medelvärme i 2 minuter tills de fått lite färg. Häll över i en kopp.",
+      "Värm oljan i pannan på medelhög värme. Stek osten i 2–3 minuter per sida tills gyllenbrun och varm i mitten. Vänd med en bred stekspade.",
+      "Lägg direkt på tallrikar, ringla över honung och strö över sesamfröna."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "chimichurri-biff",
+  "name": "Ryggbiff med chimichurri och rostad paprika",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 720,
+        "unit": "g",
+        "weight_g": 720
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Olivolja",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Kärna ur paprikorna och skär i breda remsor. Vänd i 15 g olja och rosta på plåt mitt i ugnen i 20–25 minuter tills kanterna mörknar.",
+      "Finhacka persilja, vitlök och chili. Rör ihop med vinäger, 45 g olja och 2 g salt. Låt stå medan du steker köttet.",
+      "Torka fyra jämntjocka biffar och krydda med peppar och resterande salt. Hetta upp resten av oljan i en stekpanna.",
+      "Bryn biffarna på hög värme i 2 minuter per sida. Sänk till medelvärme och stek till 58 °C i mitten för rosa kött. Låt vila 5 minuter.",
+      "Skiva tvärs över fibrerna och skeda över örtsåsen. Servera med paprikan."
+    ]
+  },
+  "lighter": null
+}

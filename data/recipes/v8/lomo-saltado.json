@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "lomo-saltado",
+  "name": "Lomo saltado med tomat och ugnspommes",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lök röd",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skär skrubbad potatis i centimeterbreda stavar. Torka av, blanda med 25 g olja och rosta i ett lager på plåt i 30–35 minuter tills krispiga. Vänd efter halva tiden.",
+      "Skölj riset och koka upp med vattnet. Sänk värmen och sjud under lock i 12–15 minuter tills vattnet absorberats. Låt vila under lock i 5 minuter.",
+      "Klyfta rödlök och tomater. Hacka vitlöken och skär köttet tvärs över fibrerna i tunna strimlor.",
+      "Stek köttet på hög värme i två omgångar i resten av oljan i 2 minuter per omgång tills brynt. Lyft upp och stek lök och vitlök i 2 minuter.",
+      "Vänd ner tomater, kött, soja och vinäger. Låt bubbla i 2 minuter tills köttet är genomstekt. Vänd ner potatisen i sista stund och servera med riset."
+    ]
+  },
+  "lighter": null
+}

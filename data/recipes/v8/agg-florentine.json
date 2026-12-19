@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "slug": "agg-florentine",
+  "name": "Ägg Florentine med spenat och hollandaise",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "åtta små skivor"
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55,
+        "note": "tre gulor"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vatten",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Smält smöret på låg värme och låt svalna till fingervarmt. Vispa äggulor, uppmätt vatten och citronsaft i en metallskål. Ställ över en kastrull med sjudande vatten utan att skålen nuddar vattnet.",
+      "Vispa i 3–5 minuter tills krämen tjocknar och vispen lämnar spår. Lyft av skålen och vispa i smöret först droppvis och sedan i en tunn stråle. Salta och håll såsen ljummen vid sidan av spisen.",
+      "Hetta upp olja i en panna på medelvärme. Fräs pressad vitlök i 30 sekunder. Lägg i spenaten och värm under lock i 5 minuter. Ta av locket och rör tills spenaten är het och vätskan kokat bort.",
+      "Sjud 2 liter vatten med vinäger i en vid kastrull. Knäck ett ägg i taget i en kopp och låt det glida ner nära vattenytan. Pochera fyra åt gången i 3–4 minuter tills vitan är fast runt gulan. Lyft upp med hålslev.",
+      "Rosta brödet gyllene i brödrost. Krama ur eventuell vätska ur spenaten med en sked mot en sil. Fördela spenaten på bröden, lägg ett avrunnet ägg på varje och skeda över såsen."
+    ]
+  },
+  "lighter": null
+}

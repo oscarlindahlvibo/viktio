@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "gyudon",
+  "name": "Gyudon med ingefära och mjuk lök",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Purjolök",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skala och skiva löken tunt. Riv den skalade ingefäran. Skölj purjolöken noga och strimla den fint. Skär biffen i tunna skivor tvärs över fibrerna.",
+      "Koka upp resterande 200 g vatten med soja, ingefära och honung i en vid panna. Lägg i gul lök och sjud under lock i 8 minuter tills mjuk.",
+      "Sära på köttskivorna och lägg ner några i taget. Sjud utan lock i 3–5 minuter under försiktig omrörning tills köttet är genomkokt.",
+      "Lägg lök och kött på riset, skeda över lite av skyn och strö på sesam och purjolök."
+    ]
+  },
+  "lighter": null
+}

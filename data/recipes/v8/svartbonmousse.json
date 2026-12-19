@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "slug": "svartbonmousse",
+  "name": "Chokladmousse på svarta bönor med hallon",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 45,
+    "cook_time_min": 3,
+    "ingredients": [
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "avrunna"
+      },
+      {
+        "name": "Dadlar torkade",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "urkärnade"
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Banan",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Hallon",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120,
+        "note": "färska"
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Grovhacka dadlarna. Koka upp vattnet, häll över dadlarna i en värmetålig skål och låt mjukna i 10 minuter.",
+      "Skölj bönorna i en sil tills vattnet är klart. Låt rinna av och mixa sedan med dadlarna och blötläggningsvattnet i en matberedare i 2 minuter.",
+      "Skala och bryt bananen i bitar. Tillsätt banan och kakao och mixa ytterligare 2 minuter. Skrapa ner från kanterna och fortsätt tills krämen är helt slät.",
+      "Fördela i fyra små skålar och kyl i minst 30 minuter. Rosta under tiden kokos i torr panna på medelvärme i 1–2 minuter under omrörning tills den är ljust gyllene.",
+      "Låt kokosen svalna. Lägg på färska hallon och strö över kokosen precis före servering."
+    ]
+  },
+  "lighter": null
+}

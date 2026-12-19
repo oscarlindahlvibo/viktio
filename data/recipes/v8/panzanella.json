@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "panzanella",
+  "name": "Panzanella med tomat och basilika",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "gärna dagsgammalt"
+      },
+      {
+        "name": "Tomat",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Olivolja",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C. Riv brödet i 3 cm stora bitar och vänd med 20 g olja på en plåt. Rosta mitt i ugnen i 8–10 minuter tills ytan är knaprig men mitten mjuk.",
+      "Skär tomaterna i ojämna bitar över en skål så att saften hamnar i skålen. Blanda med salt och låt stå i 10 minuter.",
+      "Skala och skiva löken tunt. Blanda med vinägern i en kopp. Dela gurkan på längden och skär i tjocka halvmånar.",
+      "Vänd ner gurka, lök med vinäger, peppar och resterande olja i tomaterna. Blanda i bröd och rivna basilikablad. Låt stå i 5 minuter så att brödet suger åt sig tomatsaft."
+    ]
+  },
+  "lighter": null
+}

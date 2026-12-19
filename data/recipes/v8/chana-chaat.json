@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "chana-chaat",
+  "name": "Chana chaat med mynta och lime",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 2,
+    "ingredients": [
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Mynta",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Låt kikärterna rinna av i sil. Rosta spiskummin i torr panna på medelvärme i 1–2 minuter tills det doftar. Stöt i mortel.",
+      "Skala och finhacka löken. Blanda med limejuice, finhackad chili, salt och hälften av spiskumminen. Låt dra i 5 minuter.",
+      "Tärna gurka och tomat. Plocka myntabladen och strimla dem. Vänd ihop grönsaker, kikärter, mynta och lök med all limejuice.",
+      "Rör yoghurten slät med en sked kallt vatten. Ringla över salladen och avsluta med resten av spiskumminen."
+    ]
+  },
+  "lighter": null
+}

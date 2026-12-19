@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "slug": "bibimbap-tofu",
+  "name": "Bibimbap med tofu och stekt ägg",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Tofu naturell",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Champinjon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "fyra ägg"
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Mixa chili med tomatpuré, honung, vinäger och 15 g soja till en slät sås. Skär morötter och tofu i stavar och skiva svampen.",
+      "Fördela oljan mellan stekomgångarna. Stek först svampen på hög värme i 5 minuter tills brun. Stek sedan moroten i 3 minuter och den frysta spenaten i 6 minuter tills het och nästan torr. Håll grönsakerna åtskilda på ett fat.",
+      "Stek tofun på medelhög värme i 6 minuter tills gyllene. Häll över resterande soja och vänd runt tills vätskan kokat in. Lyft upp.",
+      "Knäck äggen i pannan och stek på medelvärme i 3–5 minuter tills vitan stelnat. Lägg grönsaker och tofu i grupper på riset. Toppa varje skål med ett ägg och lite chilisås."
+    ]
+  },
+  "lighter": null
+}

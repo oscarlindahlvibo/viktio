@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "slug": "mafe-gronsaker",
+  "name": "Grönsaksmafé med jordnötter och spenat",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vatten",
+        "amount": 1050,
+        "unit": "g",
+        "weight_g": 1050
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Skala och tärna potatis och morötter i 2 cm stora bitar. Hacka lök, vitlök och chili och riv skalad ingefära.",
+      "Fräs lök, vitlök, chili och ingefära i oljan i en gryta på medelvärme i 4 minuter. Rör ner tomatpurén och stek 1 minut till.",
+      "Tillsätt rotfrukter, salt och 600 g vatten. Koka upp och sjud under lock i 15 minuter.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Rör ut jordnötssmöret med en slev hett spad. Rör tillbaka i grytan och tillsätt spenaten. Sjud 8–10 minuter under omrörning tills spenaten är het, potatisen mjuk och såsen krämig. Servera med ris."
+    ]
+  },
+  "lighter": null
+}

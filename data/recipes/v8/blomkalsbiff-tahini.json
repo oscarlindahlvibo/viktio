@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "blomkalsbiff-tahini",
+  "name": "Rostad blomkålsbiff på vit bönpuré",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Blomkål",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Tahini",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 220 °C. Skär fyra 3 cm tjocka skivor genom mitten av två blomkålshuvuden så att stammen håller ihop dem. Dela lösa bitar i buketter.",
+      "Stöt spiskummin och blanda med olja och 3 g salt. Pensla skivor och buketter och rosta på plåt mitt i ugnen i 25–30 minuter tills brynta och mjuka i stammen. Vänd efter 15 minuter.",
+      "Värm bönorna med 50 g vatten och pressad vitlök i en kastrull i 5 minuter på medelvärme. Mixa med halva citronen och resterande salt till en slät puré.",
+      "Vispa ihop tahini, resten av vattnet och citronjuicen. Bred ut purén på tallrikar, lägg på blomkålen och avsluta med sås och hackad persilja."
+    ]
+  },
+  "lighter": null
+}

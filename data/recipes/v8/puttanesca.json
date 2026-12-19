@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "puttanesca",
+  "name": "Spaghetti alla puttanesca med gröna oliver",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 340,
+        "unit": "g",
+        "weight_g": 340,
+        "note": "spaghetti"
+      },
+      {
+        "name": "Sardeller konserv.",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 155,
+        "unit": "g",
+        "weight_g": 155
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      }
+    ],
+    "steps": [
+      "Hacka vitlök, chili och avrunna sardeller fint. Skiva oliverna.",
+      "Värm oljan i en stor panna på medelvärme. Fräs vitlök, chili och sardeller i 2 minuter. Mosa sardellerna med en träsked tills de faller sönder.",
+      "Rör ner tomat, oliver. Sjud utan lock i 15 minuter tills såsen blivit fyllig.",
+      "Koka upp 3 liter vatten med saltet. Lägg i spaghettin och rör om. Koka enligt förpackningen, vanligen 8–10 minuter, tills den är mjuk med lite motstånd kvar. Häll av.",
+      "Vänd spaghettin i såsen på låg värme i 1 minut. Hacka persiljan och strö över."
+    ]
+  },
+  "lighter": null
+}

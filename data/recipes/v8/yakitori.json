@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "yakitori",
+  "name": "Yakitori med purjolök och sojaglaze",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Purjolök",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Honung",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Rör ihop soja, honung och finriven ingefära i en kastrull. Sjud i 4 minuter tills såsen börjar tjockna. Häll hälften i en separat ren kopp till servering.",
+      "Skölj purjolöken mellan bladen och skär i 2 cm långa bitar. Tärna kycklingen lika stort och varva med purjolöken på tolv korta metallspett.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Lägg spetten på en plåt med bakplåtspapper och pensla med såsen från kastrullen. Stek mitt i ugnen i 15–18 minuter. Vänd efter 8 minuter och kontrollera att kycklingen når 72 °C.",
+      "Pensla de färdiga spetten med den sparade såsen och servera tre per person med ris."
+    ]
+  },
+  "lighter": null
+}

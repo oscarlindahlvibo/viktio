@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "slug": "beef-wellington",
+  "name": "Beef Wellington med svamp och egen smördeg",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 100,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "jämntjock mittbit"
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "kallt"
+      },
+      {
+        "name": "Vatten",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90,
+        "note": "iskallt"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Champinjon",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Gris skinka lufttorkad italiensk",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      }
+    ],
+    "steps": [
+      "Blanda 190 g mjöl med 2 g salt och smör i centimeterstora kuber. Nyp till kuberna så de plattas ut men fortfarande syns. Blanda snabbt ner isvattnet, tryck ihop till en rektangel och kyl inlindad i 20 minuter.",
+      "Mjöla bänken med sparat mjöl. Kavla till en remsa på 15 × 45 cm. Vik in den nedre tredjedelen och sedan den övre som ett brev. Vrid ett kvarts varv och upprepa tre gånger. Kyl i 30 minuter.",
+      "Krydda köttet med peppar och resterande salt. Bryn i het olja runt om i 4 minuter. Pensla med senap och låt svalna. Finhacka svampen och stek i samma panna på medelhög värme i 12–15 minuter tills helt torr. Kyl svampen på ett fat.",
+      "Lägg skinkan omlott på plastfolie till en rektangel lika bred som filén. Bred på kall svamp, lägg köttet längs ena kanten och rulla skinkan tätt runt med hjälp av folien. Kyl i 20 minuter.",
+      "Sätt ugnen på 210 °C. Kavla degen cirka 4 mm tunn. Ta bort all plast och lägg rullen mitt på degen. Vik om, skär bort dubbla lager och tryck ihop skarvar och ändar med uppvispat ägg.",
+      "Lägg med skarven ner på bakpappersklädd plåt. Pensla med ägg, skär några grunda snitt i ytan och sätt en termometer från kortsidan in till köttets mitt.",
+      "Grädda i nedre delen av ugnen i 30–40 minuter tills degen är gyllenbrun och köttet når 55 °C för rosa kärna. Täck löst med folie om ytan mörknar för snabbt. Låt vila 12 minuter före skivning."
+    ]
+  },
+  "lighter": null
+}

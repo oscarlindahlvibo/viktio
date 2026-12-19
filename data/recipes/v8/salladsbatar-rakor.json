@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "salladsbatar-rakor",
+  "name": "Salladsbåtar med räkor och jordnötsdipp",
+  "category": "fisk",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Isbergssallat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450,
+        "note": "skalade"
+      },
+      {
+        "name": "Avokado",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Morot",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mynta",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vatten",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      }
+    ],
+    "steps": [
+      "Lossa sexton hela skålformade sallatsblad. Skölj och låt dem torka upp och ner på en ren kökshandduk.",
+      "Vispa ihop jordnötssmör, soja och halva limejuicen. Rör ner ljummet vatten lite i taget tills dippen är slät och lätt att skeda.",
+      "Skala och strimla morötterna. Dela avokadon, ta bort kärnan och tärna fruktköttet. Vänd med återstående limejuice.",
+      "Fördela morot, avokado och avrunna räkor i sallatsbladen. Toppa med myntablad och servera med dippen i små skålar."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "slug": "palak-tofu",
+  "name": "Palak med krispig tofu",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Spenat frysvara",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Tofu naturell",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "fast"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Torka tofun och skär i 2 cm stora tärningar. Stek i 20 g olja på medelhög värme i 8 minuter. Vänd då och då tills ytorna är gyllene. Lägg åt sidan.",
+      "Hacka lök och vitlök och riv skalad ingefära. Stöt spiskummin i mortel. Fräs allt i resten av oljan på medelvärme i 5 minuter tills löken är mjuk.",
+      "Rör ner fryst spenat, grädde och salt. Sjud under lock i 8–10 minuter och rör om tills spenaten är genomvarm.",
+      "Ta från värmen och mixa slätt med stavmixer. Vänd ner tofun och värm i 2 minuter. Servera med riset."
+    ]
+  },
+  "lighter": null
+}

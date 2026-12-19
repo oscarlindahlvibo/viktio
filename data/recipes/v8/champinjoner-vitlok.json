@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "champinjoner-vitlok",
+  "name": "Champinjoner i vitlökssmör med persilja",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650,
+        "note": "små"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Borsta svampen ren och skär av torra fotändar. Dela de största så att bitarna blir jämnstora. Finhacka vitlök och persilja.",
+      "Lägg svampen i en het torr stekpanna. Stek i 6–8 minuter under omrörning tills vätskan kokat bort och svampen börjar ta färg.",
+      "Sänk till medelvärme. Tillsätt smöret och stek i 3 minuter tills svampen är gyllenbrun. Rör ner vitlöken och fräs i ytterligare 1 minut utan att den mörknar.",
+      "Ta från värmen, tillsätt citron, salt och persilja. Rosta brödet i brödrost tills det är frasigt och servera till svampen med allt vitlökssmör."
+    ]
+  },
+  "lighter": null
+}

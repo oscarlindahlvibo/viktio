@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "tempeh-tacos",
+  "name": "Tempehtacos med majs och avokado",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "tolv små"
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Avokado",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      }
+    ],
+    "steps": [
+      "Tärna tomaterna. Dela avokadon, gröp ur köttet och skär i skivor. Vänd varsamt med halva limejuicen.",
+      "Smula tempehn i ärtstora bitar. Stöt spiskummin i mortel och hacka chilin. Låt majsen rinna av.",
+      "Stek tempeh och majs i oljan på medelhög värme i 8–10 minuter under omrörning tills smulorna är genomvarma och frasiga. Tillsätt spiskummin, chili och soja och stek i 1 minut till.",
+      "Värm bröden i torr panna i 15 sekunder per sida. Fördela tempeh, tomat och avokado på bröden. Droppa över resten av limejuicen."
+    ]
+  },
+  "lighter": null
+}

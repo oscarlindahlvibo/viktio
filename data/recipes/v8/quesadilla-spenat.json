@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "slug": "quesadilla-spenat",
+  "name": "Quesadillas med spenat, majs och ost",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "fyra stora bröd"
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Tina spenaten i en vid panna under lock på medelvärme i 5 minuter. Ta av locket och rör om tills vätskan ångat bort.",
+      "Hacka chili och vitlök. Fräs med spenaten och avrunnen majs i halva oljan i 3 minuter. Lägg över i en skål och torka ur pannan.",
+      "Riv osten. Fördela hälften över ena halvan av varje bröd. Lägg på spenatblandningen, strö över resterande ost och vik ihop till halvmånar.",
+      "Pensla utsidan med resterande olja. Stek två åt gången på medelvärme i 2–3 minuter per sida tills bröden är frasiga och osten smält. Skär i trekanter."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "fyra stora bröd"
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Tina spenaten i en vid panna under lock på medelvärme i 5 minuter. Ta av locket och rör om tills vätskan ångat bort.",
+      "Hacka chili och vitlök. Fräs med spenaten och avrunnen majs i halva oljan i 3 minuter. Lägg över i en skål och torka ur pannan.",
+      "Riv osten. Fördela hälften över ena halvan av varje bröd. Lägg på spenatblandningen, strö över resterande ost och vik ihop till halvmånar.",
+      "Pensla utsidan med resterande olja. Stek två åt gången på medelvärme i 2–3 minuter per sida tills bröden är frasiga och osten smält. Skär i trekanter."
+    ],
+    "summary": "Magrare ost och mindre stekolja ger ett lättare frasigt bröd med samma grönsaksfyllning."
+  }
+}

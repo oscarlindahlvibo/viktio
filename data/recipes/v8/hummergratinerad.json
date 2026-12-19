@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "slug": "hummergratinerad",
+  "name": "Parmesangratinerad hummer i portionsform",
+  "category": "fisk",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Hummer kokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "rensat kött"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skär det kokta hummerköttet i mindre bitar och fördela i fyra ugnsfasta portionsformar. Riv parmesanen.",
+      "Smält smöret i en kastrull på medelvärme. Vispa ner mjölet och låt fräsa i 1 minut utan att ta färg.",
+      "Vispa ner vin och sedan mjölk lite i taget tills såsen är slät. Låt sjuda i 5 minuter under omrörning tills den tjocknar. Dra av värmen och rör ner hälften av osten och pepparn.",
+      "Skeda såsen över hummern och strö på resten av osten. Gratinera högt i ugnen i 8–10 minuter tills såsen bubblar och ytan blivit gyllene."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Hummer kokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "rensat kött"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skär det kokta hummerköttet i mindre bitar och fördela i fyra ugnsfasta portionsformar. Riv parmesanen.",
+      "Smält smöret i en kastrull på medelvärme. Vispa ner mjölet och låt fräsa i 1 minut utan att ta färg.",
+      "Vispa ner vin och sedan mjölk lite i taget tills såsen är slät. Låt sjuda i 5 minuter under omrörning tills den tjocknar. Dra av värmen och rör ner hälften av osten och pepparn.",
+      "Skeda såsen över hummern och strö på resten av osten. Gratinera högt i ugnen i 8–10 minuter tills såsen bubblar och ytan blivit gyllene."
+    ],
+    "summary": "Såsen görs på lättmjölk med mindre smör och gratineras med lite mindre parmesan."
+  }
+}

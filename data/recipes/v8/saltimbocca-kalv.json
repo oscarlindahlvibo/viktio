@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "slug": "saltimbocca-kalv",
+  "name": "Saltimbocca på kalv med gröna bönor",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Kalv innanlår rå",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520,
+        "note": "åtta tunna skivor"
+      },
+      {
+        "name": "Gris skinka lufttorkad italiensk",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Salvia",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6,
+        "note": "färska blad"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Haricots verts",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg kalvskivorna mellan två bakplåtspapper och banka försiktigt med en kastrullbotten till cirka 5 mm tjocklek. Peppra och fäst en skinkskiva och ett salviablad på varje med tandpetare.",
+      "Ansa bönorna och koka i rikligt med vatten i 8–10 minuter tills mjuka men fortfarande gröna. Häll av.",
+      "Hetta upp 20 g smör i en panna på medelhög värme. Stek köttet i två omgångar med skinkan nedåt i 2 minuter. Vänd och stek cirka 2 minuter till tills köttet är genomstekt. Lägg på ett fat.",
+      "Häll vinet i pannan och skrapa loss de brynta resterna. Koka i 3–4 minuter tills hälften återstår. Dra från värmen och vispa ner resten av smöret i små bitar.",
+      "Ta bort tandpetarna. Lägg upp två skivor per person med bönor och skeda över vinsmörskyn."
+    ]
+  },
+  "lighter": null
+}

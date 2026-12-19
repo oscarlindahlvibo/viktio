@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "slug": "tagine-lamm",
+  "name": "Lammtagine med dadlar och mandel",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 105,
+    "ingredients": [
+      {
+        "name": "Lamm stek rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Dadlar torkade",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Kanel",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vatten",
+        "amount": 930,
+        "unit": "g",
+        "weight_g": 930
+      },
+      {
+        "name": "Bulgur",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Tärna lammköttet i 3 cm stora bitar. Skala och hacka löken, riv ingefäran och stöt spiskummin.",
+      "Bryn lammet i oljan i en het gryta i två omgångar i 4 minuter vardera. Lägg tillbaka allt och sänk till medelvärme. Fräs med lök, ingefära och kryddor i 4 minuter.",
+      "Tillsätt 450 g vatten och 4 g salt. Sjud under lock i 75 minuter. Kärna ur och halvera dadlarna. Lägg i grytan och sjud 15–20 minuter till tills köttet är mört och såsen simmig.",
+      "Koka upp resterande vatten med resten av saltet. Rör i bulgur och sjud under lock på låg värme i 12–15 minuter tills mjuk. Häll av eventuell vätska.",
+      "Rosta mandeln i torr panna i 3 minuter på medelvärme tills den doftar. Servera grytan på bulgurn med mandel över."
+    ]
+  },
+  "lighter": null
+}

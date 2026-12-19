@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "slug": "tom-kha",
+  "name": "Tom kha-inspirerad kokossoppa med kyckling",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vatten",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Fisksås",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Skala ingefäran och skär den i tunna skivor. Skiva chili och champinjoner. Skär kycklingen i tunna strimlor på en separat skärbräda.",
+      "Koka upp kokosmjölk, vatten och ingefära i en gryta. Sänk värmen och sjud i 6 minuter. Lyft upp ingefäran med hålslev.",
+      "Tillsätt svamp och kyckling. Rör om så att strimlorna separeras. Sjud i 7–10 minuter tills kycklingen når 72 °C i tjockaste biten.",
+      "Rör ner fisksås, honung och chili. Dra grytan från värmen och tillsätt limejuice så att syran håller sig frisk."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Kokosmjölk fett ca 6%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vatten",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Fisksås",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Skala ingefäran och skär den i tunna skivor. Skiva chili och champinjoner. Skär kycklingen i tunna strimlor på en separat skärbräda.",
+      "Koka upp kokosmjölk, vatten och ingefära i en gryta. Sänk värmen och sjud i 6 minuter. Lyft upp ingefäran med hålslev.",
+      "Tillsätt svamp och kyckling. Rör om så att strimlorna separeras. Sjud i 7–10 minuter tills kycklingen når 72 °C i tjockaste biten.",
+      "Rör ner fisksås, honung och chili. Dra grytan från värmen och tillsätt limejuice så att syran håller sig frisk."
+    ],
+    "summary": "Lätt kokosmjölk ger en tunnare soppa med samma mängd kyckling och svamp."
+  }
+}

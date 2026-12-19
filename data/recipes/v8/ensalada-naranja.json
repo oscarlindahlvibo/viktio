@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "ensalada-naranja",
+  "name": "Apelsinsallad med fänkål och gröna oliver",
+  "category": "sallad",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Apelsin",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Fänkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär bort rotplattan och de grova stjälkarna på fänkålen. Dela på längden och hyvla tunt med en osthyvel. Lägg i kallt vatten i 10 minuter för extra krispighet.",
+      "Skala löken och skär i tunna ringar. Vänd med vinäger och salt och låt stå medan du skär apelsinerna.",
+      "Skär bort skal och vita hinnor från apelsinerna. Skär frukten i tunna rundlar över ett fat och ta vara på saften.",
+      "Låt fänkålen rinna av ordentligt. Varva apelsin, fänkål, lök och oliver på tallrikar. Vispa ihop apelsinsaft, lökens vinäger, olja och peppar och skeda över."
+    ]
+  },
+  "lighter": null
+}

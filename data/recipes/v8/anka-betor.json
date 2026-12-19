@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "anka-betor",
+  "name": "Ankbröst med rostade rödbetor och valnötter",
+  "category": "sallad",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Anka bröst rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700,
+        "note": "med skinn"
+      },
+      {
+        "name": "Rödbeta kokt u. salt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Valnötter",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C. Klyfta de kokta betorna, blanda med olja och 2 g salt och rosta i form mitt i ugnen i 25 minuter tills kanterna fått färg.",
+      "Skär grunda snitt i ankans skinn i ett rutmönster utan att skära ner i köttet. Krydda med resterande salt och peppar. Lägg med skinnet ner i en kall stekpanna.",
+      "Sätt pannan på medelvärme och stek 8–10 minuter så att fettet smälter och skinnet blir frasigt. Vänd och bryn köttsidan i 1 minut.",
+      "Flytta till en form med skinnet upp. Stek i ugnen i 10–18 minuter tills tjockaste delen når 74 °C. Låt vila i 5 minuter.",
+      "Blanda honung och vinäger med en matsked av ankfettet. Vänd betorna i dressingen. Skiva ankan och lägg på rucola med betor och grovhackade nötter."
+    ]
+  },
+  "lighter": null
+}

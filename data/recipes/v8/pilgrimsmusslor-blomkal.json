@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "slug": "pilgrimsmusslor-blomkal",
+  "name": "Pilgrimsmusslor med blomkålskräm och hasselnötter",
+  "category": "fisk",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Pilgrimsmussla",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "tolv rensade musslor"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "till kokning, en del hälls av"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Dela blomkålen i små buketter och skiva stammen. Lägg i en liten kastrull med mjölk och 2 g salt. Sjud under lock på låg värme i 12–15 minuter tills helt mjuk. Rör ofta så att mjölken inte bränner fast.",
+      "Häll av mjölken i en skål. Mixa blomkålen slät med grädden och lite av mjölken i taget tills krämen är len. Håll varm på svag värme.",
+      "Rosta nötterna i torr panna i 3 minuter på medelvärme. Gnugga bort lösa skal i en handduk och grovhacka nötterna.",
+      "Ta bort eventuell seg sidomuskel från de tinade musslorna. Torka av och salta med resten av saltet. Stek i het olja i 1–2 minuter tills undersidan är gyllene.",
+      "Vänd och tillsätt smör. Ös med det smälta smöret i 1–2 minuter tills kärnan är ogenomskinlig och cirka 63 °C. Lägg på blomkålskrämen och toppa med citron och nötter."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Pilgrimsmussla",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "tolv rensade musslor"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "till kokning, en del hälls av"
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Dela blomkålen i små buketter och skiva stammen. Lägg i en liten kastrull med mjölk och 2 g salt. Sjud under lock på låg värme i 12–15 minuter tills helt mjuk. Rör ofta så att mjölken inte bränner fast.",
+      "Häll av mjölken i en skål. Mixa blomkålen slät med grädden och lite av mjölken i taget tills krämen är len. Håll varm på svag värme.",
+      "Rosta nötterna i torr panna i 3 minuter på medelvärme. Gnugga bort lösa skal i en handduk och grovhacka nötterna.",
+      "Ta bort eventuell seg sidomuskel från de tinade musslorna. Torka av och salta med resten av saltet. Stek i het olja i 1–2 minuter tills undersidan är gyllene.",
+      "Vänd och tillsätt smör. Ös med det smälta smöret i 1–2 minuter tills kärnan är ogenomskinlig och cirka 63 °C. Lägg på blomkålskrämen och toppa med citron och nötter."
+    ],
+    "summary": "Blomkålen kokas i lättmjölk och mixas med matlagningsgrädde. Mindre smör och hasselnötter används vid servering."
+  }
+}

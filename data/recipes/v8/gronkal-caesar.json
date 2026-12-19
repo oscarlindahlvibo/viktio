@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "slug": "gronkal-caesar",
+  "name": "Grönkålscaesar med rostade kikärter",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Grönkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 220 °C. Skölj och torka kikärterna noga. Blanda med 20 g olja och 2 g salt. Rosta på bakpappersklädd plåt i 25 minuter tills knapriga. Skaka plåten efter halva tiden.",
+      "Dra loss kålbladen från de grova stjälkarna och riv i små bitar. Krama bladen med resten av oljan och saltet i 2 minuter tills mjukare.",
+      "Finriv hälften av parmesanen och hyvla resten. Rör ihop den rivna osten med yoghurt, majonnäs, citronsaft, senap, pressad vitlök och peppar.",
+      "Vänd kålen i dressingen. Lägg på de ljumma kikärterna och parmesanflagorna strax före servering."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Grönkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 220 °C. Skölj och torka kikärterna noga. Blanda med 20 g olja och 2 g salt. Rosta på bakpappersklädd plåt i 25 minuter tills knapriga. Skaka plåten efter halva tiden.",
+      "Dra loss kålbladen från de grova stjälkarna och riv i små bitar. Krama bladen med resten av oljan och saltet i 2 minuter tills mjukare.",
+      "Finriv hälften av parmesanen och hyvla resten. Rör ihop den rivna osten med yoghurt, lättmajonnäs, citronsaft, senap, pressad vitlök och peppar.",
+      "Vänd kålen i dressingen. Lägg på de ljumma kikärterna och parmesanflagorna strax före servering."
+    ],
+    "summary": "Dressingen görs på yoghurt med 3 % fett och lättmajonnäs. En mindre mängd parmesan fördelas mellan sås och topping."
+  }
+}

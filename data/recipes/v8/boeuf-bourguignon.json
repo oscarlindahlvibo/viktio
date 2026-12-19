@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "slug": "boeuf-bourguignon",
+  "name": "Boeuf bourguignon med smålök och potatis",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 165,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180,
+        "note": "små hela lökar"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Skär högreven i 4 cm stora kuber och bacon i strimlor. Skala smålökarna, slanta morötterna grovt, hacka vitlöken och halvera svampen.",
+      "Stek bacon i en gryta på medelvärme i 5 minuter. Lyft upp med hålslev. Bryn köttet i baconfettet på hög värme i tre omgångar, 4 minuter per omgång.",
+      "Lägg allt kött och bacon i grytan. Rör ner vitlök, tomatpuré och mjöl. Fräs en minut och rör sedan i vinet lite i taget så att mjölet inte klumpar sig.",
+      "Tillsätt vatten, peppar och halva saltet. Koka upp och sjud under lock på låg värme i 2 timmar. Rör om ibland och späd med lite vatten om det kokar torrt.",
+      "Lägg i lök, morot och svamp. Sjud med locket på glänt i 30–40 minuter tills såsen tjocknat och köttet går att dra isär med gaffel.",
+      "Skala under tiden potatisen och täck med vatten i en kastrull. Tillsätt resten av saltet och koka 18–25 minuter tills en sticka går lätt igenom. Häll av och servera med grytan och hackad persilja."
+    ]
+  },
+  "lighter": null
+}

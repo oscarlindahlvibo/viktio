@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "larb-kyckling",
+  "name": "Larb med kyckling, mynta och lime",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lök röd",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Mynta",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Fisksås",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Rosta det torra riset i en torr panna på medelvärme i 5–7 minuter. Skaka ofta tills kornen är gyllene. Låt svalna och stöt till ett grovt pulver i mortel.",
+      "Skiva den skalade löken och chilin tunt. Blanda med lime och fisksås. Plocka myntabladen och lossa hela sallatsblad.",
+      "Finhacka kycklingen med kniv till grov färs. Stek i oljan på medelhög värme i 6–8 minuter under omrörning tills färsen är genomstekt och når 72 °C.",
+      "Ta pannan från värmen. Vänd ner lök med dressing, mynta och rostat ris. Skeda upp den ljumma färsen i sallatsbladen."
+    ]
+  },
+  "lighter": null
+}
