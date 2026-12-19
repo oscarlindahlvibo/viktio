@@ -4,7 +4,7 @@ import { ageBlockReason, goalPolicy, GOAL_BLOCK_TEXT, positiveNumber } from '@/l
 import { toLocalDate } from '@/lib/dates';
 import { STARTER_KEY } from '@/lib/starter-program';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useRouter } from '@/lib/navigation';
 import { supabase } from '@/lib/supabase/client';
 import { useAuth } from '@/components/providers/auth-provider';
@@ -73,7 +73,11 @@ const ALLERGY_OPTIONS = [
 
 export default function OnboardingPage() {
   const router = useRouter();
-  const { user, refreshProfile } = useAuth();
+  const { user, profile, loading: authLoading, refreshProfile } = useAuth();
+  // A finished profile never needs the introduction again, e.g. after signing in on a new device.
+  useEffect(() => {
+    if (!authLoading && profile?.onboarding_completed) router.replace('/app');
+  }, [authLoading, profile, router]);
   const [diet, setDiet] = useState<DietSettings>(DEFAULT_DIET);
   const [nutritionSafety, setNutritionSafety] = useState<SafetyFlags | null>(null);
   const [step, setStep] = useState(0);

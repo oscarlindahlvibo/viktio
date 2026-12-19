@@ -10,7 +10,7 @@ export default function Home() {
   const { user, profile, loading } = useAuth();
   useEffect(() => {
     if (loading || !user) return;
-    router.replace(profile?.onboarding_completed ? '/app' : '/onboarding');
+    router.replace(profile && !profile.onboarding_completed ? '/onboarding' : '/app');
   }, [user, profile, loading, router]);
 
   if (loading || user) return <div className="grid min-h-dvh place-items-center bg-background"><Loader2 role="status" aria-label="Laddar Viktio" className="h-8 w-8 animate-spin text-brand" /></div>;

@@ -27,14 +27,19 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [profile, setProfile] = useState<Profile | null>(null);
   const [loading, setLoading] = useState(true);
+  // Which user the loaded profile belongs to. Until it matches the signed-in user we are still loading,
+  // otherwise a fresh sign-in looks like a new account and is sent to onboarding.
+  const [profileFor, setProfileFor] = useState<string | null>(null);
 
   const loadProfile = useCallback(async (uid: string) => {
-    const { data } = await supabase
+    const { data, error } = await supabase
       .from('profiles')
       .select('*')
       .eq('id', uid)
       .maybeSingle();
+    if (error) console.error(error);
     setProfile(data as Profile | null);
+    setProfileFor(uid);
   }, []);
 
   const refreshProfile = useCallback(async () => {
@@ -65,6 +70,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           await loadProfile(session.user.id);
         } else {
           setProfile(null);
+          setProfileFor(null);
         }
         setLoading(false);
       })();
@@ -79,12 +85,13 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const signOut = useCallback(async () => {
     await supabase.auth.signOut();
     setProfile(null);
+    setProfileFor(null);
     setUser(null);
     setSession(null);
   }, []);
 
   return (
-    <AuthContext.Provider value={{ user, session, profile, loading, refreshProfile, signOut }}>
+    <AuthContext.Provider value={{ user, session, profile, loading: loading || (!!user && profileFor !== user.id), refreshProfile, signOut }}>
       {children}
     </AuthContext.Provider>
   );
