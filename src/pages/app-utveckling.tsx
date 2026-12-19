@@ -193,7 +193,7 @@ function ProgressView({ userId }: { userId: string }) {
               trigger={<Button type="button" variant="outline" className="min-h-11 gap-1.5 rounded-xl"><Plus size={16} aria-hidden />Logga mått</Button>}>
               <label className="block space-y-1 text-sm font-medium">
                 <span>Typ av mått</span>
-                <select name="kind" className="h-11 w-full rounded-md border border-input bg-background px-3 text-sm">
+                <select name="kind" className="h-11 w-full rounded-md border border-input bg-background px-3 text-base md:text-sm">
                   {measureKinds.map(({ kind, label }) => <option key={kind} value={kind}>{label}</option>)}
                 </select>
               </label>

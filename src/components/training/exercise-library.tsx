@@ -196,7 +196,7 @@ export function ExerciseLibrary({ catalog, onPick }: {
         {filterLabels.map(([key, label]) => (
           <label key={key} className="min-w-0 space-y-1 text-xs font-medium">
             <span>{label}</span>
-            <select className="h-11 w-full rounded-xl border border-input bg-card px-2 text-sm text-card-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring"
+            <select className="h-11 w-full rounded-xl border border-input bg-card px-2 text-base md:text-sm text-card-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring"
               value={filters[key]} onChange={(event) => changeFilter(key, event.target.value)}>
               <option value="">Alla</option>
               {options[key].map(([value, name]) => <option key={value} value={value}>{name}</option>)}
