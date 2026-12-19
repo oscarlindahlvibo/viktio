@@ -1,0 +1,21 @@
+{
+  "ARIDENT": 42, "GTIN": "07311631014223", "Produktnamn": "Testdryck",
+  "Varumarke": {"Varumarke":"Test"}, "Artikelkategori":"Drycker",
+  "Nettoinnehall":[{"Mängd":0.33,"EnhetKod":"LTR"}],
+  "Ingredienser":[{"Beskrivning":"Vatten, äpple"}],
+  "Naringsinfo":[{
+    "Basmangdsdeklaration":100,"MattkvalificerarebasmangdKod":"MLT",
+    "TillagningsstatusKod":"UNPREPARED",
+    "Naringsvarden":[
+      {"Kod":"ENER-","Enhetskod":"KJO","Mangd":180},
+      {"Kod":"ENER-","Enhetskod":"E14","Mangd":43},
+      {"Kod":"PRO-","Enhetskod":"GRM","Mangd":0.1},
+      {"Kod":"CHOAVL","Enhetskod":"GRM","Mangd":10},
+      {"Kod":"SUGAR-","Enhetskod":"GRM","Mangd":9},
+      {"Kod":"FAT","Enhetskod":"GRM","Mangd":0},
+      {"Kod":"FASAT","Enhetskod":"GRM","Mangd":0},
+      {"Kod":"FIBTG","Enhetskod":"GRM","Mangd":0.4},
+      {"Kod":"SALTEQ","Enhetskod":"GRM","Mangd":0.02}
+    ]
+  }]
+}
