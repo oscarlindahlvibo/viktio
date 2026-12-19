@@ -1366,7 +1366,30690 @@ BEGIN
  WHERE r.slug=c.slug AND r.id=md5('viktio:recipe:'||c.slug)::uuid
  AND r.created_by IS NULL AND r.source_id=source_uuid AND r.steps IS DISTINCT FROM c.steps;
 
- FOR d IN SELECT value FROM jsonb_array_elements($data$[]$data$::jsonb) LOOP
+ FOR d IN SELECT value FROM jsonb_array_elements($data$[
+  {
+    "slug": "agg-benedict",
+    "base_slug": "agg-benedict",
+    "name": "Ägg Benedict med skinka och hollandaise",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "åtta små skivor"
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55,
+        "note": "tre gulor"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vatten",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Smält smöret på låg värme och låt svalna till fingervarmt. Vispa äggulor, uppmätt vatten och citronsaft i en metallskål. Ställ över en kastrull med sjudande vatten utan att skålen nuddar vattnet.",
+      "Vispa i 3–5 minuter tills krämen tjocknar och vispen lämnar spår. Lyft av skålen från vattenbadet och vispa i smöret först droppvis och sedan i en tunn stråle. Om såsen blir för tjock, vispa i en tesked ljummet vatten. Salta och håll såsen ljummen vid sidan av spisen.",
+      "Rosta brödet i brödrost tills det fått färg. Lägg skinkan på bröden och fördela två per tallrik.",
+      "Värm 2 liter vatten och vinäger i en vid kastrull tills små bubblor stiger från botten. Sänk värmen så att vattnet knappt sjuder. Knäck ett ägg i taget i en kopp och låt det glida ner nära vattenytan.",
+      "Sjud fyra ägg åt gången i 3–4 minuter tills vitan är fast runt gulan. Lyft upp med hålslev och låt rinna av på hushållspapper. Upprepa med de fyra andra äggen.",
+      "Lägg ett ägg på varje brödskiva ovanpå skinkan. Skeda genast den ljumma hollandaisen över."
+    ],
+    "nutrition": {
+      "kcal": 714,
+      "protein_g": 30.2,
+      "fat_g": 51.6,
+      "carbohydrate_g": 31.7,
+      "fiber_g": 3.4,
+      "points": 20.9
+    },
+    "total_points": 83.7
+  },
+  {
+    "slug": "agg-florentine",
+    "base_slug": "agg-florentine",
+    "name": "Ägg Florentine med spenat och hollandaise",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "åtta små skivor"
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55,
+        "note": "tre gulor"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vatten",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Smält smöret på låg värme och låt svalna till fingervarmt. Vispa äggulor, uppmätt vatten och citronsaft i en metallskål. Ställ över en kastrull med sjudande vatten utan att skålen nuddar vattnet.",
+      "Vispa i 3–5 minuter tills krämen tjocknar och vispen lämnar spår. Lyft av skålen från vattenbadet och vispa i smöret först droppvis och sedan i en tunn stråle. Om såsen blir för tjock, vispa i en tesked ljummet vatten. Salta och håll såsen ljummen vid sidan av spisen.",
+      "Hetta upp olja i en panna på medelvärme. Fräs pressad vitlök i 30 sekunder. Lägg i spenaten och värm under lock i 5 minuter. Ta av locket och rör tills spenaten är het och vätskan kokat bort.",
+      "Värm 2 liter vatten och vinäger i en vid kastrull tills små bubblor stiger från botten. Sänk värmen så att vattnet knappt sjuder. Knäck ett ägg i taget i en kopp och låt det glida ner nära vattenytan.",
+      "Sjud fyra ägg åt gången i 3–4 minuter tills vitan är fast runt gulan. Lyft upp med hålslev och låt rinna av på hushållspapper. Upprepa med de fyra andra äggen.",
+      "Rosta brödet gyllene i brödrost. Krama ur eventuell vätska ur spenaten med en sked mot en sil. Fördela spenaten på bröden, lägg ett avrunnet ägg på varje och skeda över såsen."
+    ],
+    "nutrition": {
+      "kcal": 719.2,
+      "protein_g": 24.6,
+      "fat_g": 53.7,
+      "carbohydrate_g": 32.9,
+      "fiber_g": 5.9,
+      "points": 20.4
+    },
+    "total_points": 81.7
+  },
+  {
+    "slug": "aggmuffins-spenat",
+    "base_slug": "aggmuffins-spenat",
+    "name": "Äggmuffins med fetaost och paprika",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 190 °C. Pensla tolv fördjupningar i en muffinsplåt noga med oljan.",
+      "Tina spenaten i en liten panna på medelvärme i 5–7 minuter. Rör tills vätskan kokat bort. Kärna ur och fintärna paprikan.",
+      "Fördela spenat, paprika och smulad fetaost i formarna. Vispa ägg med mjölk och peppar och häll över så att formarna fylls till tre fjärdedelar.",
+      "Grädda mitt i ugnen i 17–20 minuter tills muffinsen har rest sig och mitten är fast. Låt stå i 5 minuter och lossa försiktigt med en sked."
+    ],
+    "nutrition": {
+      "kcal": 328.3,
+      "protein_g": 22.3,
+      "fat_g": 24.2,
+      "carbohydrate_g": 5.4,
+      "fiber_g": 2.1,
+      "points": 7.6
+    },
+    "total_points": 30.3
+  },
+  {
+    "slug": "aggrora-skinkmacka",
+    "base_slug": "aggrora-skinkmacka",
+    "name": "Äggröra och skinka på rågbröd",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Vispa ägg, mjölk, salt och peppar lätt i en skål tills gulor och vitor blandats. Skiva tomaterna och lägg skinkan på åtta skivor rågbröd.",
+      "Smält smöret i en nonstickpanna på låg till medelhög värme. Häll i äggblandningen och låt stå 20 sekunder.",
+      "Dra en stekspade långsamt över botten och vik den stelnande äggsmeten i mjuka sjok. Fortsätt 3–5 minuter tills ingen lös äggvätska återstår men röran fortfarande är mjuk.",
+      "Fördela äggröran över skinkmackorna och servera med tomaterna, två smörgåsar per person."
+    ],
+    "nutrition": {
+      "kcal": 423.5,
+      "protein_g": 31.2,
+      "fat_g": 18.7,
+      "carbohydrate_g": 30.9,
+      "fiber_g": 5.5,
+      "points": 10.7
+    },
+    "total_points": 42.7
+  },
+  {
+    "slug": "aggsallad-potatis",
+    "base_slug": "aggsallad-potatis",
+    "name": "Äggsallad med potatis",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330,
+        "note": "Sex ägg utan skal."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Lägg äggen med skal i en kastrull och täck med kallt vatten. Koka upp, sänk värmen och sjud 9 minuter. Spola i kallt vatten, skala och dela i klyftor.",
+      "Skär potatisen i bitar och låt svalna utspridd på ett fat 15 minuter. Skölj sallat och gurka, riv sallaten i bitar och tärna gurkan.",
+      "Blanda yoghurt, majonnäs, senap, resten av saltet och peppar till en dressing. Fördela potatis, sallat och gurka på fyra tallrikar. Lägg på äggklyftorna och skeda över dressingen."
+    ],
+    "nutrition": {
+      "kcal": 357.8,
+      "protein_g": 15.9,
+      "fat_g": 15.7,
+      "carbohydrate_g": 36.8,
+      "fiber_g": 4,
+      "points": 8.5
+    },
+    "total_points": 33.9
+  },
+  {
+    "slug": "aggsmorgas-kaviar",
+    "base_slug": "aggsmorgas-kaviar",
+    "name": "Äggsmörgås med kaviar",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "Fyra ägg utan skal."
+      },
+      {
+        "name": "Påläggskaviar original",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Lägg fyra ägg med skal i en kastrull och täck med kallt vatten. Koka upp, sänk värmen och sjud 9 minuter tills gulan är fast.",
+      "Spola äggen i kallt vatten tills de är hanterbara. Knacka skalen lätt mot arbetsbänken, skala och skiva äggen.",
+      "Skölj och skiva gurkan. Fördela smöret tunt på åtta skivor rågbröd.",
+      "Fördela gurka och äggskivor på bröden och klicka kaviar ovanpå. Servera två smörgåsar per person."
+    ],
+    "nutrition": {
+      "kcal": 340.9,
+      "protein_g": 14.9,
+      "fat_g": 16.7,
+      "carbohydrate_g": 31.1,
+      "fiber_g": 4.8,
+      "points": 7.7
+    },
+    "total_points": 30.8
+  },
+  {
+    "slug": "albondigas",
+    "base_slug": "albondigas",
+    "name": "Albóndigas i kryddig tomatsås",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Blanda ströbröd och mjölk i en bunke och låt svälla 5 minuter. Hacka lök, vitlök, chili och persilja var för sig.",
+      "Stöt spiskummin i mortel. Rör ner färs, ägg, spiskummin, 3 g salt och hälften av både vitlöken och persiljan i bunken. Forma 20 jämna bollar med fuktade händer.",
+      "Bryn bollarna i oljan i en stor panna på medelhög värme i 5 minuter. Rulla dem då och då så att de får färg runt om. Lyft upp på ett fat.",
+      "Fräs lök, chili och resterande vitlök i pannan på medelvärme i 4 minuter. Rör ner tomater och resten av saltet. Koka upp.",
+      "Lägg ner bollarna och sjud under lock i 12–15 minuter tills de når 72 °C i mitten. Strö över resterande persilja."
+    ],
+    "nutrition": {
+      "kcal": 405.3,
+      "protein_g": 30.6,
+      "fat_g": 23.7,
+      "carbohydrate_g": 16,
+      "fiber_g": 3.6,
+      "points": 8.8
+    },
+    "total_points": 35.3
+  },
+  {
+    "slug": "aloo-gobi",
+    "base_slug": "aloo-gobi",
+    "name": "Aloo gobi med gröna ärtor",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Blomkål",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Skala potatisen och skär i 2 cm stora bitar. Dela blomkålen i små buketter. Hacka lök, tomat och vitlök och riv ingefäran.",
+      "Fräs spiskummin i het olja i en stor panna i 30 sekunder. Sänk till medelvärme och stek lök, vitlök och ingefära i 4 minuter tills löken mjuknar.",
+      "Tillsätt potatis, gurkmeja och salt. Vänd runt i 3 minuter. Tillsätt tomat och vatten och sjud under lock i 10 minuter.",
+      "Fördela blomkålen ovanpå. Lägg på locket igen och sjud 10 minuter till. Rör ner ärtor och stek utan lock i 4 minuter tills vätskan kokat in, ärtorna är heta och potatisen mjuk."
+    ],
+    "nutrition": {
+      "kcal": 328.1,
+      "protein_g": 10.6,
+      "fat_g": 10.1,
+      "carbohydrate_g": 47.4,
+      "fiber_g": 11.7,
+      "points": 6.7
+    },
+    "total_points": 26.7
+  },
+  {
+    "slug": "anka-apelsin",
+    "base_slug": "anka-apelsin",
+    "name": "Ankbröst med apelsinglaze och rödkål",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Anka bröst rå",
+        "amount": 720,
+        "unit": "g",
+        "weight_g": 720,
+        "note": "med skinn"
+      },
+      {
+        "name": "Apelsin",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Rödkål",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Honung",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 150 °C. Strimla kålen tunt. Skär ut hinnfria klyftor ur hälften av apelsinerna och pressa resten.",
+      "Skär ett rutmönster genom ankans skinn utan att skära i köttet. Gnid in med peppar och 3 g salt. Lägg med skinnet nedåt i en kall ugnstålig panna.",
+      "Ställ på medelvärme och stek 8–10 minuter tills skinnet är gyllenbrunt. Vänd och stek 1 minut. Häll försiktigt av fettet i en värmetålig skål.",
+      "Stek klart mitt i ugnen med skinnet uppåt i cirka 15–25 minuter tills temperaturen i tjockaste delen är 74 °C. Låt vila 5 minuter.",
+      "Fräs under tiden kålen i en matsked ankfett i en gryta i 3 minuter. Tillsätt vinäger, resten av saltet och halva juicen. Sjud under lock 15 minuter tills kålen mjuknat.",
+      "Koka resterande juice med honungen i en liten kastrull i 5–8 minuter tills vätskan blir sirapslik. Värm klyftorna i glazen i en minut. Skiva ankan och servera med kål, klyftor och glaze."
+    ],
+    "nutrition": {
+      "kcal": 349.7,
+      "protein_g": 38.8,
+      "fat_g": 8.4,
+      "carbohydrate_g": 29.1,
+      "fiber_g": 7.2,
+      "points": 10.1
+    },
+    "total_points": 40.2
+  },
+  {
+    "slug": "anka-betor",
+    "base_slug": "anka-betor",
+    "name": "Ankbröst med rostade rödbetor och valnötter",
+    "category": "sallad",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Anka bröst rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700,
+        "note": "med skinn"
+      },
+      {
+        "name": "Rödbeta kokt u. salt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Valnötter",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C. Klyfta de kokta betorna, blanda med olja och 2 g salt och rosta i form mitt i ugnen i 25 minuter tills kanterna fått färg.",
+      "Skär grunda snitt i ankans skinn i ett rutmönster utan att skära ner i köttet. Krydda med resterande salt och peppar. Lägg med skinnet ner i en kall stekpanna.",
+      "Sätt pannan på medelvärme och stek 8–10 minuter så att fettet smälter och skinnet blir frasigt. Vänd och bryn köttsidan i 1 minut.",
+      "Flytta till en form med skinnet upp. Stek i ugnen i 10–18 minuter tills tjockaste delen når 74 °C. Låt vila i 5 minuter.",
+      "Blanda honung och vinäger med en matsked av ankfettet. Vänd betorna i dressingen. Skiva ankan och lägg på rucola med betor och grovhackade nötter."
+    ],
+    "nutrition": {
+      "kcal": 489.2,
+      "protein_g": 40.9,
+      "fat_g": 25.8,
+      "carbohydrate_g": 22.8,
+      "fiber_g": 6.1,
+      "points": 13
+    },
+    "total_points": 51.8
+  },
+  {
+    "slug": "appelmuffins-kanel",
+    "base_slug": "appelmuffins-kanel",
+    "name": "Äppelmuffins med kanel",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 35,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Socker",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "kanel",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Ställ tolv muffinsformar i en muffinsplåt. Smält smöret på låg värme i en kastrull och låt svalna 5 minuter. Kärna ur äpplena och skär i små tärningar, cirka 5 mm.",
+      "Vispa ägg och socker i en bunke cirka 2 minuter tills blandningen är ljus och skummig. Rör ner mjölken och det smälta smöret.",
+      "Blanda mjöl, bakpulver, salt och kanel i en separat skål. Vänd ner mjölblandningen och därefter äppeltärningarna med en slickepott, bara tills allt är blandat.",
+      "Fördela smeten jämnt i formarna, ungefär till två tredjedelar. Grädda mitt i ugnen 18–22 minuter tills ytan är fast och en provsticka i mitten kommer upp utan rå smet. Låt svalna på galler 20 minuter."
+    ],
+    "nutrition": {
+      "kcal": 213.6,
+      "protein_g": 3.3,
+      "fat_g": 8.8,
+      "carbohydrate_g": 29.4,
+      "fiber_g": 1.1,
+      "points": 7.1
+    },
+    "total_points": 84.7
+  },
+  {
+    "slug": "arancini-mozzarella",
+    "base_slug": "arancini-mozzarella",
+    "name": "Arancini med mozzarella och tomatsås",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 75,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Koka upp vattnet i en kastrull. Rör ner riset och 3 g salt. Sjud på svag värme i cirka 20 minuter och rör ofta tills riset är mjukt och vätskan absorberad.",
+      "Rör ner finriven parmesan. Bred genast ut riset tunt på en ren plåt och kyl i kylskåp i 1 timme tills det är kallt och klibbigt.",
+      "Värm ugnen till 225 °C. Skär osten i tolv bitar. Dela riset i tolv högar. Platta ut varje hög med fuktiga händer, lägg ost i mitten och slut riset runt till en tät boll.",
+      "Häll mjöl, uppvispade ägg och ströbröd på var sitt fat. Rulla bollarna först i mjöl, sedan ägg och sist ströbröd. Lägg på bakplåtspapper och pensla runt om med rapsolja.",
+      "Baka mitt i ugnen i 20–25 minuter tills paneringen är gyllene och mitten rykande het. Vänd efter halva tiden.",
+      "Fräs under tiden hackad vitlök i olivolja på medelvärme i 30 sekunder. Tillsätt tomater och resterande salt. Sjud utan lock i 15 minuter tills såsen tjocknat. Riv ner basilikan och servera till risbollarna."
+    ],
+    "nutrition": {
+      "kcal": 723.2,
+      "protein_g": 21.5,
+      "fat_g": 32.2,
+      "carbohydrate_g": 84,
+      "fiber_g": 5.6,
+      "points": 20
+    },
+    "total_points": 79.9
+  },
+  {
+    "slug": "arepas-ost",
+    "base_slug": "arepas-ost",
+    "name": "Arepas med ost och avokado",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 28,
+    "ingredients": [
+      {
+        "name": "Majsmjöl gult u. groddar",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "förkokt vitt majsmjöl för arepas"
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Avokado",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Rör ut saltet i ljummet vatten. Strö ner det förkokta majsmjölet under omrörning. Knåda till en mjuk deg och låt vila i 8 minuter. Fukta händerna om den spricker.",
+      "Forma åtta bollar och platta till runda kakor cirka 1,5 cm tjocka. Släta till kanterna med fuktiga fingrar.",
+      "Värm ugnen till 200 °C. Bryn kakorna i oljan i en stor panna på medelvärme i 4 minuter per sida. Efterbaka på plåt mitt i ugnen i 10 minuter tills kakorna låter ihåliga när du knackar på dem.",
+      "Skiva osten och avokadoköttet. Stänk lime över avokadon. Skär en ficka i varje varm kaka, lägg in osten och låt den mjukna i 2 minuter. Fyll på med avokado."
+    ],
+    "nutrition": {
+      "kcal": 604.9,
+      "protein_g": 17.8,
+      "fat_g": 32.3,
+      "carbohydrate_g": 62.4,
+      "fiber_g": 8.8,
+      "points": 17.7
+    },
+    "total_points": 70.8
+  },
+  {
+    "slug": "avgolemono",
+    "base_slug": "avgolemono",
+    "name": "Avgolemono med kyckling och ris",
+    "category": "soppa",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vatten",
+        "amount": 1400,
+        "unit": "g",
+        "weight_g": 1400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Morot",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165,
+        "note": "tre ägg"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 7,
+        "unit": "g",
+        "weight_g": 7
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skala och halvera löken och moroten. Lägg i en gryta med kyckling, vatten och salt. Koka upp och skumma av med en sked.",
+      "Sjud under lock i 15–20 minuter tills kycklingen når 72 °C i tjockaste delen. Lyft upp kyckling och grönsaker. Mixa grönsakerna med lite kokspad och rör tillbaka i grytan.",
+      "Skölj riset och lägg i grytan. Sjud under lock i 12–15 minuter tills riset är mjukt. Dra isär kycklingen med två gafflar och lägg tillbaka.",
+      "Vispa ägg och citronsaft i en skål. Ta grytan av värmen. Vispa långsamt ner 3 dl het buljong i äggen så att de värms gradvis.",
+      "Häll tillbaka äggblandningen i en tunn stråle under omrörning. Värm försiktigt under omrörning till 72 °C tills soppan tjocknar lätt. Undvik kokning så att äggen inte grynar sig. Toppa med peppar och hackad dill."
+    ],
+    "nutrition": {
+      "kcal": 359.5,
+      "protein_g": 38.3,
+      "fat_g": 6,
+      "carbohydrate_g": 37.2,
+      "fiber_g": 1.6,
+      "points": 6.5
+    },
+    "total_points": 26
+  },
+  {
+    "slug": "baba-bonor",
+    "base_slug": "baba-bonor",
+    "name": "Vit bönkräm med rostad paprika",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Olivolja",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Dela paprikorna och ta bort frön och vita hinnor. Lägg med skalet uppåt på en plåt och rosta i 20–25 minuter tills skalet bubblar och mörknar.",
+      "Lägg paprikorna i en skål och täck med en tallrik i 10 minuter. Dra av skalen och skär fruktköttet i remsor.",
+      "Mixa bönor, pressad vitlök, citron, salt och 35 g olja till en slät kräm. Tillsätt någon sked vatten om krämen är för fast.",
+      "Skär bröden i klyftor och rosta i samma ugn i 3–4 minuter tills de får färg. Bred ut bönkrämen på tallrikar, toppa med paprikan och resten av oljan och servera med brödet."
+    ],
+    "nutrition": {
+      "kcal": 477.7,
+      "protein_g": 17.7,
+      "fat_g": 15.6,
+      "carbohydrate_g": 60.1,
+      "fiber_g": 14.9,
+      "points": 11.2
+    },
+    "total_points": 44.8
+  },
+  {
+    "slug": "bakpotatis-skinkrora",
+    "base_slug": "bakpotatis-skinkrora",
+    "name": "Bakad potatis med skinkröra",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 80,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1400,
+        "unit": "g",
+        "weight_g": 1400,
+        "note": "Fyra stora bakpotatisar."
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Tvätta potatisarna noga och stick flera hål i skalen med en gaffel. Lägg direkt på ugnsgallret med en plåt under.",
+      "Baka mitt i ugnen 60–80 minuter, beroende på storlek. Potatisen är klar när skalet är krispigt och en sticka utan motstånd når mitten.",
+      "Skala och finhacka rödlöken och strimla skinkan. Låt majsen rinna av. Rör ihop yoghurt, majonnäs, senap, salt och peppar i en skål och vänd ner skinka, majs och lök. Förvara kallt medan potatisen bakas.",
+      "Skär ett kryss genom skalet på varje potatis. Tryck försiktigt på sidorna med en ren handduk runt händerna så att potatisen öppnar sig; akta den heta ångan. Luckra upp inkråmet med en gaffel, fyll med skinkröra och servera."
+    ],
+    "nutrition": {
+      "kcal": 546,
+      "protein_g": 25.2,
+      "fat_g": 16.6,
+      "carbohydrate_g": 68.5,
+      "fiber_g": 8.7,
+      "points": 14.2
+    },
+    "total_points": 56.6
+  },
+  {
+    "slug": "bakpotatis-tonfiskrora",
+    "base_slug": "bakpotatis-tonfiskrora",
+    "name": "Bakad potatis med tonfiskröra",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 80,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1400,
+        "unit": "g",
+        "weight_g": 1400,
+        "note": "Fyra stora bakpotatisar."
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Tvätta potatisarna och stick flera hål i skalen med en gaffel. Lägg direkt på ugnsgallret med en plåt under och baka 60–80 minuter tills en sticka utan motstånd når mitten.",
+      "Låt tonfisk och majs rinna av väl i en sil. Skala och finhacka rödlöken och dela tonfisken i mindre bitar med en gaffel.",
+      "Rör ihop yoghurt, majonnäs, citronjuice, salt och peppar. Vänd ner tonfisk, majs och lök och förvara kallt medan potatisen blir klar.",
+      "Skär ett kryss genom skalet på varje potatis och tryck försiktigt ihop från sidorna med händerna skyddade av en ren handduk. Akta ångan. Luckra upp inkråmet med en gaffel, fyll med röran och servera."
+    ],
+    "nutrition": {
+      "kcal": 539.5,
+      "protein_g": 33.3,
+      "fat_g": 12.7,
+      "carbohydrate_g": 67.4,
+      "fiber_g": 8.7,
+      "points": 12
+    },
+    "total_points": 48.1
+  },
+  {
+    "slug": "banangrot-kanel",
+    "base_slug": "banangrot-kanel",
+    "name": "Banangröt med kanel",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Banan",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "Vikt utan skal."
+      },
+      {
+        "name": "kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg havregryn, mjölk, vatten och salt i en kastrull. Koka upp på medelvärme under omrörning.",
+      "Sänk värmen och sjud 3–4 minuter. Rör ofta längs botten tills gröten är mjuk och krämig.",
+      "Skala bananerna, väg upp 360 g fruktkött och mosa hälften med en gaffel. Rör ner det mosade fruktköttet i gröten och värm 1 minut.",
+      "Skiva resten av bananen. Fördela gröten i fyra skålar och toppa med bananskivor och kanel. Servera varm."
+    ],
+    "nutrition": {
+      "kcal": 290.1,
+      "protein_g": 8.4,
+      "fat_g": 6.1,
+      "carbohydrate_g": 50.9,
+      "fiber_g": 5.3,
+      "points": 7.1
+    },
+    "total_points": 28.2
+  },
+  {
+    "slug": "bananmuffins-vardag",
+    "base_slug": "bananmuffins-vardag",
+    "name": "Bananmuffins",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 35,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Socker",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Banan",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Ställ tolv muffinsformar i en muffinsplåt. Smält smöret på låg värme i en kastrull och låt svalna 5 minuter. Skala bananerna, väg upp 250 g fruktkött och mosa med en gaffel.",
+      "Vispa ägg och socker i en bunke cirka 2 minuter tills blandningen är ljus och skummig. Rör ner mjölken och det smälta smöret.",
+      "Blanda mjöl, bakpulver och salt i en separat skål. Rör ner den mosade bananen och vänd sedan ner mjölblandningen med en slickepott tills inget torrt mjöl syns.",
+      "Fördela smeten jämnt i formarna, ungefär till två tredjedelar. Grädda mitt i ugnen 18–22 minuter tills ytan är fast och en provsticka i mitten kommer upp utan rå smet. Låt svalna på galler 20 minuter."
+    ],
+    "nutrition": {
+      "kcal": 223.4,
+      "protein_g": 3.5,
+      "fat_g": 8.9,
+      "carbohydrate_g": 32.3,
+      "fiber_g": 1.3,
+      "points": 7.1
+    },
+    "total_points": 85.2
+  },
+  {
+    "slug": "banh-mi-tofu",
+    "base_slug": "banh-mi-tofu",
+    "name": "Bánh mì med tofu och snabbpicklad morot",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "fyra små baguetter"
+      },
+      {
+        "name": "Tofu naturell",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "fast"
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vatten",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mynta",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Rör ihop vinäger, vatten och honung i en skål. Skala och strimla moroten tunt. Vänd ner i lagen och låt dra i 15 minuter.",
+      "Skiva gurkan på längden och plocka myntabladen. Torka tofun och skär i centimetertjocka skivor.",
+      "Stek tofun i oljan på medelhög värme i 3–4 minuter per sida tills gyllene. Häll på sojan och vänd skivorna i den tills vätskan kokat in.",
+      "Skär en ficka längs varje bröd och bred majonnäs på insidan. Låt moroten rinna av och fyll bröden med tofu, gurka, morot och mynta."
+    ],
+    "nutrition": {
+      "kcal": 624.5,
+      "protein_g": 29.4,
+      "fat_g": 28.8,
+      "carbohydrate_g": 59.9,
+      "fiber_g": null,
+      "points": 16.3
+    },
+    "total_points": 65.1
+  },
+  {
+    "slug": "barpaj-havre",
+    "base_slug": "barpaj-havre",
+    "name": "Bärpaj med havre",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Hallon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Blåbär",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Potatismjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Socker",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Blanda hallon och blåbär med potatismjölet; frysta bär behöver inte tinas. Lägg bären i en ugnsform, cirka 20 × 25 cm.",
+      "Blanda havregryn, mjöl, socker och kanel i en bunke. Skär det kalla smöret i små tärningar och nyp ihop med det torra till grova smulor.",
+      "Fördela smulorna jämnt över fyllningen utan att packa dem. Grädda mitt i ugnen 25–30 minuter tills toppen är gyllene och fyllningen bubblar vid kanterna.",
+      "Låt pajen svalna 15 minuter så att bärfyllningen hinner tjockna. Dela i fyra portioner. Eventuell vaniljsås eller glass ingår inte i beräkningen."
+    ],
+    "nutrition": {
+      "kcal": 498.4,
+      "protein_g": 5.4,
+      "fat_g": 22.3,
+      "carbohydrate_g": 69.8,
+      "fiber_g": 9.2,
+      "points": 15.7
+    },
+    "total_points": 62.7
+  },
+  {
+    "slug": "beef-wellington",
+    "base_slug": "beef-wellington",
+    "name": "Beef Wellington med svamp och egen smördeg",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 100,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "jämntjock mittbit"
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "kallt"
+      },
+      {
+        "name": "Vatten",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90,
+        "note": "iskallt"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Champinjon",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Gris skinka lufttorkad italiensk",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      }
+    ],
+    "steps": [
+      "Blanda 190 g mjöl med 2 g salt och smör i centimeterstora kuber. Nyp till kuberna så de plattas ut men fortfarande syns. Blanda snabbt ner isvattnet, tryck ihop till en rektangel och kyl inlindad i 20 minuter.",
+      "Mjöla bänken med sparat mjöl. Kavla till en remsa på 15 × 45 cm. Vik in den nedre tredjedelen och sedan den övre som ett brev. Vrid ett kvarts varv och upprepa tre gånger. Kyl i 30 minuter.",
+      "Krydda köttet med peppar och resterande salt. Bryn i het olja runt om i 4 minuter. Pensla med senap och låt svalna. Finhacka svampen och stek i samma panna på medelhög värme i 12–15 minuter tills helt torr. Kyl svampen på ett fat.",
+      "Lägg skinkan omlott på plastfolie till en rektangel lika bred som filén. Bred på kall svamp, lägg köttet längs ena kanten och rulla skinkan tätt runt med hjälp av folien. Kyl i 20 minuter.",
+      "Sätt ugnen på 210 °C. Kavla degen cirka 4 mm tunn. Ta bort all plast och lägg rullen mitt på degen. Vik om, skär bort dubbla lager och tryck ihop skarvar och ändar med uppvispat ägg.",
+      "Lägg med skarven ner på bakpappersklädd plåt. Pensla med ägg, skär några grunda snitt i ytan och sätt en termometer från kortsidan in till köttets mitt.",
+      "Grädda i nedre delen av ugnen i 30–40 minuter tills degen är gyllenbrun och köttet når 55 °C för rosa kärna. Täck löst med folie om ytan mörknar för snabbt. Låt vila 12 minuter före skivning."
+    ],
+    "nutrition": {
+      "kcal": 806.9,
+      "protein_g": 49.9,
+      "fat_g": 48.3,
+      "carbohydrate_g": 41.4,
+      "fiber_g": 4.8,
+      "points": 24.9
+    },
+    "total_points": 99.5
+  },
+  {
+    "slug": "bibimbap-tofu",
+    "base_slug": "bibimbap-tofu",
+    "name": "Bibimbap med tofu och stekt ägg",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Tofu naturell",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Champinjon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "fyra ägg"
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Mixa chili med tomatpuré, honung, vinäger och 15 g soja till en slät sås. Skär morötter och tofu i stavar och skiva svampen.",
+      "Fördela oljan mellan stekomgångarna. Stek först svampen på hög värme i 5 minuter tills brun. Stek sedan moroten i 3 minuter och den frysta spenaten i 6 minuter tills het och nästan torr. Håll grönsakerna åtskilda på ett fat.",
+      "Stek tofun på medelhög värme i 6 minuter tills gyllene. Häll över resterande soja och vänd runt tills vätskan kokat in. Lyft upp.",
+      "Knäck äggen i pannan och stek på medelvärme i 3–5 minuter tills vitan stelnat. Lägg grönsaker och tofu i grupper på riset. Toppa varje skål med ett ägg och lite chilisås."
+    ],
+    "nutrition": {
+      "kcal": 586.9,
+      "protein_g": 31.9,
+      "fat_g": 23.2,
+      "carbohydrate_g": 60.3,
+      "fiber_g": null,
+      "points": 13.9
+    },
+    "total_points": 55.4
+  },
+  {
+    "slug": "biryani-kyckling",
+    "base_slug": "biryani-kyckling",
+    "name": "Kycklingbiryani med mandel och russin",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vatten",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Russin",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Skär kycklingen i 3 cm stora bitar. Blanda yoghurt med pressad vitlök, riven ingefära, gurkmeja, kardemumma, stött spiskummin och salt. Vänd ner kycklingen och marinera i kylen i 20 minuter.",
+      "Skiva löken tunt. Stek i oljan i en tjockbottnad gryta på medelvärme i 12–15 minuter tills mörkt gyllene. Lyft upp hälften till servering.",
+      "Lägg kyckling och marinad i grytan. Koka under omrörning i 6 minuter. Skölj riset i en sil tills vattnet klarnar.",
+      "Fördela ris och russin ovanpå kycklingen och häll försiktigt över kokande vatten. Sänk värmen och sjud under tätt lock i 18–22 minuter tills riset är mjukt och kycklingen når 72 °C.",
+      "Ta av plattan och låt vila i 5 minuter. Hacka mandeln grovt. Luckra upp riset och toppa med lök och mandel."
+    ],
+    "nutrition": {
+      "kcal": 727.2,
+      "protein_g": 47.6,
+      "fat_g": 24,
+      "carbohydrate_g": 76.4,
+      "fiber_g": 6.3,
+      "points": 17.2
+    },
+    "total_points": 68.8
+  },
+  {
+    "slug": "blabarsmuffins-vardag",
+    "base_slug": "blabarsmuffins-vardag",
+    "name": "Blåbärsmuffins",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 35,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Socker",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Blåbär",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Ställ tolv muffinsformar i en muffinsplåt. Smält smöret på låg värme i en kastrull och låt svalna 5 minuter.",
+      "Vispa ägg och socker i en bunke cirka 2 minuter tills blandningen är ljus och skummig. Rör ner mjölken och det smälta smöret.",
+      "Blanda mjöl, bakpulver, vaniljsocker och salt i en annan skål. Vänd ner i äggblandningen med en slickepott, bara tills inget torrt mjöl syns. Vänd försiktigt ner blåbären; frysta bär behöver inte tinas.",
+      "Fördela smeten jämnt i formarna, ungefär till två tredjedelar. Grädda mitt i ugnen 18–22 minuter tills topparna är gyllene och en provsticka i mitten kommer upp utan rå smet. Låt svalna på galler 20 minuter."
+    ],
+    "nutrition": {
+      "kcal": 216.8,
+      "protein_g": 3.4,
+      "fat_g": 8.9,
+      "carbohydrate_g": 30.4,
+      "fiber_g": 1.1,
+      "points": 7.1
+    },
+    "total_points": 85.7
+  },
+  {
+    "slug": "blinier-rom",
+    "base_slug": "blinier-rom",
+    "name": "Boveteblinier med rom och rödlök",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Bovetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Vispa ihop bovetemjöl, bakpulver och salt med hälften av mjölken till en slät smet. Vispa i äggen och resten av mjölken. Låt vila i 10 minuter.",
+      "Finhacka rödlöken och plocka dillen i små vippor. Förvara rom och crème fraiche i kyl tills det är dags att lägga upp.",
+      "Smält lite smör i en stekpanna på medelvärme. Klicka ut små rundlar, cirka 2 matskedar smet per styck. Stek i 2 minuter tills bubblor syns på ytan.",
+      "Vänd och stek i ytterligare 1 minut tills gyllene och fasta. Fortsätt med smör och smet till tolv blinier. Låt svalna på galler.",
+      "Lägg tre blinier på varje tallrik. Toppa varje plätt med crème fraiche, rom, rödlök och dill."
+    ],
+    "nutrition": {
+      "kcal": 359.6,
+      "protein_g": 12.2,
+      "fat_g": 23.1,
+      "carbohydrate_g": 25.1,
+      "fiber_g": 2.1,
+      "points": 10.7
+    },
+    "total_points": 42.6
+  },
+  {
+    "slug": "blinier-rom-lattare",
+    "base_slug": "blinier-rom",
+    "name": "Boveteblinier med rom och rödlök",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Bovetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Vispa ihop bovetemjöl, bakpulver och salt med hälften av mjölken till en slät smet. Vispa i äggen och resten av mjölken. Låt vila i 10 minuter.",
+      "Finhacka rödlöken och plocka dillen i små vippor. Förvara rom och mini fraiche i kyl tills det är dags att lägga upp.",
+      "Smält lite smör i en stekpanna på medelvärme. Klicka ut små rundlar, cirka 2 matskedar smet per styck. Stek i 2 minuter tills bubblor syns på ytan.",
+      "Vänd och stek i ytterligare 1 minut tills gyllene och fasta. Fortsätt med smör och smet till tolv blinier. Låt svalna på galler.",
+      "Lägg tre blinier på varje tallrik. Toppa varje plätt med mini fraiche, rom, rödlök och dill."
+    ],
+    "summary": "Blinierna görs med lättmjölk och mindre steksmör och toppas med en magrare fraiche.",
+    "nutrition": {
+      "kcal": 247.4,
+      "protein_g": 12.7,
+      "fat_g": 9.8,
+      "carbohydrate_g": 26,
+      "fiber_g": 2.1,
+      "points": 6.3
+    },
+    "total_points": 25.3
+  },
+  {
+    "slug": "blomkalsbiff-tahini",
+    "base_slug": "blomkalsbiff-tahini",
+    "name": "Rostad blomkålsbiff på vit bönpuré",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Blomkål",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Tahini",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 220 °C. Skär fyra 3 cm tjocka skivor genom mitten av två blomkålshuvuden så att stammen håller ihop dem. Dela lösa bitar i buketter.",
+      "Stöt spiskummin och blanda med olja och 3 g salt. Pensla skivor och buketter och rosta på plåt mitt i ugnen i 25–30 minuter tills brynta och mjuka i stammen. Vänd efter 15 minuter.",
+      "Värm bönorna med 50 g vatten och pressad vitlök i en kastrull i 5 minuter på medelvärme. Mixa med halva citronen och resterande salt till en slät puré.",
+      "Vispa ihop tahini, resten av vattnet och citronjuicen. Bred ut purén på tallrikar, lägg på blomkålen och avsluta med sås och hackad persilja."
+    ],
+    "nutrition": {
+      "kcal": 417.5,
+      "protein_g": 20.4,
+      "fat_g": 19.9,
+      "carbohydrate_g": 36.6,
+      "fiber_g": 17.9,
+      "points": 8.3
+    },
+    "total_points": 33.2
+  },
+  {
+    "slug": "blomkalsgratang-skinka",
+    "base_slug": "blomkalsgratang-skinka",
+    "name": "Blomkålsgratäng med skinka och potatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Blomkål",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Skala potatisen och skär i 5 mm tjocka skivor. Dela blomkålen i små buketter. Koka potatisen i vatten med 2 g salt 8 minuter och lägg i blomkålen sista 3 minuterna. Häll av väl.",
+      "Strimla skinkan och riv osten. Lägg potatis, blomkål och skinka i en ugnsform. Smält smöret på medelvärme i en kastrull och vispa ner mjölet.",
+      "Fräs mjölet 1 minut utan att det bryns. Vispa ner mjölken lite i taget till en slät sås och sjud 4 minuter under omrörning. Ta av värmen, rör ner hälften av osten, resten av saltet och peppar.",
+      "Häll såsen över formen och strö återstående ost ovanpå. Gratinera mitt i ugnen 20–25 minuter tills ytan är gyllene och potatisen är helt mjuk vid prov med sticka."
+    ],
+    "nutrition": {
+      "kcal": 571.7,
+      "protein_g": 37.7,
+      "fat_g": 23,
+      "carbohydrate_g": 53.1,
+      "fiber_g": 8,
+      "points": 15.7
+    },
+    "total_points": 62.7
+  },
+  {
+    "slug": "blomkalsris-sesam",
+    "base_slug": "blomkalsris-sesam",
+    "name": "Sesamstekt blomkålsris med ägg och ärtor",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Blomkål",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330,
+        "note": "sex ägg"
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Morot",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Purjolök",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Dela blomkålen i buketter och riv dem och den ansade stammen på rivjärnets grova sida till riskornsstora smulor.",
+      "Skär morötterna i små tärningar. Dela purjolöken på längden, skölj noga och skär tunt. Vispa ihop äggen i en skål.",
+      "Värm en tredjedel av oljan i en stor panna på medelvärme. Häll i äggen och rör med en stekspade i 2 minuter tills de bildar mjuka fasta bitar. Lägg åt sidan.",
+      "Stek morot och purjolök i resten av oljan på medelhög värme i 4 minuter. Rör ner ärtor och blomkål och stek utan lock i 6–8 minuter tills ärtorna är heta och blomkålen har lite spänst kvar.",
+      "Blanda ner soja, ägg och sesamfrön. Vänd runt en minut tills allt är varmt."
+    ],
+    "nutrition": {
+      "kcal": 348.6,
+      "protein_g": 20,
+      "fat_g": 20.3,
+      "carbohydrate_g": 23,
+      "fiber_g": 9.6,
+      "points": 6.7
+    },
+    "total_points": 26.9
+  },
+  {
+    "slug": "boeuf-bourguignon",
+    "base_slug": "boeuf-bourguignon",
+    "name": "Boeuf bourguignon med smålök och potatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 165,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180,
+        "note": "små hela lökar"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Skär högreven i 4 cm stora kuber och bacon i strimlor. Skala smålökarna, slanta morötterna grovt, hacka vitlöken och halvera svampen.",
+      "Stek bacon i en gryta på medelvärme i 5 minuter. Lyft upp med hålslev. Bryn köttet i baconfettet på hög värme i tre omgångar, 4 minuter per omgång.",
+      "Lägg allt kött och bacon i grytan. Rör ner vitlök, tomatpuré och mjöl. Fräs en minut och rör sedan i vinet lite i taget så att mjölet inte klumpar sig.",
+      "Tillsätt vatten, peppar och halva saltet. Koka upp och sjud under lock på låg värme i 2 timmar. Rör om ibland och späd med lite vatten om det kokar torrt.",
+      "Lägg i lök, morot och svamp. Sjud med locket på glänt i 30–40 minuter tills såsen tjocknat och köttet går att dra isär med gaffel.",
+      "Skala under tiden potatisen och täck med vatten i en kastrull. Tillsätt resten av saltet och koka 18–25 minuter tills en sticka går lätt igenom. Häll av och servera med grytan och hackad persilja."
+    ],
+    "nutrition": {
+      "kcal": 695.4,
+      "protein_g": 49.1,
+      "fat_g": 21.8,
+      "carbohydrate_g": 51,
+      "fiber_g": 9,
+      "points": 16.7
+    },
+    "total_points": 66.9
+  },
+  {
+    "slug": "bonstroganoff",
+    "base_slug": "bonstroganoff",
+    "name": "Stroganoff på vita bönor och champinjoner",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Borsta svampen och skär i skivor. Skala och strimla löken. Stek svampen i en vid torr panna på hög värme i 5 minuter tills vätskan kokat bort.",
+      "Sänk till medelvärme. Tillsätt olja och lök och stek i 4 minuter tills löken är mjuk. Fräs med tomatpurén i ytterligare 1 minut.",
+      "Rör ner grädde, senap, soja, peppar och bönor. Sjud i 5 minuter tills bönorna är heta och såsen täcker baksidan av en sked. Servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 673.7,
+      "protein_g": 22.2,
+      "fat_g": 27.2,
+      "carbohydrate_g": 77.9,
+      "fiber_g": 14.3,
+      "points": 16.6
+    },
+    "total_points": 66.5
+  },
+  {
+    "slug": "bonstroganoff-lattare",
+    "base_slug": "bonstroganoff",
+    "name": "Stroganoff på vita bönor och champinjoner",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 130,
+        "unit": "g",
+        "weight_g": 130
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 210,
+        "unit": "g",
+        "weight_g": 210
+      },
+      {
+        "name": "Vatten",
+        "amount": 390,
+        "unit": "g",
+        "weight_g": 390
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g",
+        "note": "till redning"
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 390 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Borsta svampen och skär i skivor. Skala och strimla löken. Stek svampen i en vid torr panna på hög värme i 5 minuter tills vätskan kokat bort.",
+      "Sänk till medelvärme. Tillsätt olja och lök och stek i 4 minuter tills löken är mjuk. Fräs med tomatpurén i ytterligare 1 minut.",
+      "Vispa ihop vetemjölet med ett par matskedar kall matlagningsgrädde i en skål. När blandningen är slät, vispa ner resten av grädden.",
+      "Rör ner gräddblandningen, senap, soja, peppar och bönor. Sjud under omrörning i 5 minuter tills bönorna är heta och såsen täcker baksidan av en sked. Servera med riset."
+    ],
+    "summary": "Matlagningsgrädde ger en lättare sås och mer svamp kombineras med lite mindre ris och olja.",
+    "nutrition": {
+      "kcal": 503.1,
+      "protein_g": 22.5,
+      "fat_g": 9.1,
+      "carbohydrate_g": 74.4,
+      "fiber_g": 15.2,
+      "points": 11.8
+    },
+    "total_points": 47.3
+  },
+  {
+    "slug": "bovete-apple",
+    "base_slug": "bovete-apple",
+    "name": "Bovetegröt med kaneläpple och mandel",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Bovete hela el. krossade korn",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "hela korn"
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Lägg bovetet i en finmaskig sil. Häll över en liter kokande vatten och skölj sedan med kallt vatten. Låt rinna av.",
+      "Koka upp kornen med det uppmätta vattnet och saltet. Sjud på låg värme i 10 minuter under lock.",
+      "Rör ner mjölken och sjud utan lock i 12–15 minuter tills kornen är mjuka och gröten krämig. Rör ofta längs botten.",
+      "Kärna ur äpplena och skär i små tärningar med skalet kvar. Stek i smör på medelvärme i 5 minuter tills de fått färg och mjuknat. Rör ner kanelen.",
+      "Grovhacka mandeln. Fördela gröten i skålar och toppa med varma äpplen och mandel."
+    ],
+    "nutrition": {
+      "kcal": 429.9,
+      "protein_g": 12.9,
+      "fat_g": 16.3,
+      "carbohydrate_g": 53.9,
+      "fiber_g": 6.9,
+      "points": 12.1
+    },
+    "total_points": 48.3
+  },
+  {
+    "slug": "bovete-apple-lattare",
+    "base_slug": "bovete-apple",
+    "name": "Bovetegröt med kaneläpple och mandel",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Bovete hela el. krossade korn",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "hela korn"
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Lägg bovetet i en finmaskig sil. Häll över en liter kokande vatten och skölj sedan med kallt vatten. Låt rinna av.",
+      "Koka upp kornen med det uppmätta vattnet och saltet. Sjud på låg värme i 10 minuter under lock.",
+      "Rör ner mjölken och sjud utan lock i 12–15 minuter tills kornen är mjuka och gröten krämig. Rör ofta längs botten.",
+      "Kärna ur äpplena och skär i små tärningar med skalet kvar. Stek i smör på medelvärme i 5 minuter tills de fått färg och mjuknat. Rör ner kanelen.",
+      "Grovhacka mandeln. Fördela gröten i skålar och toppa med varma äpplen och mandel."
+    ],
+    "summary": "Gröten kokas med lättmjölk. Äpplena steks i mindre smör och toppas med lite mindre mandel.",
+    "nutrition": {
+      "kcal": 342,
+      "protein_g": 11.3,
+      "fat_g": 7.3,
+      "carbohydrate_g": 54.1,
+      "fiber_g": 5.5,
+      "points": 9.4
+    },
+    "total_points": 37.4
+  },
+  {
+    "slug": "bovetegalett",
+    "base_slug": "bovetegalett",
+    "name": "Bovetegalett med ägg, spenat och ost",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Bovetemjöl",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 275,
+        "unit": "g",
+        "weight_g": 275,
+        "note": "fem ägg"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Vispa ihop mjöl, salt, ett ägg och halva vattnet till en slät smet. Vispa i resten av vattnet och låt stå i 30 minuter.",
+      "Värm spenaten i en panna på medelvärme i 6 minuter tills den tinat och vätskan kokat bort. Lägg åt sidan. Riv osten.",
+      "Smält en fjärdedel av smöret i en stor panna på medelvärme. Rör om smeten och häll i en fjärdedel. Vrid pannan så att smeten täcker botten. Stek i 2 minuter tills kanterna lossnar.",
+      "Vänd med bred stekspade. Lägg en fjärdedel av spenaten och osten i en ring och knäck ett ägg i mitten. Vik in fyra kanter mot fyllningen till en fyrkant.",
+      "Lägg på lock och stek på låg värme i 3–4 minuter tills vitan stelnat. Upprepa med resten till fyra galetter."
+    ],
+    "nutrition": {
+      "kcal": 435.8,
+      "protein_g": 23.9,
+      "fat_g": 23.4,
+      "carbohydrate_g": 30.6,
+      "fiber_g": 4,
+      "points": 11.6
+    },
+    "total_points": 46.2
+  },
+  {
+    "slug": "bovetegalett-lattare",
+    "base_slug": "bovetegalett",
+    "name": "Bovetegalett med ägg, spenat och ost",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Bovetemjöl",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 275,
+        "unit": "g",
+        "weight_g": 275,
+        "note": "fem ägg"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Vispa ihop mjöl, salt, ett ägg och halva vattnet till en slät smet. Vispa i resten av vattnet och låt stå i 30 minuter.",
+      "Värm spenaten i en panna på medelvärme i 6 minuter tills den tinat och vätskan kokat bort. Lägg åt sidan. Riv osten.",
+      "Smält en fjärdedel av smöret i en stor panna på medelvärme. Rör om smeten och häll i en fjärdedel. Vrid pannan så att smeten täcker botten. Stek i 2 minuter tills kanterna lossnar.",
+      "Vänd med bred stekspade. Lägg en fjärdedel av spenaten och osten i en ring och knäck ett ägg i mitten. Vik in fyra kanter mot fyllningen till en fyrkant.",
+      "Lägg på lock och stek på låg värme i 3–4 minuter tills vitan stelnat. Upprepa med resten till fyra galetter."
+    ],
+    "summary": "Magrare ost och mindre smör ger en lättare galett med samma mängd ägg och spenat.",
+    "nutrition": {
+      "kcal": 364.3,
+      "protein_g": 22.9,
+      "fat_g": 16,
+      "carbohydrate_g": 30.1,
+      "fiber_g": 4,
+      "points": 8.7
+    },
+    "total_points": 34.6
+  },
+  {
+    "slug": "broccoli-miso",
+    "base_slug": "broccoli-miso",
+    "name": "Misorostad broccoli med tofu och ris",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Broccoli",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Tofu naturell",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Miso sojabönspasta fermenterad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Tahini",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 510,
+        "unit": "g",
+        "weight_g": 510
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Skär broccolin i små buketter och skiva den skalade stammen. Torka tofun och skär i 2 cm stora kuber.",
+      "Vispa ut halva misopastan i oljan. Vänd broccoli och tofu i blandningen. Sprid ut på en plåt med bakplåtspapper och rosta i 20–25 minuter tills gyllene. Vänd efter halva tiden.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Rör ihop resten av mison med tahini och citron. Vispa ner återstående 60 g vatten till en slät dressing. Lägg broccoli och tofu på riset och toppa med dressing och sesam."
+    ],
+    "nutrition": {
+      "kcal": 641.6,
+      "protein_g": 33.3,
+      "fat_g": 29.9,
+      "carbohydrate_g": 60.4,
+      "fiber_g": null,
+      "points": 15.8
+    },
+    "total_points": 63.2
+  },
+  {
+    "slug": "broccolisoppa-ostsmorgas",
+    "base_slug": "broccolisoppa-ostsmorgas",
+    "name": "Broccolisoppa med ostsmörgås",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Broccoli",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "vatten",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "grönsaksbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Skala potatisen och skär i små tärningar. Dela broccolin i små buketter och skär den skalade stammen i tunna skivor.",
+      "Smält smöret i en stor kastrull på medelvärme och fräs löken 4 minuter. Tillsätt potatis, vatten och buljong. Koka upp och sjud under lock 10 minuter.",
+      "Lägg i broccoli och sjud ytterligare 6–8 minuter tills både broccoli och potatis är helt mjuka. Ta från värmen och mixa försiktigt med stavmixer med mixerhuvudet under ytan.",
+      "Rör ner mjölk, salt och peppar och värm 2 minuter på låg värme. Lägg ostskivor på rågbrödet och servera smörgåsarna till fyra skålar soppa."
+    ],
+    "nutrition": {
+      "kcal": 476.5,
+      "protein_g": 22.8,
+      "fat_g": 16.3,
+      "carbohydrate_g": 59.7,
+      "fiber_g": 11.3,
+      "points": 11.9
+    },
+    "total_points": 47.6
+  },
+  {
+    "slug": "brunchpotatis-lax",
+    "base_slug": "brunchpotatis-lax",
+    "name": "Brunchpotatis med varmrökt lax och stekt ägg",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lax varmrökt urtagen",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350,
+        "note": "benfritt kött"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "fyra ägg"
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skrubba potatisen och skär i 1,5 cm stora tärningar. Koka i vatten i 6–8 minuter tills nästan mjuka. Häll av och låt ånga torra.",
+      "Hetta upp 25 g olja i en stor panna och stek potatisen på medelhög värme i 10–12 minuter tills gyllene och mjuk inuti. Rör bara då och då så att den får stekyta.",
+      "Hacka rödlöken och låt den steka med de sista 3 minuterna. Dela laxen i flagor och ta bort skinn och ben. Vänd ner i potatisen och värm i 2 minuter.",
+      "Knäck äggen i en annan panna med resten av oljan. Stek på medelvärme i 3–4 minuter tills vitan stelnat. Lägg ett ägg på varje portion och avsluta med hackad dill och peppar."
+    ],
+    "nutrition": {
+      "kcal": 514.2,
+      "protein_g": 29.5,
+      "fat_g": 27.3,
+      "carbohydrate_g": 35.1,
+      "fiber_g": 4.7,
+      "points": 11.9
+    },
+    "total_points": 47.4
+  },
+  {
+    "slug": "brunchvaffla-rom",
+    "base_slug": "brunchvaffla-rom",
+    "name": "Frasvåffla med stenbitsrom och dill",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Smält smöret på låg värme i en kastrull. Låt svalna medan du blandar mjöl, salt och bakpulver i en bunke.",
+      "Vispa i halva mjölken till en slät smet. Tillsätt resten av mjölken, ägget och nästan allt smör. Låt stå i 10 minuter och finhacka under tiden rödlöken.",
+      "Värm våffeljärnet och pensla med sparat smör. Häll i ungefär en fjärdedel av smeten och stäng järnet. Grädda i 3–4 minuter tills våfflan är gyllene och ångan avtar.",
+      "Grädda resten likadant. Lägg våfflorna var för sig på galler så att de håller sig frasiga. Toppa med crème fraiche, rom, rödlök och dill precis före servering."
+    ],
+    "nutrition": {
+      "kcal": 471.3,
+      "protein_g": 11.2,
+      "fat_g": 31.4,
+      "carbohydrate_g": 35.6,
+      "fiber_g": 1.8,
+      "points": 14.9
+    },
+    "total_points": 59.7
+  },
+  {
+    "slug": "brunchvaffla-rom-lattare",
+    "base_slug": "brunchvaffla-rom",
+    "name": "Frasvåffla med stenbitsrom och dill",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Smält smöret på låg värme i en kastrull. Låt svalna medan du blandar mjöl, salt och bakpulver i en bunke.",
+      "Vispa i halva mjölken till en slät smet. Tillsätt resten av mjölken, ägget och nästan allt smör. Låt stå i 10 minuter och finhacka under tiden rödlöken.",
+      "Värm våffeljärnet och pensla med sparat smör. Häll i ungefär en fjärdedel av smeten och stäng järnet. Grädda i 3–4 minuter tills våfflan är gyllene och ångan avtar.",
+      "Grädda resten likadant. Lägg våfflorna var för sig på galler så att de håller sig frasiga. Toppa med mini fraiche, rom, rödlök och dill precis före servering."
+    ],
+    "summary": "Lättmjölk och mindre smör används i våffelsmeten. En magrare fraiche serveras till rommen.",
+    "nutrition": {
+      "kcal": 314.7,
+      "protein_g": 11.8,
+      "fat_g": 12.9,
+      "carbohydrate_g": 36.7,
+      "fiber_g": 1.8,
+      "points": 8.9
+    },
+    "total_points": 35.6
+  },
+  {
+    "slug": "bulgogi-paron",
+    "base_slug": "bulgogi-paron",
+    "name": "Bulgogi med päron och sesamgurka",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Päron",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Purjolök",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 260,
+        "unit": "g",
+        "weight_g": 260
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Riv päronet grovt utan kärnhuset och finriv skalad vitlök. Blanda med honung och 50 g soja. Skär biffen i mycket tunna skivor tvärs över fibrerna och vänd ner. Marinera i kyl i 20 minuter.",
+      "Skölj riset i sil. Koka upp med vattnet, sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet är borta. Låt stå av värmen med lock i 5 minuter.",
+      "Rosta sesamfröna i en torr panna på medelvärme i 2 minuter tills de doftar. Skiva gurkan tunt och blanda med vinäger, resten av sojan och halva mängden sesam.",
+      "Skölj purjolöken mellan bladen och skiva tunt. Låt köttet rinna av och kasta marinaden.",
+      "Hetta upp en vid panna och fördela oljan mellan tre stekomgångar. Stek köttet på hög värme i 2–3 minuter per omgång tills skivorna är brynta och genomstekta.",
+      "Vänd ner purjolöken med allt kött i pannan i 1 minut. Strö över resterande sesam och servera med ris och gurka."
+    ],
+    "nutrition": {
+      "kcal": 560.2,
+      "protein_g": 42,
+      "fat_g": 14.5,
+      "carbohydrate_g": 65.1,
+      "fiber_g": 2.9,
+      "points": 16.8
+    },
+    "total_points": 67
+  },
+  {
+    "slug": "bun-rakor",
+    "base_slug": "bun-rakor",
+    "name": "Vietnamesisk nudelsallad med räkor och mynta",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Nudlar risnudlar okokta",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "skalade"
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mynta",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Fisksås",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vatten",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Lägg risnudlarna i kokande vatten och ta kastrullen från värmen. Låt stå enligt paketet, vanligen 3–5 minuter, tills mjuka men spänstiga. Häll av, skölj kalla och låt rinna av.",
+      "Finhacka chilin. Rör ut honungen i det uppmätta ljumma vattnet och tillsätt fisksås, chili och limejuice.",
+      "Skala morötterna och skär dem och gurkan i tunna stavar. Plocka myntabladen och grovhacka jordnötterna.",
+      "Fördela nudlarna i skålar. Lägg på grönsaker och avrunna räkor i grupper. Skeda över dressingen och avsluta med mynta och nötter."
+    ],
+    "nutrition": {
+      "kcal": 519.6,
+      "protein_g": 30.4,
+      "fat_g": 10.4,
+      "carbohydrate_g": 75,
+      "fiber_g": 5.4,
+      "points": 13.3
+    },
+    "total_points": 53.1
+  },
+  {
+    "slug": "caponata",
+    "base_slug": "caponata",
+    "name": "Caponata på rostat bröd",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Stjälkselleri",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 105,
+        "unit": "g",
+        "weight_g": 105
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skär auberginen i 2 cm stora tärningar. Skiva sellerin tunt, hacka löken och halvera oliverna.",
+      "Stek auberginen i 30 g olja i en rymlig panna på medelhög värme i 8–10 minuter tills mjuk och brun. Lägg åt sidan.",
+      "Mjukstek selleri och lök i resten av oljan i 6 minuter. Rör ner tomat, oliver, salt, vinäger och honung. Sjud utan lock i 10 minuter tills blandningen tjocknat.",
+      "Vänd tillbaka auberginen och värm i 3 minuter. Dra från värmen och låt svalna något.",
+      "Rosta brödet i torr panna på medelhög värme i 2 minuter per sida tills gyllene. Skeda den ljumma röran över."
+    ],
+    "nutrition": {
+      "kcal": 356.9,
+      "protein_g": 8,
+      "fat_g": 16.9,
+      "carbohydrate_g": 39.2,
+      "fiber_g": 8.7,
+      "points": 9.3
+    },
+    "total_points": 37
+  },
+  {
+    "slug": "ceviche-rakor",
+    "base_slug": "ceviche-rakor",
+    "name": "Ceviche på kokta räkor med majs och avokado",
+    "category": "fisk",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "skalade"
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Avokado",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skala löken och skär i tunna bågar. Kärna ur och finhacka chilin. Rör ihop med limejuice och salt i en skål.",
+      "Låt räkor och majs rinna av i en sil. Blanda med limedressingen och låt stå övertäckt i kylskåp i 10 minuter.",
+      "Skär tomaterna i små klyftor. Dela avokadorna, lyft ur kärnorna och skär fruktköttet i tärningar. Grovhacka persiljan.",
+      "Vänd ner tomat och avokado bland räkorna precis före servering. Skeda upp med lite av lagen i varje skål och strö över persiljan."
+    ],
+    "nutrition": {
+      "kcal": 298.2,
+      "protein_g": 26.1,
+      "fat_g": 13.1,
+      "carbohydrate_g": 21.6,
+      "fiber_g": 8.7,
+      "points": 5
+    },
+    "total_points": 20.1
+  },
+  {
+    "slug": "champinjoner-vitlok",
+    "base_slug": "champinjoner-vitlok",
+    "name": "Champinjoner i vitlökssmör med persilja",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650,
+        "note": "små"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Borsta svampen ren och skär av torra fotändar. Dela de största så att bitarna blir jämnstora. Finhacka vitlök och persilja.",
+      "Lägg svampen i en het torr stekpanna. Stek i 6–8 minuter under omrörning tills vätskan kokat bort och svampen börjar ta färg.",
+      "Sänk till medelvärme. Tillsätt smöret och stek i 3 minuter tills svampen är gyllenbrun. Rör ner vitlöken och fräs i ytterligare 1 minut utan att den mörknar.",
+      "Ta från värmen, tillsätt citron, salt och persilja. Rosta brödet i brödrost tills det är frasigt och servera till svampen med allt vitlökssmör."
+    ],
+    "nutrition": {
+      "kcal": 291.4,
+      "protein_g": 9.7,
+      "fat_g": 11.9,
+      "carbohydrate_g": 32.9,
+      "fiber_g": 7.1,
+      "points": 7.4
+    },
+    "total_points": 29.7
+  },
+  {
+    "slug": "chana-chaat",
+    "base_slug": "chana-chaat",
+    "name": "Chana chaat med mynta och lime",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 2,
+    "ingredients": [
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Mynta",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Låt kikärterna rinna av i sil. Rosta spiskummin i torr panna på medelvärme i 1–2 minuter tills det doftar. Stöt i mortel.",
+      "Skala och finhacka löken. Blanda med limejuice, finhackad chili, salt och hälften av spiskumminen. Låt dra i 5 minuter.",
+      "Tärna gurka och tomat. Plocka myntabladen och strimla dem. Vänd ihop grönsaker, kikärter, mynta och lök med all limejuice.",
+      "Rör yoghurten slät med en sked kallt vatten. Ringla över salladen och avsluta med resten av spiskumminen."
+    ],
+    "nutrition": {
+      "kcal": 327.7,
+      "protein_g": 16.8,
+      "fat_g": 9,
+      "carbohydrate_g": 40.3,
+      "fiber_g": 13.3,
+      "points": 8.7
+    },
+    "total_points": 34.9
+  },
+  {
+    "slug": "cheeseburgare-lok-senapsdressing",
+    "base_slug": "cheeseburgare-lok-senapsdressing",
+    "name": "Cheeseburgare med stekt lök och senapsdressing",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "Fyra hamburgerbröd."
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Gurka inlagd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala löken och skiva tunt. Värm hälften av oljan i en stekpanna på medelvärme. Stek löken 12–15 minuter under omrörning tills den är mjuk och gyllene. Lägg åt sidan.",
+      "Rör ihop majonnäs, yoghurt och senap till dressing. Skölj och torka sallaten och skiva gurkan. Dela bröden och rosta snittytorna i en torr panna på medelvärme cirka 1 minut.",
+      "Dela färsen i fyra lika delar och forma till biffar cirka 1,5 cm tjocka, lite bredare än bröden. Krydda båda sidor med salt och peppar strax före stekning.",
+      "Värm resten av oljan på medelhög värme och stek biffarna cirka 4 minuter per sida, tills en termometer i mitten visar minst 70 °C. Lägg ostskivorna på biffarna sista minuten och lägg på lock så att osten smälter.",
+      "Bred dressing på brödens snittytor. Bygg burgarna med sallat, kött, ost, lök och gurka och servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 711.8,
+      "protein_g": 43,
+      "fat_g": 40.1,
+      "carbohydrate_g": 42.8,
+      "fiber_g": 3.8,
+      "points": 18.5
+    },
+    "total_points": 73.8
+  },
+  {
+    "slug": "chevre-toast",
+    "base_slug": "chevre-toast",
+    "name": "Chèvre chaud med valnötter och honung",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "åtta små skivor"
+      },
+      {
+        "name": "Chèvre",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Valnötter",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skär getosten i åtta skivor. Lägg bröden på en plåt med bakplåtspapper och pensla med halva oljan.",
+      "Lägg en ostskiva på varje bröd. Gratinera i övre delen av ugnen i 6–8 minuter tills osten mjuknat och börjar få färg.",
+      "Bryt nötterna i mindre bitar, strö på osten och ringla över honung. Ställ tillbaka plåten i 1–2 minuter tills nötterna är lätt rostade.",
+      "Vispa ihop vinäger och resterande olja. Vänd rucolan i dressingen och servera med två varma toast per person."
+    ],
+    "nutrition": {
+      "kcal": 533.9,
+      "protein_g": 20.7,
+      "fat_g": 34.1,
+      "carbohydrate_g": 36.7,
+      "fiber_g": 4.3,
+      "points": 16
+    },
+    "total_points": 64.1
+  },
+  {
+    "slug": "chiabowl-mango",
+    "base_slug": "chiabowl-mango",
+    "name": "Chiafrukost med mango, kvarg och kokos",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 190,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Chiafrö",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Mango",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Pumpafrö",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Vispa ihop mjölk och kvarg i en skål. Rör ner chiafröna lite i taget så att de sprids jämnt.",
+      "Låt stå i 10 minuter och rör om igen ända ner i botten. Täck över och ställ i kyl i minst 3 timmar tills blandningen är tjock.",
+      "Skala mangon och skär loss fruktköttet utmed kärnan. Tärna en tredjedel och mixa resten till slät puré.",
+      "Fördela chiablandningen i fyra skålar. Bred mangopurén ovanpå och toppa med mangotärningar, kokos och pumpafrön."
+    ],
+    "nutrition": {
+      "kcal": 404.9,
+      "protein_g": 22,
+      "fat_g": 21.5,
+      "carbohydrate_g": 25.4,
+      "fiber_g": 11.6,
+      "points": 11
+    },
+    "total_points": 43.9
+  },
+  {
+    "slug": "chimichurri-biff",
+    "base_slug": "chimichurri-biff",
+    "name": "Ryggbiff med chimichurri och rostad paprika",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 720,
+        "unit": "g",
+        "weight_g": 720
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Olivolja",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Kärna ur paprikorna och skär i breda remsor. Vänd i 15 g olja och rosta på plåt mitt i ugnen i 20–25 minuter tills kanterna mörknar.",
+      "Finhacka persilja, vitlök och chili. Rör ihop med vinäger, 45 g olja och 2 g salt. Låt stå medan du steker köttet.",
+      "Torka fyra jämntjocka biffar och krydda med peppar och resterande salt. Hetta upp resten av oljan i en stekpanna.",
+      "Bryn biffarna på hög värme i 2 minuter per sida. Sänk till medelvärme och stek till 58 °C i mitten för rosa kött. Låt vila 5 minuter.",
+      "Skiva tvärs över fibrerna och skeda över örtsåsen. Servera med paprikan."
+    ],
+    "nutrition": {
+      "kcal": 435.7,
+      "protein_g": 42,
+      "fat_g": 23.8,
+      "carbohydrate_g": 12.9,
+      "fiber_g": 4.2,
+      "points": 12.3
+    },
+    "total_points": 49.1
+  },
+  {
+    "slug": "chokladmousse-gradde",
+    "base_slug": "chokladmousse-gradde",
+    "name": "Chokladmousse med mörk choklad",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 200,
+    "cook_time_min": 3,
+    "ingredients": [
+      {
+        "name": "Bakchoklad mörk",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Hacka chokladen fint och lägg i en värmetålig skål. Värm mjölken i en liten kastrull på medelvärme tills den ryker men inte kokar.",
+      "Häll den heta mjölken över chokladen och låt stå 1 minut. Rör från mitten och utåt tills blandningen är slät och blank. Låt svalna cirka 15 minuter tills den känns ljummen, omkring 30 °C.",
+      "Vispa den kylskåpskalla grädden i en bunke med elvisp på medelhastighet till mjuka toppar, cirka 2 minuter. Grädden ska hålla formen lätt men fortfarande vara mjuk när vispen lyfts.",
+      "Rör ner en tredjedel av grädden i chokladen så att blandningen blir lösare. Vänd sedan försiktigt ner resten med en slickepott tills färgen är jämn. Fördela i fyra glas, täck och kyl minst 3 timmar tills moussen är fast men luftig."
+    ],
+    "nutrition": {
+      "kcal": 564.7,
+      "protein_g": 5,
+      "fat_g": 48.9,
+      "carbohydrate_g": 27.7,
+      "fiber_g": 0,
+      "points": 19
+    },
+    "total_points": 75.8
+  },
+  {
+    "slug": "chokladmuffins-vardag",
+    "base_slug": "chokladmuffins-vardag",
+    "name": "Chokladmuffins",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 35,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 210,
+        "unit": "g",
+        "weight_g": 210
+      },
+      {
+        "name": "Socker",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Ställ tolv muffinsformar i en muffinsplåt. Smält smöret på låg värme i en kastrull och låt svalna 5 minuter.",
+      "Vispa ägg och socker i en bunke cirka 2 minuter tills blandningen är ljus och skummig. Rör ner mjölken och det smälta smöret.",
+      "Blanda mjöl, bakpulver, salt och kakao i en separat skål. Vänd ner mjölblandningen med en slickepott, bara tills inget torrt mjöl syns.",
+      "Fördela smeten jämnt i formarna, ungefär till två tredjedelar. Grädda mitt i ugnen 18–22 minuter tills ytan är fast och en provsticka i mitten kommer upp utan rå smet. Låt svalna på galler 20 minuter."
+    ],
+    "nutrition": {
+      "kcal": 205.9,
+      "protein_g": 3.7,
+      "fat_g": 9.3,
+      "carbohydrate_g": 26,
+      "fiber_g": 1.5,
+      "points": 6.9
+    },
+    "total_points": 82.7
+  },
+  {
+    "slug": "chokladpudding-hemgjord",
+    "base_slug": "chokladpudding-hemgjord",
+    "name": "Hemgjord chokladpudding",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 145,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Socker",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Majsstärkelse",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Blanda socker, kakao, majsstärkelse och salt i en kall kastrull. Vispa ner 100 g av mjölken till en slät blandning utan torra klumpar.",
+      "Vispa ner resten av mjölken. Värm på medelvärme under ständig vispning, särskilt längs botten och kanterna, tills blandningen börjar bubbla och tjocknar.",
+      "Sänk värmen och sjud under omrörning 2 minuter så att stärkelsen tillagas. Ta av värmen och rör ner vaniljsockret. Fördela i fyra portionsskålar.",
+      "Låt svalna cirka 20 minuter, täck och ställ i kyl minst 2 timmar tills puddingen är fast och kall. Servera som den är; extra grädde ingår inte i beräkningen."
+    ],
+    "nutrition": {
+      "kcal": 212,
+      "protein_g": 7.2,
+      "fat_g": 6.2,
+      "carbohydrate_g": 30.3,
+      "fiber_g": 2.6,
+      "points": 7.1
+    },
+    "total_points": 28.4
+  },
+  {
+    "slug": "chorizo-vin",
+    "base_slug": "chorizo-vin",
+    "name": "Chorizo i rödvin med rostat bröd",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Korv chorizo mager fett 9%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "värmebehandlad"
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Olivolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Skär korven i centimetertjocka slantar. Skala och skiva vitlöken tunt och hacka persiljan.",
+      "Bryn korven i oljan i en vid panna på medelhög värme i 4–5 minuter. Vänd efter halva tiden och lägg i vitlöken sista minuten.",
+      "Häll på vinet. Koka upp och sjud utan lock i 10–14 minuter tills vätskan reducerats till en blank sky som fäster på korven. Rör ofta mot slutet.",
+      "Skär brödet i skivor och rosta i torr panna i 2 minuter per sida på medelvärme tills gyllene. Strö persilja över korven och servera med brödet till skyn."
+    ],
+    "nutrition": {
+      "kcal": 386.8,
+      "protein_g": 19.9,
+      "fat_g": 13.4,
+      "carbohydrate_g": 32.8,
+      "fiber_g": 4.3,
+      "points": 10.4
+    },
+    "total_points": 41.4
+  },
+  {
+    "slug": "citron-sockerkaka",
+    "base_slug": "citron-sockerkaka",
+    "name": "Citronkaka",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 60,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Socker",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Klä en avlång brödform på cirka 1,5 liter med bakplåtspapper. Smält smöret på låg värme och låt svalna 5 minuter.",
+      "Vispa ägg och socker cirka 3 minuter tills blandningen är ljus och luftig. Rör ner mjölk, citronjuice och smält smör.",
+      "Blanda mjöl, bakpulver och salt i en separat skål och vänd ner i smeten med en slickepott tills inget torrt mjöl syns. Häll i formen och jämna till ytan.",
+      "Grädda i nedre delen av ugnen 40–45 minuter tills en provsticka i mitten kommer upp utan rå smet. Låt svalna i formen 15 minuter och sedan på galler minst 30 minuter innan kakan skärs i tolv skivor."
+    ],
+    "nutrition": {
+      "kcal": 226.7,
+      "protein_g": 3.6,
+      "fat_g": 10.6,
+      "carbohydrate_g": 28.8,
+      "fiber_g": 0.7,
+      "points": 7.6
+    },
+    "total_points": 91.4
+  },
+  {
+    "slug": "citronrisotto",
+    "base_slug": "citronrisotto",
+    "name": "Citronrisotto med grön sparris",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "kokt vikt"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Bryt bort träiga sparrisändar. Koka sparrisen i vatten i 2–4 minuter tills en kniv går igenom med lätt motstånd. Häll av, skär i bitar och spara topparna.",
+      "Värm det uppmätta vattnet med saltet i en kastrull och håll det nära kokpunkten. Skala och finhacka löken. Riv parmesanen men spara några tunna flagor.",
+      "Mjukstek löken i halva smöret på medelvärme i en vid gryta i 4 minuter. Rör ner riset och fräs i 2 minuter tills kanterna blir genomskinliga.",
+      "Häll på vinet och rör tills det kokat in. Tillsätt det heta vattnet cirka 1 dl i taget. Rör ofta och vänta tills vätskan nästan sugits upp innan du fyller på.",
+      "Smaka efter 18 minuter. När riset är krämigt med en liten fast kärna, ta grytan från värmen. Vänd ner sparrisbitar, citron, riven ost, peppar och resterande smör.",
+      "Låt stå under lock i 2 minuter. Lägg upp på varma tallrikar och toppa med sparristoppar och ostflagor."
+    ],
+    "nutrition": {
+      "kcal": 529.8,
+      "protein_g": 14.7,
+      "fat_g": 18.2,
+      "carbohydrate_g": 68.1,
+      "fiber_g": 3.9,
+      "points": 15
+    },
+    "total_points": 59.8
+  },
+  {
+    "slug": "coq-au-vin",
+    "base_slug": "coq-au-vin",
+    "name": "Coq au vin med champinjoner och mos",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "ätlig del av åtta kycklingben"
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Räkna med cirka 1,2 kg kycklingben med ben. Skala och klyfta löken, hacka vitlöken, dela svampen och strimla baconet.",
+      "Stek bacon och svamp i en rymlig gryta i 7 minuter på medelhög värme tills de fått färg. Lyft upp och spara på en tallrik.",
+      "Bryn kycklingen runt om i fettet i två omgångar, 5 minuter per omgång. Lägg tillbaka alla ben. Fräs med lök, vitlök och tomatpuré i 2 minuter.",
+      "Häll på vin och vatten. Tillsätt peppar och 2 g salt. Sjud under lock i 30 minuter och vänd kycklingen efter halva tiden.",
+      "Skala och tärna potatisen. Koka den i vatten som täcker i 15–20 minuter tills den är mjuk. Häll av och mosa. Värm mjölken med smöret tills det smält och rör ner i moset med resten av saltet.",
+      "Vänd ner svamp och bacon i grytan. Koka utan lock i 10 minuter tills skyn kokat ihop och kycklingen når minst 75 °C intill benet. Strö över hackad persilja och servera med mos."
+    ],
+    "nutrition": {
+      "kcal": 873.2,
+      "protein_g": 50.4,
+      "fat_g": 43.5,
+      "carbohydrate_g": 47.4,
+      "fiber_g": 7.9,
+      "points": 21.2
+    },
+    "total_points": 84.7
+  },
+  {
+    "slug": "coq-au-vin-lattare",
+    "base_slug": "coq-au-vin",
+    "name": "Coq au vin med champinjoner och mos",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 60,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "ätlig del av åtta kycklingben"
+      },
+      {
+        "name": "Gris bacon rå mager",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Räkna med cirka 1,2 kg kycklingben med ben. Skala och klyfta löken, hacka vitlöken, dela svampen och strimla baconet.",
+      "Stek bacon och svamp i en rymlig gryta i 7 minuter på medelhög värme tills de fått färg. Lyft upp och spara på en tallrik.",
+      "Bryn kycklingen runt om i fettet i två omgångar, 5 minuter per omgång. Lägg tillbaka alla ben. Fräs med lök, vitlök och tomatpuré i 2 minuter.",
+      "Häll på vin och vatten. Tillsätt peppar och 2 g salt. Sjud under lock i 30 minuter och vänd kycklingen efter halva tiden.",
+      "Skala och tärna potatisen. Koka den i vatten som täcker i 15–20 minuter tills den är mjuk. Häll av och mosa. Värm mjölken med smöret tills det smält och rör ner i moset med resten av saltet.",
+      "Vänd ner svamp och bacon i grytan. Koka utan lock i 10 minuter tills skyn kokat ihop och kycklingen når minst 75 °C intill benet. Strö över hackad persilja och servera med mos."
+    ],
+    "summary": "Mindre mängd magert bacon och vin används i grytan. Moset görs med lättmjölk och mindre smör.",
+    "nutrition": {
+      "kcal": 717.1,
+      "protein_g": 49.9,
+      "fat_g": 30.4,
+      "carbohydrate_g": 47.2,
+      "fiber_g": 7.9,
+      "points": 16.8
+    },
+    "total_points": 67.1
+  },
+  {
+    "slug": "croque-madame",
+    "base_slug": "croque-madame",
+    "name": "Croque madame med béchamel och stekt ägg",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "fyra ägg"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Riv osten. Smält 25 g smör i en kastrull på medelvärme. Vispa ner mjölet och fräs i 1 minut utan att det blir brunt.",
+      "Vispa ner mjölken lite i taget. Sjud i 5 minuter under ständig omrörning tills såsen är slät och tjock. Krydda med salt och peppar.",
+      "Bred senap på fyra brödskivor. Lägg på skinka och halva osten. Täck med resterande bröd och lägg på en plåt med bakplåtspapper.",
+      "Bred béchamelsåsen på ovansidan och strö på resten av osten. Gratinera i övre delen av ugnen i 10–12 minuter tills ytan är gyllene.",
+      "Smält resterande smör i en panna på medelvärme. Knäck i äggen och stek 3–4 minuter tills vitorna stelnat. Lägg ett ägg på varje varm smörgås."
+    ],
+    "nutrition": {
+      "kcal": 622.1,
+      "protein_g": 37.4,
+      "fat_g": 31.3,
+      "carbohydrate_g": 45.7,
+      "fiber_g": 4.1,
+      "points": 18
+    },
+    "total_points": 72
+  },
+  {
+    "slug": "croque-madame-lattare",
+    "base_slug": "croque-madame",
+    "name": "Croque madame med béchamel och stekt ägg",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "fyra ägg"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Riv osten. Smält 15 g smör i en kastrull på medelvärme. Vispa ner mjölet och fräs i 1 minut utan att det blir brunt.",
+      "Vispa ner mjölken lite i taget. Sjud i 5 minuter under ständig omrörning tills såsen är slät och tjock. Krydda med salt och peppar.",
+      "Bred senap på fyra brödskivor. Lägg på skinka och halva osten. Täck med resterande bröd och lägg på en plåt med bakplåtspapper.",
+      "Bred béchamelsåsen på ovansidan och strö på resten av osten. Gratinera i övre delen av ugnen i 10–12 minuter tills ytan är gyllene.",
+      "Smält resterande smör i en panna på medelvärme. Knäck i äggen och stek 3–4 minuter tills vitorna stelnat. Lägg ett ägg på varje varm smörgås."
+    ],
+    "summary": "Béchamelsåsen görs med lättmjölk och mindre smör. En mindre mängd mager ost används i och på smörgåsen.",
+    "nutrition": {
+      "kcal": 524.7,
+      "protein_g": 35.2,
+      "fat_g": 21.5,
+      "carbohydrate_g": 45.2,
+      "fiber_g": 4.1,
+      "points": 14.2
+    },
+    "total_points": 56.8
+  },
+  {
+    "slug": "dadlar-bacon",
+    "base_slug": "dadlar-bacon",
+    "name": "Baconlindade dadlar",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Dadlar torkade",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "sexton stora urkärnade"
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "åtta långa skivor"
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Lägg bakplåtspapper på en plåt med kant så att baconfettet stannar på plåten.",
+      "Kontrollera att alla dadlar är urkärnade. Dela baconskivorna på tvären så att du får sexton remsor.",
+      "Linda en remsa runt varje dadel med lite överlapp. Lägg med skarven neråt och några centimeters mellanrum.",
+      "Stek mitt i ugnen i 15–18 minuter tills baconet är brynt och genomstekt. Vänd försiktigt efter 10 minuter. Låt svalna i 5 minuter eftersom frukten blir mycket varm."
+    ],
+    "nutrition": {
+      "kcal": 364.6,
+      "protein_g": 8.1,
+      "fat_g": 16.8,
+      "carbohydrate_g": 43.1,
+      "fiber_g": 4.5,
+      "points": 4.9
+    },
+    "total_points": 19.6
+  },
+  {
+    "slug": "dal-tadka",
+    "base_slug": "dal-tadka",
+    "name": "Dal tadka med chili och rostad spiskummin",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Linser torkade",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "röda linser"
+      },
+      {
+        "name": "Vatten",
+        "amount": 1350,
+        "unit": "g",
+        "weight_g": 1350
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Skölj linserna och lägg dem i en kastrull med 900 g vatten och gurkmeja. Koka upp och skumma av. Sjud på svag värme i 20–25 minuter tills linserna faller sönder. Rör då och då.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Hacka tomaterna och rör ner i linserna med saltet. Sjud i 5 minuter till och mosa lätt med en slev.",
+      "Skiva vitlök och chili. Hetta upp oljan på medelvärme i en liten panna. Rosta spiskummin i oljan i 30 sekunder och tillsätt vitlök och chili. Stek 1 minut tills vitlöken är ljust gyllene.",
+      "Skeda kryddoljan över linserna vid bordet och servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 562.2,
+      "protein_g": 25,
+      "fat_g": 9.1,
+      "carbohydrate_g": 90.1,
+      "fiber_g": 9.7,
+      "points": 13.1
+    },
+    "total_points": 52.5
+  },
+  {
+    "slug": "elote-sallad",
+    "base_slug": "elote-sallad",
+    "name": "Elotesallad med rostad majs och lime",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Låt majsen rinna av och torka den noga med hushållspapper. Finhacka chili och persilja var för sig.",
+      "Hetta upp en vid panna. Stek majsen i två omgångar i oljan på hög värme i 5–6 minuter per omgång. Låt kornen ligga stilla mellan omrörningarna så att de får rostade fläckar.",
+      "Vispa ihop majonnäs, chili och limejuice i en skål. Låt majsen svalna i 3 minuter och vänd ner i dressingen.",
+      "Smula över fetaosten och strö över persiljan. Servera salladen ljummen."
+    ],
+    "nutrition": {
+      "kcal": 364.9,
+      "protein_g": 9.3,
+      "fat_g": 24,
+      "carbohydrate_g": 25.7,
+      "fiber_g": 5.5,
+      "points": 7.3
+    },
+    "total_points": 29
+  },
+  {
+    "slug": "elote-sallad-lattare",
+    "base_slug": "elote-sallad",
+    "name": "Elotesallad med rostad majs och lime",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Låt majsen rinna av och torka den noga med hushållspapper. Finhacka chili och persilja var för sig.",
+      "Hetta upp en vid panna. Stek majsen i två omgångar i oljan på hög värme i 5–6 minuter per omgång. Låt kornen ligga stilla mellan omrörningarna så att de får rostade fläckar.",
+      "Vispa ihop majonnäs, chili och limejuice i en skål. Låt majsen svalna i 3 minuter och vänd ner i dressingen.",
+      "Smula över fetaosten och strö över persiljan. Servera salladen ljummen."
+    ],
+    "summary": "Dressingen görs med lättmajonnäs och salladen toppas med lite mindre fetaost.",
+    "nutrition": {
+      "kcal": 286.2,
+      "protein_g": 7.7,
+      "fat_g": 15.5,
+      "carbohydrate_g": 26.3,
+      "fiber_g": 5.5,
+      "points": 4.7
+    },
+    "total_points": 18.8
+  },
+  {
+    "slug": "empanadas-not",
+    "base_slug": "empanadas-not",
+    "name": "Empanadas med nötfärs och oliver",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 50,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vatten",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Nyp ihop nästan allt mjöl, 3 g salt och kallt tärnat smör. Tillsätt kallt vatten lite i taget och arbeta snabbt ihop till en smidig deg. Spara lite mjöl till utbakningen. Täck och kyl i 30 minuter.",
+      "Hacka gul lök och oliver. Mjukstek löken i oljan på medelvärme i 4 minuter. Höj värmen och bryn färsen under omrörning i 6 minuter tills genomstekt.",
+      "Stöt spiskummin och blanda i med oliver, tomatpuré och resten av saltet. Fräs i 2 minuter. Bred ut på ett fat och låt svalna. Sätt ugnen på 210 °C.",
+      "Dela degen i åtta bollar och kavla ut varje till en rundel på 16 cm. Lägg fyllning på ena halvan med 2 cm fri kant. Fukta kanten med vatten, vik ihop och tryck till med gaffel.",
+      "Lägg på plåt med bakplåtspapper och pensla med uppvispat ägg. Grädda mitt i ugnen i 20–23 minuter tills gyllenbruna.",
+      "Finhacka tomater och rödlök. Vänd ihop med limejuice och servera salsan till de varma pirogerna."
+    ],
+    "nutrition": {
+      "kcal": 818.8,
+      "protein_g": 31.6,
+      "fat_g": 42.8,
+      "carbohydrate_g": 74.9,
+      "fiber_g": 6.6,
+      "points": 22.4
+    },
+    "total_points": 89.7
+  },
+  {
+    "slug": "enchiladas-bonor",
+    "base_slug": "enchiladas-bonor",
+    "name": "Enchiladas med svarta bönor och majs",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "åtta bröd"
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Hacka lök, vitlök och chili. Fräs i oljan på medelvärme i 4 minuter. Stöt spiskummin och rör ner med tomater och salt.",
+      "Sjud utan lock i 10 minuter tills såsen tjocknat. Låt bönor och majs rinna av. Mosa hälften av bönorna och blanda med övriga bönor, majs och en tredjedel av såsen.",
+      "Fördela fyllningen i en sträng mitt på varje bröd. Rulla ihop och lägg tätt med skarven ner i en ugnsform.",
+      "Häll på resten av såsen, riv osten och strö över. Gratinera mitt i ugnen i 15–18 minuter tills osten fått färg och fyllningen är het."
+    ],
+    "nutrition": {
+      "kcal": 729.8,
+      "protein_g": 32.1,
+      "fat_g": 23.2,
+      "carbohydrate_g": 90,
+      "fiber_g": 14.9,
+      "points": 17.7
+    },
+    "total_points": 70.9
+  },
+  {
+    "slug": "enchiladas-bonor-lattare",
+    "base_slug": "enchiladas-bonor",
+    "name": "Enchiladas med svarta bönor och majs",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "åtta bröd"
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 95,
+        "unit": "g",
+        "weight_g": 95
+      },
+      {
+        "name": "Olivolja",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Hacka lök, vitlök och chili. Fräs i oljan på medelvärme i 4 minuter. Stöt spiskummin och rör ner med tomater och salt.",
+      "Sjud utan lock i 10 minuter tills såsen tjocknat. Låt bönor och majs rinna av. Mosa hälften av bönorna och blanda med övriga bönor, majs och en tredjedel av såsen.",
+      "Fördela fyllningen i en sträng mitt på varje bröd. Rulla ihop och lägg tätt med skarven ner i en ugnsform.",
+      "Häll på resten av såsen, riv osten och strö över. Gratinera mitt i ugnen i 15–18 minuter tills osten fått färg och fyllningen är het."
+    ],
+    "summary": "En mindre mängd mager ost gratineras över bröden och löken fräses i mindre olja.",
+    "nutrition": {
+      "kcal": 628.2,
+      "protein_g": 28.9,
+      "fat_g": 13.6,
+      "carbohydrate_g": 89.2,
+      "fiber_g": 14.9,
+      "points": 13.9
+    },
+    "total_points": 55.7
+  },
+  {
+    "slug": "ensalada-naranja",
+    "base_slug": "ensalada-naranja",
+    "name": "Apelsinsallad med fänkål och gröna oliver",
+    "category": "sallad",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Apelsin",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Fänkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär bort rotplattan och de grova stjälkarna på fänkålen. Dela på längden och hyvla tunt med en osthyvel. Lägg i kallt vatten i 10 minuter för extra krispighet.",
+      "Skala löken och skär i tunna ringar. Vänd med vinäger och salt och låt stå medan du skär apelsinerna.",
+      "Skär bort skal och vita hinnor från apelsinerna. Skär frukten i tunna rundlar över ett fat och ta vara på saften.",
+      "Låt fänkålen rinna av ordentligt. Varva apelsin, fänkål, lök och oliver på tallrikar. Vispa ihop apelsinsaft, lökens vinäger, olja och peppar och skeda över."
+    ],
+    "nutrition": {
+      "kcal": 203.6,
+      "protein_g": 4.2,
+      "fat_g": 11.3,
+      "carbohydrate_g": 21.9,
+      "fiber_g": 7.5,
+      "points": 5.6
+    },
+    "total_points": 22.2
+  },
+  {
+    "slug": "entrecote-vitlokssmor-rostad-potatis",
+    "base_slug": "entrecote-vitlokssmor-rostad-potatis",
+    "name": "Entrecôte med vitlökssmör och rostad potatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt entrecôte rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Skölj potatisen och skär den i 2 cm stora bitar. Blanda med 15 g olja och 2 g salt på en plåt med bakplåtspapper.",
+      "Rosta mitt i ugnen 30–35 minuter. Vänd efter halva tiden. Potatisen är klar när den har gyllene yta och en sticka går lätt genom mitten.",
+      "Låt smöret mjukna i rumstemperatur. Skala och finriv vitlöken och hacka persiljan. Blanda med smöret och 1 g salt; ställ svalt tills servering.",
+      "Torka fyra skivor entrecôte med hushållspapper. Gnid in med återstående olja, salt och peppar. Hetta upp en stekpanna på hög värme.",
+      "Stek köttet 2–4 minuter per sida beroende på tjocklek, till 60 °C i mitten för rosa kärna eller längre för mer genomstekt. Vila på en tallrik 5 minuter. Servera med potatis och vitlökssmör som får smälta över köttet."
+    ],
+    "nutrition": {
+      "kcal": 573.9,
+      "protein_g": 39.9,
+      "fat_g": 26,
+      "carbohydrate_g": 42.1,
+      "fiber_g": 5.4,
+      "points": 16.6
+    },
+    "total_points": 66.4
+  },
+  {
+    "slug": "falukorv-potatisplat-paprika",
+    "base_slug": "falukorv-potatisplat-paprika",
+    "name": "Falukorv på plåt med potatis och paprika",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Korv falukorv kött 58%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Skölj potatisen och skär i cirka 2 cm stora bitar. Blanda på en bakpappersklädd plåt med oljan och hälften av saltet.",
+      "Rosta potatisen mitt i ugnen 20 minuter. Skala under tiden löken och skär i klyftor. Kärna ur paprikan och skär den i stora bitar. Dra av korvskinnet och skiva falukorven i 1 cm tjocka halvmånar.",
+      "Ta ut plåten och vänd potatisen. Blanda ner lök, paprika och korv och krydda med resten av saltet och pepparn. Rosta ytterligare 15–20 minuter.",
+      "Blanda yoghurt och senap i en skål. Kontrollera att potatisen är mjuk rakt igenom med en sticka och att korven fått färg. Fördela plåtens innehåll i fyra portioner och servera med senapsyoghurten."
+    ],
+    "nutrition": {
+      "kcal": 680.6,
+      "protein_g": 21.1,
+      "fat_g": 38.3,
+      "carbohydrate_g": 59.9,
+      "fiber_g": 7.5,
+      "points": 19.3
+    },
+    "total_points": 77.2
+  },
+  {
+    "slug": "falukorv-ugn-senap-ost",
+    "base_slug": "falukorv-ugn-senap-ost",
+    "name": "Ugnsfalukorv med senap, ost och potatismos",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Korv falukorv kött 58%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Tomat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Dra av skinnet från falukorven och lägg i en ugnsform. Skär djupa snitt med cirka 1,5 cm mellanrum utan att skära igenom korvens undersida.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala och skiva löken tunt och skiva tomater och ost. Bred senap i korvens snitt och stick ner ost, lök och tomat växelvis. Lägg det som blir över runt korven och krydda med peppar.",
+      "Baka mitt i ugnen 20–25 minuter tills korven är genomvarm och osten fått gyllenbrun färg. Värm under tiden mjölken i en liten kastrull.",
+      "Mosa den avrunna potatisen och rör ner smör, varm mjölk och resterande salt till ett slätt mos. Skär korven i fyra delar och servera med mos, tomat och lök."
+    ],
+    "nutrition": {
+      "kcal": 772.4,
+      "protein_g": 27.9,
+      "fat_g": 45.8,
+      "carbohydrate_g": 59.8,
+      "fiber_g": 6.7,
+      "points": 23.1
+    },
+    "total_points": 92.2
+  },
+  {
+    "slug": "farsbiffar-senapsgraddsas",
+    "base_slug": "farsbiffar-senapsgraddsas",
+    "name": "Färsbiffar med senapsgräddsås och potatis",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Blanda ströbröd och mjölk i en bunke och låt svälla 5 minuter. Rör ner färs, ägg, 3 g salt och pepparn och blanda tills smeten precis håller ihop. Forma åtta jämnstora biffar med fuktiga händer.",
+      "Smält smöret i en stor panna på medelhög värme och bryn biffarna cirka 3 minuter per sida. Flytta dem till ett fat och sänk värmen.",
+      "Häll vatten i pannan och rör loss stekresterna. Rör ner grädde, senap och resten av saltet. Lägg tillbaka biffarna och sjud på låg värme 8–10 minuter tills de har minst 70 °C i mitten.",
+      "Servera två biffar per person med kokt potatis och senapsgräddsås."
+    ],
+    "nutrition": {
+      "kcal": 786.2,
+      "protein_g": 39.4,
+      "fat_g": 45.1,
+      "carbohydrate_g": 52.6,
+      "fiber_g": 6.2,
+      "points": 20.9
+    },
+    "total_points": 83.7
+  },
+  {
+    "slug": "farslada-pasta-ost",
+    "base_slug": "farslada-pasta-ost",
+    "name": "Färslåda med pasta och ost",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp 3 liter vatten med 3 g salt. Koka pastan 2 minuter kortare än förpackningens tid så att den fortfarande har en fast kärna. Häll av och lägg i en ugnsform.",
+      "Skala och hacka löken. Värm oljan i en stor stekpanna på medelhög värme och fräs löken 4 minuter. Lägg i färsen och stek 6–8 minuter medan den delas i smulor tills ingen rå färs syns.",
+      "Rör ner krossad tomat, oregano, resten av saltet och peppar. Sjud 5 minuter och blanda såsen med pastan i formen. Vispa ihop ägg och mjölk och häll jämnt över.",
+      "Strö över riven ost och grädda mitt i ugnen 25–30 minuter tills äggblandningen stelnat även i mitten och ytan är gyllene. Låt vila 5 minuter innan lådan delas i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 785.3,
+      "protein_g": 51.3,
+      "fat_g": 33.6,
+      "carbohydrate_g": 66.3,
+      "fiber_g": 5.5,
+      "points": 19
+    },
+    "total_points": 76.1
+  },
+  {
+    "slug": "fattoush",
+    "base_slug": "fattoush",
+    "name": "Fattoush med rädisor och rostat tunnbröd",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 7,
+    "ingredients": [
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Tomat",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Gurka",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Rädisa",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C. Skär brödet i trekanter, pensla med 15 g olja och sprid ut på en plåt med bakplåtspapper.",
+      "Rosta mitt i ugnen i 5–7 minuter. Ta ut när kanterna är gyllene och låt svalna så att brödet blir sprött.",
+      "Skär tomater och gurka i grova tärningar. Skiva rädisor och skalad rödlök tunt. Riv sallaten och grovhacka persiljan.",
+      "Riv den skalade vitlöken i en stor skål. Vispa ihop med citron, salt och återstående olja. Blanda ner grönsaker och persilja.",
+      "Bryt några brödbitar över salladen strax före servering. Lägg de övriga längs kanten så att de håller sig knapriga."
+    ],
+    "nutrition": {
+      "kcal": 308.2,
+      "protein_g": 7.3,
+      "fat_g": 13.5,
+      "carbohydrate_g": 39.9,
+      "fiber_g": 4.9,
+      "points": 7.7
+    },
+    "total_points": 30.6
+  },
+  {
+    "slug": "feijoada",
+    "base_slug": "feijoada",
+    "name": "Feijoada med fläsk, svarta bönor och apelsin",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 100,
+    "ingredients": [
+      {
+        "name": "Gris fläskkarré rå",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Lök gul",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Vatten",
+        "amount": 950,
+        "unit": "g",
+        "weight_g": 950
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Apelsin",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Grönkål",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      }
+    ],
+    "steps": [
+      "Skär fläsket i 3 cm stora bitar och strimla baconet. Skala och hacka lök och vitlök.",
+      "Stek bacon i en gryta på medelvärme i 5 minuter. Tillsätt fläsket och bryn i fettet i 6 minuter. Rör ner lök och vitlök och fräs i 3 minuter.",
+      "Tillsätt peppar och 500 g vatten. Sjud under lock i 70 minuter. Låt bönorna rinna av och mosa en tredjedel för att reda grytan.",
+      "Rör ner alla bönor och sjud utan lock i 15–20 minuter tills grytan tjocknat och köttet är mört.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Dra av grönkålsbladen från stjälkarna och strimla fint. Koka i vatten i 4 minuter tills möra och häll av. Skala apelsinerna och skär i klyftor. Servera som ett friskt tillbehör till grytan och riset."
+    ],
+    "nutrition": {
+      "kcal": 778.4,
+      "protein_g": 45.9,
+      "fat_g": 25.1,
+      "carbohydrate_g": 86.2,
+      "fiber_g": 16.3,
+      "points": 17.3
+    },
+    "total_points": 69.3
+  },
+  {
+    "slug": "filmjolkslimpa-havre",
+    "base_slug": "filmjolkslimpa-havre",
+    "name": "Filmjölkslimpa med havre",
+    "category": "bakat",
+    "meal_type": "breakfast",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 20,
+    "yield_unit": "bitar",
+    "prep_time_min": 75,
+    "cook_time_min": 70,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vetemjöl fullkorn grahamsmjöl",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Filmjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ljus sirap",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "bikarbonat",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Klä en avlång brödform på cirka 2 liter med bakplåtspapper så att även långsidorna täcks.",
+      "Blanda vetemjöl, grahamsmjöl, havregryn, bikarbonat och salt noga i en stor bunke. Rör ihop filmjölk och sirap i en annan skål.",
+      "Häll vätskan över mjölblandningen och rör med en slev bara tills inget torrt mjöl syns. Smeten ska vara kladdig och ska inte knådas. Skeda ner i formen och jämna till ytan.",
+      "Grädda i nedre delen av ugnen 60–70 minuter tills brödet har 96 °C i mitten och känns fast. Täck med folie om ytan mörknar. Lyft ur formen och låt svalna på galler minst 60 minuter innan limpan skärs i tjugo skivor."
+    ],
+    "nutrition": {
+      "kcal": 135.2,
+      "protein_g": 3.8,
+      "fat_g": 1.7,
+      "carbohydrate_g": 24.7,
+      "fiber_g": 2.3,
+      "points": 3.7
+    },
+    "total_points": 74.3
+  },
+  {
+    "slug": "fiskfarsbiffar-potatismos",
+    "base_slug": "fiskfarsbiffar-potatismos",
+    "name": "Fiskfärsbiffar med potatismos",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "80 g till smet, 200 g till mos."
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Blanda ströbröd med 80 g mjölk i en bunke och låt svälla 5 minuter. Kontrollera att fisken är benfri, skär i bitar och pulsa kort i en matberedare till grov färs, eller finhacka med kniv.",
+      "Blanda fisken med ströbrödet, ägget, 2 g salt och pepparn. Forma åtta biffar cirka 1,5 cm tjocka med fuktiga händer. Hetta upp oljan på medelvärme och stek i två omgångar cirka 4 minuter per sida tills biffarna är gyllene och har minst 70 °C i mitten.",
+      "Värm resterande 200 g mjölk. Mosa den avrunna potatisen och rör ner smör, varm mjölk och resten av saltet till ett mjukt mos. Servera två biffar per person med moset och droppa citronjuicen över fisken."
+    ],
+    "nutrition": {
+      "kcal": 519,
+      "protein_g": 39.1,
+      "fat_g": 15.8,
+      "carbohydrate_g": 51.2,
+      "fiber_g": 6.2,
+      "points": 12
+    },
+    "total_points": 47.8
+  },
+  {
+    "slug": "fiskgratang-curry",
+    "base_slug": "fiskgratang-curry",
+    "name": "Fiskgratäng med curry och ris",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "curry",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Smält smöret på medelvärme i en kastrull och fräs lök och curry 4 minuter tills löken mjuknat.",
+      "Häll i grädde och mjölk, tillsätt resterande salt och peppar och sjud 3 minuter. Kontrollera att torsken är benfri och lägg fyra bitar i en ugnsform.",
+      "Häll currysåsen över fisken och baka mitt i ugnen 18–23 minuter tills fisken har 56 °C i tjockaste delen och lätt delar sig i skivor. Servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 640.5,
+      "protein_g": 38.9,
+      "fat_g": 27,
+      "carbohydrate_g": 59.7,
+      "fiber_g": 1.1,
+      "points": 16
+    },
+    "total_points": 63.9
+  },
+  {
+    "slug": "fiskgratang-curry-lattare",
+    "base_slug": "fiskgratang-curry",
+    "name": "Fiskgratäng med curry och ris",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "curry",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Smält smöret på medelvärme i en kastrull och fräs lök och curry 4 minuter tills löken mjuknat.",
+      "Häll i mini fraiche och mjölk, tillsätt resterande salt och peppar och sjud 3 minuter. Kontrollera att torsken är benfri och lägg fyra bitar i en ugnsform.",
+      "Häll currysåsen över fisken och baka mitt i ugnen 18–23 minuter tills fisken har 56 °C i tjockaste delen och lätt delar sig i skivor. Servera med riset."
+    ],
+    "summary": "Mini fraiche och lättmjölk ersätter grädde och standardmjölk, och mängden smör minskas. Fisk och ris behålls.",
+    "nutrition": {
+      "kcal": 478,
+      "protein_g": 39.7,
+      "fat_g": 7.6,
+      "carbohydrate_g": 61.1,
+      "fiber_g": 1.1,
+      "points": 10.6
+    },
+    "total_points": 42.2
+  },
+  {
+    "slug": "fiskgratang-rakor-dill",
+    "base_slug": "fiskgratang-rakor-dill",
+    "name": "Fiskgratäng med räkor och dill",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450,
+        "note": "150 g till mos, 300 g till sås."
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50,
+        "note": "25 g till mos, 25 g till sås."
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Skala och dela potatisen i bitar, täck med vatten och tillsätt 2 g salt. Koka 15–20 minuter tills den är helt mjuk och häll av. Mosa med 25 g smör och 150 g uppvärmd mjölk till ett fast mos.",
+      "Kontrollera att torsken är benfri, skär den i fyra bitar och lägg mitt i en ugnsform. Spritsa eller skeda potatismoset längs formens kanter.",
+      "Smält resterande 25 g smör i en kastrull på medelvärme. Vispa ner mjölet och fräs 1 minut. Tillsätt resterande 300 g mjölk lite i taget under vispning, följt av grädden. Sjud 4 minuter tills såsen tjocknat.",
+      "Hacka dillen. Ta såsen av värmen och rör ner dill, citronjuice, resten av saltet och pepparn. Häll såsen över torsken och gratinera mitt i ugnen 15–20 minuter tills fisken har 56 °C i tjockaste delen och moset börjar få färg.",
+      "Fördela de avrunna kokta räkorna över såsen och sätt in formen ytterligare 2 minuter så att de precis blir varma. Räkorna ska inte koka länge eftersom de då blir sega. Servera i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 689.6,
+      "protein_g": 48,
+      "fat_g": 30.7,
+      "carbohydrate_g": 52.2,
+      "fiber_g": 5.5,
+      "points": 17.4
+    },
+    "total_points": 69.7
+  },
+  {
+    "slug": "fiskrisgryta-majs",
+    "base_slug": "fiskrisgryta-majs",
+    "name": "Fisk- och risgryta med majs",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finhacka löken. Låt majsen rinna av. Värm oljan i en vid gryta på medelvärme och fräs löken 4 minuter tills den mjuknat.",
+      "Rör ner ris och paprikapulver och fräs 30 sekunder. Häll på krossad tomat och vatten och tillsätt salt och peppar. Koka upp, sänk värmen och sjud under lock 12 minuter. Rör om ett par gånger.",
+      "Kontrollera att torsken är benfri och skär i 3 cm stora bitar. Lägg fisk och majs ovanpå riset, tryck ner dem lätt i vätskan och lägg på lock.",
+      "Sjud på låg värme ytterligare 8–10 minuter tills riset är mjukt och fisken har 56 °C i mitten och lätt delar sig i skivor. Om riset är hårt och vätskan slut, tillsätt 50 g vatten och sjud några minuter till."
+    ],
+    "nutrition": {
+      "kcal": 518.8,
+      "protein_g": 39.2,
+      "fat_g": 6.7,
+      "carbohydrate_g": 71.7,
+      "fiber_g": 5,
+      "points": 8.9
+    },
+    "total_points": 35.6
+  },
+  {
+    "slug": "flaskfile-apple-timjan-ris",
+    "base_slug": "flaskfile-apple-timjan-ris",
+    "name": "Fläskfilé med äpple och timjan",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750,
+        "note": "600 g till ris, 150 g till sås."
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och skiva löken. Kärna ur äpplena och skär i klyftor med skalet kvar. Putsa bort senor från filén och skär köttet i 2 cm tjocka skivor.",
+      "Smält smöret i en stor panna på medelhög värme. Bryn köttet 1 minut per sida i två omgångar. Krydda med 2 g salt och pepparn och flytta till ett fat.",
+      "Fräs löken i samma panna 3 minuter. Tillsätt äpple och timjan, fräs 2 minuter och rör ner crème fraiche, senap och 150 g vatten.",
+      "Lägg tillbaka köttet och sjud på låg värme 8–10 minuter tills köttet har 70 °C i mitten och äppelklyftorna mjuknat men håller formen. Tillsätt resterande salt och servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 674,
+      "protein_g": 39.1,
+      "fat_g": 26.3,
+      "carbohydrate_g": 68,
+      "fiber_g": 2.9,
+      "points": 21.8
+    },
+    "total_points": 87.2
+  },
+  {
+    "slug": "flaskfile-apple-timjan-ris-lattare",
+    "base_slug": "flaskfile-apple-timjan-ris",
+    "name": "Fläskfilé med äpple och timjan",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750,
+        "note": "600 g till ris, 150 g till sås."
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och skiva löken. Kärna ur äpplena och skär i klyftor med skalet kvar. Putsa bort senor från filén och skär köttet i 2 cm tjocka skivor.",
+      "Smält smöret i en stor panna på medelhög värme. Bryn köttet 1 minut per sida i två omgångar. Krydda med 2 g salt och pepparn och flytta till ett fat.",
+      "Fräs löken i samma panna 3 minuter. Tillsätt äpple och timjan, fräs 2 minuter och rör ner mini fraiche, senap och 150 g vatten.",
+      "Lägg tillbaka köttet och sjud på låg värme 8–10 minuter tills köttet har 70 °C i mitten och äppelklyftorna mjuknat men håller formen. Tillsätt resterande salt och servera med riset."
+    ],
+    "summary": "Mini fraiche ersätter crème fraiche och steksmöret minskas. Fyra portioner med samma mängd kött, äpple och ris.",
+    "nutrition": {
+      "kcal": 535.3,
+      "protein_g": 39.8,
+      "fat_g": 9.7,
+      "carbohydrate_g": 69.2,
+      "fiber_g": 2.9,
+      "points": 16.5
+    },
+    "total_points": 65.8
+  },
+  {
+    "slug": "flaskfile-paprikasas-pasta",
+    "base_slug": "flaskfile-paprikasas-pasta",
+    "name": "Fläskfilé i paprikasås med pasta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Dela paprikorna, ta bort kärnhusen och skär fruktköttet i 2 cm stora bitar. Skär bort senor och hinnor från filén och skär köttet i 2 cm tjocka skivor.",
+      "Hetta upp smör och olja i en stor stekpanna på medelhög värme. Bryn köttet i två omgångar, cirka 1 minut per sida. Krydda med 2 g salt och pepparn och lägg på ett fat.",
+      "Fräs lök och paprika i samma panna 5 minuter tills löken mjuknar. Rör ner tomatpuré och paprikapulver och fräs 30 sekunder. Häll i vatten och grädde och rör om.",
+      "Lägg tillbaka köttet med köttsaften från fatet. Sjud på låg värme 8–10 minuter tills köttet har 70 °C i mitten och såsen är krämig.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Fördela pastan i fyra djupa tallrikar och skeda över kött och paprikasås. Servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 726,
+      "protein_g": 42.9,
+      "fat_g": 30.9,
+      "carbohydrate_g": 66.4,
+      "fiber_g": 5.7,
+      "points": 21.1
+    },
+    "total_points": 84.4
+  },
+  {
+    "slug": "flaskfile-paprikasas-pasta-lattare",
+    "base_slug": "flaskfile-paprikasas-pasta",
+    "name": "Fläskfilé i paprikasås med pasta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Dela paprikorna, ta bort kärnhusen och skär fruktköttet i 2 cm stora bitar. Skär bort senor och hinnor från filén och skär köttet i 2 cm tjocka skivor.",
+      "Hetta upp smör och olja i en stor stekpanna på medelhög värme. Bryn köttet i två omgångar, cirka 1 minut per sida. Krydda med 2 g salt och pepparn och lägg på ett fat.",
+      "Fräs lök och paprika i samma panna 5 minuter tills löken mjuknar. Rör ner tomatpuré och paprikapulver och fräs 30 sekunder. Häll i vatten och mini fraiche och rör om.",
+      "Lägg tillbaka köttet med köttsaften från fatet. Sjud på låg värme 8–10 minuter tills köttet har 70 °C i mitten och såsen är krämig.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Fördela pastan i fyra djupa tallrikar och skeda över kött och paprikasås. Servera direkt."
+    ],
+    "summary": "Mini fraiche ersätter grädden och mindre stekfett används. Mängden kött och pasta är densamma.",
+    "nutrition": {
+      "kcal": 550.8,
+      "protein_g": 43.8,
+      "fat_g": 10.1,
+      "carbohydrate_g": 67.8,
+      "fiber_g": 5.7,
+      "points": 15.3
+    },
+    "total_points": 61
+  },
+  {
+    "slug": "flaskfile-senap-pasta",
+    "base_slug": "flaskfile-senap-pasta",
+    "name": "Fläskfilé i senapssås med pasta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Skär bort senor och skär fläskfilén i 2 cm tjocka skivor.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner grädde och 150 g vatten. Rör ner senapen. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills köttet har 70 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela köttet med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "nutrition": {
+      "kcal": 714.5,
+      "protein_g": 45,
+      "fat_g": 29.8,
+      "carbohydrate_g": 64,
+      "fiber_g": 3.9,
+      "points": 21.5
+    },
+    "total_points": 86.1
+  },
+  {
+    "slug": "flaskfile-senap-pasta-lattare",
+    "base_slug": "flaskfile-senap-pasta",
+    "name": "Fläskfilé i senapssås med pasta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Skär bort senor och skär fläskfilén i 2 cm tjocka skivor.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner mini fraiche och 150 g vatten. Rör ner senapen. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills köttet har 70 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela köttet med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "summary": "Mini fraiche ersätter grädden och stekoljan minskas. Samma mängd huvudråvara och tillbehör ger fortfarande fyra portioner.",
+    "nutrition": {
+      "kcal": 558.5,
+      "protein_g": 45.9,
+      "fat_g": 11.2,
+      "carbohydrate_g": 65.4,
+      "fiber_g": 3.9,
+      "points": 16.4
+    },
+    "total_points": 65.7
+  },
+  {
+    "slug": "flaskfile-tomat-mozzarella",
+    "base_slug": "flaskfile-tomat-mozzarella",
+    "name": "Fläskfilé med tomat och mozzarella",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskfilé rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Skala och hacka lök och vitlök. Putsa filén från senor och skär i 2 cm tjocka skivor. Skär mozzarellan i tunna skivor.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Värm oljan i en stekpanna på medelhög värme och bryn köttet cirka 1 minut per sida i två omgångar. Lägg i en ugnsform. Fräs lök och vitlök i samma panna på medelvärme 4 minuter tills löken är mjuk.",
+      "Häll krossad tomat i pannan och tillsätt oregano, resterande salt och peppar. Sjud 5 minuter och häll såsen över köttet. Fördela mozzarellan ovanpå.",
+      "Baka mitt i ugnen 15–20 minuter tills osten smält och fått lite färg och köttet har 70 °C i mitten. Servera med den kokta potatisen."
+    ],
+    "nutrition": {
+      "kcal": 536.1,
+      "protein_g": 45.4,
+      "fat_g": 14.8,
+      "carbohydrate_g": 50.4,
+      "fiber_g": 7.8,
+      "points": 15.6
+    },
+    "total_points": 62.3
+  },
+  {
+    "slug": "flaskkotlett-senapssas-potatis",
+    "base_slug": "flaskkotlett-senapssas-potatis",
+    "name": "Fläskkotlett i senapssås med potatis",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskkotlett rå fettkant 2 mm",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650,
+        "note": "Benfri vikt, fyra kotletter."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Torka kotletterna och krydda med resterande salt och peppar. Hetta upp smör och olja i en stekpanna på medelhög värme. Bryn köttet cirka 2 minuter per sida.",
+      "Sänk till medelvärme. Häll i vatten och rör loss stekresterna med en träsked. Rör ner grädde, senap och buljong.",
+      "Låt kotletterna sjuda försiktigt i såsen 8–12 minuter, vänd en gång och mät tills de har 70 °C i tjockaste delen. Såsen ska småbubbla utan att stormkoka.",
+      "Servera kotletterna med kokt potatis och senapssåsen. Är såsen för tunn, lyft upp köttet och koka såsen utan lock 2–3 minuter under omrörning."
+    ],
+    "nutrition": {
+      "kcal": 672.5,
+      "protein_g": 38.3,
+      "fat_g": 36.5,
+      "carbohydrate_g": 45.1,
+      "fiber_g": 5.3,
+      "points": 20
+    },
+    "total_points": 79.8
+  },
+  {
+    "slug": "fransk-loksoppa",
+    "base_slug": "fransk-loksoppa",
+    "name": "Fransk löksoppa med ostgratinerat bröd",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 65,
+    "ingredients": [
+      {
+        "name": "Lök gul",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "fyra skivor"
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180,
+        "note": "lagrad"
+      }
+    ],
+    "steps": [
+      "Skala och halvera löken och skär i tunna skivor. Smält smöret i en stor tjockbottnad gryta. Lägg ner löken och saltet.",
+      "Stek på medellåg värme i 35–40 minuter tills löken är mörkt gyllene och söt. Rör regelbundet och tillsätt en sked vatten om det börjar fastna.",
+      "Tillsätt hackad vitlök och fräs i 1 minut. Häll på vinet och skrapa loss de brynta smakerna från botten. Låt koka i 4 minuter.",
+      "Tillsätt vatten, soja och peppar och sjud utan lock i 15 minuter. Värm ugnen till 225 °C och rosta brödskivorna i brödrost tills frasiga.",
+      "Häll soppan i fyra ugnsfasta skålar på en plåt. Lägg ett bröd ovanpå varje och strö över riven ost. Gratinera högt i ugnen i 5–8 minuter tills osten bubblar och fått färg. Hantera skålarna med grytlappar."
+    ],
+    "nutrition": {
+      "kcal": 513.4,
+      "protein_g": 19.9,
+      "fat_g": 23.7,
+      "carbohydrate_g": 43.7,
+      "fiber_g": 7.2,
+      "points": 13.5
+    },
+    "total_points": 53.9
+  },
+  {
+    "slug": "fransk-loksoppa-lattare",
+    "base_slug": "fransk-loksoppa",
+    "name": "Fransk löksoppa med ostgratinerat bröd",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 65,
+    "ingredients": [
+      {
+        "name": "Lök gul",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "fyra skivor"
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 130,
+        "unit": "g",
+        "weight_g": 130,
+        "note": "lagrad"
+      }
+    ],
+    "steps": [
+      "Skala och halvera löken och skär i tunna skivor. Smält smöret i en stor tjockbottnad gryta. Lägg ner löken och saltet.",
+      "Stek på medellåg värme i 35–40 minuter tills löken är mörkt gyllene och söt. Rör regelbundet och tillsätt en sked vatten om det börjar fastna.",
+      "Tillsätt hackad vitlök och fräs i 1 minut. Häll på vinet och skrapa loss de brynta smakerna från botten. Låt koka i 4 minuter.",
+      "Tillsätt vatten, soja och peppar och sjud utan lock i 15 minuter. Värm ugnen till 225 °C och rosta brödskivorna i brödrost tills frasiga.",
+      "Häll soppan i fyra ugnsfasta skålar på en plåt. Lägg ett bröd ovanpå varje och strö över riven ost. Gratinera högt i ugnen i 5–8 minuter tills osten bubblar och fått färg. Hantera skålarna med grytlappar."
+    ],
+    "summary": "Löken får lång tid i grytan med mindre smör. Brödet gratineras med en mindre mängd mager ost.",
+    "nutrition": {
+      "kcal": 407.3,
+      "protein_g": 18,
+      "fat_g": 12.9,
+      "carbohydrate_g": 42.9,
+      "fiber_g": 7.2,
+      "points": 9.2
+    },
+    "total_points": 36.9
+  },
+  {
+    "slug": "french-toast-bar",
+    "base_slug": "french-toast-bar",
+    "name": "French toast med mascarpone och bär",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165,
+        "note": "tre ägg"
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Mascarpone",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Hallon",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "färska"
+      },
+      {
+        "name": "Blåbär",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Honung",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Vispa ägg, mjölk och kanel i en vid form tills äggvitan blandats ordentligt med mjölken.",
+      "Rör mascarponen mjuk med honungen. Skölj bären försiktigt och låt rinna av.",
+      "Vänd brödskivorna i äggblandningen cirka 10 sekunder per sida. Lyft försiktigt så att brödet håller ihop.",
+      "Stek i smöret i omgångar på medelvärme i 2–3 minuter per sida tills ytan är gyllene och äggsmeten stelnat i mitten. Servera två skivor per person med bär och mascarpone."
+    ],
+    "nutrition": {
+      "kcal": 564.5,
+      "protein_g": 17.1,
+      "fat_g": 31,
+      "carbohydrate_g": 53.7,
+      "fiber_g": null,
+      "points": 16.9
+    },
+    "total_points": 67.6
+  },
+  {
+    "slug": "french-toast-bar-lattare",
+    "base_slug": "french-toast-bar",
+    "name": "French toast med mascarpone och bär",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165,
+        "note": "tre ägg"
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Hallon",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "färska"
+      },
+      {
+        "name": "Blåbär",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Honung",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Vispa ägg, mjölk och kanel i en vid form tills äggvitan blandats ordentligt med mjölken.",
+      "Rör kvargen slät med honungen. Skölj bären försiktigt och låt rinna av.",
+      "Vänd brödskivorna i äggblandningen cirka 10 sekunder per sida. Lyft försiktigt så att brödet håller ihop.",
+      "Stek i smöret i omgångar på medelvärme i 2–3 minuter per sida tills ytan är gyllene och äggsmeten stelnat i mitten. Servera två skivor per person med bär och kvarg."
+    ],
+    "summary": "Naturell kvarg med honung ersätter mascarponen och brödet doppas i en smet med lättmjölk.",
+    "nutrition": {
+      "kcal": 394.3,
+      "protein_g": 18.9,
+      "fat_g": 10.4,
+      "carbohydrate_g": 54.8,
+      "fiber_g": 7.2,
+      "points": 10.2
+    },
+    "total_points": 40.8
+  },
+  {
+    "slug": "frittata-potatis",
+    "base_slug": "frittata-potatis",
+    "name": "Potatisfrittata med spenat och parmesan",
+    "category": "vegetariskt",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "små tomater"
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C. Skala potatisen och skär i 5 mm tunna skivor. Koka i vatten i 6–8 minuter tills de är nästan mjuka. Häll av.",
+      "Värm spenaten i en ugnstålig panna med hälften av oljan på medelvärme i 6 minuter. Rör om tills spenaten tinat och vätskan kokat bort.",
+      "Vispa ihop ägg, mjölk, salt, peppar och riven parmesan. Tillsätt resten av oljan i pannan och fördela potatisen bland spenaten.",
+      "Häll över äggsmeten. Stek på låg värme i 3 minuter tills kanten börjar stelna. Grädda sedan mitt i ugnen i 12–15 minuter tills mitten är fast.",
+      "Lyft ut med grytlappar och låt vila 5 minuter. Skär i åtta klyftor och servera med halverade tomater."
+    ],
+    "nutrition": {
+      "kcal": 397.8,
+      "protein_g": 23.1,
+      "fat_g": 22,
+      "carbohydrate_g": 25.5,
+      "fiber_g": 4.8,
+      "points": 9
+    },
+    "total_points": 35.9
+  },
+  {
+    "slug": "frukostkorv-pepparrot",
+    "base_slug": "frukostkorv-pepparrot",
+    "name": "Frukostkorv med pepparrotssås",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Korv frukostkorv kokt fett 23% kött 52%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Färdigkokt frukostkorv."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Pepparrot",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Smält smöret i en kastrull på medelvärme. Vispa ner mjölet och fräs 1 minut utan att det bryns. Vispa ner mjölken lite i taget till en slät sås och sjud 4 minuter under omrörning.",
+      "Skala och finriv pepparroten. Ta såskastrullen från värmen och rör ner pepparrot, resten av saltet och peppar. Håll såsen ljummen på lägsta värme.",
+      "Lägg den färdigkokta korven i en annan kastrull och täck med vatten. Värm tills vattnet precis sjuder och låt korven bli genomvarm utan att stormkoka, cirka 8–10 minuter. Lyft upp och servera med potatis och pepparrotssås."
+    ],
+    "nutrition": {
+      "kcal": 751.7,
+      "protein_g": 24.9,
+      "fat_g": 45.6,
+      "carbohydrate_g": 57.3,
+      "fiber_g": 6,
+      "points": 21.6
+    },
+    "total_points": 86.3
+  },
+  {
+    "slug": "gambas-mango",
+    "base_slug": "gambas-mango",
+    "name": "Räktacos med mango och limekål",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "tolv små"
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "skalade"
+      },
+      {
+        "name": "Mango",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Rödkål",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Avokado",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Strimla rödkålen så tunt du kan. Krama i en skål med halva limejuicen och saltet i en minut tills kålen mjuknar.",
+      "Skala och tärna mangon utan kärnan. Finhacka chilin. Vänd ihop mango, chili, olja och resten av limejuicen med de avrunna räkorna.",
+      "Dela avokadorna, ta ut kärnorna och lyft ur köttet med en sked. Skär i tunna skivor.",
+      "Värm bröden i torr stekpanna på medelhög värme cirka 10 sekunder per sida tills de är mjuka. Håll varma i en ren kökshandduk.",
+      "Lägg kål, räkor, mango och avokado på bröden. Skeda över dressingen från räkskålen och servera tre tacos per person."
+    ],
+    "nutrition": {
+      "kcal": 566.4,
+      "protein_g": 32.1,
+      "fat_g": 18,
+      "carbohydrate_g": 68.2,
+      "fiber_g": 9.1,
+      "points": 14.5
+    },
+    "total_points": 57.9
+  },
+  {
+    "slug": "gazpacho-mandel",
+    "base_slug": "gazpacho-mandel",
+    "name": "Gazpacho med rostad mandel",
+    "category": "soppa",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 75,
+    "cook_time_min": 4,
+    "ingredients": [
+      {
+        "name": "Tomat",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Gurka",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      }
+    ],
+    "steps": [
+      "Dela tomaterna och skär bort stjälkfästena. Kärna ur paprikan och skala vitlöken. Tärna gurkan och spara en näve till servering.",
+      "Riv brödet i en stor skål och häll på vattnet och vinägern. Låt stå i 5 minuter så att brödet mjuknar.",
+      "Mixa bröd och vätska med grönsaker och salt i omgångar till en slät soppa. Vispa ner 35 g olja och kyl under lock i minst 1 timme.",
+      "Grovhacka mandeln och rosta i torr panna på medelvärme i 3–4 minuter tills den doftar och fått färg. Låt svalna.",
+      "Rör om soppan och häll upp i skålar. Toppa med gurka, mandel och resterande olja."
+    ],
+    "nutrition": {
+      "kcal": 327.9,
+      "protein_g": 8.7,
+      "fat_g": 20.7,
+      "carbohydrate_g": 28.2,
+      "fiber_g": 8.5,
+      "points": 7.2
+    },
+    "total_points": 28.9
+  },
+  {
+    "slug": "gron-shakshuka",
+    "base_slug": "gron-shakshuka",
+    "name": "Grön shakshuka med purjolök och fetaost",
+    "category": "vegetariskt",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Purjolök",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär purjolöken på längden, skölj bort eventuell jord och skiva tunt. Hacka vitlöken och stöt spiskummin i en mortel.",
+      "Fräs purjolöken i olja i en stor panna på medelvärme i 5 minuter tills mjuk. Rör ner vitlök och spiskummin i 30 sekunder.",
+      "Tillsätt fryst spenat. Lägg på lock i 5 minuter, rör sedan om och stek utan lock tills spenaten är het och överflödig vätska kokat bort.",
+      "Gör åtta gropar med en sked. Knäck ett ägg i varje grop. Sänk värmen och lägg på lock i 6–9 minuter tills vitorna stelnat och gulorna är krämiga.",
+      "Smula över fetaosten, peppra och fördela två ägg med spenat per person."
+    ],
+    "nutrition": {
+      "kcal": 361.2,
+      "protein_g": 24.1,
+      "fat_g": 26.5,
+      "carbohydrate_g": 4.9,
+      "fiber_g": 5,
+      "points": 7.9
+    },
+    "total_points": 31.4
+  },
+  {
+    "slug": "gronkal-caesar",
+    "base_slug": "gronkal-caesar",
+    "name": "Grönkålscaesar med rostade kikärter",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Grönkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 220 °C. Skölj och torka kikärterna noga. Blanda med 20 g olja och 2 g salt. Rosta på bakpappersklädd plåt i 25 minuter tills knapriga. Skaka plåten efter halva tiden.",
+      "Dra loss kålbladen från de grova stjälkarna och riv i små bitar. Krama bladen med resten av oljan och saltet i 2 minuter tills mjukare.",
+      "Finriv hälften av parmesanen och hyvla resten. Rör ihop den rivna osten med yoghurt, majonnäs, citronsaft, senap, pressad vitlök och peppar.",
+      "Vänd kålen i dressingen. Lägg på de ljumma kikärterna och parmesanflagorna strax före servering."
+    ],
+    "nutrition": {
+      "kcal": 535.6,
+      "protein_g": 23.9,
+      "fat_g": 31.8,
+      "carbohydrate_g": 32.9,
+      "fiber_g": 13,
+      "points": 15.6
+    },
+    "total_points": 62.2
+  },
+  {
+    "slug": "gronkal-caesar-lattare",
+    "base_slug": "gronkal-caesar",
+    "name": "Grönkålscaesar med rostade kikärter",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Grönkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 220 °C. Skölj och torka kikärterna noga. Blanda med 20 g olja och 2 g salt. Rosta på bakpappersklädd plåt i 25 minuter tills knapriga. Skaka plåten efter halva tiden.",
+      "Dra loss kålbladen från de grova stjälkarna och riv i små bitar. Krama bladen med resten av oljan och saltet i 2 minuter tills mjukare.",
+      "Finriv hälften av parmesanen och hyvla resten. Rör ihop den rivna osten med yoghurt, lättmajonnäs, citronsaft, senap, pressad vitlök och peppar.",
+      "Vänd kålen i dressingen. Lägg på de ljumma kikärterna och parmesanflagorna strax före servering."
+    ],
+    "summary": "Dressingen görs på yoghurt med 3 % fett och lättmajonnäs. En mindre mängd parmesan fördelas mellan sås och topping.",
+    "nutrition": {
+      "kcal": 443.8,
+      "protein_g": 21.9,
+      "fat_g": 22.3,
+      "carbohydrate_g": 32.9,
+      "fiber_g": 13,
+      "points": 10.4
+    },
+    "total_points": 41.5
+  },
+  {
+    "slug": "gyudon",
+    "base_slug": "gyudon",
+    "name": "Gyudon med ingefära och mjuk lök",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Purjolök",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skala och skiva löken tunt. Riv den skalade ingefäran. Skölj purjolöken noga och strimla den fint. Skär biffen i tunna skivor tvärs över fibrerna.",
+      "Koka upp resterande 200 g vatten med soja, ingefära och honung i en vid panna. Lägg i gul lök och sjud under lock i 8 minuter tills mjuk.",
+      "Sära på köttskivorna och lägg ner några i taget. Sjud utan lock i 3–5 minuter under försiktig omrörning tills köttet är genomkokt.",
+      "Lägg lök och kött på riset, skeda över lite av skyn och strö på sesam och purjolök."
+    ],
+    "nutrition": {
+      "kcal": 475.4,
+      "protein_g": 38.8,
+      "fat_g": 8.9,
+      "carbohydrate_g": 57.3,
+      "fiber_g": 2.6,
+      "points": 13.9
+    },
+    "total_points": 55.5
+  },
+  {
+    "slug": "hallon-smoothiebowl",
+    "base_slug": "hallon-smoothiebowl",
+    "name": "Smoothieskål med hallon, banan och chia",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Hallon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "färska"
+      },
+      {
+        "name": "Banan",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Chiafrö",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Skala bananerna och skiva en tredjedel till garnering. Bryt resten i mindre bitar.",
+      "Spara några hallon till toppen. Lägg bananbitar, resten av hallonen, mjölk och kvarg i en kannmixer. Mixa i 45 sekunder tills blandningen är slät.",
+      "Tillsätt hälften av havregrynen och mixa i 20 sekunder till. Låt stå i 3 minuter så att grynen hinner tjockna.",
+      "Häll upp i fyra skålar. Lägg bananskivorna längs ena kanten och strö resten av havregrynen och chiafröna bredvid. Toppa med de sparade hallonen."
+    ],
+    "nutrition": {
+      "kcal": 397.1,
+      "protein_g": 22.4,
+      "fat_g": 6.8,
+      "carbohydrate_g": 62.9,
+      "fiber_g": 14.5,
+      "points": 8
+    },
+    "total_points": 32.1
+  },
+  {
+    "slug": "hallonmuffins-vardag",
+    "base_slug": "hallonmuffins-vardag",
+    "name": "Hallonmuffins",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 35,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Socker",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Hallon",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Ställ tolv muffinsformar i en muffinsplåt. Smält smöret på låg värme i en kastrull och låt svalna 5 minuter. Använd färska hallon eller frysta hallon direkt från frysen.",
+      "Vispa ägg och socker i en bunke cirka 2 minuter tills blandningen är ljus och skummig. Rör ner mjölken och det smälta smöret.",
+      "Blanda mjöl, bakpulver och salt i en separat skål. Vänd ner mjölblandningen och därefter hallonen försiktigt med en slickepott tills inget torrt mjöl syns.",
+      "Fördela smeten jämnt i formarna, ungefär till två tredjedelar. Grädda mitt i ugnen 18–22 minuter tills ytan är fast och en provsticka i mitten kommer upp utan rå smet. Låt svalna på galler 20 minuter."
+    ],
+    "nutrition": {
+      "kcal": 212.8,
+      "protein_g": 3.5,
+      "fat_g": 9,
+      "carbohydrate_g": 29.3,
+      "fiber_g": 1.7,
+      "points": 6.9
+    },
+    "total_points": 83
+  },
+  {
+    "slug": "hallonsmoothie-banan",
+    "base_slug": "hallonsmoothie-banan",
+    "name": "Hallon- och banansmoothie",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Hallon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "Färska hallon."
+      },
+      {
+        "name": "Banan",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "Vikt utan skal."
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Skölj de färska hallonen varsamt och låt rinna av. Skala bananerna och väg upp 300 g fruktkött.",
+      "Lägg havregryn och mjölk i en mixer och låt stå 5 minuter så att grynen mjuknar.",
+      "Lägg i hallon, banan och yoghurt. Mixa 30–60 sekunder tills blandningen är jämn och inga stora bitar återstår. Stäng av innan du skrapar ner innehåll från sidorna med en slickepott om det behövs.",
+      "Häll upp i fyra glas och servera direkt. Förvara kallt om smoothien behöver vänta en kort stund och rör om före servering."
+    ],
+    "nutrition": {
+      "kcal": 295.5,
+      "protein_g": 10.5,
+      "fat_g": 7.7,
+      "carbohydrate_g": 48.1,
+      "fiber_g": 8.3,
+      "points": 7.1
+    },
+    "total_points": 28.5
+  },
+  {
+    "slug": "hamburgare-bacon-dressing",
+    "base_slug": "hamburgare-bacon-dressing",
+    "name": "Baconburgare med ost och dressing",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Tomat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skär baconet i halvor och lägg i en kall stekpanna. Värm till medelhög värme och stek 5–7 minuter tills det är brynt och krispigt. Lägg på hushållspapper. Rör ihop majonnäs, yoghurt och senap till dressing. Skiva tomater och ost.",
+      "Skölj och torka sallaten. Dela bröden och rosta snittytorna i en torr panna på medelvärme cirka 1 minut. Dela färsen i fyra lika delar och forma till 1,5 cm tjocka biffar, något bredare än bröden.",
+      "Krydda biffarna med salt och peppar. Hetta upp oljan i en panna på medelhög värme och stek biffarna cirka 4 minuter per sida tills mitten har minst 70 °C. Lägg ostskivorna på biffarna sista minuten och lägg på lock så att osten smälter.",
+      "Lägg sallat och färsbiffar på underdelarna av bröden. Fördela dressing, tomat och bacon över biffarna. Lägg på brödens överdelar och servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 782.4,
+      "protein_g": 46.8,
+      "fat_g": 48.6,
+      "carbohydrate_g": 39.2,
+      "fiber_g": 3.2,
+      "points": 20.4
+    },
+    "total_points": 81.7
+  },
+  {
+    "slug": "hamburgare-svampstuvning",
+    "base_slug": "hamburgare-svampstuvning",
+    "name": "Hamburgare med svampstuvning",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Champinjon",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Borsta svampen ren och skiva tunt. Stek i torr panna på medelhög värme 6–8 minuter tills vätskan kokat bort. Tillsätt smör och fräs 1 minut. Rör ner mjölet, tillsätt mjölken lite i taget och sjud 4 minuter tills stuvningen är tjock. Lägg i en skål och håll varm.",
+      "Skölj och torka sallaten. Dela bröden och rosta snittytorna i en torr panna på medelvärme cirka 1 minut. Dela färsen i fyra lika delar och forma till 1,5 cm tjocka biffar, något bredare än bröden.",
+      "Krydda biffarna med salt och peppar. Hetta upp oljan i en panna på medelhög värme och stek biffarna cirka 4 minuter per sida tills mitten har minst 70 °C.",
+      "Lägg sallat och färsbiffar på underdelarna av bröden. Skeda svampstuvningen ovanpå. Lägg på brödens överdelar och servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 597.2,
+      "protein_g": 40.2,
+      "fat_g": 29.1,
+      "carbohydrate_g": 40.9,
+      "fiber_g": 4.7,
+      "points": 14.9
+    },
+    "total_points": 59.6
+  },
+  {
+    "slug": "harira",
+    "base_slug": "harira",
+    "name": "Harira med linser, kikärter och tomat",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Linser torkade",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "gröna linser"
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Stjälkselleri",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vatten",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80,
+        "note": "tunn spaghetti"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      }
+    ],
+    "steps": [
+      "Skölj linserna. Finhacka lök och selleri, riv den skalade ingefäran och stöt spiskummin i en mortel.",
+      "Fräs grönsakerna i olja i en stor gryta på medelvärme i 5 minuter tills mjuka. Tillsätt ingefära, spiskummin och kanel och rör i 30 sekunder.",
+      "Häll i vatten, linser och tomater. Koka upp och sjud under lock i 20–25 minuter tills linserna är nästan mjuka.",
+      "Bryt pastan i korta bitar. Rör ner med avrunna kikärter och salt. Sjud i 6–9 minuter enligt pastapaketet tills både linser och pasta är mjuka. Rör längs botten ibland.",
+      "Dra av från värmen och blanda ner citron och hackad persilja."
+    ],
+    "nutrition": {
+      "kcal": 412.2,
+      "protein_g": 20.3,
+      "fat_g": 8.1,
+      "carbohydrate_g": 57.3,
+      "fiber_g": 13.5,
+      "points": 8.2
+    },
+    "total_points": 32.8
+  },
+  {
+    "slug": "havregryn-morot",
+    "base_slug": "havregryn-morot",
+    "name": "Ugnsbakad morotsgröt med valnötter",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Kanel",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Honung",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Valnötter",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C. Smörj en form på cirka 20 × 25 cm med oljan. Skala och finriv morötterna och grovhacka valnötterna.",
+      "Vispa ihop mjölk, ägg, honung och kanel. Rör ner havregryn, morötter och hälften av nötterna.",
+      "Häll smeten i formen och jämna till ytan. Strö över resten av nötterna. Grädda mitt i ugnen i 25–30 minuter tills mitten är fast och ytan gyllene.",
+      "Låt vila i 5 minuter så att gröten håller ihop. Skär i fyra rutor och lägg en klick yoghurt på varje."
+    ],
+    "nutrition": {
+      "kcal": 585.7,
+      "protein_g": 19,
+      "fat_g": 28.6,
+      "carbohydrate_g": 63.3,
+      "fiber_g": 7.4,
+      "points": 18.7
+    },
+    "total_points": 74.7
+  },
+  {
+    "slug": "havregryn-morot-lattare",
+    "base_slug": "havregryn-morot",
+    "name": "Ugnsbakad morotsgröt med valnötter",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Kanel",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Valnötter",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C. Smörj en form på cirka 20 × 25 cm med oljan. Skala och finriv morötterna och grovhacka valnötterna.",
+      "Vispa ihop mjölk, ägg, honung och kanel. Rör ner havregryn, morötter och hälften av nötterna.",
+      "Häll smeten i formen och jämna till ytan. Strö över resten av nötterna. Grädda mitt i ugnen i 25–30 minuter tills mitten är fast och ytan gyllene.",
+      "Låt vila i 5 minuter så att gröten håller ihop. Skär i fyra rutor och lägg en klick yoghurt på varje."
+    ],
+    "summary": "Lättmjölk och magrare yoghurt kombineras med mindre honung och valnötter.",
+    "nutrition": {
+      "kcal": 473,
+      "protein_g": 17.9,
+      "fat_g": 17.9,
+      "carbohydrate_g": 59.2,
+      "fiber_g": 7,
+      "points": 12.1
+    },
+    "total_points": 48.2
+  },
+  {
+    "slug": "havrekakor-vardag",
+    "base_slug": "havrekakor-vardag",
+    "name": "Havrekakor",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 20,
+    "yield_unit": "bitar",
+    "prep_time_min": 45,
+    "cook_time_min": 24,
+    "ingredients": [
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Socker",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "bakpulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Lägg bakplåtspapper på två plåtar. Låt smöret mjukna i rumstemperatur cirka 20 minuter.",
+      "Rör smör och socker mjukt i en bunke med en slev. Rör ner ägget. Blanda havregryn, mjöl, bakpulver och salt i en annan skål och arbeta ner till en jämn deg.",
+      "Dela degen i tjugo lika delar. Rulla till bollar och lägg glest på plåtarna. Platta till varje boll till cirka 5 mm tjocklek med handflatan.",
+      "Grädda en plåt i taget mitt i ugnen 10–12 minuter tills kanterna är gyllene. Kakorna är mjuka direkt ur ugnen; låt dem stelna på plåten 10 minuter och flytta sedan till galler."
+    ],
+    "nutrition": {
+      "kcal": 115.6,
+      "protein_g": 1.6,
+      "fat_g": 5.2,
+      "carbohydrate_g": 15.1,
+      "fiber_g": 0.8,
+      "points": 3.8
+    },
+    "total_points": 75.6
+  },
+  {
+    "slug": "havrescones-russin",
+    "base_slug": "havrescones-russin",
+    "name": "Havrescones med russin",
+    "category": "bakat",
+    "meal_type": "breakfast",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 8,
+    "yield_unit": "bitar",
+    "prep_time_min": 20,
+    "cook_time_min": 16,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Russin",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "bakpulver",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme och klä en plåt med bakplåtspapper. Blanda mjöl, havregryn, bakpulver, salt och russin i en bunke.",
+      "Skär det kalla smöret i små tärningar och nyp ihop med mjölblandningen till smulor. Häll i mjölken och rör snabbt ihop till en kladdig deg. Sluta när inget torrt mjöl syns.",
+      "Dela degen i två delar och platta till runda kakor cirka 2 cm tjocka på plåten med fuktade händer. Skär ett kryss genom nästan hela varje kaka och nagga med gaffel.",
+      "Grädda mitt i ugnen 13–16 minuter tills ytan är gyllene och undersidan fast. Låt svalna på galler 10 minuter och bryt i åtta bitar."
+    ],
+    "nutrition": {
+      "kcal": 245.6,
+      "protein_g": 4.7,
+      "fat_g": 8.6,
+      "carbohydrate_g": 35.8,
+      "fiber_g": 2.4,
+      "points": 6.6
+    },
+    "total_points": 52.9
+  },
+  {
+    "slug": "hel-kyckling-apple-graddsas",
+    "base_slug": "hel-kyckling-apple-graddsas",
+    "name": "Hel kyckling med äpple och gräddsås",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 95,
+    "ingredients": [
+      {
+        "name": "Kyckling kött rå m. skinn",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850,
+        "note": "Ätlig rå vikt från en hel kyckling på cirka 1,5 kg med ben."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "kycklingbuljong",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Ta fram en hel kyckling på cirka 1,5 kg och avlägsna eventuell påse med inkråm. Skölj inte kycklingen. Torka ytan med hushållspapper och lägg i en ugnsform med bröstet uppåt.",
+      "Skala och klyfta löken. Kärna ur och klyfta äpplena. Lägg lök och äpple runt kycklingen. Gnid kycklingens skinn med smöret, timjan, 4 g salt och pepparn. Häll 150 g vatten i formen och tvätta händer och redskap som rört rå kyckling.",
+      "Stek mitt i ugnen 75–95 minuter. Ös med skyn två gånger under stekningen. Kontrollera med termometer i både tjockaste bröstdelen och innersta lårdelen utan att träffa ben; båda ska vara minst 72 °C. Lägg över kycklingen på ett rent fat och låt vila 10 minuter.",
+      "Börja med potatisen när kycklingen har cirka 25 minuter kvar i ugnen. Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Sila stekskyn ner i en kastrull och spara äpple och lök till servering. Vispa ut mjölet i resterande 100 g kallt vatten till en slät redning. Vispa ner redning, grädde och buljong i skyn.",
+      "Koka upp såsen under omrörning och sjud 5 minuter tills den tjocknat. Skär loss lår och vingar och skär bröstköttet från bröstbenet. Fördela allt kött i fyra portioner och servera med potatis, äpple, lök och sås."
+    ],
+    "nutrition": {
+      "kcal": 867.9,
+      "protein_g": 44.5,
+      "fat_g": 49.2,
+      "carbohydrate_g": 58.1,
+      "fiber_g": 8.2,
+      "points": 23.1
+    },
+    "total_points": 92.4
+  },
+  {
+    "slug": "hel-kyckling-citron-oregano",
+    "base_slug": "hel-kyckling-citron-oregano",
+    "name": "Hel kyckling med citron och oregano",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 95,
+    "ingredients": [
+      {
+        "name": "Kyckling kött rå m. skinn",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850,
+        "note": "Ätlig rå vikt från en hel kyckling på cirka 1,5 kg med ben."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Ta fram en hel kyckling på cirka 1,5 kg med ben och ta ur eventuell påse med inkråm. Skölj inte kycklingen. Torka skinnet med hushållspapper och lägg i en stor ugnsform.",
+      "Skala och finriv vitlöken. Blanda 20 g olja, 45 g citronjuice, hälften av vitlöken, oregano, 4 g salt och peppar. Gnid in kycklingen, häll vattnet i formen och tvätta händer och redskap som rört rå kyckling.",
+      "Stek kycklingen mitt i ugnen 30 minuter. Skala under tiden potatis och morötter och skär i jämnstora bitar, cirka 3 cm. Blanda med resterande olja och 1 g salt och lägg runt kycklingen.",
+      "Stek ytterligare 50–65 minuter och vänd rotfrukterna efter halva tiden. Kontrollera minst 72 °C i både tjockaste bröstdelen och innersta lårdelen, utan att träffa ben. Rotfrukterna ska vara mjuka rakt igenom.",
+      "Blanda yoghurt med resterande vitlök, citronjuice och salt till en kall sås. Låt kycklingen vila 10 minuter, skär loss lår och vingar och skär bröstköttet från bröstbenet. Fördela allt kött i fyra portioner och servera med rotfrukter och yoghurtsås."
+    ],
+    "nutrition": {
+      "kcal": 692.9,
+      "protein_g": 45.4,
+      "fat_g": 31.4,
+      "carbohydrate_g": 55.5,
+      "fiber_g": 8.1,
+      "points": 16.4
+    },
+    "total_points": 65.7
+  },
+  {
+    "slug": "hel-kyckling-paprika-vitlok",
+    "base_slug": "hel-kyckling-paprika-vitlok",
+    "name": "Hel kyckling med paprika och vitlök",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 95,
+    "ingredients": [
+      {
+        "name": "Kyckling kött rå m. skinn",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850,
+        "note": "Ätlig rå vikt från en hel kyckling på cirka 1,5 kg med ben."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vitlök",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Ta fram en hel kyckling på cirka 1,5 kg med ben och ta ur eventuell påse med inkråm. Skölj inte kycklingen. Torka skinnet med hushållspapper och lägg i en stor ugnsform.",
+      "Skala och finriv vitlöken. Blanda 15 g olja med paprikapulver, halva vitlöken, 4 g salt och peppar. Gnid in kycklingen med blandningen och häll vattnet i formen. Tvätta händer och redskap som rört kycklingen.",
+      "Stek mitt i ugnen 30 minuter. Skölj under tiden potatisen och skär i klyftor. Kärna ur paprikan och skär i stora bitar. Blanda potatis och paprika med resten av oljan och 1 g salt.",
+      "Lägg potatis och paprika runt kycklingen och stek ytterligare 50–65 minuter. Vänd potatisen efter halva tiden. Kontrollera att kycklingen når minst 72 °C i både tjockaste bröstdelen och innersta lårdelen, utan att termometern träffar ben. Potatisen ska vara mjuk rakt igenom.",
+      "Rör ihop yoghurt, resten av vitlöken, citronjuice och resterande salt till en kall sås. Låt kycklingen vila 10 minuter. Skär loss lår och vingar och skär bröstköttet från bröstbenet. Fördela allt kött i fyra portioner med potatis, paprika och vitlökssås."
+    ],
+    "nutrition": {
+      "kcal": 689.3,
+      "protein_g": 46,
+      "fat_g": 31.9,
+      "carbohydrate_g": 51.9,
+      "fiber_g": 7.5,
+      "points": 16.5
+    },
+    "total_points": 65.9
+  },
+  {
+    "slug": "hjort-rodvin",
+    "base_slug": "hjort-rodvin",
+    "name": "Hjortgryta med rödvin och potatismos",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 135,
+    "ingredients": [
+      {
+        "name": "Hjort dovhjort bog rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Champinjon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      }
+    ],
+    "steps": [
+      "Putsa bort hinnor och skär hjortbogen i 3 cm stora bitar. Skala och hacka löken, skär morötterna i slantar och dela svampen.",
+      "Bryn köttet i två omgångar i totalt 15 g smör i en het gryta, cirka 4 minuter per omgång. Lägg på en tallrik. Mjukstek löken i grytan på medelvärme i 4 minuter och fräs med tomatpurén sista minuten.",
+      "Lägg tillbaka köttet med vin, vatten, peppar och 4 g salt. Koka upp, sänk värmen och låt småbubbla under lock i 90 minuter. Rör om då och då.",
+      "Stek svampen i 10 g smör på medelhög värme 6 minuter tills den fått färg. Lägg svamp och morötter i grytan. Sjud ytterligare 25–40 minuter tills köttet lätt kan delas med gaffel.",
+      "Skala under tiden potatisen, dela i mindre bitar och koka täckt av vatten i 15–20 minuter tills mjuk. Häll av och mosa med potatisstöt.",
+      "Värm mjölken i en kastrull tills den ryker. Vispa ihop moset kort med mjölken, resten av smöret och saltet. Servera till grytan."
+    ],
+    "nutrition": {
+      "kcal": 604.2,
+      "protein_g": 47.8,
+      "fat_g": 14.4,
+      "carbohydrate_g": 52.7,
+      "fiber_g": 9.4,
+      "points": 17.4
+    },
+    "total_points": 69.5
+  },
+  {
+    "slug": "hjortfile-palsternacka",
+    "base_slug": "hjortfile-palsternacka",
+    "name": "Hjortfilé med palsternackspuré och blåbärssky",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Hjort kronhjort kött rå",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640,
+        "note": "filé"
+      },
+      {
+        "name": "Palsternacka",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Blåbär",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 150 °C. Skala palsternackor och potatis. Dela i små bitar och koka i vatten som täcker i 18–22 minuter tills helt mjuka.",
+      "Salta köttet med 3 g salt och peppra. Bryn i 15 g smör i en het ugnstålig panna runt om i 4 minuter. Stek mitt i ugnen i 12–22 minuter tills kärnan når 60 °C. Låt vila i 8 minuter.",
+      "Häll av rotfrukterna och pressa dem i potatispress. Värm mjölken med 20 g smör tills smöret smält. Rör ner i purén med resten av saltet.",
+      "Koka vin, blåbär och honung i en liten kastrull i 10–12 minuter tills ungefär hälften återstår. Mosa några bär med en sked. Dra av värmen och vispa i resten av smöret.",
+      "Skiva köttet tvärs över fibrerna. Fördela över purén och skeda blåbärsskyn runt köttet."
+    ],
+    "nutrition": {
+      "kcal": 542.8,
+      "protein_g": 41.7,
+      "fat_g": 15.5,
+      "carbohydrate_g": 43.3,
+      "fiber_g": 8.9,
+      "points": 14.3
+    },
+    "total_points": 57.3
+  },
+  {
+    "slug": "hogrevsgryta-lattol-potatis",
+    "base_slug": "hogrevsgryta-lattol-potatis",
+    "name": "Högrevsgryta med lättöl och potatis",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 180,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Öl lättöl vol. % 2,3",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "lagerblad",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "timjan",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär köttet i cirka 3 cm stora tärningar och torka ytan. Skala lök och morötter, klyfta löken och skär morötterna i tjocka slantar. Hetta upp olja och smör i en gryta på medelhög värme.",
+      "Bryn köttet i tre omgångar 3–4 minuter per omgång så att flera sidor får färg. Lägg det brynta köttet på ett fat. Fräs löken i grytan 4 minuter och rör sedan ner tomatpurén.",
+      "Lägg tillbaka köttet, pudra över mjölet och rör väl. Häll i lättöl och vatten lite i taget under omrörning. Tillsätt buljong, lagerblad, timjan, 3 g salt och peppar.",
+      "Koka upp och sänk sedan värmen tills grytan bara småbubblar. Lägg på lock och sjud 1,5 timme; rör om var 30:e minut och tillsätt lite vatten om köttet inte längre täcks till ungefär hälften.",
+      "Lägg i morötterna och sjud ytterligare 30–60 minuter. Köttet är klart när en gaffel lätt delar en bit. Koka utan lock sista 10 minuterna om såsen är tunn.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Plocka upp lagerbladet och servera grytan med potatisen. Lättöl ingår för smaken; rätten är inte beskriven som alkoholfri."
+    ],
+    "nutrition": {
+      "kcal": 666.3,
+      "protein_g": 47.9,
+      "fat_g": 22.5,
+      "carbohydrate_g": 61.7,
+      "fiber_g": 9.1,
+      "points": 17.8
+    },
+    "total_points": 71
+  },
+  {
+    "slug": "hogrevsgryta-morot-graddfil",
+    "base_slug": "hogrevsgryta-morot-graddfil",
+    "name": "Högrevsgryta med morot och gräddfil",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 180,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "vatten",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Gräddfil fett 12%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär högreven i 3 cm stora tärningar och torka ytan. Skala lök och morötter. Hacka löken och skär morötterna i tjocka slantar.",
+      "Hetta upp oljan i en gryta på medelhög värme och bryn köttet i tre omgångar 3–4 minuter per omgång. Flytta till ett fat. Fräs löken i samma gryta 4 minuter och rör ner tomatpuré och paprikapulver.",
+      "Lägg tillbaka köttet, häll på vatten och tillsätt buljong, 3 g salt och peppar. Koka upp, sänk värmen och sjud under lock 1,5 timme. Rör om då och då och fyll på lite vatten om grytan börjar koka torrt.",
+      "Lägg i morötterna och sjud ytterligare 30–60 minuter tills köttet lätt går att dela med en gaffel och morötterna är mjuka. Ta från värmen och rör ner gräddfilen; låt sedan inte grytan koka.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Fördela grytan och potatisen i fyra portioner och servera varmt."
+    ],
+    "nutrition": {
+      "kcal": 663.6,
+      "protein_g": 48.6,
+      "fat_g": 25.1,
+      "carbohydrate_g": 57.8,
+      "fiber_g": 9.4,
+      "points": 18.5
+    },
+    "total_points": 73.8
+  },
+  {
+    "slug": "huevos-rancheros",
+    "base_slug": "huevos-rancheros",
+    "name": "Huevos rancheros med svarta bönor",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "fyra bröd"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Tomat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Tärna tomaterna och finhacka lök och chili. Fräs lök och chili i 10 g olja på medelvärme i 3 minuter. Tillsätt tomater och salt och sjud utan lock i 10 minuter till en grov salsa.",
+      "Skölj bönorna och värm dem i en kastrull med en skvätt vatten på låg värme i 4 minuter. Häll av. Skiva avokadoköttet och vänd med lime.",
+      "Värm bröden i torr panna i 20 sekunder per sida tills de är mjuka. Lägg ett på varje tallrik och fördela bönorna över.",
+      "Stek äggen i resten av oljan i två omgångar på medelvärme i 3–5 minuter tills vitorna stelnat. Lägg två ägg på varje bröd och toppa med tomatsalsa och avokado."
+    ],
+    "nutrition": {
+      "kcal": 594.3,
+      "protein_g": 27.6,
+      "fat_g": 30,
+      "carbohydrate_g": 53.3,
+      "fiber_g": 13.6,
+      "points": 13.5
+    },
+    "total_points": 54
+  },
+  {
+    "slug": "hummergratinerad",
+    "base_slug": "hummergratinerad",
+    "name": "Parmesangratinerad hummer i portionsform",
+    "category": "fisk",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Hummer kokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "rensat kött"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skär det kokta hummerköttet i mindre bitar och fördela i fyra ugnsfasta portionsformar. Riv parmesanen.",
+      "Smält smöret i en kastrull på medelvärme. Vispa ner mjölet och låt fräsa i 1 minut utan att ta färg.",
+      "Vispa ner vin och sedan mjölk lite i taget tills såsen är slät. Låt sjuda i 5 minuter under omrörning tills den tjocknar. Dra av värmen och rör ner hälften av osten och pepparn.",
+      "Skeda såsen över hummern och strö på resten av osten. Gratinera högt i ugnen i 8–10 minuter tills såsen bubblar och ytan blivit gyllene."
+    ],
+    "nutrition": {
+      "kcal": 290.9,
+      "protein_g": 27.3,
+      "fat_g": 15,
+      "carbohydrate_g": 8.3,
+      "fiber_g": 0.2,
+      "points": 7.5
+    },
+    "total_points": 30
+  },
+  {
+    "slug": "hummergratinerad-lattare",
+    "base_slug": "hummergratinerad",
+    "name": "Parmesangratinerad hummer i portionsform",
+    "category": "fisk",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Hummer kokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "rensat kött"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skär det kokta hummerköttet i mindre bitar och fördela i fyra ugnsfasta portionsformar. Riv parmesanen.",
+      "Smält smöret i en kastrull på medelvärme. Vispa ner mjölet och låt fräsa i 1 minut utan att ta färg.",
+      "Vispa ner vin och sedan mjölk lite i taget tills såsen är slät. Låt sjuda i 5 minuter under omrörning tills den tjocknar. Dra av värmen och rör ner hälften av osten och pepparn.",
+      "Skeda såsen över hummern och strö på resten av osten. Gratinera högt i ugnen i 8–10 minuter tills såsen bubblar och ytan blivit gyllene."
+    ],
+    "summary": "Såsen görs på lättmjölk med mindre smör och gratineras med lite mindre parmesan.",
+    "nutrition": {
+      "kcal": 237.2,
+      "protein_g": 25.7,
+      "fat_g": 9.7,
+      "carbohydrate_g": 8.3,
+      "fiber_g": 0.2,
+      "points": 5.7
+    },
+    "total_points": 22.7
+  },
+  {
+    "slug": "hummerlinguine",
+    "base_slug": "hummerlinguine",
+    "name": "Hummerlinguine med vitt vin och tomat",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "linguine"
+      },
+      {
+        "name": "Hummer kokt",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "kokt rensat kött"
+      },
+      {
+        "name": "Tomat",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "till vinsåsen"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Skär hummern i munsbitar. Tärna tomaterna, finhacka vitlöken och hacka persiljan för sig.",
+      "Koka upp 3 liter vatten med 8 g salt. Lägg i pastan, rör om och koka i 9–11 minuter tills den har lätt tuggmotstånd. Gör såsen under tiden.",
+      "Fräs vitlöken i oljan på medelvärme i en vid panna i 30 sekunder. Häll i vinet och koka utan lock i 4–5 minuter tills ungefär hälften återstår.",
+      "Tillsätt grädde, tomat och resten av saltet. Sjud i 4 minuter tills såsen precis täcker baksidan av en sked.",
+      "Ta undan 1 dl kokvatten och häll av pastan. Vänd ner pasta och hummer. Värm försiktigt i 1–2 minuter tills köttet är varmt. Rör i lite kokvatten om pastan känns torr och strö över persilja."
+    ],
+    "nutrition": {
+      "kcal": 588.6,
+      "protein_g": 28.3,
+      "fat_g": 21.8,
+      "carbohydrate_g": 62.1,
+      "fiber_g": 4.1,
+      "points": 15
+    },
+    "total_points": 60
+  },
+  {
+    "slug": "hummerlinguine-lattare",
+    "base_slug": "hummerlinguine",
+    "name": "Hummerlinguine med vitt vin och tomat",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "linguine"
+      },
+      {
+        "name": "Hummer kokt",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "kokt rensat kött"
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Olivolja",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110,
+        "note": "till vinsåsen"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g",
+        "note": "till redning"
+      }
+    ],
+    "steps": [
+      "Skär hummern i munsbitar. Tärna tomaterna, finhacka vitlöken och hacka persiljan för sig.",
+      "Koka upp 3 liter vatten med 8 g salt. Lägg i pastan, rör om och koka i 9–11 minuter tills den har lätt tuggmotstånd. Gör såsen under tiden.",
+      "Fräs vitlöken i oljan på medelvärme i en vid panna i 30 sekunder. Häll i vinet och koka utan lock i 4–5 minuter tills ungefär hälften återstår.",
+      "Vispa ihop vetemjölet med ett par matskedar kall matlagningsgrädde i en skål. När blandningen är slät, vispa ner resten av grädden.",
+      "Tillsätt gräddblandningen, tomat och resten av saltet. Sjud under omrörning i 4 minuter tills såsen precis täcker baksidan av en sked.",
+      "Ta undan 1 dl kokvatten och häll av pastan. Vänd ner pasta och hummer. Värm försiktigt i 1–2 minuter tills köttet är varmt. Rör i lite kokvatten om pastan känns torr och strö över persilja."
+    ],
+    "summary": "Matlagningsgrädde och mindre olivolja ger en lättare vinsås. Mer tomat och lite mindre pasta ger plats åt hummern.",
+    "nutrition": {
+      "kcal": 446.5,
+      "protein_g": 27.7,
+      "fat_g": 8.1,
+      "carbohydrate_g": 57.9,
+      "fiber_g": 4.3,
+      "points": 11.2
+    },
+    "total_points": 44.6
+  },
+  {
+    "slug": "hummersallad",
+    "base_slug": "hummersallad",
+    "name": "Hummersallad med mango, gurka och lime",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Hummer kokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "rensat kött"
+      },
+      {
+        "name": "Mango",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Avokado",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skala mangon och skär loss fruktköttet längs den platta kärnan. Skär mango och gurka i små tärningar.",
+      "Dela avokadorna, lyft ur kärnorna med en sked och gröp ur fruktköttet. Skär i skivor och stänk över lite limejuice.",
+      "Vispa ihop resten av limejuicen med honung och salt. Vispa ner oljan i en tunn stråle tills dressingen går ihop.",
+      "Skär det kalla hummerköttet i grova bitar. Vänd försiktigt ihop med gurka, mango och dressing. Fördela på fyra tallrikar och lägg till avokadon."
+    ],
+    "nutrition": {
+      "kcal": 332.2,
+      "protein_g": 21.7,
+      "fat_g": 19.2,
+      "carbohydrate_g": 21.8,
+      "fiber_g": 7.6,
+      "points": 8
+    },
+    "total_points": 31.9
+  },
+  {
+    "slug": "jerk-kyckling",
+    "base_slug": "jerk-kyckling",
+    "name": "Jerk-inspirerad kyckling med ananassalsa",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 40,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Kryddnejlika torkad malen",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ananas",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Mixa hälften av chilin med skalad ingefära, vitlök, kanel, nejlika, halva limejuicen, soja, honung och olja till en kryddpasta.",
+      "Gnid in kycklingen med pastan och marinera övertäckt i kyl i 30 minuter. Sätt ugnen på 220 °C.",
+      "Lägg kycklingen i en ugnsform och stek mitt i ugnen i 20–25 minuter tills ytan är mörkt brynt och innertemperaturen 72 °C.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Tärna ananasen utan skal och stock. Finhacka rödlök och resterande chili. Vänd ihop med ananas och resten av limejuicen. Skiva kycklingen och servera med ris och salsa."
+    ],
+    "nutrition": {
+      "kcal": 525.3,
+      "protein_g": 45.2,
+      "fat_g": 7.7,
+      "carbohydrate_g": 66.2,
+      "fiber_g": 2.7,
+      "points": 11.9
+    },
+    "total_points": 47.7
+  },
+  {
+    "slug": "jollof-ris",
+    "base_slug": "jollof-ris",
+    "name": "Jollofris med rostade kycklingben",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "ätlig del"
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Curry",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Räkna med cirka 1,2 kg kycklingben med ben. Gnid in med 15 g olja, halva curryn och hälften av saltet.",
+      "Stek benen i form mitt i ugnen i 35–45 minuter tills skinnet är brynt och temperaturen intill benet är minst 75 °C. Vänd efter 20 minuter.",
+      "Mixa urkärnad paprika, krossade tomater, skalad lök, vitlök och chili slätt. Fräs tomatpuré och resten av curryn i återstående olja i en gryta i 2 minuter på medelvärme.",
+      "Häll i den mixade såsen. Koka utan lock i cirka 15 minuter under omrörning tills cirka 4 dl tjock sås återstår.",
+      "Skölj riset. Rör ner i såsen med vattnet och resten av saltet. Sjud under tätt lock på låg värme i 18–22 minuter tills kornen mjuknat. Späd med lite vatten om det behövs. Låt vila 5 minuter och servera med kycklingen."
+    ],
+    "nutrition": {
+      "kcal": 807.1,
+      "protein_g": 47.9,
+      "fat_g": 36.9,
+      "carbohydrate_g": 69.2,
+      "fiber_g": 4,
+      "points": 19.1
+    },
+    "total_points": 76.5
+  },
+  {
+    "slug": "kalvsylta-senap-potatis",
+    "base_slug": "kalvsylta-senap-potatis",
+    "name": "Kalvsylta med senap och potatis",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 390,
+    "cook_time_min": 120,
+    "ingredients": [
+      {
+        "name": "Kalv bog rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "vatten",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200,
+        "note": "Till kokning och gelatin."
+      },
+      {
+        "name": "Gelatinblad el. gelatinpulver",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12,
+        "note": "Gelatinpulver."
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "lagerblad",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "kryddpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Rödbeta inlagd u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Skär kalvköttet i 4 cm stora bitar och lägg i en gryta med 1100 g vatten. Koka upp och skumma bort det grå skummet med en sked. Skala och halvera löken och lägg i med lagerblad, kryddpeppar och 6 g salt.",
+      "Sänk värmen så att vätskan precis sjuder och låt koka under lock 1,5–2 timmar. Köttet ska vara så mjukt att det lätt går att dela med en gaffel. Lyft upp köttet och sila spadet; kasta lök och kryddor.",
+      "Mät upp 600 g silat spad i en kastrull. Koka ner spadet utan lock om det är mer, eller fyll på med vatten om det är mindre. Finhacka det kokta köttet och ta bort eventuella sega senbitar.",
+      "Strö gelatinpulvret över resterande 100 g kallt vatten i en skål och låt svälla 5 minuter. Värm spadet så att det är hett men inte kokar, ta av värmen och rör ner gelatinet tills allt lösts upp.",
+      "Blanda köttet med spadet och häll i en ren avlång form på cirka 1,2 liter. Ställ formen i ett kallt vattenbad och rör försiktigt några gånger under cirka 20 minuter tills blandningen är sval. Täck och ställ i kylskåp minst 6 timmar tills syltan är helt fast.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Lossa syltan försiktigt från formens kanter med en tunn kniv och skär i skivor. Fördela med potatis, senap och avrunna inlagda rödbetor på fyra tallrikar. Förvara syltan kall fram till servering."
+    ],
+    "nutrition": {
+      "kcal": 438.5,
+      "protein_g": 42.9,
+      "fat_g": 6.2,
+      "carbohydrate_g": 48.2,
+      "fiber_g": 6.1,
+      "points": 12.8
+    },
+    "total_points": 51.1
+  },
+  {
+    "slug": "kanelrutor-apple",
+    "base_slug": "kanelrutor-apple",
+    "name": "Äppelrutor med kanel",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 16,
+    "yield_unit": "bitar",
+    "prep_time_min": 50,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Socker",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "kanel",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme och klä en form, cirka 20 × 30 cm, med bakplåtspapper. Smält smöret på låg värme och låt svalna. Kärna ur äpplena och skär i tunna klyftor.",
+      "Vispa ägg och socker i en bunke 2 minuter tills blandningen är ljus. Rör ner mjölk och smör. Blanda mjöl, bakpulver, salt och hälften av kanelen i en skål och vänd ner i smeten.",
+      "Bred ut smeten i formen och tryck ner äppelklyftorna tätt. Strö resten av kanelen över äpplena.",
+      "Grädda mitt i ugnen 25–30 minuter tills ytan är gyllene och en provsticka i mitten kommer upp utan rå smet. Låt svalna 30 minuter och skär i sexton rutor."
+    ],
+    "nutrition": {
+      "kcal": 190.9,
+      "protein_g": 2.8,
+      "fat_g": 7.8,
+      "carbohydrate_g": 26.6,
+      "fiber_g": 1.3,
+      "points": 6.3
+    },
+    "total_points": 100.4
+  },
+  {
+    "slug": "karibisk-fisk",
+    "base_slug": "karibisk-fisk",
+    "name": "Karibisk torsk med syrliga paprikastrimlor",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök röd",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vatten",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala morötter och rödlök. Skär dem och urkärnad paprika i mycket tunna strimlor. Skiva chilin fint.",
+      "Koka upp vatten, vinäger, honung, chili och 2 g salt i en kastrull. Lägg i grönsakerna och sjud i 3 minuter så att de behåller lite spänst. Dra från värmen.",
+      "Torka fyra torskbitar. Blanda mjöl, peppar och resterande salt på ett fat och vänd fisken i blandningen. Skaka av överflödigt mjöl.",
+      "Stek i oljan på medelhög värme i 3–5 minuter per sida tills gyllenbrun och 63 °C i mitten. Lyft upp grönsakerna med hålslev och lägg ovanpå. Skeda över lite av den syrliga lagen."
+    ],
+    "nutrition": {
+      "kcal": 321.2,
+      "protein_g": 34.6,
+      "fat_g": 9,
+      "carbohydrate_g": 25.4,
+      "fiber_g": 4.6,
+      "points": 4.8
+    },
+    "total_points": 19
+  },
+  {
+    "slug": "kassler-broccoligratang-ris",
+    "base_slug": "kassler-broccoligratang-ris",
+    "name": "Kassler- och broccoligratäng med ris",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Broccoli",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Dela broccolin i små buketter och skär den skalade stammen i tunna skivor. Koka broccolin i vatten 3 minuter och häll av ordentligt.",
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skär kasslern i centimetertjocka stavar och lägg i en ugnsform med broccolin. Riv osten. Smält smöret på medelvärme i en kastrull och vispa ner mjölet.",
+      "Fräs mjölblandningen 1 minut under vispning utan att den får färg. Vispa ner mjölken lite i taget till en slät sås. Sjud på låg värme 4 minuter under omrörning tills såsen tjocknat. Ta av värmen, rör ner hälften av osten, resterande salt och peppar.",
+      "Häll såsen över kassler och broccoli. Strö över resten av osten och gratinera mitt i ugnen 15–20 minuter tills ytan är gyllene och såsen bubblar även i mitten. Servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 645.7,
+      "protein_g": 46.5,
+      "fat_g": 19.2,
+      "carbohydrate_g": 72.9,
+      "fiber_g": 3.8,
+      "points": 19.1
+    },
+    "total_points": 76.4
+  },
+  {
+    "slug": "kassler-broccoligratang-ris-lattare",
+    "base_slug": "kassler-broccoligratang-ris",
+    "name": "Kassler- och broccoligratäng med ris",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Broccoli",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 75,
+        "unit": "g",
+        "weight_g": 75
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Dela broccolin i små buketter och skär den skalade stammen i tunna skivor. Koka broccolin i vatten 3 minuter och häll av ordentligt.",
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skär kasslern i centimetertjocka stavar och lägg i en ugnsform med broccolin. Riv osten. Smält smöret på medelvärme i en kastrull och vispa ner mjölet.",
+      "Fräs mjölblandningen 1 minut under vispning utan att den får färg. Vispa ner mjölken lite i taget till en slät sås. Sjud på låg värme 4 minuter under omrörning tills såsen tjocknat. Ta av värmen, rör ner hälften av osten, resterande salt och peppar.",
+      "Häll såsen över kassler och broccoli. Strö över resten av osten och gratinera mitt i ugnen 15–20 minuter tills ytan är gyllene och såsen bubblar även i mitten. Servera med riset."
+    ],
+    "summary": "Lättmjölk och en mindre mängd ost med lägre fetthalt används i såsen. Kassler, broccoli och ris behålls.",
+    "nutrition": {
+      "kcal": 569.8,
+      "protein_g": 45.7,
+      "fat_g": 11.1,
+      "carbohydrate_g": 72.7,
+      "fiber_g": 3.8,
+      "points": 16.1
+    },
+    "total_points": 64.3
+  },
+  {
+    "slug": "kassler-ostsas-potatis",
+    "base_slug": "kassler-ostsas-potatis",
+    "name": "Kassler med ostsås och potatis",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Riv osten. Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut utan att mjölet får färg. Vispa ner mjölken lite i taget till en slät sås.",
+      "Sjud såsen på låg värme 4 minuter under omrörning tills den täcker baksidan av en sked. Ta från värmen och rör ner ost, resten av saltet och peppar tills osten smält.",
+      "Skär kasslern i åtta cirka 1 cm tjocka skivor. Hetta upp en nonstickpanna på medelvärme och värm skivorna utan extra fett cirka 2 minuter per sida tills de är genomvarma. Fördela med potatis och ostsås i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 588,
+      "protein_g": 45.2,
+      "fat_g": 20.3,
+      "carbohydrate_g": 52.3,
+      "fiber_g": 5.5,
+      "points": 18.6
+    },
+    "total_points": 74.2
+  },
+  {
+    "slug": "kassler-pasta-purjo",
+    "base_slug": "kassler-pasta-purjo",
+    "name": "Kasslerpasta med purjolök",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Purjolök",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Dela purjolöken på längden och skölj noga mellan lagren. Skiva tunt. Skär kasslern i centimetertjocka stavar.",
+      "Smält smöret i en stor panna på medelvärme. Fräs purjolöken 4 minuter tills den är mjuk. Tillsätt kasslern och fräs 2 minuter till.",
+      "Pudra över mjölet och rör om. Häll ner mjölken lite i taget under omrörning och tillsätt sedan grädden och pepparn. Sjud 4 minuter tills såsen tjocknat och kasslern är genomvarm.",
+      "Vänd ner den avrunna pastan i såsen och servera direkt i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 618.8,
+      "protein_g": 37.5,
+      "fat_g": 20.3,
+      "carbohydrate_g": 68.1,
+      "fiber_g": 5.1,
+      "points": 18.1
+    },
+    "total_points": 72.4
+  },
+  {
+    "slug": "kasslersallad-apple",
+    "base_slug": "kasslersallad-apple",
+    "name": "Kasslersallad med äpple",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skär potatisen i bitar och låt svalna utspridd på ett fat 15 minuter. Skär kasslern i tunna stavar. Skölj sallaten och riv i bitar. Kärna ur äpplena och skär i tärningar.",
+      "Rör ihop yoghurt, majonnäs, senap, resterande salt och peppar till en dressing i en stor skål.",
+      "Vänd ner potatis, kassler och äpple. Fördela sallaten på fyra tallrikar och lägg blandningen ovanpå. Servera direkt eller förvara kallt fram till servering."
+    ],
+    "nutrition": {
+      "kcal": 391.4,
+      "protein_g": 28.8,
+      "fat_g": 10,
+      "carbohydrate_g": 42.8,
+      "fiber_g": 5.4,
+      "points": 12
+    },
+    "total_points": 48.1
+  },
+  {
+    "slug": "katsu-kyckling",
+    "base_slug": "katsu-kyckling",
+    "name": "Kycklingkatsu med vitkål och ris",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Blanda soja, honung, vinäger och tomatpuré i en liten kastrull. Sjud under omrörning i 2 minuter tills såsen är blank. Strimla kålen tunt.",
+      "Skär kycklingen till fyra jämna skivor och banka mellan bakplåtspapper till 1 cm tjocklek. Häll mjöl, uppvispat ägg och ströbröd på separata fat.",
+      "Vänd kycklingen först i mjöl, därefter i ägg och sist i ströbröd. Tryck försiktigt fast paneringen.",
+      "Stek i oljan på medelvärme i 4–5 minuter per sida tills gyllene och minst 72 °C i mitten. Låt vila 2 minuter på galler och skär i remsor med ren kniv. Lägg på ris med kål och ringla såsen över."
+    ],
+    "nutrition": {
+      "kcal": 759.7,
+      "protein_g": 49.6,
+      "fat_g": 22.9,
+      "carbohydrate_g": 85,
+      "fiber_g": 5.5,
+      "points": 17.6
+    },
+    "total_points": 70.4
+  },
+  {
+    "slug": "keso-frukt-havre",
+    "base_slug": "keso-frukt-havre",
+    "name": "Keso med frukt och havre",
+    "category": "mellanmal",
+    "meal_type": "snack",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Färskost cottage cheese naturell fett 4%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Päron",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Valnötter",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Skölj äpplen och päron. Dela dem, skär bort kärnhusen och väg upp 300 g av varje frukt utan kärnhus.",
+      "Skär frukten i små tärningar och hacka valnötterna grovt med en kniv.",
+      "Fördela keson i fyra skålar och lägg frukttärningarna ovanpå.",
+      "Strö över havregryn och valnötter och servera direkt så att grynen och nötterna behåller sin konsistens."
+    ],
+    "nutrition": {
+      "kcal": 350.4,
+      "protein_g": 23.3,
+      "fat_g": 14.1,
+      "carbohydrate_g": 33.1,
+      "fiber_g": 5.8,
+      "points": 8.9
+    },
+    "total_points": 35.7
+  },
+  {
+    "slug": "keso-paron",
+    "base_slug": "keso-paron",
+    "name": "Keso med päron och rostade hasselnötter",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 4,
+    "ingredients": [
+      {
+        "name": "Färskost cottage cheese naturell fett 4%",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Päron",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Kanel",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Honung",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Rosta hasselnötterna i torr panna på medelvärme i 3–4 minuter. Skaka ofta och häll upp på en tallrik när de doftar nötigt.",
+      "Skölj päronen, dela på längden och skär bort kärnhusen. Skiva tunt med skalet kvar.",
+      "Fördela keson i fyra skålar och lägg päronskivorna i en solfjäder på varje portion.",
+      "Grovhacka de avsvalnade nötterna och strö över tillsammans med kanelen. Ringla honung över päronen."
+    ],
+    "nutrition": {
+      "kcal": 423.6,
+      "protein_g": 30,
+      "fat_g": 21.6,
+      "carbohydrate_g": 27.7,
+      "fiber_g": 7.1,
+      "points": 10.8
+    },
+    "total_points": 43.2
+  },
+  {
+    "slug": "kesoplattar-banan",
+    "base_slug": "kesoplattar-banan",
+    "name": "Bananplättar med keso och blåbär",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Färskost cottage cheese naturell fett 4%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Banan",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "fyra ägg"
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Kanel",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Blåbär",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      }
+    ],
+    "steps": [
+      "Mixa havregrynen till ett grovt mjöl i matberedare. Skala bananerna och bryt i bitar.",
+      "Tillsätt banan, keso, ägg och kanel. Mixa till en tjock smet och låt svälla i 5 minuter.",
+      "Hetta upp lite av oljan i en panna på medelvärme. Klicka ut fyra plättar med cirka 0,5 dl smet i varje. Stek 2–3 minuter tills kanterna är fasta.",
+      "Vänd med tunn stekspade och stek i ytterligare 2 minuter tills plättarna är gyllene och fasta i mitten. Använd resten av oljan till följande omgångar. Servera med blåbären."
+    ],
+    "nutrition": {
+      "kcal": 439.3,
+      "protein_g": 24.5,
+      "fat_g": 17.5,
+      "carbohydrate_g": 46.9,
+      "fiber_g": 5.7,
+      "points": 10.3
+    },
+    "total_points": 41.1
+  },
+  {
+    "slug": "kibbeh-plat",
+    "base_slug": "kibbeh-plat",
+    "name": "Kibbeh i ugn med gurkyoghurt",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Bulgur",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "finkornig"
+      },
+      {
+        "name": "Vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Häll kokande vatten över bulgurn i en skål. Täck med tallrik och låt svälla 15 minuter tills kornen mjuknat. Häll av eventuell vätska och låt svalna. Sätt ugnen på 200 °C.",
+      "Finhacka löken. Fräs hälften med 250 g färs i 10 g olja på medelhög värme i 7 minuter tills färsen är genomstekt. Krydda med kanel och 2 g salt.",
+      "Mixa bulgurn i matberedare med resterande rå färs och lök, stött spiskummin och resten av saltet till en sammanhängande smet.",
+      "Smörj en form på cirka 20 × 25 cm med lite olja. Tryck ut hälften av smeten med våta händer. Lägg på stekt färs och täck med resten av smeten i tunna tillplattade sjok.",
+      "Skär ett rutmönster på snedden i ytan och pensla med återstående olja. Baka mitt i ugnen 30–35 minuter tills gyllenbrun och minst 72 °C i mitten.",
+      "Tärna gurkan och blanda med yoghurt och pressad vitlök. Låt kibbehn vila i 5 minuter och skär längs mönstret. Servera med gurkyoghurten."
+    ],
+    "nutrition": {
+      "kcal": 666.5,
+      "protein_g": 42.8,
+      "fat_g": 34.3,
+      "carbohydrate_g": 44.8,
+      "fiber_g": 5.5,
+      "points": 19.7
+    },
+    "total_points": 78.9
+  },
+  {
+    "slug": "kikartsplattar",
+    "base_slug": "kikartsplattar",
+    "name": "Kikärtsplättar med gurkyoghurt",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "avrunna"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110,
+        "note": "två ägg"
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      }
+    ],
+    "steps": [
+      "Riv gurkan grovt. Blanda med 1 g salt och låt stå i sil i 10 minuter. Krama ur vätskan och rör ihop gurkan med yoghurt och pressad vitlök.",
+      "Skölj kikärterna och låt dem rinna av väl. Mosa grovt med potatisstöt så att det finns små bitar kvar. Hacka persiljan och stöt spiskummin i mortel.",
+      "Rör ihop kikärter, ägg, mjöl, persilja, spiskummin och resten av saltet. Låt smeten svälla i 5 minuter.",
+      "Forma tolv plättar med fuktade händer, cirka 1 cm tjocka. Fördela oljan mellan två stekomgångar och stek på medelvärme i 3–4 minuter per sida tills plättarna är gyllene och fasta i mitten.",
+      "Skiva tomaterna och servera med tre plättar per person och en klick gurkyoghurt."
+    ],
+    "nutrition": {
+      "kcal": 461.9,
+      "protein_g": 20,
+      "fat_g": 21.2,
+      "carbohydrate_g": 44.5,
+      "fiber_g": 11.9,
+      "points": 13.5
+    },
+    "total_points": 53.9
+  },
+  {
+    "slug": "kladdkaka-kaffe",
+    "base_slug": "kladdkaka-kaffe",
+    "name": "Kladdkaka med kaffe",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 75,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Socker",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Kaffe bryggt",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Klä botten och kanterna i en rund springform, cirka 22 cm i diameter, med bakplåtspapper. Brygg kaffe och väg upp 50 g.",
+      "Smält smöret på låg värme i en kastrull. Ta av värmen, rör ner sockret och kaffet och låt svalna 5 minuter. Rör ner äggen ett i taget med en slev utan att vispa in mycket luft.",
+      "Blanda mjöl, kakao och salt i en skål. Sikta ner blandningen i kastrullen och vänd ihop med en slickepott till en jämn smet. Häll i formen och jämna till ytan.",
+      "Grädda mitt i ugnen 16–20 minuter. Kanterna ska vara fasta medan mitten fortfarande dallrar lätt när formen skakas försiktigt. Låt svalna i formen minst 60 minuter så att mitten sätter sig, och skär i tolv bitar."
+    ],
+    "nutrition": {
+      "kcal": 173.4,
+      "protein_g": 2.4,
+      "fat_g": 8.8,
+      "carbohydrate_g": 20.7,
+      "fiber_g": 1.1,
+      "points": 6.1
+    },
+    "total_points": 73.6
+  },
+  {
+    "slug": "kladdkaka-vit-choklad",
+    "base_slug": "kladdkaka-vit-choklad",
+    "name": "Kladdkaka med vit choklad",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 75,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Vit choklad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Socker",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Klä botten och kanterna i en springform, cirka 22 cm i diameter, med bakplåtspapper. Hacka den vita chokladen fint.",
+      "Smält smöret på låg värme i en kastrull och ta av värmen. Rör ner chokladen tills den smält och låt svalna 5 minuter.",
+      "Rör ner socker, ägg ett i taget och citronjuice med en slev. Vänd ner mjöl och salt tills smeten är jämn utan att vispa in luft. Häll i formen och jämna till.",
+      "Grädda mitt i ugnen 18–22 minuter tills kanten är fast men mitten dallrar lätt när formen skakas försiktigt. Låt svalna i formen minst 60 minuter och skär i tolv bitar."
+    ],
+    "nutrition": {
+      "kcal": 220.9,
+      "protein_g": 2.7,
+      "fat_g": 12.2,
+      "carbohydrate_g": 25,
+      "fiber_g": 0.4,
+      "points": 7.7
+    },
+    "total_points": 92.9
+  },
+  {
+    "slug": "kofta-lamm",
+    "base_slug": "kofta-lamm",
+    "name": "Lammkofta med bulgur och tomatsallad",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Lamm färs rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Bulgur",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Tomat",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skala och riv lök och vitlök. Pressa ur överflödig vätska ur löken. Stöt spiskummin och blanda med färs, lök, vitlök, peppar och 4 g salt. Forma tolv avlånga järpar.",
+      "Koka upp vattnet med resten av saltet. Rör ner bulgur och sjud på låg värme under lock i 12–15 minuter tills kornen är mjuka. Häll av eventuell vätska.",
+      "Stek järparna i hälften av oljan på medelvärme i 10–12 minuter. Vänd flera gånger tills de är brynta runt om och når 72 °C i mitten.",
+      "Tärna tomater och hacka persilja. Vänd ihop med citron och resten av oljan. Luckra upp bulgurn och lägg järpar och sallad ovanpå."
+    ],
+    "nutrition": {
+      "kcal": 672,
+      "protein_g": 35.7,
+      "fat_g": 35.9,
+      "carbohydrate_g": 49.7,
+      "fiber_g": 7.3,
+      "points": 17.2
+    },
+    "total_points": 68.8
+  },
+  {
+    "slug": "kokostoppar-vardag",
+    "base_slug": "kokostoppar-vardag",
+    "name": "Kokostoppar",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 20,
+    "yield_unit": "bitar",
+    "prep_time_min": 35,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Kokosflingor",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Socker",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme och klä en plåt med bakplåtspapper. Smält smöret på låg värme i en kastrull och låt svalna 5 minuter.",
+      "Rör ihop ägg och socker med en slev i en bunke utan att vispa fluffigt. Rör ner kokosflingor och smält smör och låt stå 10 minuter så att kokosen suger upp vätskan.",
+      "Fördela smeten i tjugo lika stora högar på plåten med hjälp av två skedar. Forma högarna till toppar med lätt fuktade fingrar och lämna ett par centimeter mellan dem.",
+      "Grädda mitt i ugnen 12–15 minuter tills topparna är gyllene och undersidorna håller ihop. Låt svalna på plåten 15 minuter innan de flyttas."
+    ],
+    "nutrition": {
+      "kcal": 115.9,
+      "protein_g": 1.3,
+      "fat_g": 9.4,
+      "carbohydrate_g": 6.3,
+      "fiber_g": 0.9,
+      "points": 4.1
+    },
+    "total_points": 82.8
+  },
+  {
+    "slug": "kolja-citron-ugn",
+    "base_slug": "kolja-citron-ugn",
+    "name": "Ugnskolja med citron och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kolja rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Kontrollera att koljan är benfri och lägg fyra jämnstora bitar i en ugnsform.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Hacka persiljan. Smält smöret på låg värme i en liten kastrull och blanda med citronjuice, persilja, resterande salt och peppar. Skeda över fisken.",
+      "Baka mitt i ugnen 15–20 minuter tills fisken har 56 °C i tjockaste delen och lätt delar sig i skivor. Servera med potatisen och citronsmöret från formen."
+    ],
+    "nutrition": {
+      "kcal": 407.9,
+      "protein_g": 36.1,
+      "fat_g": 8.9,
+      "carbohydrate_g": 41.9,
+      "fiber_g": 5.4,
+      "points": 9
+    },
+    "total_points": 35.8
+  },
+  {
+    "slug": "kolja-persiljesas",
+    "base_slug": "kolja-persiljesas",
+    "name": "Kolja med persiljesås och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kolja rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Kontrollera att koljan är benfri och dela i fyra jämnstora bitar. Hacka persiljan fint. Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs under omrörning 1 minut utan att mjölet får färg.",
+      "Vispa ner mjölken lite i taget till en slät sås. Låt sjuda på låg värme 4 minuter under omrörning. Rör ner persilja, citronjuice, 1 g salt och peppar och håll varmt på lägsta värme.",
+      "Koka upp vatten i en vid kastrull så att det kommer täcka fisken. Tillsätt resterande salt, sänk värmen och lägg i fisken. Sjud utan att stormkoka 5–8 minuter tills koljan har 56 °C i mitten och lätt delar sig i skivor.",
+      "Lyft upp fisken med hålslev och låt rinna av. Fördela med potatis och persiljesås på fyra tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 461.1,
+      "protein_g": 40.3,
+      "fat_g": 8.8,
+      "carbohydrate_g": 50.9,
+      "fiber_g": 5.7,
+      "points": 10.2
+    },
+    "total_points": 40.9
+  },
+  {
+    "slug": "korma-mandel",
+    "base_slug": "korma-mandel",
+    "name": "Kycklingkorma med mandel och kardemumma",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "skållad"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Curry",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten till riset. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Spara en fjärdedel av mandeln och skär i tunna skivor. Mixa resten med kokosmjölken i en kannmixer tills slätt.",
+      "Skala och hacka löken, pressa vitlöken och riv ingefäran. Stek i oljan i en vid gryta på medelvärme i 5 minuter. Tillsätt kardemumma och curry och rör i 30 sekunder.",
+      "Skär kycklingen i 3 cm stora bitar och stek med löken i 4 minuter. Häll över mandelblandningen och salta.",
+      "Sjud försiktigt i 10–12 minuter under omrörning tills såsen är krämig och kycklingen når 72 °C. Strö över mandelskivorna och servera med ris."
+    ],
+    "nutrition": {
+      "kcal": 764.3,
+      "protein_g": 47.8,
+      "fat_g": 38.8,
+      "carbohydrate_g": 52.7,
+      "fiber_g": 7.2,
+      "points": 19
+    },
+    "total_points": 76
+  },
+  {
+    "slug": "korma-mandel-lattare",
+    "base_slug": "korma-mandel",
+    "name": "Kycklingkorma med mandel och kardemumma",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70,
+        "note": "skållad"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Curry",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Kokosmjölk fett ca 6%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten till riset. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Spara en fjärdedel av mandeln och skär i tunna skivor. Mixa resten med kokosmjölken i en kannmixer tills slätt.",
+      "Skala och hacka löken, pressa vitlöken och riv ingefäran. Stek i oljan i en vid gryta på medelvärme i 5 minuter. Tillsätt kardemumma och curry och rör i 30 sekunder.",
+      "Skär kycklingen i 3 cm stora bitar och stek med löken i 4 minuter. Häll över mandelblandningen och salta.",
+      "Sjud försiktigt i 10–12 minuter under omrörning tills såsen är krämig och kycklingen når 72 °C. Strö över mandelskivorna och servera med ris."
+    ],
+    "summary": "Lätt kokosmjölk och mindre mandel ger en lättare sås som fortfarande får fyllighet av mixade nötter.",
+    "nutrition": {
+      "kcal": 582.9,
+      "protein_g": 44.9,
+      "fat_g": 20.1,
+      "carbohydrate_g": 52.3,
+      "fiber_g": 5.6,
+      "points": 12.9
+    },
+    "total_points": 51.5
+  },
+  {
+    "slug": "korv-potatismos-boston",
+    "base_slug": "korv-potatismos-boston",
+    "name": "Korv med mos och gurkröra",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Korv varmkorv kött 51-54%",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Gurka inlagd",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Lök röd",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Finhacka den inlagda gurkan. Skala och finhacka rödlöken och blanda med gurka, senap och yoghurt till en kall röra.",
+      "Värm mjölken på låg värme i en kastrull. Mosa den avrunna potatisen och rör ner smör, varm mjölk, resten av saltet och peppar tills moset är mjukt och jämnt.",
+      "Lägg korven i en kastrull och täck med vatten. Värm till strax under kokpunkten och låt stå på låg värme 5–7 minuter tills korven är genomvarm. Servera med potatismos och gurkröra."
+    ],
+    "nutrition": {
+      "kcal": 711.4,
+      "protein_g": 24.4,
+      "fat_g": 38.2,
+      "carbohydrate_g": 64.1,
+      "fiber_g": 6.3,
+      "points": 19.6
+    },
+    "total_points": 78.3
+  },
+  {
+    "slug": "korvgratinerad-pasta",
+    "base_slug": "korvgratinerad-pasta",
+    "name": "Korv- och pastagratäng",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Korv falukorv kött 58%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp 3 liter vatten med 3 g salt. Koka pastan 2 minuter kortare än förpackningens tid, häll av och lägg i en ugnsform.",
+      "Dra av skinnet från falukorven och skär i små tärningar. Riv osten. Blanda korven med pastan.",
+      "Vispa ihop ägg, mjölk, senap, resterande salt och peppar tills allt är jämnt blandat. Häll över pastan och strö osten ovanpå.",
+      "Grädda mitt i ugnen 25–30 minuter tills äggblandningen stelnat även i mitten och osten fått färg. Låt stå 5 minuter före servering."
+    ],
+    "nutrition": {
+      "kcal": 805,
+      "protein_g": 37.1,
+      "fat_g": 42.4,
+      "carbohydrate_g": 67.2,
+      "fiber_g": 3,
+      "points": 23.4
+    },
+    "total_points": 93.7
+  },
+  {
+    "slug": "korvsoppa-rotfrukter",
+    "base_slug": "korvsoppa-rotfrukter",
+    "name": "Korvsoppa med potatis och rotfrukter",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Korv varmkorv kött 51-54%",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Palsternacka",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Purjolök",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "vatten",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatis, morot och palsternacka och skär i cirka 1,5 cm stora bitar. Dela purjolöken på längden, skölj bort eventuell jord mellan lagren och skiva tunt. Skär korven i slantar.",
+      "Värm oljan i en stor kastrull på medelvärme. Fräs purjolök och rotfrukter 3 minuter under omrörning utan att de behöver få färg.",
+      "Häll på vatten och tillsätt buljongen. Koka upp, sänk värmen och sjud under lock 15–20 minuter tills potatisen och morötterna är mjuka vid prov med sticka.",
+      "Lägg i korven och låt sjuda ytterligare 4 minuter tills korven är genomvarm. Tillsätt salt och peppar, rör om och fördela soppan i fyra djupa tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 512.4,
+      "protein_g": 18,
+      "fat_g": 27.3,
+      "carbohydrate_g": 46.7,
+      "fiber_g": 7.3,
+      "points": 12.7
+    },
+    "total_points": 50.9
+  },
+  {
+    "slug": "koshari",
+    "base_slug": "koshari",
+    "name": "Koshari med tomatsås och brynt lök",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "makaroner"
+      },
+      {
+        "name": "Gröna linser konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      }
+    ],
+    "steps": [
+      "Skala och skiva löken tunt. Stek i 35 g olja på medelvärme i 20–25 minuter tills mörkt gyllene. Rör ofta och lyft upp på hushållspapper.",
+      "Skölj riset. Koka upp med det uppmätta vattnet och 2 g salt. Sjud på låg värme under lock i 12 minuter tills vattnet sugits upp. Vänd ner avrunna linser och kikärter och värm under lock i 5 minuter.",
+      "Hacka vitlöken och stöt spiskummin. Fräs i resterande olja i en kastrull i 1 minut. Rör ner tomater, vinäger och 2 g salt. Sjud utan lock i 15 minuter till en tjock sås.",
+      "Koka upp 1,5 liter vatten med resten av saltet. Koka makaronerna enligt paketet, cirka 7 minuter, tills de är mjuka med lätt tuggmotstånd. Häll av.",
+      "Blanda makaronerna med ris och baljväxter. Skeda tomatsåsen över och toppa med löken."
+    ],
+    "nutrition": {
+      "kcal": 603.6,
+      "protein_g": 20.1,
+      "fat_g": 14.7,
+      "carbohydrate_g": 91,
+      "fiber_g": 12.4,
+      "points": 14
+    },
+    "total_points": 56
+  },
+  {
+    "slug": "kotlett-purjograddsas",
+    "base_slug": "kotlett-purjograddsas",
+    "name": "Kotlett i purjolöksgräddsås",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskkotlett rå fettkant 2 mm",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Purjolök",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Dela purjolöken längs med och skölj noga mellan lagren. Skär i tunna skivor. Använd fyra jämnstora benfria kotletter.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter purjolöken i samma panna 4 minuter.",
+      "Rör ner grädde och 150 g vatten. Rör så att alla stekrester från pannans botten löses upp. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills köttet har 70 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela köttet med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "nutrition": {
+      "kcal": 646.7,
+      "protein_g": 38.4,
+      "fat_g": 33.8,
+      "carbohydrate_g": 44,
+      "fiber_g": 6.3,
+      "points": 18.6
+    },
+    "total_points": 74.3
+  },
+  {
+    "slug": "kotlett-purjograddsas-lattare",
+    "base_slug": "kotlett-purjograddsas",
+    "name": "Kotlett i purjolöksgräddsås",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris fläskkotlett rå fettkant 2 mm",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Purjolök",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Dela purjolöken längs med och skölj noga mellan lagren. Skär i tunna skivor. Använd fyra jämnstora benfria kotletter.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter purjolöken i samma panna 4 minuter.",
+      "Rör ner mini fraiche och 150 g vatten. Rör så att alla stekrester från pannans botten löses upp. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills köttet har 70 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela köttet med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "summary": "Mini fraiche ersätter grädden och stekoljan minskas. Samma mängd huvudråvara och tillbehör ger fortfarande fyra portioner.",
+    "nutrition": {
+      "kcal": 490.6,
+      "protein_g": 39.3,
+      "fat_g": 15.2,
+      "carbohydrate_g": 45.4,
+      "fiber_g": 6.3,
+      "points": 13.5
+    },
+    "total_points": 53.9
+  },
+  {
+    "slug": "kottbullar-stuvade-makaroner",
+    "base_slug": "kottbullar-stuvade-makaroner",
+    "name": "Köttbullar med stuvade makaroner",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "Välj makaroner, torr vikt."
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700,
+        "note": "100 g till färssmet, 600 g till stuvning."
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35,
+        "note": "20 g till stekning, 15 g till stuvning."
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Blanda ströbröd och 100 g mjölk i en bunke och låt svälla 5 minuter. Rör ner färs, ägg, 2 g salt och hälften av pepparn tills smeten precis håller ihop. Forma cirka 24 jämnstora köttbullar med fuktiga händer.",
+      "Koka makaronerna i 3 liter vatten med 3 g salt enligt förpackningens tid, vanligen 7–10 minuter. Smaka på en bit och häll av när den är mjuk med lite tuggmotstånd.",
+      "Smält 20 g smör i en panna på medelhög värme och bryn köttbullarna i två omgångar cirka 5 minuter per omgång. Lägg tillbaka alla köttbullar i pannan, sänk värmen och lägg på lock och efterstek 5 minuter tills mitten av en köttbulle är minst 70 °C.",
+      "Smält resterande 15 g smör i en kastrull på medelvärme och vispa ner mjölet. Fräs 1 minut och vispa ner resterande 600 g mjölk lite i taget. Sjud 4 minuter under omrörning tills såsen tjocknat.",
+      "Rör ner makaronerna, resten av saltet och pepparn i såsen och värm 1 minut. Servera med köttbullarna i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 812.3,
+      "protein_g": 49.2,
+      "fat_g": 33.1,
+      "carbohydrate_g": 76.3,
+      "fiber_g": 4.3,
+      "points": 21.1
+    },
+    "total_points": 84.3
+  },
+  {
+    "slug": "kottbullar-tomatsas-pasta",
+    "base_slug": "kottbullar-tomatsas-pasta",
+    "name": "Köttbullar i tomatsås med pasta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Blanda ströbröd och mjölk i en bunke och låt svälla 5 minuter. Skala och finhacka löken. Rör ner färs, ägg, hälften av löken, 2 g salt och pepparn i bunken och blanda precis tills smeten håller ihop.",
+      "Forma cirka 24 jämnstora köttbullar med fuktiga händer. Hetta upp hälften av oljan i en stor panna på medelhög värme och bryn bullarna i två omgångar cirka 4 minuter per omgång. Lägg på ett fat.",
+      "Sänk till medelvärme. Fräs resten av löken i återstående olja 3 minuter. Tillsätt tomatpuré, krossad tomat, oregano och 1 g salt och låt puttra 5 minuter.",
+      "Lägg köttbullarna i såsen, lägg på lock och sjud 10–12 minuter tills en köttbulle har minst 70 °C i mitten.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Fördela pasta, köttbullar och tomatsås i fyra djupa tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 739.4,
+      "protein_g": 45.5,
+      "fat_g": 26.3,
+      "carbohydrate_g": 75.8,
+      "fiber_g": 7.6,
+      "points": 16.6
+    },
+    "total_points": 66.3
+  },
+  {
+    "slug": "kottfars-ostfyllda-biffar-mos",
+    "base_slug": "kottfars-ostfyllda-biffar-mos",
+    "name": "Ostfyllda färsbiffar med potatismos",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Blanda ströbröd och 50 g vatten i en skål och låt svälla 5 minuter. Tärna osten i åtta bitar. Blanda färs, ägg, 3 g salt och peppar med ströbrödet, bara tills färsen håller ihop.",
+      "Dela färsen i åtta delar med fuktiga händer. Platta ut varje del, lägg en ostbit i mitten och vik färsen runt. Nyp ihop skarven väl och forma till tjocka biffar så att osten är helt täckt.",
+      "Hetta upp oljan i en panna på medelhög värme och stek biffarna 3 minuter per sida. Sänk värmen, lägg på lock och efterstek 6–8 minuter. Mät i köttdelen intill osten; färsen ska nå minst 70 °C.",
+      "Värm mjölken i en liten kastrull. Pressa eller mosa den avrunna potatisen, rör ner smör och varm mjölk lite i taget till ett mjukt mos. Krydda med resterande salt och servera med de ostfyllda biffarna."
+    ],
+    "nutrition": {
+      "kcal": 729.5,
+      "protein_g": 45.2,
+      "fat_g": 37.7,
+      "carbohydrate_g": 49,
+      "fiber_g": 5.9,
+      "points": 19.4
+    },
+    "total_points": 77.5
+  },
+  {
+    "slug": "kottfars-potatispanna",
+    "base_slug": "kottfars-potatispanna",
+    "name": "Köttfärs- och potatispanna",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och skär i små tärningar, cirka 1 cm. Skala och hacka löken. Kärna ur paprikan och skär i lika stora bitar.",
+      "Hetta upp hälften av oljan i en stor panna med lock på medelhög värme. Stek färsen 6–8 minuter och dela den i smulor tills ingen rå färs syns. Flytta till en skål.",
+      "Lägg resten av oljan, potatis och lök i pannan och stek 5 minuter under omrörning. Tillsätt paprika, krossad tomat, vatten, paprikapulver, salt och peppar och lägg tillbaka färsen.",
+      "Koka upp, sänk värmen och sjud under lock 18–22 minuter. Rör om var femte minut. Rätten är klar när potatisen är helt mjuk vid prov med sticka. Ta av locket sista 5 minuterna om mycket vätska återstår."
+    ],
+    "nutrition": {
+      "kcal": 575.6,
+      "protein_g": 36.4,
+      "fat_g": 22.6,
+      "carbohydrate_g": 52.1,
+      "fiber_g": 8.7,
+      "points": 12.6
+    },
+    "total_points": 50.2
+  },
+  {
+    "slug": "kottfarspaj-tomat",
+    "base_slug": "kottfarspaj-tomat",
+    "name": "Köttfärspaj med tomat",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 55,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Tomat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär det kalla smöret i tärningar och nyp ihop med mjölet och 1 g salt till smulor i en bunke. Tillsätt 50 g kallt vatten och arbeta snabbt ihop till en deg. Tryck ut i botten och upp på kanterna i en pajform, cirka 26 cm i diameter. Kyl 30 minuter.",
+      "Sätt ugnen på 200 °C över- och undervärme. Nagga pajbotten med en gaffel och förgrädda mitt i ugnen 10 minuter tills ytan ser torr ut.",
+      "Skala och hacka löken. Värm oljan i en panna på medelhög värme och fräs löken 4 minuter. Tillsätt färsen och stek 6–8 minuter medan du delar den i smulor, tills ingen rå färs syns. Rör ner tomatpuré, oregano, 2 g salt och peppar och fräs 1 minut.",
+      "Vispa ihop ägg, mjölk och resten av saltet i en skål. Riv osten och skiva tomaterna. Lägg färsen i pajskalet, häll över äggblandningen och toppa med tomatskivor och ost.",
+      "Grädda mitt i ugnen 30–35 minuter tills fyllningen är fast även i mitten och osten är gyllene. Om mitten fortfarande skvalpar, grädda 5 minuter till. Vila 10 minuter innan pajen delas i fyra bitar."
+    ],
+    "nutrition": {
+      "kcal": 840.6,
+      "protein_g": 44.3,
+      "fat_g": 51.1,
+      "carbohydrate_g": 50.2,
+      "fiber_g": 3.9,
+      "points": 23.1
+    },
+    "total_points": 92.2
+  },
+  {
+    "slug": "kottfarssoppa-potatis",
+    "base_slug": "kottfarssoppa-potatis",
+    "name": "Köttfärssoppa med potatis",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "vatten",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatis och morötter och skär i cirka 1 cm stora tärningar. Skala och finhacka löken. Hetta upp oljan i en stor kastrull på medelhög värme.",
+      "Fräs löken 3 minuter och lägg i färsen. Stek 6–8 minuter under omrörning medan färsen delas i smulor, tills ingen rå färs syns.",
+      "Rör ner paprikapulver, potatis och morötter. Häll i krossad tomat och vatten och tillsätt buljong, salt och peppar. Koka upp och sänk värmen.",
+      "Sjud under lock 18–22 minuter tills potatis och morot är helt mjuka vid prov med sticka. Rör om några gånger och fördela sedan i fyra djupa tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 472.2,
+      "protein_g": 30.3,
+      "fat_g": 18.5,
+      "carbohydrate_g": 43.2,
+      "fiber_g": 7.9,
+      "points": 9.7
+    },
+    "total_points": 38.7
+  },
+  {
+    "slug": "kraftsoppa-fankal",
+    "base_slug": "kraftsoppa-fankal",
+    "name": "Kräftsoppa med fänkål och dill",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "avrunna"
+      },
+      {
+        "name": "Fänkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär bort den hårda rotplattan från fänkålen. Skala morot och lök och skär alla grönsaker i små tärningar.",
+      "Fräs grönsakerna i smör på medelvärme i 6 minuter utan att de tar färg. Rör ner tomatpuré och låt fräsa 1 minut till.",
+      "Häll på vin och koka utan lock i 4 minuter. Tillsätt vatten, salt och peppar. Sjud under lock i 15 minuter tills moroten är helt mjuk.",
+      "Tillsätt grädde och en fjärdedel av kräftorna. Mixa försiktigt med stavmixer av värmen tills soppan är slät. Värm till strax under kokpunkten.",
+      "Vänd ner resterande kräftor och låt bli varma i 1–2 minuter utan att koka. Häll upp och toppa med hackad dill."
+    ],
+    "nutrition": {
+      "kcal": 457.9,
+      "protein_g": 20.8,
+      "fat_g": 31.3,
+      "carbohydrate_g": 14.5,
+      "fiber_g": 5.7,
+      "points": 11.6
+    },
+    "total_points": 46.5
+  },
+  {
+    "slug": "kraftsoppa-fankal-lattare",
+    "base_slug": "kraftsoppa-fankal",
+    "name": "Kräftsoppa med fänkål och dill",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "avrunna"
+      },
+      {
+        "name": "Fänkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär bort den hårda rotplattan från fänkålen. Skala morot och lök och skär alla grönsaker i små tärningar.",
+      "Fräs grönsakerna i smör på medelvärme i 6 minuter utan att de tar färg. Rör ner tomatpuré och låt fräsa 1 minut till.",
+      "Häll på vin och koka utan lock i 4 minuter. Tillsätt vatten, salt och peppar. Sjud under lock i 15 minuter tills moroten är helt mjuk.",
+      "Tillsätt grädde och en fjärdedel av kräftorna. Mixa försiktigt med stavmixer av värmen tills soppan är slät. Värm till strax under kokpunkten.",
+      "Vänd ner resterande kräftor och låt bli varma i 1–2 minuter utan att koka. Häll upp och toppa med hackad dill."
+    ],
+    "summary": "Soppan får sin fyllighet av mixade grönsaker och matlagningsgrädde. Grönsakerna fräses i mindre smör.",
+    "nutrition": {
+      "kcal": 306.2,
+      "protein_g": 21.3,
+      "fat_g": 13.5,
+      "carbohydrate_g": 15.3,
+      "fiber_g": 5.7,
+      "points": 8.4
+    },
+    "total_points": 33.6
+  },
+  {
+    "slug": "krafttoast",
+    "base_slug": "krafttoast",
+    "name": "Kräfttoast med dill och stenbitsrom",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "fyra skivor"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "avrunna"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Låt kräftstjärtarna rinna av i en sil och badda torra med hushållspapper så att röran håller ihop.",
+      "Spara fyra små dillkvistar och finhacka resten. Rör ihop majonnäs, citronsaft och hackad dill. Vänd ner kräftorna.",
+      "Smält smöret i en stekpanna på medelvärme. Stek brödskivorna 1–2 minuter på varje sida tills de är gyllene och frasiga.",
+      "Låt brödet svalna en minut på galler. Fördela kräftröran ovanpå och toppa varje toast med rom och en dillkvist precis före servering."
+    ],
+    "nutrition": {
+      "kcal": 296.8,
+      "protein_g": 15.7,
+      "fat_g": 17,
+      "carbohydrate_g": 19.4,
+      "fiber_g": 1.9,
+      "points": 8.6
+    },
+    "total_points": 34.3
+  },
+  {
+    "slug": "krafttoast-lattare",
+    "base_slug": "krafttoast",
+    "name": "Kräfttoast med dill och stenbitsrom",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "fyra skivor"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "avrunna"
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Låt kräftstjärtarna rinna av i en sil och badda torra med hushållspapper så att röran håller ihop.",
+      "Spara fyra små dillkvistar och finhacka resten. Rör ihop majonnäs, citronsaft och hackad dill. Vänd ner kräftorna.",
+      "Smält smöret i en stekpanna på medelvärme. Stek brödskivorna 1–2 minuter på varje sida tills de är gyllene och frasiga.",
+      "Låt brödet svalna en minut på galler. Fördela kräftröran ovanpå och toppa varje toast med rom och en dillkvist precis före servering."
+    ],
+    "summary": "Lättmajonnäs binder kräftröran och brödet steks i mindre smör.",
+    "nutrition": {
+      "kcal": 226.2,
+      "protein_g": 15.7,
+      "fat_g": 8.6,
+      "carbohydrate_g": 20.2,
+      "fiber_g": 1.9,
+      "points": 6.2
+    },
+    "total_points": 24.7
+  },
+  {
+    "slug": "kung-pao",
+    "base_slug": "kung-pao",
+    "name": "Kung pao-kyckling med jordnötter",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Rör ihop soja, vinäger och honung. Skär paprikan i tärningar, skiva chilin och hacka vitlök och skalad ingefära.",
+      "Skär kycklingen i 2 cm stora bitar. Hetta upp oljan i en stor panna och stek kycklingen i två omgångar på hög värme i 4 minuter per omgång tills den fått färg. Lyft upp.",
+      "Fräs paprika, chili, vitlök och ingefära i samma panna i 2 minuter. Lägg tillbaka kycklingen med såsen och låt bubbla i 3–4 minuter tills kycklingen når 72 °C.",
+      "Vänd ner jordnötterna precis före servering så att de förblir knapriga. Servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 621.7,
+      "protein_g": 47.3,
+      "fat_g": 20.5,
+      "carbohydrate_g": 59.8,
+      "fiber_g": 5,
+      "points": 14.2
+    },
+    "total_points": 56.8
+  },
+  {
+    "slug": "kvarg-kakao",
+    "base_slug": "kvarg-kakao",
+    "name": "Chokladkvarg med banan, hallon och jordnötter",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Kvarg naturell fett 0,2%",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Banan",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Hallon",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "färska"
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skala bananerna. Mosa hälften med en gaffel till en slät puré och skiva resten.",
+      "Sikta kakaon över purén och blanda med honungen tills alla kakaoklumpar är borta.",
+      "Rör först ner ett par skedar kvarg i chokladsmeten. Vänd sedan ner resten och rör tills färgen är jämn.",
+      "Grovhacka jordnötterna. Skeda upp kvargen i fyra skålar och lägg bananskivor, färska hallon och nötter ovanpå."
+    ],
+    "nutrition": {
+      "kcal": 380.4,
+      "protein_g": 26.8,
+      "fat_g": 10.4,
+      "carbohydrate_g": 45.7,
+      "fiber_g": 10.1,
+      "points": 8.3
+    },
+    "total_points": 33.1
+  },
+  {
+    "slug": "kyckling-graddsas-artor",
+    "base_slug": "kyckling-graddsas-artor",
+    "name": "Kyckling i gräddsås med ärtor och ris",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Skär kycklingen i jämnstora bitar, cirka 3 cm. Använd en separat skärbräda och tvätta sedan händer och redskap som rört rå kyckling.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner grädde och resterande 150 g vatten. Lägg i de frysta ärtorna så att de får sjuda med i såsen. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela kycklingen med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "nutrition": {
+      "kcal": 706.8,
+      "protein_g": 49.4,
+      "fat_g": 26.7,
+      "carbohydrate_g": 64.6,
+      "fiber_g": 4.4,
+      "points": 16.4
+    },
+    "total_points": 65.5
+  },
+  {
+    "slug": "kyckling-graddsas-artor-lattare",
+    "base_slug": "kyckling-graddsas-artor",
+    "name": "Kyckling i gräddsås med ärtor och ris",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Skär kycklingen i jämnstora bitar, cirka 3 cm. Använd en separat skärbräda och tvätta sedan händer och redskap som rört rå kyckling.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner mini fraiche och resterande 150 g vatten. Lägg i de frysta ärtorna så att de får sjuda med i såsen. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela kycklingen med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "summary": "Mini fraiche ersätter grädden och stekoljan minskas. Samma mängd huvudråvara och tillbehör ger fortfarande fyra portioner.",
+    "nutrition": {
+      "kcal": 550.8,
+      "protein_g": 50.2,
+      "fat_g": 8.1,
+      "carbohydrate_g": 66,
+      "fiber_g": 4.4,
+      "points": 11.3
+    },
+    "total_points": 45.1
+  },
+  {
+    "slug": "kyckling-majssoppa",
+    "base_slug": "kyckling-majssoppa",
+    "name": "Kyckling- och majssoppa",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "vatten",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "kycklingbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Skala potatisen och skär i 1 cm stora tärningar. Skär kycklingen i lika stora tärningar på en separat bräda och tvätta händer och redskap som rört den.",
+      "Hetta upp oljan i en kastrull på medelvärme. Fräs löken 4 minuter. Rör ner paprikapulver, potatis och vatten och tillsätt buljongen. Koka upp och sjud under lock 10 minuter.",
+      "Lägg i kycklingbitarna och majsen och sjud försiktigt 8–10 minuter tills potatisen är mjuk och kycklingen har minst 72 °C i mitten.",
+      "Rör ner mjölken, salt och peppar. Värm på låg värme 3 minuter tills soppan är het utan att stormkoka. Fördela i fyra djupa tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 396.5,
+      "protein_g": 36.6,
+      "fat_g": 9.5,
+      "carbohydrate_g": 37.5,
+      "fiber_g": 5.5,
+      "points": 6.6
+    },
+    "total_points": 26.3
+  },
+  {
+    "slug": "kyckling-nudelsoppa-vardag",
+    "base_slug": "kyckling-nudelsoppa-vardag",
+    "name": "Kycklingnudelsoppa med morot",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Nudlar äggnudlar okokta",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Purjolök",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 1500,
+        "unit": "g",
+        "weight_g": 1500
+      },
+      {
+        "name": "kycklingbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala morötterna och skär i tunna slantar. Dela purjolöken längs med, skölj noga och skiva tunt. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap.",
+      "Värm oljan i en stor kastrull på medelvärme och fräs morot och purjolök 4 minuter. Tillsätt vatten och buljong och koka upp.",
+      "Lägg i kycklingen och sjud på låg värme 8 minuter. Bryt nudlarna i kortare längder, lägg ner i soppan och sjud enligt förpackningens tid, vanligen 4–5 minuter.",
+      "Kontrollera att kycklingen har minst 72 °C i mitten och att nudlarna är mjuka. Rör ner salt och peppar och servera i fyra djupa tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 443,
+      "protein_g": 41.5,
+      "fat_g": 8.1,
+      "carbohydrate_g": 49.2,
+      "fiber_g": 4.8,
+      "points": 8.2
+    },
+    "total_points": 32.8
+  },
+  {
+    "slug": "kyckling-senapsgratang-potatis",
+    "base_slug": "kyckling-senapsgratang-potatis",
+    "name": "Kycklinggratäng med senap och potatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Skala potatisen, skär den i 5 mm tjocka skivor och koka i vatten med 2 g salt 8 minuter. Häll av och lägg potatisen i en ugnsform.",
+      "Skär kycklingen i cirka 3 cm stora bitar på en separat skärbräda. Tvätta händer, kniv och bräda efter hanteringen. Värm oljan i en stekpanna på medelhög värme och bryn kycklingen i två omgångar 3 minuter per omgång.",
+      "Lägg kycklingen ovanpå potatisen. Vispa ihop grädde, mjölk, senap, resterande salt och peppar i en skål. Häll såsen jämnt över formen och strö över riven ost.",
+      "Grädda mitt i ugnen 25–30 minuter tills potatisen är mjuk vid prov med sticka och kycklingen har minst 72 °C i den tjockaste biten. Låt stå 5 minuter före servering."
+    ],
+    "nutrition": {
+      "kcal": 707.7,
+      "protein_g": 50.4,
+      "fat_g": 33.6,
+      "carbohydrate_g": 48,
+      "fiber_g": 5.3,
+      "points": 17.5
+    },
+    "total_points": 70.1
+  },
+  {
+    "slug": "kyckling-senapsgratang-potatis-lattare",
+    "base_slug": "kyckling-senapsgratang-potatis",
+    "name": "Kycklinggratäng med senap och potatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Skala potatisen, skär den i 5 mm tjocka skivor och koka i vatten med 2 g salt 8 minuter. Häll av och lägg potatisen i en ugnsform.",
+      "Skär kycklingen i cirka 3 cm stora bitar på en separat skärbräda. Tvätta händer, kniv och bräda efter hanteringen. Värm oljan i en stekpanna på medelhög värme och bryn kycklingen i två omgångar 3 minuter per omgång.",
+      "Lägg kycklingen ovanpå potatisen. Vispa ihop mini fraiche, mjölk, senap, resterande salt och peppar i en skål. Häll såsen jämnt över formen och strö över riven ost.",
+      "Grädda mitt i ugnen 25–30 minuter tills potatisen är mjuk vid prov med sticka och kycklingen har minst 72 °C i den tjockaste biten. Låt stå 5 minuter före servering."
+    ],
+    "summary": "Mini fraiche ersätter grädden och ost med lägre fetthalt används i mindre mängd. Kyckling och potatis behålls.",
+    "nutrition": {
+      "kcal": 515.9,
+      "protein_g": 49.8,
+      "fat_g": 11.8,
+      "carbohydrate_g": 49,
+      "fiber_g": 5.3,
+      "points": 11
+    },
+    "total_points": 44.1
+  },
+  {
+    "slug": "kyckling-vitlok-tunnbrod",
+    "base_slug": "kyckling-vitlok-tunnbrod",
+    "name": "Kyckling i tunnbröd med vitlökssås",
+    "category": "vardag",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finriv vitlöken. Rör ihop yoghurt, vitlök, citronjuice och 1 g salt och ställ kallt. Skölj och strimla sallaten och skär gurkan i tunna stavar.",
+      "Skär kycklingen i 1 cm tjocka strimlor på en separat bräda och tvätta sedan händer och redskap. Blanda kycklingen med olja, paprikapulver, resterande salt och peppar.",
+      "Hetta upp en stor panna på medelhög värme och stek kycklingen i två omgångar 5–6 minuter per omgång under omrörning. Mät i den tjockaste biten; kycklingen ska ha minst 72 °C.",
+      "Värm tunnbröden ett i taget i en torr panna på medelvärme cirka 15 sekunder per sida. Fördela sallat, gurka, kyckling och sås på bröden. Vik in nederkanten och rulla ihop från sidan. Servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 412.7,
+      "protein_g": 42.5,
+      "fat_g": 9.2,
+      "carbohydrate_g": 39,
+      "fiber_g": 2.7,
+      "points": 8.4
+    },
+    "total_points": 33.4
+  },
+  {
+    "slug": "kycklingfile-bacon-purjo",
+    "base_slug": "kycklingfile-bacon-purjo",
+    "name": "Kycklingfilé med bacon och purjolök",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Purjolök",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Dela purjolöken längs med och skölj noga mellan lagren så att eventuell jord försvinner. Skiva den tunt. Skär baconet i strimlor och kycklingen i 3 cm stora bitar på en separat skärbräda. Tvätta händer och redskap efter kycklingen.",
+      "Lägg baconet i en kall stor stekpanna och värm till medelhög värme. Stek 4–5 minuter tills det börjar få färg. Tillsätt kycklingen och stek 5 minuter under omrörning tills bitarnas ytor blivit ljusa.",
+      "Lägg i purjolöken och fräs 3 minuter. Rör ner crème fraiche, resterande 150 g vatten, återstående salt och peppar. Sänk värmen och låt småputtra 8–10 minuter.",
+      "Mät i mitten av den tjockaste kycklingbiten; den ska vara minst 72 °C. Fördela med riset i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 703.8,
+      "protein_g": 50.1,
+      "fat_g": 29.6,
+      "carbohydrate_g": 57.9,
+      "fiber_g": 2,
+      "points": 16.6
+    },
+    "total_points": 66.5
+  },
+  {
+    "slug": "kycklingfile-bacon-purjo-lattare",
+    "base_slug": "kycklingfile-bacon-purjo",
+    "name": "Kycklingfilé med bacon och purjolök",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Gris bacon rå mager",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Purjolök",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Dela purjolöken längs med och skölj noga mellan lagren så att eventuell jord försvinner. Skiva den tunt. Skär baconet i strimlor och kycklingen i 3 cm stora bitar på en separat skärbräda. Tvätta händer och redskap efter kycklingen.",
+      "Lägg baconet i en kall stor stekpanna och värm till medelhög värme. Stek 4–5 minuter tills det börjar få färg. Tillsätt kycklingen och stek 5 minuter under omrörning tills bitarnas ytor blivit ljusa.",
+      "Lägg i purjolöken och fräs 3 minuter. Rör ner mini fraiche, resterande 150 g vatten, återstående salt och peppar. Sänk värmen och låt småputtra 8–10 minuter.",
+      "Mät i mitten av den tjockaste kycklingbiten; den ska vara minst 72 °C. Fördela med riset i fyra portioner."
+    ],
+    "summary": "Magert bacon i mindre mängd och mini fraiche ger en lättare sås. Kycklingen, purjolöken och riset är oförändrade.",
+    "nutrition": {
+      "kcal": 503.9,
+      "protein_g": 50.8,
+      "fat_g": 6.1,
+      "carbohydrate_g": 59.3,
+      "fiber_g": 2,
+      "points": 10.4
+    },
+    "total_points": 41.6
+  },
+  {
+    "slug": "kycklingfile-citronpasta",
+    "base_slug": "kycklingfile-citronpasta",
+    "name": "Kycklingfilé med citronpasta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Skär kycklingen i jämnstora bitar, cirka 3 cm. Använd en separat skärbräda och tvätta sedan händer och redskap som rört rå kyckling.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner grädde och 150 g vatten. Rör ner citronjuicen. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Ta pannan från värmen och rör ner den rivna osten tills den smält. Blanda med den avrunna pastan och servera i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 764.3,
+      "protein_g": 53.9,
+      "fat_g": 32.2,
+      "carbohydrate_g": 62.6,
+      "fiber_g": 3.9,
+      "points": 18.4
+    },
+    "total_points": 73.7
+  },
+  {
+    "slug": "kycklingfile-dragon",
+    "base_slug": "kycklingfile-dragon",
+    "name": "Kycklingfilé i dragonsås med potatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "dragon",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala och finhacka löken. Skär kycklingen i jämnstora bitar, cirka 3 cm. Använd en separat skärbräda och tvätta sedan händer och redskap som rört rå kyckling.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner grädde och 150 g vatten. Rör ner dragon och senap. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela kycklingen med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "nutrition": {
+      "kcal": 609.9,
+      "protein_g": 43.5,
+      "fat_g": 26.3,
+      "carbohydrate_g": 46.4,
+      "fiber_g": 6,
+      "points": 13.8
+    },
+    "total_points": 55.3
+  },
+  {
+    "slug": "kycklingfile-dragon-lattare",
+    "base_slug": "kycklingfile-dragon",
+    "name": "Kycklingfilé i dragonsås med potatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "dragon",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala och finhacka löken. Skär kycklingen i jämnstora bitar, cirka 3 cm. Använd en separat skärbräda och tvätta sedan händer och redskap som rört rå kyckling.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner mini fraiche och 150 g vatten. Rör ner dragon och senap. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela kycklingen med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "summary": "Mini fraiche ersätter grädden och stekoljan minskas. Samma mängd huvudråvara och tillbehör ger fortfarande fyra portioner.",
+    "nutrition": {
+      "kcal": 453.9,
+      "protein_g": 44.4,
+      "fat_g": 7.7,
+      "carbohydrate_g": 47.7,
+      "fiber_g": 6,
+      "points": 8.7
+    },
+    "total_points": 34.9
+  },
+  {
+    "slug": "kycklingklubbor-barbecuesas",
+    "base_slug": "kycklingklubbor-barbecuesas",
+    "name": "Kycklingklubbor med egen barbecuesås",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "Ätlig rå vikt, köp cirka 1,2 kg med ben."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Honung",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Lägg krossad tomat, tomatpuré, honung, soja, vinäger och paprikapulver i en kastrull. Koka upp och sjud utan lock 10 minuter under omrörning tills såsen är tjock nog att breda.",
+      "Lägg kycklingbenen i en ugnsform och krydda med 2 g salt och peppar. Skölj potatisen, skär i klyftor och lägg på en separat plåt med oljan och 2 g salt. Stek kycklingen mitt i ugnen och potatisen på nivån under i 25 minuter.",
+      "Ta undan hälften av barbecuesåsen i en ren skål till servering. Pensla kycklingen med resten utan att doppa penseln i serveringssåsen. Vänd potatisen. Stek ytterligare 15–20 minuter tills kycklingens tjockaste del har minst 72 °C utan att mäta mot ben och potatisen är mjuk.",
+      "Strimla vitkålen tunt, massera med resterande salt 1 minut så att den mjuknar och blanda med yoghurt. Servera kycklingen med klyftpotatis, kålsallad och den undanlagda rena såsen."
+    ],
+    "nutrition": {
+      "kcal": 748.8,
+      "protein_g": 47,
+      "fat_g": 33.7,
+      "carbohydrate_g": 59.7,
+      "fiber_g": 8.1,
+      "points": 18.2
+    },
+    "total_points": 72.6
+  },
+  {
+    "slug": "kycklinglarfile-citron-ris",
+    "base_slug": "kycklinglarfile-citron-ris",
+    "name": "Kycklinglårfilé med citron och ris",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Skala och finriv vitlöken. Blanda olja, 30 g citronjuice, hälften av vitlöken, oregano, 3 g salt och pepparn i en bunke.",
+      "Vänd ner lårfiléerna i citronoljan och lägg i en ugnsform i ett lager. Tvätta händer och redskap som rört rå kyckling. Stek mitt i ugnen 20–25 minuter tills köttet fått färg och minst 72 °C i den tjockaste delen.",
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Rör ihop yoghurten med återstående vitlök, 15 g citronjuice och resterande salt. Låt kycklingen vila 3 minuter och servera med ris och den kalla såsen."
+    ],
+    "nutrition": {
+      "kcal": 516.5,
+      "protein_g": 40.2,
+      "fat_g": 13.4,
+      "carbohydrate_g": 57.7,
+      "fiber_g": 0.4,
+      "points": 15.9
+    },
+    "total_points": 63.5
+  },
+  {
+    "slug": "kycklinglarfile-honung-senap",
+    "base_slug": "kycklinglarfile-honung-senap",
+    "name": "Kycklinglårfilé med honung och senap",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Honung",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Skär kycklingen i jämnstora bitar, cirka 3 cm. Använd en separat skärbräda och tvätta sedan händer och redskap som rört rå kyckling.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn köttet i två omgångar cirka 2 minuter per sida och flytta till ett fat. Fräs därefter löken i samma panna 4 minuter.",
+      "Rör ner crème fraiche och resterande 150 g vatten. Rör ner honung och senap. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg tillbaka köttet med saften från fatet. Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten av den tjockaste biten. Såsen ska småbubbla utan att stormkoka.",
+      "Fördela kycklingen med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "nutrition": {
+      "kcal": 686,
+      "protein_g": 40.4,
+      "fat_g": 28.6,
+      "carbohydrate_g": 65.8,
+      "fiber_g": 1.1,
+      "points": 21.9
+    },
+    "total_points": 87.4
+  },
+  {
+    "slug": "kycklinglarfile-svamp-pasta",
+    "base_slug": "kycklinglarfile-svamp-pasta",
+    "name": "Kycklinglårfilé med svamp och pasta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Champinjon",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Borsta svampen ren och skiva den. Skär kycklinglårfiléerna i cirka 3 cm stora bitar på en separat skärbräda och tvätta sedan händer och redskap som rört kycklingen.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn kycklingen i två omgångar cirka 3 minuter per omgång, krydda med 2 g salt och pepparn och flytta till ett fat.",
+      "Lägg smör, lök och svamp i samma panna. Stek 7–8 minuter under omrörning tills svampens vätska kokat bort. Häll i grädde och vatten och lägg tillbaka kycklingen med saften från fatet.",
+      "Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten och såsen är krämig.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Blanda den avrunna pastan med kyckling och svampsås och fördela i fyra djupa tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 742.9,
+      "protein_g": 44.8,
+      "fat_g": 33.3,
+      "carbohydrate_g": 62.9,
+      "fiber_g": 5.8,
+      "points": 21.6
+    },
+    "total_points": 86.4
+  },
+  {
+    "slug": "kycklinglarfile-svamp-pasta-lattare",
+    "base_slug": "kycklinglarfile-svamp-pasta",
+    "name": "Kycklinglårfilé med svamp och pasta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Champinjon",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Borsta svampen ren och skiva den. Skär kycklinglårfiléerna i cirka 3 cm stora bitar på en separat skärbräda och tvätta sedan händer och redskap som rört kycklingen.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn kycklingen i två omgångar cirka 3 minuter per omgång, krydda med 2 g salt och pepparn och flytta till ett fat.",
+      "Lägg smör, lök och svamp i samma panna. Stek 7–8 minuter under omrörning tills svampens vätska kokat bort. Häll i mini fraiche och vatten och lägg tillbaka kycklingen med saften från fatet.",
+      "Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten och såsen är krämig.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Blanda den avrunna pastan med kyckling och svampsås och fördela i fyra djupa tallrikar."
+    ],
+    "summary": "Mini fraiche ersätter grädden och mindre stekfett används. Samma mängd kyckling, svamp och pasta behålls.",
+    "nutrition": {
+      "kcal": 567.7,
+      "protein_g": 45.7,
+      "fat_g": 12.5,
+      "carbohydrate_g": 64.2,
+      "fiber_g": 5.8,
+      "points": 15.8
+    },
+    "total_points": 63
+  },
+  {
+    "slug": "kycklinglarfile-tomatgryta",
+    "base_slug": "kycklinglarfile-tomatgryta",
+    "name": "Kycklinglårfilé i tomatgryta med potatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala och hacka lök och vitlök. Skär kycklinglårfiléerna i cirka 3 cm stora bitar på en separat skärbräda. Tvätta sedan händer, kniv och skärbräda som rört rå kyckling.",
+      "Hetta upp oljan i en gryta på medelhög värme. Bryn kycklingen i två omgångar 3 minuter per omgång och lägg åt sidan. Fräs lök och vitlök i samma gryta på medelvärme 4 minuter.",
+      "Lägg tillbaka kycklingen med saften från fatet. Häll i krossad tomat och vatten och tillsätt oregano, resterande salt och peppar. Koka upp och sjud under lock på låg värme 18–22 minuter.",
+      "Kontrollera med termometer att kycklingen har minst 72 °C i den tjockaste biten. Koka utan lock sista 5 minuterna om såsen är tunn. Servera med potatisen."
+    ],
+    "nutrition": {
+      "kcal": 490,
+      "protein_g": 38.3,
+      "fat_g": 12,
+      "carbohydrate_g": 52.1,
+      "fiber_g": 8.4,
+      "points": 13
+    },
+    "total_points": 51.8
+  },
+  {
+    "slug": "kycklingpaj-purjo",
+    "base_slug": "kycklingpaj-purjo",
+    "name": "Kycklingpaj med purjolök",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 55,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Purjolök",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Skär det kalla smöret i tärningar och nyp ihop med mjölet och 1 g salt till smulor. Tillsätt 50 g kallt vatten och arbeta snabbt ihop till en deg. Tryck ut i botten och upp på kanterna i en pajform, cirka 26 cm i diameter, och kyl 30 minuter.",
+      "Sätt ugnen på 200 °C över- och undervärme. Nagga botten med en gaffel och förgrädda mitt i ugnen 10 minuter tills ytan ser torr ut.",
+      "Dela purjolöken längs med, skölj mellan lagren och skiva tunt. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap. Värm oljan i en panna på medelhög värme och stek kyckling och purjolök under omrörning 7–8 minuter tills kycklingen har ljus yta. Riv osten.",
+      "Vispa ihop ägg, mjölk, resterande salt och peppar i en skål. Fördela fyllningen i pajskalet, häll över äggblandningen och strö över den rivna osten.",
+      "Grädda mitt i ugnen 30–35 minuter tills fyllningen är fast även i mitten och ytan är gyllene. Mät i en kycklingbit; den ska ha minst 72 °C. Vila 10 minuter och skär i fyra bitar."
+    ],
+    "nutrition": {
+      "kcal": 719.4,
+      "protein_g": 44.9,
+      "fat_g": 38.3,
+      "carbohydrate_g": 46.9,
+      "fiber_g": 4,
+      "points": 19
+    },
+    "total_points": 75.9
+  },
+  {
+    "slug": "kycklingpasta-majs",
+    "base_slug": "kycklingpasta-majs",
+    "name": "Kycklingpasta med majs",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Låt majsen rinna av. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap som rört den.",
+      "Hetta upp oljan i en stor panna på medelhög värme och stek kycklingen i två omgångar cirka 4 minuter per omgång. Samla all kyckling i pannan, lägg i lök och paprikapulver och stek 3 minuter till under omrörning.",
+      "Rör ner mjölk, crème fraiche, majs, resten av saltet och peppar. Sjud på låg värme 5–7 minuter tills kycklingen har minst 72 °C i mitten. Blanda ner den avrunna pastan och servera i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 720.9,
+      "protein_g": 50.1,
+      "fat_g": 23.1,
+      "carbohydrate_g": 74.3,
+      "fiber_g": 5.9,
+      "points": 15.8
+    },
+    "total_points": 63
+  },
+  {
+    "slug": "kycklingpasta-majs-lattare",
+    "base_slug": "kycklingpasta-majs",
+    "name": "Kycklingpasta med majs",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Låt majsen rinna av. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap som rört den.",
+      "Hetta upp oljan i en stor panna på medelhög värme och stek kycklingen i två omgångar cirka 4 minuter per omgång. Samla all kyckling i pannan, lägg i lök och paprikapulver och stek 3 minuter till under omrörning.",
+      "Rör ner mjölk, mini fraiche, majs, resten av saltet och peppar. Sjud på låg värme 5–7 minuter tills kycklingen har minst 72 °C i mitten. Blanda ner den avrunna pastan och servera i fyra portioner."
+    ],
+    "summary": "Mini fraiche och lättmjölk används i såsen. Kyckling, pasta och majs behålls i samma mängd.",
+    "nutrition": {
+      "kcal": 612.9,
+      "protein_g": 50.7,
+      "fat_g": 10.1,
+      "carbohydrate_g": 75.4,
+      "fiber_g": 5.9,
+      "points": 11.6
+    },
+    "total_points": 46.5
+  },
+  {
+    "slug": "kycklingpastagratang",
+    "base_slug": "kycklingpastagratang",
+    "name": "Kycklingpastagratäng med tomat",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Koka upp 3 liter vatten med 3 g salt och koka pastan 2 minuter kortare än förpackningens tid. Häll av och lägg i en ugnsform.",
+      "Skala och hacka löken. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap. Hetta upp oljan på medelhög värme i en stor panna och bryn kycklingen i två omgångar cirka 3 minuter per omgång.",
+      "Tillsätt löken och fräs 4 minuter. Rör ner krossad tomat, oregano, resten av saltet och pepparn och sjud utan lock 5 minuter. Blanda såsen med pastan i formen.",
+      "Strö över riven ost och gratinera mitt i ugnen 15–20 minuter tills osten är gyllene och kycklingen har minst 72 °C i mitten av den tjockaste biten. Låt vila 5 minuter före servering."
+    ],
+    "nutrition": {
+      "kcal": 615.4,
+      "protein_g": 53.2,
+      "fat_g": 15,
+      "carbohydrate_g": 63.3,
+      "fiber_g": 5.7,
+      "points": 12.9
+    },
+    "total_points": 51.6
+  },
+  {
+    "slug": "kycklingrisgratang-broccoli",
+    "base_slug": "kycklingrisgratang-broccoli",
+    "name": "Kyckling- och risgratäng med broccoli",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Broccoli",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Dela broccolin i små buketter och skär den skalade stammen i tunna skivor. Koka i vatten 3 minuter och häll av. Skär kycklingen i 3 cm stora bitar på en separat bräda och tvätta sedan händer och redskap som rört den.",
+      "Hetta upp oljan i en panna på medelhög värme och bryn kycklingen i två omgångar cirka 3 minuter per omgång. Lägg ris, broccoli och kyckling i en ugnsform.",
+      "Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut och vispa sedan ner mjölken lite i taget. Sjud 4 minuter under omrörning tills såsen tjocknat. Ta av värmen och rör ner hälften av den rivna osten, resten av saltet och peppar.",
+      "Häll såsen över formen och strö resten av osten ovanpå. Gratinera mitt i ugnen 20–25 minuter tills mitten är genomvarm, osten är gyllene och den tjockaste kycklingbiten har minst 72 °C."
+    ],
+    "nutrition": {
+      "kcal": 698.9,
+      "protein_g": 55.5,
+      "fat_g": 21.1,
+      "carbohydrate_g": 72.9,
+      "fiber_g": 3.5,
+      "points": 16.6
+    },
+    "total_points": 66.2
+  },
+  {
+    "slug": "kycklingrisgratang-broccoli-lattare",
+    "base_slug": "kycklingrisgratang-broccoli",
+    "name": "Kyckling- och risgratäng med broccoli",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Broccoli",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Dela broccolin i små buketter och skär den skalade stammen i tunna skivor. Koka i vatten 3 minuter och häll av. Skär kycklingen i 3 cm stora bitar på en separat bräda och tvätta sedan händer och redskap som rört den.",
+      "Hetta upp oljan i en panna på medelhög värme och bryn kycklingen i två omgångar cirka 3 minuter per omgång. Lägg ris, broccoli och kyckling i en ugnsform.",
+      "Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut och vispa sedan ner mjölken lite i taget. Sjud 4 minuter under omrörning tills såsen tjocknat. Ta av värmen och rör ner hälften av den rivna osten, resten av saltet och peppar.",
+      "Häll såsen över formen och strö resten av osten ovanpå. Gratinera mitt i ugnen 20–25 minuter tills mitten är genomvarm, osten är gyllene och den tjockaste kycklingbiten har minst 72 °C."
+    ],
+    "summary": "Lättmjölk, mindre smör och en mindre mängd ost med lägre fetthalt används i såsen. Kyckling, broccoli och ris behålls.",
+    "nutrition": {
+      "kcal": 616.9,
+      "protein_g": 54.3,
+      "fat_g": 12.5,
+      "carbohydrate_g": 72.7,
+      "fiber_g": 3.5,
+      "points": 13.4
+    },
+    "total_points": 53.4
+  },
+  {
+    "slug": "kycklingsallad-currydressing",
+    "base_slug": "kycklingsallad-currydressing",
+    "name": "Kycklingsallad med currydressing",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "curry",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skölj pastan kort i kallt vatten och låt rinna av. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap som rört kycklingen.",
+      "Värm oljan i en panna på medelhög värme. Stek kycklingen 7–9 minuter under omrörning tills den har minst 72 °C i mitten. Rör ner 2 g curry sista minuten. Lägg på ett rent fat och låt svalna 15 minuter.",
+      "Kärna ur och tärna äpplet, skölj och riv sallaten i bitar och låt majsen rinna av. Blanda yoghurt, majonnäs, resterande curry, resterande 2 g salt och peppar till en dressing.",
+      "Blanda pasta, kyckling, äpple och majs med dressingen och fördela ovanpå sallaten i fyra portioner. Servera direkt eller förvara kallt."
+    ],
+    "nutrition": {
+      "kcal": 584.7,
+      "protein_g": 46.7,
+      "fat_g": 13.1,
+      "carbohydrate_g": 66.2,
+      "fiber_g": 5.4,
+      "points": 11.9
+    },
+    "total_points": 47.7
+  },
+  {
+    "slug": "kycklingschnitzel-potatis-artor",
+    "base_slug": "kycklingschnitzel-potatis-artor",
+    "name": "Kycklingschnitzel med potatis och ärtor",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Dela kycklingfiléerna horisontellt med en vass kniv så att du får fyra till åtta tunna skivor. Lägg mellan bakplåtspapper och banka försiktigt till jämn tjocklek, cirka 1 cm. Krydda med 2 g salt och pepparn.",
+      "Häll mjöl, uppvispade ägg och ströbröd i tre separata djupa tallrikar. Vänd kycklingen först i mjöl, sedan ägg och sist ströbröd. Lägg på en tallrik och tvätta händer, kniv och bräda som rört kycklingen.",
+      "Hetta upp smör och olja i en stor panna på medelvärme. Stek schnitzlarna i två omgångar 4–5 minuter per sida tills paneringen är gyllene och kycklingen har minst 72 °C i mitten. Sänk värmen om paneringen mörknar innan köttet är klart.",
+      "Koka ärtorna i vatten 2–3 minuter och häll av. Krydda med resterande salt och servera med potatis och schnitzel. Droppa citronjuice över vid bordet."
+    ],
+    "nutrition": {
+      "kcal": 685.7,
+      "protein_g": 52.3,
+      "fat_g": 19.2,
+      "carbohydrate_g": 69.5,
+      "fiber_g": 10.8,
+      "points": 15.1
+    },
+    "total_points": 60.2
+  },
+  {
+    "slug": "kycklingspett-paprika-yoghurtsas",
+    "base_slug": "kycklingspett-paprika-yoghurtsas",
+    "name": "Kycklingspett med paprika och yoghurtsås",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 40,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Använd metallspett eller blötlägg träspett i vatten 30 minuter så att de inte bränns lika lätt. Skala och riv vitlöken. Rör ihop yoghurt, halva vitlöken, 15 g citronjuice och 1 g salt och ställ kallt.",
+      "Blanda olja, resterande vitlök och citronjuice, paprikapulver, 3 g salt och pepparn i en bunke. Skär kycklingen i jämnstora bitar cirka 3 cm och vänd i blandningen. Kärna ur paprikan och skär i lika stora bitar.",
+      "Trä kyckling och paprika växelvis på åtta spett. Lägg på en bakpappersklädd plåt med lite avstånd mellan spetten och tvätta händer och redskap som rört rå kyckling.",
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Stek spetten mitt i ugnen 18–22 minuter. Vänd efter 10 minuter. Mät i mitten av den största kycklingbiten; den ska nå minst 72 °C. Servera två spett per person med ris och yoghurtsås."
+    ],
+    "nutrition": {
+      "kcal": 528.7,
+      "protein_g": 47.1,
+      "fat_g": 9.6,
+      "carbohydrate_g": 62.3,
+      "fiber_g": 2,
+      "points": 11
+    },
+    "total_points": 44
+  },
+  {
+    "slug": "lammracks-orter",
+    "base_slug": "lammracks-orter",
+    "name": "Örtbakade lammracks med rostade morötter",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Lamm kotlett rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700,
+        "note": "ätlig del av hela racks"
+      },
+      {
+        "name": "Morot",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Köp hela lammracks med tolv revben, cirka 1,2 kg med ben. Värm ugnen till 210 °C. Skala morötterna och dela på längden. Vänd med 20 g olja och 2 g salt i en långpanna och rosta i 15 minuter.",
+      "Hacka persiljan och blanda med pressad vitlök, ströbröd och 10 g olja. Torka köttet och krydda med peppar och resterande salt.",
+      "Bryn lammet i resten av oljan i en het panna i 2 minuter per sida. Pensla köttsidan med senap och tryck fast örtblandningen ovanpå.",
+      "Lägg köttet bland morötterna med örtsidan uppåt. Stek i 15–25 minuter tills temperaturen i tjockaste delen mellan benen är 60 °C för rosa kött och morötterna mjuka.",
+      "Låt lammet vila 8 minuter. Skär mellan benen med vass kniv och servera tre kotletter per person med morötterna."
+    ],
+    "nutrition": {
+      "kcal": 665.8,
+      "protein_g": 37.8,
+      "fat_g": 42.6,
+      "carbohydrate_g": 35.5,
+      "fiber_g": 8,
+      "points": 15.3
+    },
+    "total_points": 61.3
+  },
+  {
+    "slug": "larb-kyckling",
+    "base_slug": "larb-kyckling",
+    "name": "Larb med kyckling, mynta och lime",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lök röd",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Mynta",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Fisksås",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Rosta det torra riset i en torr panna på medelvärme i 5–7 minuter. Skaka ofta tills kornen är gyllene. Låt svalna och stöt till ett grovt pulver i mortel.",
+      "Skiva den skalade löken och chilin tunt. Blanda med lime och fisksås. Plocka myntabladen och lossa hela sallatsblad.",
+      "Finhacka kycklingen med kniv till grov färs. Stek i oljan på medelhög värme i 6–8 minuter under omrörning tills färsen är genomstekt och når 72 °C.",
+      "Ta pannan från värmen. Vänd ner lök med dressing, mynta och rostat ris. Skeda upp den ljumma färsen i sallatsbladen."
+    ],
+    "nutrition": {
+      "kcal": 263.1,
+      "protein_g": 37.6,
+      "fat_g": 5.8,
+      "carbohydrate_g": 14.4,
+      "fiber_g": 0.9,
+      "points": 4.4
+    },
+    "total_points": 17.6
+  },
+  {
+    "slug": "lax-dilltacke-potatis",
+    "base_slug": "lax-dilltacke-potatis",
+    "name": "Lax med krämigt dilltäcke och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Kontrollera laxen med fingertopparna och dra ut eventuella ben med en ren pincett. Dela i fyra jämnstora bitar och lägg med skinnsidan nedåt i en ugnsform.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Hacka dillen. Rör ihop crème fraiche, senap, citronjuice, dill, resterande salt och peppar. Fördela krämen ovanpå laxbitarna.",
+      "Baka mitt i ugnen 15–20 minuter tills laxen har 56 °C i den tjockaste delen och lätt delar sig i skivor vid lätt tryck med en gaffel. Servera med den kokta potatisen och såsen från formen."
+    ],
+    "nutrition": {
+      "kcal": 686.3,
+      "protein_g": 36,
+      "fat_g": 38.8,
+      "carbohydrate_g": 45.5,
+      "fiber_g": 5.3,
+      "points": 18.1
+    },
+    "total_points": 72.3
+  },
+  {
+    "slug": "lax-dilltacke-potatis-lattare",
+    "base_slug": "lax-dilltacke-potatis",
+    "name": "Lax med krämigt dilltäcke och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Kontrollera laxen med fingertopparna och dra ut eventuella ben med en ren pincett. Dela i fyra jämnstora bitar och lägg med skinnsidan nedåt i en ugnsform.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Hacka dillen. Rör ihop mini fraiche, senap, citronjuice, dill, resterande salt och peppar. Fördela krämen ovanpå laxbitarna.",
+      "Baka mitt i ugnen 15–20 minuter tills laxen har 56 °C i den tjockaste delen och lätt delar sig i skivor vid lätt tryck med en gaffel. Servera med den kokta potatisen och såsen från formen."
+    ],
+    "summary": "Mini fraiche ger ett lättare dilltäcke medan mängden lax och potatis är densamma.",
+    "nutrition": {
+      "kcal": 566.8,
+      "protein_g": 36.8,
+      "fat_g": 24.4,
+      "carbohydrate_g": 46.7,
+      "fiber_g": 5.3,
+      "points": 13.5
+    },
+    "total_points": 53.8
+  },
+  {
+    "slug": "lax-purjograddsas",
+    "base_slug": "lax-purjograddsas",
+    "name": "Lax med purjolöksgräddsås och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Purjolök",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Dela purjolöken längs med och skölj noga mellan lagren. Skär i tunna skivor. Kontrollera att laxen är benfri och dela i fyra jämnstora bitar.",
+      "Värm oljan i en stor panna på medelvärme och fräs purjolöken 4 minuter tills den är mjuk.",
+      "Rör ner grädde och 150 g vatten. Rör om tills såsen är jämn. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg laxen i såsen och ös lite sås över. Sänk värmen och sjud under lock 8–12 minuter tills laxen har 56 °C i mitten och lätt delar sig i skivor.",
+      "Fördela laxen med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "nutrition": {
+      "kcal": 770.2,
+      "protein_g": 38.7,
+      "fat_g": 47,
+      "carbohydrate_g": 45.2,
+      "fiber_g": 6.3,
+      "points": 19.4
+    },
+    "total_points": 77.6
+  },
+  {
+    "slug": "lax-purjograddsas-lattare",
+    "base_slug": "lax-purjograddsas",
+    "name": "Lax med purjolöksgräddsås och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Purjolök",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Dela purjolöken längs med och skölj noga mellan lagren. Skär i tunna skivor. Kontrollera att laxen är benfri och dela i fyra jämnstora bitar.",
+      "Värm oljan i en stor panna på medelvärme och fräs purjolöken 4 minuter tills den är mjuk.",
+      "Rör ner mini fraiche och 150 g vatten. Rör om tills såsen är jämn. Tillsätt resterande salt och peppar och koka upp försiktigt.",
+      "Lägg laxen i såsen och ös lite sås över. Sänk värmen och sjud under lock 8–12 minuter tills laxen har 56 °C i mitten och lätt delar sig i skivor.",
+      "Fördela laxen med sås och tillbehör i fyra portioner och servera varmt."
+    ],
+    "summary": "Mini fraiche ersätter grädden och stekoljan minskas. Samma mängd huvudråvara och tillbehör ger fortfarande fyra portioner.",
+    "nutrition": {
+      "kcal": 614.1,
+      "protein_g": 39.6,
+      "fat_g": 28.3,
+      "carbohydrate_g": 46.5,
+      "fiber_g": 6.3,
+      "points": 14.3
+    },
+    "total_points": 57.2
+  },
+  {
+    "slug": "lax-senap-honung",
+    "base_slug": "lax-senap-honung",
+    "name": "Lax med senap, honung och ris",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Honung",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Kontrollera att laxen är benfri och dela i fyra bitar. Pensla botten av en ugnsform med oljan och lägg i fisken.",
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Blanda senap, honung, citronjuice, 2 g salt och peppar. Bred blandningen över laxen och baka mitt i ugnen 15–20 minuter tills fisken har 56 °C i mitten och lätt delar sig i skivor.",
+      "Rör yoghurten slät med resterande salt. Servera laxen med riset och en klick kall yoghurt per portion."
+    ],
+    "nutrition": {
+      "kcal": 682.2,
+      "protein_g": 41.5,
+      "fat_g": 28.1,
+      "carbohydrate_g": 64.8,
+      "fiber_g": 0.4,
+      "points": 17.3
+    },
+    "total_points": 69.2
+  },
+  {
+    "slug": "laxburgare-dillsas",
+    "base_slug": "laxburgare-dillsas",
+    "name": "Laxburgare med dillsås",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Utan skinn och ben."
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Gurka",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Kontrollera laxen med fingertopparna och ta bort eventuella ben. Hacka fisken fint med en vass kniv eller pulsa kort i matberedare till en grov färs. Blanda med ägg, ströbröd, 10 g citronjuice, 3 g salt och peppar. Låt stå 5 minuter.",
+      "Hacka dillen och blanda med yoghurt, majonnäs, resten av citronjuicen och saltet. Skölj sallat och gurka och skiva gurkan tunt.",
+      "Forma fyra jämnstora biffar cirka 1,5 cm tjocka med fuktiga händer. Hetta upp oljan i en panna på medelvärme. Stek 4–5 minuter per sida tills de är gyllene och har minst 70 °C i mitten.",
+      "Rosta brödens snittytor i en torr panna på medelvärme cirka 1 minut. Lägg sallat på underdelarna, följt av laxbiff, gurka och dillsås. Lägg på brödens överdelar och servera."
+    ],
+    "nutrition": {
+      "kcal": 689.3,
+      "protein_g": 40.6,
+      "fat_g": 38.4,
+      "carbohydrate_g": 44.2,
+      "fiber_g": 3.4,
+      "points": 17.3
+    },
+    "total_points": 69
+  },
+  {
+    "slug": "laxgratang-broccoli",
+    "base_slug": "laxgratang-broccoli",
+    "name": "Laxgratäng med broccoli och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Broccoli",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Skala potatisen och skär i 5 mm tjocka skivor. Koka i vatten med 2 g salt 8 minuter. Dela broccolin i små buketter och lägg i potatisvattnet sista 2 minuterna. Häll av väl.",
+      "Kontrollera att laxen är benfri och skär den i 3 cm stora bitar. Lägg potatis, broccoli och lax i en ugnsform. Riv osten.",
+      "Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut utan att det bryns. Vispa ner mjölken lite i taget till en slät sås. Sjud 4 minuter under omrörning och ta sedan från värmen.",
+      "Rör ner hälften av osten, resten av saltet och pepparn i såsen. Häll över formen och strö resten av osten ovanpå. Gratinera mitt i ugnen 20–25 minuter tills potatisen är mjuk och laxen har 56 °C i den tjockaste biten."
+    ],
+    "nutrition": {
+      "kcal": 762.3,
+      "protein_g": 48.6,
+      "fat_g": 37.5,
+      "carbohydrate_g": 57.2,
+      "fiber_g": 7.9,
+      "points": 18.8
+    },
+    "total_points": 75.3
+  },
+  {
+    "slug": "laxpaj-spenat",
+    "base_slug": "laxpaj-spenat",
+    "name": "Laxpaj med spenat",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 55,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär det kalla smöret i tärningar och nyp ihop med mjölet och 1 g salt till smulor. Tillsätt 50 g kallt vatten och arbeta snabbt ihop till en deg. Tryck ut i botten och upp på kanterna i en pajform, cirka 26 cm i diameter, och kyl 30 minuter.",
+      "Sätt ugnen på 200 °C över- och undervärme. Nagga botten med en gaffel och förgrädda mitt i ugnen 10 minuter tills ytan ser torr ut.",
+      "Tina spenaten i en kastrull på låg värme med 1 msk vatten och pressa sedan ur vätskan noga i en sil. Kontrollera att laxen är benfri och skär i 2 cm stora tärningar. Riv osten.",
+      "Vispa ihop ägg, mjölk, resterande salt och peppar i en skål. Fördela lax och avrunnen spenat i pajskalet, häll över äggblandningen och strö över den rivna osten.",
+      "Grädda mitt i ugnen 30–35 minuter tills fyllningen är fast även i mitten och ytan är gyllene. Vila 10 minuter och skär i fyra bitar."
+    ],
+    "nutrition": {
+      "kcal": 809.1,
+      "protein_g": 42.1,
+      "fat_g": 50.6,
+      "carbohydrate_g": 45,
+      "fiber_g": 3.5,
+      "points": 22.3
+    },
+    "total_points": 89.2
+  },
+  {
+    "slug": "laxrullar-pepparrot",
+    "base_slug": "laxrullar-pepparrot",
+    "name": "Laxrullar med pepparrot och dill",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 45,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Lax kallrökt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "tunna skivor"
+      },
+      {
+        "name": "Färskost cream cheese fett 27%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Pepparrot",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skala och finriv pepparroten. Finhacka dillen och blanda med färskosten, pepparroten och citronjuicen till en jämn kräm.",
+      "Lägg ut laxskivorna lite omlott på bakplåtspapper i två rektanglar på ungefär 15 × 25 cm. Se till att det inte finns några hål.",
+      "Bred krämen i ett tunt lager över laxen men lämna en centimeter fri längs ena långsidan. Rulla tätt från motsatt långsida med hjälp av papperet utan att rulla in det.",
+      "Linda papperet runt rullarna och kyl i 30 minuter. Ta av papperet och skär varje rulle i tio bitar med en vass kniv. Lägg med snittytan uppåt."
+    ],
+    "nutrition": {
+      "kcal": 267.2,
+      "protein_g": 18.9,
+      "fat_g": 20.1,
+      "carbohydrate_g": 2.8,
+      "fiber_g": 0.4,
+      "points": 7.9
+    },
+    "total_points": 31.7
+  },
+  {
+    "slug": "laxrullar-pepparrot-lattare",
+    "base_slug": "laxrullar-pepparrot",
+    "name": "Laxrullar med pepparrot och dill",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 45,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Lax kallrökt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "tunna skivor"
+      },
+      {
+        "name": "Färskost cream cheese extra light fett 5%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Pepparrot",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skala och finriv pepparroten. Finhacka dillen och blanda med färskosten, pepparroten och citronjuicen till en jämn kräm.",
+      "Lägg ut laxskivorna lite omlott på bakplåtspapper i två rektanglar på ungefär 15 × 25 cm. Se till att det inte finns några hål.",
+      "Bred krämen i ett tunt lager över laxen men lämna en centimeter fri längs ena långsidan. Rulla tätt från motsatt långsida med hjälp av papperet utan att rulla in det.",
+      "Linda papperet runt rullarna och kyl i 30 minuter. Ta av papperet och skär varje rulle i tio bitar med en vass kniv. Lägg med snittytan uppåt."
+    ],
+    "summary": "En lättare färskost med 5 % fett bär smaken av dill och pepparrot.",
+    "nutrition": {
+      "kcal": 195.2,
+      "protein_g": 21.7,
+      "fat_g": 10.2,
+      "carbohydrate_g": 3.9,
+      "fiber_g": 0.4,
+      "points": 4.7
+    },
+    "total_points": 18.7
+  },
+  {
+    "slug": "linsbolognese",
+    "base_slug": "linsbolognese",
+    "name": "Linsbolognese med fullkornsspaghetti",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Pasta fullkorn okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "spaghetti"
+      },
+      {
+        "name": "Gröna linser konserv. u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Morot",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Stjälkselleri",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Skala lök och morötter. Finhacka lök, selleri och vitlök och riv morötterna grovt.",
+      "Fräs hacket och morötterna i oljan i en gryta på medelvärme i 7 minuter tills mjukt. Rör ner tomatpuré och låt steka i 1 minut.",
+      "Tillsätt tomater, 4 g salt och avrunna linser. Låt småkoka utan lock i 20 minuter. Mosa en del av linserna mot grytans kant så att såsen blir fyllig.",
+      "Koka upp 3 liter vatten med resten av saltet. Koka spaghettin enligt paketet i cirka 10 minuter tills den har lätt tuggmotstånd. Häll av och servera med såsen och rivna basilikablad."
+    ],
+    "nutrition": {
+      "kcal": 532.2,
+      "protein_g": 19.6,
+      "fat_g": 8.7,
+      "carbohydrate_g": 85.8,
+      "fiber_g": 17.6,
+      "points": 10.8
+    },
+    "total_points": 43.1
+  },
+  {
+    "slug": "lomo-saltado",
+    "base_slug": "lomo-saltado",
+    "name": "Lomo saltado med tomat och ugnspommes",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lök röd",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Vatten",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skär skrubbad potatis i centimeterbreda stavar. Torka av, blanda med 25 g olja och rosta i ett lager på plåt i 30–35 minuter tills krispiga. Vänd efter halva tiden.",
+      "Skölj riset och koka upp med vattnet. Sänk värmen och sjud under lock i 12–15 minuter tills vattnet absorberats. Låt vila under lock i 5 minuter.",
+      "Klyfta rödlök och tomater. Hacka vitlöken och skär köttet tvärs över fibrerna i tunna strimlor.",
+      "Stek köttet på hög värme i två omgångar i resten av oljan i 2 minuter per omgång tills brynt. Lyft upp och stek lök och vitlök i 2 minuter.",
+      "Vänd ner tomater, kött, soja och vinäger. Låt bubbla i 2 minuter tills köttet är genomstekt. Vänd ner potatisen i sista stund och servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 553.1,
+      "protein_g": 38.3,
+      "fat_g": 16,
+      "carbohydrate_g": 61.6,
+      "fiber_g": 5.1,
+      "points": 15.5
+    },
+    "total_points": 62
+  },
+  {
+    "slug": "lovbiff-pressad-potatis-pepparrot",
+    "base_slug": "lovbiff-pressad-potatis-pepparrot",
+    "name": "Lövbiff med pressad potatis och pepparrotskräm",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Tunna skivor lövbiff av innanlår."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Pepparrot",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Riv pepparroten fint. Blanda med crème fraiche, 1 g salt och hälften av pepparn i en skål. Låt stå svalt medan köttet steks.",
+      "Torka köttet med hushållspapper och krydda med resterande salt och peppar. Hetta upp olja och smör i en stekpanna på hög värme tills smöret tystnar.",
+      "Stek två lövbiffar åt gången 30–60 sekunder per sida, beroende på tjocklek, tills de fått färg på båda sidor. Lägg på en varm tallrik och vila 2 minuter.",
+      "Pressa den varma potatisen genom potatispress, eller mosa grovt med en gaffel. Fördela med lövbiff och pepparrotskräm på fyra tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 549,
+      "protein_g": 41,
+      "fat_g": 22.2,
+      "carbohydrate_g": 42.7,
+      "fiber_g": 5.7,
+      "points": 17.6
+    },
+    "total_points": 70.3
+  },
+  {
+    "slug": "lovbiff-senapsfyllning",
+    "base_slug": "lovbiff-senapsfyllning",
+    "name": "Senapsfylld lövbiff med potatis",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Åtta tunna skivor lövbiff."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Lägg lövbiffarna plant på en skärbräda och bred senap på varje skiva. Vik in långsidorna lite och rulla ihop från kortsidan. Fäst med en tandpetare per rulle och räkna hur många som används.",
+      "Hetta upp smör och olja i en stor panna på medelhög värme. Lägg rullarna med skarven neråt och bryn runt om i två omgångar, cirka 4 minuter per omgång. Krydda med resterande salt och peppar.",
+      "Häll i vatten, grädde och buljong. Sänk värmen, lägg på lock och sjud 15–20 minuter. Vänd en gång och kontrollera att mitten av rullarna når 70 °C.",
+      "Ta bort samtliga tandpetare och räkna dem så att ingen blir kvar. Servera två rullar per person med potatis och senapsgräddsås."
+    ],
+    "nutrition": {
+      "kcal": 623.5,
+      "protein_g": 41.6,
+      "fat_g": 29.2,
+      "carbohydrate_g": 45.4,
+      "fiber_g": 5.3,
+      "points": 19.5
+    },
+    "total_points": 78.1
+  },
+  {
+    "slug": "lovbiff-tunnbrod-senapskram",
+    "base_slug": "lovbiff-tunnbrod-senapskram",
+    "name": "Lövbiff i tunnbröd med senapskräm",
+    "category": "vardag",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 8,
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "Lövbiff i tunna skivor."
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "Fyra stora mjuka tunnbröd."
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Tomat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Blanda yoghurt och senap till en sås. Skölj sallat och tomater. Strimla sallaten, skiva tomaterna och skala och skiva rödlöken tunt.",
+      "Torka lövbiffen och skär tvärs över köttfibrerna i strimlor cirka 1 cm breda. Värm oljan i en stekpanna på hög värme.",
+      "Stek köttet i två omgångar cirka 2 minuter per omgång under omrörning, tills strimlorna fått brun yta och ingen rå yta återstår. Krydda med salt och peppar.",
+      "Värm tunnbröden ett i taget i en torr panna på medelvärme, cirka 15 sekunder per sida, så att de blir böjliga. Fördela sallat, tomat, lök och kött mitt på bröden.",
+      "Skeda över senapskrämen. Vik in nederkanten och rulla ihop från sidan så att fyllningen hålls på plats. Servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 405.4,
+      "protein_g": 37.6,
+      "fat_g": 9.7,
+      "carbohydrate_g": 40.2,
+      "fiber_g": 3.3,
+      "points": 12.2
+    },
+    "total_points": 48.6
+  },
+  {
+    "slug": "lovbiffsgryta-paprika",
+    "base_slug": "lovbiffsgryta-paprika",
+    "name": "Lövbiffsgryta med paprika och ris",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Lövbiff i tunna skivor."
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och skiva löken. Kärna ur paprikan och skär i strimlor. Skär lövbiffen tvärs över köttfibrerna i cirka 1 cm breda strimlor.",
+      "Hetta upp hälften av oljan i en stor panna på hög värme. Stek köttet i tre små omgångar 1–2 minuter per omgång tills det fått färg. Lägg på ett fat.",
+      "Sänk till medelvärme och tillsätt resten av oljan, lök och paprika. Fräs 5 minuter. Rör ner tomatpuré och paprikapulver, fräs 30 sekunder och häll i grädde och resterande 150 g vatten.",
+      "Sjud såsen 5 minuter. Lägg tillbaka köttet med eventuell köttsaft och värm på låg värme 2 minuter. Tillsätt resten av saltet och pepparn och servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 693.2,
+      "protein_g": 44.7,
+      "fat_g": 28.4,
+      "carbohydrate_g": 63.4,
+      "fiber_g": 3,
+      "points": 20.3
+    },
+    "total_points": 81.3
+  },
+  {
+    "slug": "mafe-gronsaker",
+    "base_slug": "mafe-gronsaker",
+    "name": "Grönsaksmafé med jordnötter och spenat",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vatten",
+        "amount": 1050,
+        "unit": "g",
+        "weight_g": 1050
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Skala och tärna potatis och morötter i 2 cm stora bitar. Hacka lök, vitlök och chili och riv skalad ingefära.",
+      "Fräs lök, vitlök, chili och ingefära i oljan i en gryta på medelvärme i 4 minuter. Rör ner tomatpurén och stek 1 minut till.",
+      "Tillsätt rotfrukter, salt och 600 g vatten. Koka upp och sjud under lock i 15 minuter.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Rör ut jordnötssmöret med en slev hett spad. Rör tillbaka i grytan och tillsätt spenaten. Sjud 8–10 minuter under omrörning tills spenaten är het, potatisen mjuk och såsen krämig. Servera med ris."
+    ],
+    "nutrition": {
+      "kcal": 636.7,
+      "protein_g": 18.4,
+      "fat_g": 24.1,
+      "carbohydrate_g": 82.9,
+      "fiber_g": 10.1,
+      "points": 15.8
+    },
+    "total_points": 63.3
+  },
+  {
+    "slug": "makrillmacka-agg",
+    "base_slug": "makrillmacka-agg",
+    "name": "Makrillmacka med ägg",
+    "category": "fisk",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Makrill filé i tomatsås konserv.",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Lägg äggen med skal i en kastrull och täck med kallt vatten. Koka upp, sänk värmen och sjud 9 minuter. Spola i kallt vatten, skala och dela i klyftor.",
+      "Skölj och skiva gurkan tunt. Skala och finhacka rödlöken. Öppna makrillkonserven och dela fisken i mindre bitar med en gaffel; tomatsåsen ska vara kvar.",
+      "Lägg åtta skivor rågbröd på fyra tallrikar. Fördela gurka och makrill med tomatsås på bröden.",
+      "Lägg äggklyftorna ovanpå och strö över rödlöken. Servera två smörgåsar per person."
+    ],
+    "nutrition": {
+      "kcal": 458.5,
+      "protein_g": 26.9,
+      "fat_g": 22.7,
+      "carbohydrate_g": 35,
+      "fiber_g": 5.2,
+      "points": 10.7
+    },
+    "total_points": 42.6
+  },
+  {
+    "slug": "mannagrynspudding-bar",
+    "base_slug": "mannagrynspudding-bar",
+    "name": "Mannagrynspudding med bär",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Mannagryn",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Socker",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Hallon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Smörj en ugnsform på cirka 1 liter med smöret. Koka upp mjölken i en kastrull på medelvärme och vispa ner mannagryn och salt.",
+      "Sänk värmen och sjud 4 minuter under omrörning tills gröten tjocknat. Ta av värmen och låt svalna 10 minuter. Vispa ihop ägg och socker i en skål och rör ner i gröten.",
+      "Häll smeten i formen och grädda mitt i ugnen 25–30 minuter tills puddingen är fast i mitten och ytan fått gyllene färg.",
+      "Använd färska hallon eller koka frysta hallon 1 minut och låt svalna. Låt puddingen vila 10 minuter och servera med bären i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 299.2,
+      "protein_g": 11.8,
+      "fat_g": 10.1,
+      "carbohydrate_g": 40.6,
+      "fiber_g": 4.7,
+      "points": 8.4
+    },
+    "total_points": 33.7
+  },
+  {
+    "slug": "mapo-tofu",
+    "base_slug": "mapo-tofu",
+    "name": "Mapo-inspirerad tofu med nötfärs och chili",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Tofu naturell",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Purjolök",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skär tofun i 2 cm stora tärningar. Skölj och skiva purjolöken tunt. Hacka vitlök, chili och skalad ingefära fint.",
+      "Bryn färsen i oljan i en vid panna på medelhög värme i 6 minuter. Dela klumparna med stekspade tills färsen är smulig och genomstekt.",
+      "Fräs med chili, ingefära, vitlök och tomatpuré i 2 minuter. Häll i soja och resterande 150 g vatten. Låt sjuda i 4 minuter.",
+      "Vänd försiktigt ner tofun och sjud ytterligare 4 minuter tills den är varm. Strö över purjolök och servera med ris."
+    ],
+    "nutrition": {
+      "kcal": 599.1,
+      "protein_g": 41.5,
+      "fat_g": 24,
+      "carbohydrate_g": 51.8,
+      "fiber_g": null,
+      "points": 14.7
+    },
+    "total_points": 58.8
+  },
+  {
+    "slug": "mathavre-betor",
+    "base_slug": "mathavre-betor",
+    "name": "Mathavre med rödbetor och krispig grönkål",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Mathavre kokt m. salt",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650,
+        "note": "färdigkokt"
+      },
+      {
+        "name": "Rödbeta kokt u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Grönkål",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Pumpafrö",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 220 °C. Skär de kokta rödbetorna i klyftor. Blanda med halva oljan och saltet och rosta mitt i ugnen i 20–25 minuter tills kanterna mörknar.",
+      "Repa grönkålen från de grova stjälkarna och riv i munsbitar. Massera in lite av oljan och lägg på plåten de sista 5 minuterna tills bladkanterna blir frasiga.",
+      "Värm den färdigkokta mathavren i en kastrull med två matskedar vatten på medelvärme i 4 minuter under omrörning tills den är het.",
+      "Rör ihop honung, citron och resten av oljan. Vänd ner i mathavren. Lägg på rödbetor och kål och toppa med smulad fetaost och pumpafrön."
+    ],
+    "nutrition": {
+      "kcal": 706.6,
+      "protein_g": 24.2,
+      "fat_g": 30.1,
+      "carbohydrate_g": 75,
+      "fiber_g": 19.6,
+      "points": 16.6
+    },
+    "total_points": 66.3
+  },
+  {
+    "slug": "matvete-paron",
+    "base_slug": "matvete-paron",
+    "name": "Matvetesallad med päron och blåmögelost",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 4,
+    "ingredients": [
+      {
+        "name": "Matvete kokt m. salt",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700,
+        "note": "färdigkokt"
+      },
+      {
+        "name": "Päron",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Valnötter",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Rosta valnötterna i en torr panna på medelvärme i 3–4 minuter tills de doftar. Låt svalna och bryt i bitar.",
+      "Vispa ihop citronsaft, olja och honung i en stor skål. Kärna ur päronen, skiva tunt och vänd genast i dressingen.",
+      "Luckra upp det kalla färdigkokta matvetet med en gaffel så att kornen separeras. Vänd ner bland päronen tillsammans med rucolan.",
+      "Fördela på tallrikar. Bryt osten i små bitar över salladen och avsluta med nötterna."
+    ],
+    "nutrition": {
+      "kcal": 706.7,
+      "protein_g": 20.7,
+      "fat_g": 32,
+      "carbohydrate_g": 79.5,
+      "fiber_g": 21.1,
+      "points": 18.7
+    },
+    "total_points": 74.8
+  },
+  {
+    "slug": "melitzanosalata",
+    "base_slug": "melitzanosalata",
+    "name": "Melitzanosalata med rostat tunnbröd",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Stick några hål i auberginerna med en gaffel och lägg dem på en plåt med bakplåtspapper.",
+      "Rosta mitt i ugnen i 35–45 minuter tills skalen mörknat och frukterna sjunker ihop. Vänd efter halva tiden. Låt svalna i 10 minuter.",
+      "Dela på längden, skrapa ur fruktköttet och låt det rinna av i sil i 5 minuter. Hacka grovt och mosa med en gaffel.",
+      "Pressa ner vitlök och rör ner citron, salt och olja lite i taget. Vänd i hackad persilja.",
+      "Skär tunnbrödet i klyftor och rosta på en plåt i samma ugn i 3–4 minuter tills kanterna blir bruna. Servera till röran."
+    ],
+    "nutrition": {
+      "kcal": 308.2,
+      "protein_g": 7.7,
+      "fat_g": 12.1,
+      "carbohydrate_g": 38,
+      "fiber_g": 7.9,
+      "points": 8
+    },
+    "total_points": 31.8
+  },
+  {
+    "slug": "misir-wot",
+    "base_slug": "misir-wot",
+    "name": "Misir wot med tunnbröd och tomatsallad",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Linser torkade",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "röda linser"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Kardemumma torkad",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vatten",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      }
+    ],
+    "steps": [
+      "Skala och finhacka gul lök och vitlök. Riv ingefäran, finhacka chilin och stöt spiskummin. Skölj linserna.",
+      "Stek den gula löken i oljan på medellåg värme i 10 minuter tills mjuk och gyllene. Tillsätt vitlök, ingefära, chili, kryddor och tomatpuré. Fräs i 2 minuter.",
+      "Rör ner linser, vatten och salt. Koka upp och sjud på låg värme i 20–25 minuter tills linserna kokat sönder till en tjock röra. Rör ofta mot slutet.",
+      "Tärna tomaterna, skiva rödlöken tunt och blanda med citronjuice. Värm tunnbröden i torr panna 15 sekunder per sida. Rulla ihop och servera med linser och sallad."
+    ],
+    "nutrition": {
+      "kcal": 583.6,
+      "protein_g": 27.3,
+      "fat_g": 10.6,
+      "carbohydrate_g": 87.8,
+      "fiber_g": 14.9,
+      "points": 12.5
+    },
+    "total_points": 49.8
+  },
+  {
+    "slug": "mole-kyckling",
+    "base_slug": "mole-kyckling",
+    "name": "Kyckling i snabb mole med kakao och mandel",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Russin",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Hacka lök, vitlök och chili. Rosta mandel och sesamfrön i torr panna på medelvärme i 3 minuter. Spara hälften av sesamfröna till servering.",
+      "Fräs lök, vitlök och chili i 10 g olja i 4 minuter. Tillsätt mandel, sesam, russin, tomater, kakao, kanel, salt och resterande 150 g vatten. Sjud i 12 minuter. Mixa slätt med stavmixer av värmen.",
+      "Dela kycklingen till fyra jämntjocka filéer. Bryn i resten av oljan på medelhög värme i 3 minuter per sida.",
+      "Häll såsen över kycklingen. Sjud försiktigt under lock i 8–12 minuter tills köttet når 72 °C. Rör längs botten ibland. Strö över sparad sesam och servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 627.9,
+      "protein_g": 46.8,
+      "fat_g": 20.8,
+      "carbohydrate_g": 59.3,
+      "fiber_g": 7.6,
+      "points": 12.8
+    },
+    "total_points": 51.3
+  },
+  {
+    "slug": "moqueca",
+    "base_slug": "moqueca",
+    "name": "Moqueca med torsk, paprika och kokos",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skär fisken i 4 cm stora bitar. Blanda med lime, pressad vitlök och salt och låt stå i kylen i 15 minuter.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skala löken och skär den och paprikan i strimlor. Tärna tomaterna. Fräs lök och paprika i oljan i en vid gryta på medelvärme i 5 minuter.",
+      "Tillsätt tomat och kokosmjölk. Sjud utan lock i 10 minuter tills paprikan är mjuk. Lägg ner fisk och marinad.",
+      "Sjud försiktigt under lock i 5–8 minuter tills fisken delar sig i skivor och når 63 °C. Servera med ris."
+    ],
+    "nutrition": {
+      "kcal": 689.5,
+      "protein_g": 39.7,
+      "fat_g": 30.9,
+      "carbohydrate_g": 62.5,
+      "fiber_g": 5.4,
+      "points": 17.2
+    },
+    "total_points": 68.9
+  },
+  {
+    "slug": "moqueca-lattare",
+    "base_slug": "moqueca",
+    "name": "Moqueca med torsk, paprika och kokos",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Kokosmjölk fett ca 6%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Olivolja",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skär fisken i 4 cm stora bitar. Blanda med lime, pressad vitlök och salt och låt stå i kylen i 15 minuter.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skala löken och skär den och paprikan i strimlor. Tärna tomaterna. Fräs lök och paprika i oljan i en vid gryta på medelvärme i 5 minuter.",
+      "Tillsätt tomat och kokosmjölk. Sjud utan lock i 10 minuter tills paprikan är mjuk. Lägg ner fisk och marinad.",
+      "Sjud försiktigt under lock i 5–8 minuter tills fisken delar sig i skivor och når 63 °C. Servera med ris."
+    ],
+    "summary": "Lätt kokosmjölk ersätter den fetare sorten och grönsakerna fräses i mindre olja.",
+    "nutrition": {
+      "kcal": 512.8,
+      "protein_g": 38,
+      "fat_g": 12,
+      "carbohydrate_g": 62,
+      "fiber_g": 5.2,
+      "points": 10.8
+    },
+    "total_points": 43
+  },
+  {
+    "slug": "moros-cristianos",
+    "base_slug": "moros-cristianos",
+    "name": "Kubanskt ris med svarta bönor",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vatten",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skala och hacka lök och vitlök. Kärna ur och tärna paprikan. Skölj riset i en sil och låt rinna av.",
+      "Fräs lök och paprika i oljan på medelvärme i 5 minuter. Tillsätt vitlök och stött spiskummin och rör om i 1 minut.",
+      "Rör ner riset och tillsätt vatten och salt. Koka upp och sjud under lock på lägsta värme i 12 minuter tills nästan allt vatten sugits upp.",
+      "Lägg avrunna bönor ovanpå riset och värm under lock i 4 minuter. Dra av värmen, låt stå i 5 minuter och vänd ihop med vinägern med en gaffel."
+    ],
+    "nutrition": {
+      "kcal": 498.7,
+      "protein_g": 18,
+      "fat_g": 9.9,
+      "carbohydrate_g": 78.7,
+      "fiber_g": 11.2,
+      "points": 11.6
+    },
+    "total_points": 46.4
+  },
+  {
+    "slug": "morotslax",
+    "base_slug": "morotslax",
+    "name": "Morotslax på rågbröd med dill och färskost",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "fyra stora skivor"
+      },
+      {
+        "name": "Färskost cream cheese fett 27%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C. Skala morötterna och hyvla dem på längden med potatisskalare till breda tunna band.",
+      "Blanda banden med oljan och lägg i en ugnsform. Täck med folie och baka mitt i ugnen i 10–12 minuter tills banden är mjuka och böjliga.",
+      "Vispa ihop soja och citron med hälften av dillen, finhackad. Vänd försiktigt ner de varma morötterna. Låt svalna och dra i 20 minuter.",
+      "Skala rödlöken och skär i tunna ringar. Bred osten på brödet. Låt banden rinna av och lägg dem i lösa veck ovanpå. Avsluta med lök, dill och peppar."
+    ],
+    "nutrition": {
+      "kcal": 326.1,
+      "protein_g": 9.4,
+      "fat_g": 14.9,
+      "carbohydrate_g": 37.8,
+      "fiber_g": 7.5,
+      "points": 8.5
+    },
+    "total_points": 34
+  },
+  {
+    "slug": "morotslax-lattare",
+    "base_slug": "morotslax",
+    "name": "Morotslax på rågbröd med dill och färskost",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "fyra stora skivor"
+      },
+      {
+        "name": "Färskost cream cheese extra light fett 5%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C. Skala morötterna och hyvla dem på längden med potatisskalare till breda tunna band.",
+      "Blanda banden med oljan och lägg i en ugnsform. Täck med folie och baka mitt i ugnen i 10–12 minuter tills banden är mjuka och böjliga.",
+      "Vispa ihop soja och citron med hälften av dillen, finhackad. Vänd försiktigt ner de varma morötterna. Låt svalna och dra i 20 minuter.",
+      "Skala rödlöken och skär i tunna ringar. Bred osten på brödet. Låt banden rinna av och lägg dem i lösa veck ovanpå. Avsluta med lök, dill och peppar."
+    ],
+    "summary": "Morotsbanden bakas med mindre olja och läggs på ett lager lätt färskost.",
+    "nutrition": {
+      "kcal": 254.6,
+      "protein_g": 11.5,
+      "fat_g": 5.5,
+      "carbohydrate_g": 38.6,
+      "fiber_g": 7.5,
+      "points": 5.5
+    },
+    "total_points": 21.9
+  },
+  {
+    "slug": "morotsnudlar",
+    "base_slug": "morotsnudlar",
+    "name": "Morotsnudlar med edamame och jordnötssås",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 8,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Sojabönor färska förvällda u. skal",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skala morötterna och gör långa trådar med grönsakssvarv. Du kan också hyvla tunna band med potatisskalare och skära dem i smala strimlor.",
+      "Koka de skalade sojabönorna i vatten enligt paketet, vanligen 3–5 minuter tills genomheta. Häll av.",
+      "Riv ingefäran fint. Rör ihop jordnötssmör, lime, soja och ingefära. Vispa i det uppmätta varma vattnet lite i taget tills såsen är slät.",
+      "Fräs morotsstrimlorna i oljan i en stor panna på medelhög värme i 3 minuter tills de böjer sig men fortfarande har tuggmotstånd. Vänd ner bönor och sås. Toppa med hackade jordnötter."
+    ],
+    "nutrition": {
+      "kcal": 529.8,
+      "protein_g": 23.4,
+      "fat_g": 32.4,
+      "carbohydrate_g": 35.2,
+      "fiber_g": 15.5,
+      "points": 11.7
+    },
+    "total_points": 46.7
+  },
+  {
+    "slug": "mujaddara",
+    "base_slug": "mujaddara",
+    "name": "Mujaddara med mörkstekt lök och yoghurt",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 260,
+        "unit": "g",
+        "weight_g": 260
+      },
+      {
+        "name": "Gröna linser konserv. u. lag",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480,
+        "note": "avrunna"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Olivolja",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Skala löken och skiva i tunna halvmånar. Hetta upp oljan i en bred stekpanna. Stek löken med 2 g salt på medelvärme i 25–30 minuter. Rör ofta och sänk värmen om kanterna svartnar.",
+      "Skölj under tiden riset i en sil tills vattnet är klart. Stöt spiskummin i mortel och rosta i en torr kastrull på medelvärme i 30 sekunder tills det doftar.",
+      "Rör ner ris, vatten och resten av saltet. Koka upp och sänk till lägsta värme. Sjud under tätt lock i 12 minuter tills vattnet sugits upp.",
+      "Vänd ner linserna och hälften av den mjuka, mörkbruna löken med stekoljan. Värm på låg värme i 4 minuter. Ta av från plattan och låt vila under lock i 5 minuter.",
+      "Luckra upp riset med en gaffel. Toppa med resten av löken och servera med sval yoghurt."
+    ],
+    "nutrition": {
+      "kcal": 561.9,
+      "protein_g": 16.9,
+      "fat_g": 18.4,
+      "carbohydrate_g": 77.6,
+      "fiber_g": 8.4,
+      "points": 16.4
+    },
+    "total_points": 65.7
+  },
+  {
+    "slug": "omelett-skinka-ost",
+    "base_slug": "omelett-skinka-ost",
+    "name": "Omelett med skinka och ost",
+    "category": "vardag",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "Åtta ägg utan skal."
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Knäck äggen i en bunke och vispa lätt med mjölk, salt och peppar tills gulan och vitan blandats. Strimla skinkan, riv osten och skiva tomaterna.",
+      "Smält hälften av smöret i en nonstickpanna på medelvärme. Häll i hälften av äggsmeten. Dra långsamt en stekspade från kanten mot mitten några gånger så att lös smet rinner ner mot pannbotten.",
+      "När undersidan har stelnat efter cirka 3 minuter, fördela hälften av skinkan och osten på ena halvan. Sänk värmen och lägg på lock 2–3 minuter tills ovansidan precis stelnat och osten smält.",
+      "Vik över den tomma halvan och låt omeletten glida över på en tallrik. Gör en andra omelett med resten av smör, smet och fyllning. Dela båda på mitten och servera med tomat och rågbröd i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 517.7,
+      "protein_g": 39.4,
+      "fat_g": 28.9,
+      "carbohydrate_g": 24.2,
+      "fiber_g": 4.2,
+      "points": 13.6
+    },
+    "total_points": 54.4
+  },
+  {
+    "slug": "osso-buco",
+    "base_slug": "osso-buco",
+    "name": "Osso buco med krämig polenta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 135,
+    "ingredients": [
+      {
+        "name": "Kalv lägg rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "ätlig del"
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Morot",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Stjälkselleri",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vatten",
+        "amount": 1150,
+        "unit": "g",
+        "weight_g": 1150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 7,
+        "unit": "g",
+        "weight_g": 7
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Polenta",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "snabbpolenta"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Köp fyra skivor kalvlägg med ben, totalt cirka 1,3 kg. Klipp några snitt i hinnan runt varje skiva. Krydda med 4 g salt och peppar och vänd i mjölet.",
+      "Bryn skivorna i olja i en bred gryta på medelhög värme i 3 minuter per sida. Lyft upp. Skala lök och morötter och tärna fint tillsammans med sellerin.",
+      "Fräs tärningarna i grytan i 5 minuter. Hacka vitlöken och tillsätt hälften tillsammans med vin, tomater och 250 g vatten. Lägg tillbaka köttet i ett lager.",
+      "Sjud på låg värme under lock i cirka 2 timmar. Vänd försiktigt efter en timme. Köttet är klart när det lossnar lätt från benet.",
+      "Koka upp resterande 900 g vatten med resten av saltet. Vispa i snabbpolentan i en tunn stråle. Sjud på låg värme under omrörning i 5 minuter eller enligt paketet tills gröten är mjuk. Rör i riven parmesan.",
+      "Hacka persiljan och blanda med citronjuice och resterande vitlök. Lägg köttet på polentan med grönsakssky och strö örtblandningen över."
+    ],
+    "nutrition": {
+      "kcal": 641.8,
+      "protein_g": 52.1,
+      "fat_g": 17.8,
+      "carbohydrate_g": 54.7,
+      "fiber_g": 8.1,
+      "points": 18.6
+    },
+    "total_points": 74.2
+  },
+  {
+    "slug": "ostbricka-paron",
+    "base_slug": "ostbricka-paron",
+    "name": "Ostbricka med päron, vindruvor och valnötter",
+    "category": "buffe",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "lagrad hårdost"
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Päron",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vindruvor röda",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Valnötter",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Hårt bröd fullkorn råg fibrer ca 16% typ sport",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      }
+    ],
+    "steps": [
+      "Ta ut ostarna ur kylen 20 minuter före servering så att de hinner mjukna något. Skär hårdosten i tunna klyftor och dela blåmögelosten i fyra bitar.",
+      "Skölj druvorna, låt torka och klipp i små klasar. Dela päronen på längden, skär bort kärnhusen och skiva frukten tunt.",
+      "Bryt knäckebrödet i mindre bitar. Kontrollera valnötterna så att inga hårda skalrester finns kvar.",
+      "Fördela båda ostarna på fyra tallrikar. Lägg päronskivor och vindruvor mellan ostarna och servera med valnötter och knäckebröd."
+    ],
+    "nutrition": {
+      "kcal": 744.5,
+      "protein_g": 32.6,
+      "fat_g": 41.6,
+      "carbohydrate_g": 59.9,
+      "fiber_g": 12.8,
+      "points": 21.2
+    },
+    "total_points": 84.9
+  },
+  {
+    "slug": "ostfrallor-vardag",
+    "base_slug": "ostfrallor-vardag",
+    "name": "Ostfrallor",
+    "category": "bakat",
+    "meal_type": "breakfast",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 110,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "jäst",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25,
+        "note": "Färsk jäst."
+      },
+      {
+        "name": "Socker",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      }
+    ],
+    "steps": [
+      "Smält smöret på låg värme, häll i mjölken och värm tills blandningen är fingervarm, högst 37 °C. Smula jästen i en stor bunke och rör ut med lite av vätskan. Tillsätt resten av vätskan, socker och salt.",
+      "Riv osten. Rör ner hälften av osten och mjölet lite i taget. Knåda degen 8–10 minuter för hand eller 5 minuter i maskin tills den är smidig och släpper bunkens kanter. Täck med en ren handduk och låt jäsa 40 minuter till ungefär dubbel storlek.",
+      "Dela degen i tolv lika delar och rulla till bullar. Lägg glest på en plåt med bakplåtspapper, täck och låt jäsa 30 minuter tills bullarna känns luftiga. Sätt ugnen på 225 °C över- och undervärme under jäsningen.",
+      "Pensla bullarnas yta lätt med vatten och strö resten av osten över. Grädda mitt i ugnen 12–15 minuter tills bullarna är gyllene och har cirka 96 °C i mitten. Låt svalna på galler 20 minuter."
+    ],
+    "nutrition": {
+      "kcal": 262.1,
+      "protein_g": 7.8,
+      "fat_g": 8,
+      "carbohydrate_g": 38.5,
+      "fiber_g": 1.8,
+      "points": 7.7
+    },
+    "total_points": 92.4
+  },
+  {
+    "slug": "oxfile-gorgonzola",
+    "base_slug": "oxfile-gorgonzola",
+    "name": "Oxfilé med gorgonzolasås och rostad potatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "gorgonzola"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skrubba och tärna potatisen i 3 cm stora bitar. Blanda med olja och 2 g salt på en plåt. Rosta mitt i ugnen i 30–35 minuter tills mjuk med gyllene kanter. Vänd efter halva tiden.",
+      "Skär filén i fyra jämntjocka biffar. Torka av och krydda med resterande salt och peppar. Hetta upp smöret tills det skummar i en stekpanna.",
+      "Bryn köttet 2 minuter per sida på medelhög värme. Sänk värmen och stek till 58 °C i mitten för rosa kött. Lyft upp på ett fat och låt vila i 5 minuter.",
+      "Häll grädden i pannan och skrapa loss stekskyn. Sjud i 3 minuter. Sänk till låg värme, smula i osten och rör tills den smält. Servera såsen med oxfilén och potatisen."
+    ],
+    "nutrition": {
+      "kcal": 742.2,
+      "protein_g": 44.9,
+      "fat_g": 44.6,
+      "carbohydrate_g": 38.5,
+      "fiber_g": 4.7,
+      "points": 22.8
+    },
+    "total_points": 91
+  },
+  {
+    "slug": "oxfile-gorgonzola-lattare",
+    "base_slug": "oxfile-gorgonzola",
+    "name": "Oxfilé med gorgonzolasås och rostad potatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Olivolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55,
+        "note": "gorgonzola"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g",
+        "note": "till redning"
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skrubba och tärna potatisen i 3 cm stora bitar. Blanda med olja och 2 g salt på en plåt. Rosta mitt i ugnen i 30–35 minuter tills mjuk med gyllene kanter. Vänd efter halva tiden.",
+      "Skär filén i fyra jämntjocka biffar. Torka av och krydda med resterande salt och peppar. Hetta upp smöret tills det skummar i en stekpanna.",
+      "Bryn köttet 2 minuter per sida på medelhög värme. Sänk värmen och stek till 58 °C i mitten för rosa kött. Lyft upp på ett fat och låt vila i 5 minuter.",
+      "Vispa ihop vetemjölet med ett par matskedar kall matlagningsgrädde i en skål. När blandningen är slät, vispa ner resten av grädden.",
+      "Häll gräddblandningen i pannan och skrapa loss stekskyn. Sjud under omrörning i 3 minuter. Sänk till låg värme, smula i osten och rör tills den smält. Servera såsen med oxfilén och potatisen."
+    ],
+    "summary": "Såsen får sin smak av en mindre mängd gorgonzola i matlagningsgrädde. Potatisen rostas med mindre olja.",
+    "nutrition": {
+      "kcal": 547.8,
+      "protein_g": 43.1,
+      "fat_g": 22.4,
+      "carbohydrate_g": 40.5,
+      "fiber_g": 4.8,
+      "points": 17.8
+    },
+    "total_points": 71.2
+  },
+  {
+    "slug": "oxfile-parmesan",
+    "base_slug": "oxfile-parmesan",
+    "name": "Oxfilé med parmesan, rucola och klyftpotatis",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640,
+        "note": "mittbit"
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Skrubba potatisen och skär i 2 cm tjocka klyftor. Blanda med 20 g olja och hälften av saltet på en plåt.",
+      "Sprid ut klyftorna med snittytan nedåt. Rosta mitt i ugnen 30–35 minuter. Vänd efter halva tiden och kontrollera att mitten är mjuk med en gaffel.",
+      "Skär köttet tvärs över fibrerna i åtta lika tjocka skivor. Torka av dem, salta med resten av saltet och peppra.",
+      "Hetta upp 5 g olja i en stor panna på hög värme. Bryn köttet i 2 minuter per sida. Sänk till medelvärme och stek tills en termometer från sidan visar 58 °C i mitten för rosa kött.",
+      "Låt köttet vila på en tallrik i 5 minuter. Vänd rucolan i citron och resterande olja. Lägg upp med potatis och kött och hyvla parmesanen över."
+    ],
+    "nutrition": {
+      "kcal": 523.7,
+      "protein_g": 44,
+      "fat_g": 20.4,
+      "carbohydrate_g": 37.9,
+      "fiber_g": 5.1,
+      "points": 15.4
+    },
+    "total_points": 61.6
+  },
+  {
+    "slug": "oxfile-peppar",
+    "base_slug": "oxfile-peppar",
+    "name": "Pepparstek på oxfilé med rotselleripuré",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Rotselleri",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6,
+        "note": "grovkrossad"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      }
+    ],
+    "steps": [
+      "Skala selleri och potatis. Skär i 2 cm stora bitar och koka i vatten som täcker med hälften av saltet i 18–22 minuter tills bitarna lätt går sönder under en gaffel.",
+      "Häll av och låt ånga av en minut. Värm mjölken tills den ryker. Pressa rotfrukterna genom en potatispress och rör ner mjölken och halva smöret. Lägg på lock.",
+      "Skär filén i fyra jämntjocka biffar. Tryck fast peppar och resterande salt på båda sidor.",
+      "Bryn biffarna i resten av smöret när det skummar i en stekpanna på medelhög värme, 2 minuter per sida. Sänk värmen och stek vidare 3–6 minuter till 58 °C i mitten för rosa kött. Lyft över på ett fat.",
+      "Häll grädde och soja i pannan. Skrapa loss stekskyn och sjud 4–5 minuter tills såsen tjocknar. Rör ner köttsaften från fatet.",
+      "Koka ärtorna i vatten i 2–3 minuter tills de är heta och häll av. Servera biffarna med sås, puré och ärtor."
+    ],
+    "nutrition": {
+      "kcal": 645.6,
+      "protein_g": 43.7,
+      "fat_g": 37.5,
+      "carbohydrate_g": 29.2,
+      "fiber_g": 9.8,
+      "points": 18.5
+    },
+    "total_points": 74.1
+  },
+  {
+    "slug": "oxfile-peppar-lattare",
+    "base_slug": "oxfile-peppar",
+    "name": "Pepparstek på oxfilé med rotselleripuré",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Rotselleri",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6,
+        "note": "grovkrossad"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g",
+        "note": "till redning"
+      }
+    ],
+    "steps": [
+      "Skala selleri och potatis. Skär i 2 cm stora bitar och koka i vatten som täcker med hälften av saltet i 18–22 minuter tills bitarna lätt går sönder under en gaffel.",
+      "Häll av och låt ånga av en minut. Värm mjölken tills den ryker. Pressa rotfrukterna genom en potatispress och rör ner mjölken och halva smöret. Lägg på lock.",
+      "Skär filén i fyra jämntjocka biffar. Tryck fast peppar och resterande salt på båda sidor.",
+      "Bryn biffarna i resten av smöret när det skummar i en stekpanna på medelhög värme, 2 minuter per sida. Sänk värmen och stek vidare 3–6 minuter till 58 °C i mitten för rosa kött. Lyft över på ett fat.",
+      "Vispa ihop vetemjölet med ett par matskedar kall matlagningsgrädde i en skål. När blandningen är slät, vispa ner resten av grädden.",
+      "Häll gräddblandningen och soja i pannan. Skrapa loss stekskyn och sjud under omrörning i 4–5 minuter tills såsen tjocknar. Rör ner köttsaften från fatet.",
+      "Koka ärtorna i vatten i 2–3 minuter tills de är heta och häll av. Servera biffarna med sås, puré och ärtor."
+    ],
+    "summary": "Matlagningsgrädde ersätter vispgrädden. Purén görs med lättmjölk och mindre smör.",
+    "nutrition": {
+      "kcal": 476.4,
+      "protein_g": 44,
+      "fat_g": 17.5,
+      "carbohydrate_g": 30.8,
+      "fiber_g": 9.8,
+      "points": 13.8
+    },
+    "total_points": 55.3
+  },
+  {
+    "slug": "oyakodon",
+    "base_slug": "oyakodon",
+    "name": "Oyakodon med kyckling och ägg",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330,
+        "note": "sex ägg"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Purjolök",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skala löken och skiva tunt. Dela och skölj purjolöken och skär i fina strimlor. Skär kycklingen i 2 cm stora bitar.",
+      "Koka upp resterande 200 g vatten med soja och honung i en traktörpanna. Sjud den gula löken under lock i 5 minuter tills mjuk.",
+      "Lägg ner kycklingen i ett lager och sjud under lock i 7–9 minuter tills den når 72 °C. Vänd bitarna efter halva tiden.",
+      "Vispa ihop äggen lätt och häll jämnt över kycklingen. Sänk värmen och lägg på lock i 3–4 minuter tills äggen stelnat mjukt. Skeda över riset med lite sky och toppa med purjolök."
+    ],
+    "nutrition": {
+      "kcal": 509,
+      "protein_g": 46.4,
+      "fat_g": 10.3,
+      "carbohydrate_g": 55.9,
+      "fiber_g": 1.7,
+      "points": 10.7
+    },
+    "total_points": 42.9
+  },
+  {
+    "slug": "palak-tofu",
+    "base_slug": "palak-tofu",
+    "name": "Palak med krispig tofu",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Spenat frysvara",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Tofu naturell",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "fast"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Torka tofun och skär i 2 cm stora tärningar. Stek i 20 g olja på medelhög värme i 8 minuter. Vänd då och då tills ytorna är gyllene. Lägg åt sidan.",
+      "Hacka lök och vitlök och riv skalad ingefära. Stöt spiskummin i mortel. Fräs allt i resten av oljan på medelvärme i 5 minuter tills löken är mjuk.",
+      "Rör ner fryst spenat, grädde och salt. Sjud under lock i 8–10 minuter och rör om tills spenaten är genomvarm.",
+      "Ta från värmen och mixa slätt med stavmixer. Vänd ner tofun och värm i 2 minuter. Servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 618.9,
+      "protein_g": 29.1,
+      "fat_g": 31,
+      "carbohydrate_g": 52.7,
+      "fiber_g": null,
+      "points": 15.3
+    },
+    "total_points": 61.2
+  },
+  {
+    "slug": "pan-con-tomate",
+    "base_slug": "pan-con-tomate",
+    "name": "Pan con tomate med vitlök",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Tomat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "mogna"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Halvera tomaterna på tvären. Riv snittytorna mot den grova sidan av ett rivjärn över en skål tills bara skalen återstår. Kasta skalen.",
+      "Låt tomatmassan rinna av i en sil i 3 minuter. Blanda med saltet och hälften av oljan.",
+      "Rosta brödet i torr stekpanna på medelhög värme i cirka 2 minuter per sida tills ytan är knaprig och gyllenbrun.",
+      "Skala och halvera vitlöksklyftorna. Gnid snittytorna mot det varma brödet, skeda över tomatröran och ringla på resten av oljan. Servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 302,
+      "protein_g": 8.1,
+      "fat_g": 11.4,
+      "carbohydrate_g": 40.7,
+      "fiber_g": 5.4,
+      "points": 7.9
+    },
+    "total_points": 31.5
+  },
+  {
+    "slug": "pannacotta-choklad",
+    "base_slug": "pannacotta-choklad",
+    "name": "Chokladpannacotta",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 270,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Bakchoklad mörk",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Socker",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Gelatinblad el. gelatinpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6,
+        "note": "Gelatinpulver."
+      },
+      {
+        "name": "vatten",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Strö gelatinpulvret över 40 g kallt vatten i en skål och låt svälla 5 minuter. Hacka chokladen fint och ställ fram fyra rena portionsglas på minst 2 dl.",
+      "Värm grädde, mjölk och socker i en kastrull på medelvärme tills sockret lösts upp och blandningen ryker utan att koka. Ta från värmen och rör ner chokladen tills den smält.",
+      "Rör ner det svällda gelatinet i den varma blandningen tills inga korn syns. Fördela i glasen och låt svalna cirka 20 minuter.",
+      "Täck glasen och ställ i kyl minst 4 timmar tills pannacottan håller ihop men dallrar lätt. Servera kall utan extra tillbehör."
+    ],
+    "nutrition": {
+      "kcal": 542,
+      "protein_g": 6.3,
+      "fat_g": 44.7,
+      "carbohydrate_g": 29.8,
+      "fiber_g": 0,
+      "points": 18.3
+    },
+    "total_points": 73
+  },
+  {
+    "slug": "pannacotta-vanilj-hallon",
+    "base_slug": "pannacotta-vanilj-hallon",
+    "name": "Vaniljpannacotta med hallon",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 270,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Socker",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Gelatinblad el. gelatinpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6,
+        "note": "Gelatinpulver."
+      },
+      {
+        "name": "vatten",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Hallon",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Strö gelatinpulvret över 40 g kallt vatten i en liten skål. Låt svälla 5 minuter. Ställ fram fyra rena portionsglas som rymmer minst 2 dl.",
+      "Häll grädde, mjölk och socker i en kastrull. Värm på medelvärme under omrörning tills sockret lösts upp och blandningen precis börjar ryka. Ta av värmen innan den kokar.",
+      "Rör ner vaniljsocker och det svällda gelatinet i den varma gräddblandningen tills inga gelatinkorn syns. Fördela i glasen. Låt svalna cirka 20 minuter och ställ sedan övertäckt i kyl minst 4 timmar, tills pannacottan dallrar lätt men håller ihop.",
+      "Använd färska hallon eller koka frysta hallon 1 minut och låt kallna helt. Fördela bären ovanpå pannacottan strax före servering."
+    ],
+    "nutrition": {
+      "kcal": 496.5,
+      "protein_g": 5.8,
+      "fat_g": 41.9,
+      "carbohydrate_g": 26.2,
+      "fiber_g": 3.3,
+      "points": 16
+    },
+    "total_points": 63.9
+  },
+  {
+    "slug": "panzanella",
+    "base_slug": "panzanella",
+    "name": "Panzanella med tomat och basilika",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "gärna dagsgammalt"
+      },
+      {
+        "name": "Tomat",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Olivolja",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C. Riv brödet i 3 cm stora bitar och vänd med 20 g olja på en plåt. Rosta mitt i ugnen i 8–10 minuter tills ytan är knaprig men mitten mjuk.",
+      "Skär tomaterna i ojämna bitar över en skål så att saften hamnar i skålen. Blanda med salt och låt stå i 10 minuter.",
+      "Skala och skiva löken tunt. Blanda med vinägern i en kopp. Dela gurkan på längden och skär i tjocka halvmånar.",
+      "Vänd ner gurka, lök med vinäger, peppar och resterande olja i tomaterna. Blanda i bröd och rivna basilikablad. Låt stå i 5 minuter så att brödet suger åt sig tomatsaft."
+    ],
+    "nutrition": {
+      "kcal": 362.2,
+      "protein_g": 8.8,
+      "fat_g": 16.4,
+      "carbohydrate_g": 45,
+      "fiber_g": 6.4,
+      "points": 9
+    },
+    "total_points": 36.1
+  },
+  {
+    "slug": "paron-skinka",
+    "base_slug": "paron-skinka",
+    "name": "Päronklyftor med lufttorkad skinka och parmesan",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Päron",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Gris skinka lufttorkad italiensk",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "tolv tunna skivor"
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skölj päronen och skär i tolv stora klyftor totalt. Skär bort kärnhusen och pensla snittytorna med hälften av citronjuicen.",
+      "Lossa skinkskivorna försiktigt från varandra. Vira en skiva diagonalt runt varje päronklyfta så att ändarna på päronet syns.",
+      "Vispa ihop resten av citronen med olja och peppar i en skål. Vänd ner rucolan så att bladen täcks lätt.",
+      "Fördela rucolan på fyra tallrikar. Lägg tre klyftor ovanpå varje portion och hyvla tunna flagor parmesan över."
+    ],
+    "nutrition": {
+      "kcal": 290.1,
+      "protein_g": 19.3,
+      "fat_g": 15.4,
+      "carbohydrate_g": 20.4,
+      "fiber_g": 4.3,
+      "points": 7.9
+    },
+    "total_points": 31.5
+  },
+  {
+    "slug": "paron-smultacke",
+    "base_slug": "paron-smultacke",
+    "name": "Päron med smultäcke",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Päron",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Socker",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Kärna ur päronen och skär i klyftor med skalet kvar. Lägg päronklyftorna i en ugnsform, cirka 20 × 25 cm.",
+      "Blanda havregryn, mjöl, socker och kanel i en bunke. Skär det kalla smöret i små tärningar och nyp ihop med det torra till grova smulor.",
+      "Fördela smulorna jämnt över fyllningen utan att packa dem. Grädda mitt i ugnen 25–30 minuter tills toppen är gyllene och fyllningen bubblar vid kanterna.",
+      "Kontrollera med en sticka att fruktbitarna är mjuka. Låt svalna 10 minuter och fördela i fyra portioner. Eventuell vaniljsås eller glass ingår inte i beräkningen."
+    ],
+    "nutrition": {
+      "kcal": 498.3,
+      "protein_g": 4.7,
+      "fat_g": 21.7,
+      "carbohydrate_g": 72.4,
+      "fiber_g": 7.9,
+      "points": 16
+    },
+    "total_points": 64.1
+  },
+  {
+    "slug": "pasta-bacon-champinjon",
+    "base_slug": "pasta-bacon-champinjon",
+    "name": "Pasta med bacon och champinjoner",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Champinjon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Borsta svampen ren och skiva tunt. Skala och hacka löken och skär baconet i strimlor. Lägg baconet i en kall stor panna och värm till medelhög värme.",
+      "Stek baconet 5 minuter tills det börjar få färg. Tillsätt lök och svamp och stek ytterligare 7–8 minuter under omrörning tills svampens vätska kokat bort.",
+      "Häll i grädde och vatten och tillsätt peppar. Sjud på låg värme 4 minuter tills såsen är krämig. Håll såsen varm på lägsta värme medan pastan blir klar.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Vänd ner pastan och servera direkt. Saltet i ingredienslistan används till pastavattnet."
+    ],
+    "nutrition": {
+      "kcal": 684.1,
+      "protein_g": 20,
+      "fat_g": 37.7,
+      "carbohydrate_g": 63.6,
+      "fiber_g": 6.2,
+      "points": 17.3
+    },
+    "total_points": 69.2
+  },
+  {
+    "slug": "pasta-kottfars-creme-fraiche",
+    "base_slug": "pasta-kottfars-creme-fraiche",
+    "name": "Krämig färspasta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finhacka löken. Värm oljan i en stor panna på medelhög värme och fräs löken 4 minuter.",
+      "Tillsätt färsen och stek 6–8 minuter medan du delar den i små smulor med en stekspade, tills ingen rå färs syns och vätskan kokat bort.",
+      "Rör ner krossad tomat, 2 g av saltet och pepparn och sjud utan lock 8 minuter. Håll sedan såsen varm på lägsta värme medan pastan blir klar.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Rör ner crème fraiche och värm försiktigt 2 minuter. Blanda såsen med den avrunna pastan och servera i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 756.2,
+      "protein_g": 37.4,
+      "fat_g": 36.3,
+      "carbohydrate_g": 67.1,
+      "fiber_g": 5.7,
+      "points": 19.4
+    },
+    "total_points": 77.4
+  },
+  {
+    "slug": "pasta-kottfars-creme-fraiche-lattare",
+    "base_slug": "pasta-kottfars-creme-fraiche",
+    "name": "Krämig färspasta",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finhacka löken. Värm oljan i en stor panna på medelhög värme och fräs löken 4 minuter.",
+      "Tillsätt färsen och stek 6–8 minuter medan du delar den i små smulor med en stekspade, tills ingen rå färs syns och vätskan kokat bort.",
+      "Rör ner krossad tomat, 2 g av saltet och pepparn och sjud utan lock 8 minuter. Håll sedan såsen varm på lägsta värme medan pastan blir klar.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Rör ner mini fraiche och värm försiktigt 2 minuter. Blanda såsen med den avrunna pastan och servera i fyra portioner."
+    ],
+    "summary": "Mini fraiche ersätter crème fraiche och lite mindre olja används. Färs, pasta och tomat behålls.",
+    "nutrition": {
+      "kcal": 625.6,
+      "protein_g": 38.2,
+      "fat_g": 20.6,
+      "carbohydrate_g": 68.3,
+      "fiber_g": 5.7,
+      "points": 14.4
+    },
+    "total_points": 57.5
+  },
+  {
+    "slug": "pasta-norma",
+    "base_slug": "pasta-norma",
+    "name": "Pasta alla Norma med aubergine",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 340,
+        "unit": "g",
+        "weight_g": 340,
+        "note": "rigatoni"
+      },
+      {
+        "name": "Aubergine",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 14,
+        "unit": "g",
+        "weight_g": 14
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Tärna auberginen i 2 cm stora bitar och blanda med 30 g olja och 2 g salt. Rosta på en plåt mitt i ugnen i 25 minuter tills bitarna mjuknat och fått bruna kanter.",
+      "Skiva vitlöken tunt. Fräs i resten av oljan i en stor panna på medelvärme i 1 minut utan att den mörknar. Tillsätt tomater och 2 g salt. Sjud utan lock i 18 minuter tills såsen tjocknar.",
+      "Koka upp 3 liter vatten med resterande salt. Lägg i pastan, rör om och koka enligt paketet, cirka 11 minuter. Häll av när en provbit har lätt tuggmotstånd.",
+      "Blanda pasta och aubergine med såsen och värm i 1 minut. Riv över parmesanen och fördela basilikabladen ovanpå."
+    ],
+    "nutrition": {
+      "kcal": 544.6,
+      "protein_g": 18.6,
+      "fat_g": 18.5,
+      "carbohydrate_g": 71.4,
+      "fiber_g": 8.9,
+      "points": 13.2
+    },
+    "total_points": 52.6
+  },
+  {
+    "slug": "pasta-ostsas-broccoli",
+    "base_slug": "pasta-ostsas-broccoli",
+    "name": "Pasta med ostsås och broccoli",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Broccoli",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Dela broccolin i små buketter och skär den skalade stammen i tunna skivor. Riv osten. Koka upp 3 liter vatten med 3 g av saltet i en stor kastrull.",
+      "Lägg i pastan, rör om och koka enligt förpackningens tid, vanligen 8–12 minuter. Lägg i broccolin när 4 minuter återstår. Häll av när pastan är mjuk med lite tuggmotstånd och broccolin precis mjuknat.",
+      "Smält smöret på medelvärme i en annan kastrull. Vispa ner mjölet och fräs 1 minut. Vispa ner mjölken lite i taget till en slät sås och sjud 4 minuter under omrörning.",
+      "Ta såsen från värmen och rör ner osten tills den smält. Tillsätt resterande salt och peppar. Blanda med pasta och broccoli och servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 620.9,
+      "protein_g": 28.7,
+      "fat_g": 21.1,
+      "carbohydrate_g": 80,
+      "fiber_g": 7.4,
+      "points": 16.6
+    },
+    "total_points": 66.4
+  },
+  {
+    "slug": "pasta-rakor-citron-dill",
+    "base_slug": "pasta-rakor-citron-dill",
+    "name": "Räkpasta med citron och dill",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Låt de kokta räkorna rinna av väl. Hacka dillen. Smält smöret på låg värme i en stor panna och rör ner crème fraiche och mjölk.",
+      "Värm såsen försiktigt tills den börjar sjuda. Rör ner citronjuice, dill, resten av saltet och peppar och sjud 2 minuter.",
+      "Tillsätt räkor och avrunnen pasta och vänd ihop på låg värme 1 minut, bara tills räkorna är varma. Koka inte räkorna länge eftersom de då blir sega. Servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 587.9,
+      "protein_g": 31.9,
+      "fat_g": 23.1,
+      "carbohydrate_g": 61.1,
+      "fiber_g": 3.2,
+      "points": 16.3
+    },
+    "total_points": 65.2
+  },
+  {
+    "slug": "pasta-skinka-artor",
+    "base_slug": "pasta-skinka-artor",
+    "name": "Snabb pasta med skinka och ärtor",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Strimla skinkan och riv osten medan pastan kokar. Smält smöret i en stor kastrull på medelvärme. Vispa ner mjölet och fräs 30 sekunder utan att det bryns.",
+      "Vispa ner mjölken lite i taget tills såsen är slät. Häll i ärtorna och sjud 4 minuter under omrörning tills de är mjuka och såsen har tjocknat.",
+      "Tillsätt skinkan och värm 1 minut. Ta kastrullen från värmen och rör ner osten, resterande salt och pepparn. Vänd ner den avrunna pastan och servera i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 621.7,
+      "protein_g": 38,
+      "fat_g": 18.3,
+      "carbohydrate_g": 72.1,
+      "fiber_g": 6.7,
+      "points": 17.2
+    },
+    "total_points": 68.7
+  },
+  {
+    "slug": "pasta-skinka-senap",
+    "base_slug": "pasta-skinka-senap",
+    "name": "Pasta med skinka och senap",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken och strimla skinkan. Hetta upp oljan i en panna på medelvärme och fräs löken 4 minuter tills den mjuknat.",
+      "Lägg i skinkan, rör ner crème fraiche, mjölk och senap och tillsätt resten av saltet och peppar. Koka upp försiktigt och sjud på låg värme 4 minuter under omrörning tills skinkan är genomvarm.",
+      "Blanda ner den avrunna pastan i såsen och låt allt bli varmt tillsammans 1 minut. Fördela i fyra djupa tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 649.8,
+      "protein_g": 31.7,
+      "fat_g": 28,
+      "carbohydrate_g": 65.7,
+      "fiber_g": 3.8,
+      "points": 18.9
+    },
+    "total_points": 75.6
+  },
+  {
+    "slug": "pasta-tomat-gradde",
+    "base_slug": "pasta-tomat-gradde",
+    "name": "Pasta med krämig tomatsås",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finhacka löken. Värm oljan i en stor panna på medelvärme och fräs löken 5 minuter tills den är mjuk och genomskinlig.",
+      "Häll i krossad tomat och tillsätt oregano, 2 g av saltet och peppar. Sjud utan lock 8 minuter under omrörning så att såsen tjocknar. Håll sedan såsen varm på lägsta värme medan pastan blir klar.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Rör ner grädden och sjud 3 minuter på låg värme. Blanda med den avrunna pastan och servera i fyra djupa tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 554.1,
+      "protein_g": 12.6,
+      "fat_g": 24,
+      "carbohydrate_g": 68.8,
+      "fiber_g": 6.3,
+      "points": 14
+    },
+    "total_points": 56.1
+  },
+  {
+    "slug": "pasta-tomat-gradde-lattare",
+    "base_slug": "pasta-tomat-gradde",
+    "name": "Pasta med krämig tomatsås",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finhacka löken. Värm oljan i en stor panna på medelvärme och fräs löken 5 minuter tills den är mjuk och genomskinlig.",
+      "Häll i krossad tomat och tillsätt oregano, 2 g av saltet och peppar. Sjud utan lock 8 minuter under omrörning så att såsen tjocknar. Håll sedan såsen varm på lägsta värme medan pastan blir klar.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Rör ner mini fraichen och sjud 3 minuter på låg värme. Blanda med den avrunna pastan och servera i fyra djupa tallrikar."
+    ],
+    "summary": "Mini fraiche ersätter grädden och mängden olja minskas. Samma mängd pasta och tomat behålls.",
+    "nutrition": {
+      "kcal": 398.1,
+      "protein_g": 13.5,
+      "fat_g": 5.3,
+      "carbohydrate_g": 70.2,
+      "fiber_g": 6.3,
+      "points": 8.9
+    },
+    "total_points": 35.6
+  },
+  {
+    "slug": "pasta-tonfisk-majs",
+    "base_slug": "pasta-tonfisk-majs",
+    "name": "Tonfiskpasta med majs",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Låt tonfisk och majs rinna av i en sil. Värm oljan i en stor panna på medelvärme och fräs löken 4 minuter tills den är mjuk.",
+      "Häll i krossad tomat och tillsätt resten av saltet och peppar. Sjud utan lock 6 minuter under omrörning tills såsen tjocknat något.",
+      "Vänd ner tonfisk och majs och värm på låg värme 2 minuter. Blanda med den avrunna pastan och servera i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 520.3,
+      "protein_g": 36.5,
+      "fat_g": 7.1,
+      "carbohydrate_g": 73,
+      "fiber_g": 7.4,
+      "points": 9.5
+    },
+    "total_points": 37.9
+  },
+  {
+    "slug": "pastagratang-skinka-tomat",
+    "base_slug": "pastagratang-skinka-tomat",
+    "name": "Pastagratäng med skinka och tomat",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp 3 liter vatten med 3 g salt och koka pastan 2 minuter kortare än förpackningens tid. Häll av och lägg i en ugnsform.",
+      "Skala och hacka löken och strimla skinkan. Värm oljan på medelvärme i en panna och fräs löken 4 minuter. Tillsätt skinka och krossad tomat, krydda med resterande salt och peppar och sjud 5 minuter.",
+      "Blanda såsen med pastan. Vispa ihop ägg och mjölk och häll över formen. Strö riven ost ovanpå.",
+      "Grädda mitt i ugnen 25–30 minuter tills fyllningen är fast även i mitten och ytan är gyllene. Låt stå 5 minuter och dela i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 648.8,
+      "protein_g": 42.8,
+      "fat_g": 22.1,
+      "carbohydrate_g": 66.3,
+      "fiber_g": 5.5,
+      "points": 16.8
+    },
+    "total_points": 67
+  },
+  {
+    "slug": "patatas-bravas",
+    "base_slug": "patatas-bravas",
+    "name": "Patatas bravas med chili och vitlöksmajonnäs",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skala potatisen, skär i 2 cm stora kuber och torka torra. Vänd i 25 g olja och 3 g salt på en plåt.",
+      "Sprid ut i ett lager och rosta mitt i ugnen i 30–35 minuter tills insidan är mjuk och ytan krispig. Vänd efter 20 minuter.",
+      "Hacka chilin och hälften av vitlöken fint. Fräs i resterande olja i en kastrull på medelvärme i en minut. Rör ner tomatpuré och fräs en minut till.",
+      "Tillsätt krossad tomat, vinäger och resterande salt. Låt puttra utan lock i 15 minuter tills såsen är tjock. Mixa slät med stavmixer i kastrullen av värmen.",
+      "Pressa resten av vitlöken i majonnäsen och rör om. Fördela tomatsås och vitlöksmajonnäs i stråk över den nyrostade potatisen."
+    ],
+    "nutrition": {
+      "kcal": 396.6,
+      "protein_g": 4.8,
+      "fat_g": 23.6,
+      "carbohydrate_g": 38.6,
+      "fiber_g": 5.6,
+      "points": 11
+    },
+    "total_points": 44
+  },
+  {
+    "slug": "patatas-bravas-lattare",
+    "base_slug": "patatas-bravas",
+    "name": "Patatas bravas med chili och vitlöksmajonnäs",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Skala potatisen, skär i 2 cm stora kuber och torka torra. Vänd i 15 g olja och 3 g salt på en plåt.",
+      "Sprid ut i ett lager och rosta mitt i ugnen i 30–35 minuter tills insidan är mjuk och ytan krispig. Vänd efter 20 minuter.",
+      "Hacka chilin och hälften av vitlöken fint. Fräs i resterande olja i en kastrull på medelvärme i en minut. Rör ner tomatpuré och fräs en minut till.",
+      "Tillsätt krossad tomat, vinäger och resterande salt. Låt puttra utan lock i 15 minuter tills såsen är tjock. Mixa slät med stavmixer i kastrullen av värmen.",
+      "Pressa resten av vitlöken i majonnäsen och rör om. Fördela tomatsås och vitlöksmajonnäs i stråk över den nyrostade potatisen."
+    ],
+    "summary": "Lättmajonnäs smaksätts med vitlök och potatisen rostas med mindre olja.",
+    "nutrition": {
+      "kcal": 305.9,
+      "protein_g": 4.8,
+      "fat_g": 12.8,
+      "carbohydrate_g": 39.8,
+      "fiber_g": 5.6,
+      "points": 8
+    },
+    "total_points": 32.1
+  },
+  {
+    "slug": "pilgrimsmusslor-artor",
+    "base_slug": "pilgrimsmusslor-artor",
+    "name": "Pilgrimsmusslor med ärtpuré och brynt smör",
+    "category": "fisk",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Pilgrimsmussla",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "tolv rensade musslor"
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Tina frysta musslor i kyl i förväg. Lossa den lilla sega sidomuskeln och torka musslorna ordentligt med hushållspapper.",
+      "Koka ärtorna i vatten i 3 minuter tills genomheta. Häll av men spara en kopp kokvatten. Mixa ärtorna med 15 g smör, hälften av citronen och 2 g salt. Späd med lite kokvatten till slät puré. Håll varm under lock.",
+      "Smält resten av smöret på medelvärme i en liten kastrull. Vispa i 3–5 minuter tills skummet sjunker, smöret doftar nötigt och bottensatsen är ljust brun. Häll i en skål direkt.",
+      "Hetta upp oljan i en stor panna. Salta och peppra musslorna med resterande kryddor. Stek 1–2 minuter per sida tills gyllenbruna och fasta med ogenomskinlig kärna, cirka 63 °C.",
+      "Bred ut purén på fyra tallrikar. Lägg på tre musslor var och skeda över brynt smör och resterande citron."
+    ],
+    "nutrition": {
+      "kcal": 267.1,
+      "protein_g": 13.9,
+      "fat_g": 18.6,
+      "carbohydrate_g": 9.3,
+      "fiber_g": 4.4,
+      "points": 7.9
+    },
+    "total_points": 31.6
+  },
+  {
+    "slug": "pilgrimsmusslor-blomkal",
+    "base_slug": "pilgrimsmusslor-blomkal",
+    "name": "Pilgrimsmusslor med blomkålskräm och hasselnötter",
+    "category": "fisk",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Pilgrimsmussla",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "tolv rensade musslor"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "till kokning, en del hälls av"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Dela blomkålen i små buketter och skiva stammen. Lägg i en liten kastrull med mjölk och 2 g salt. Sjud under lock på låg värme i 12–15 minuter tills helt mjuk. Rör ofta så att mjölken inte bränner fast.",
+      "Häll av mjölken i en skål. Mixa blomkålen slät med grädden och lite av mjölken i taget tills krämen är len. Håll varm på svag värme.",
+      "Rosta nötterna i torr panna i 3 minuter på medelvärme. Gnugga bort lösa skal i en handduk och grovhacka nötterna.",
+      "Ta bort eventuell seg sidomuskel från de tinade musslorna. Torka av och salta med resten av saltet. Stek i het olja i 1–2 minuter tills undersidan är gyllene.",
+      "Vänd och tillsätt smör. Ös med det smälta smöret i 1–2 minuter tills kärnan är ogenomskinlig och cirka 63 °C. Lägg på blomkålskrämen och toppa med citron och nötter."
+    ],
+    "nutrition": {
+      "kcal": 355.5,
+      "protein_g": 15.9,
+      "fat_g": 28.3,
+      "carbohydrate_g": 10.8,
+      "fiber_g": 5.2,
+      "points": 9.6
+    },
+    "total_points": 38.5
+  },
+  {
+    "slug": "pilgrimsmusslor-blomkal-lattare",
+    "base_slug": "pilgrimsmusslor-blomkal",
+    "name": "Pilgrimsmusslor med blomkålskräm och hasselnötter",
+    "category": "fisk",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Pilgrimsmussla",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "tolv rensade musslor"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "till kokning, en del hälls av"
+      },
+      {
+        "name": "Matlagningsgrädde fett 15%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Dela blomkålen i små buketter och skiva stammen. Lägg i en liten kastrull med mjölk och 2 g salt. Sjud under lock på låg värme i 12–15 minuter tills helt mjuk. Rör ofta så att mjölken inte bränner fast.",
+      "Häll av mjölken i en skål. Mixa blomkålen slät med grädden och lite av mjölken i taget tills krämen är len. Håll varm på svag värme.",
+      "Rosta nötterna i torr panna i 3 minuter på medelvärme. Gnugga bort lösa skal i en handduk och grovhacka nötterna.",
+      "Ta bort eventuell seg sidomuskel från de tinade musslorna. Torka av och salta med resten av saltet. Stek i het olja i 1–2 minuter tills undersidan är gyllene.",
+      "Vänd och tillsätt smör. Ös med det smälta smöret i 1–2 minuter tills kärnan är ogenomskinlig och cirka 63 °C. Lägg på blomkålskrämen och toppa med citron och nötter."
+    ],
+    "summary": "Blomkålen kokas i lättmjölk och mixas med matlagningsgrädde. Mindre smör och hasselnötter används vid servering.",
+    "nutrition": {
+      "kcal": 247.9,
+      "protein_g": 15.4,
+      "fat_g": 16.4,
+      "carbohydrate_g": 11.1,
+      "fiber_g": 4.4,
+      "points": 6.7
+    },
+    "total_points": 26.8
+  },
+  {
+    "slug": "pimientos-fyllda",
+    "base_slug": "pimientos-fyllda",
+    "name": "Rostad paprika med tonfisk och vita bönor",
+    "category": "fisk",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Paprika röd",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700,
+        "note": "fyra stora"
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C. Dela paprikorna på längden och ta bort frön och vita hinnor. Pensla med 15 g olja.",
+      "Lägg med snittytan uppåt i en form. Rosta mitt i ugnen i 20–25 minuter tills paprikorna mjuknat och kanterna har mörka fläckar.",
+      "Skala och finhacka löken. Blanda med citron, resten av oljan, salt och peppar. Hacka persiljan och rör ner.",
+      "Låt tonfisken rinna av och dela med en gaffel. Vänd försiktigt ihop med bönor och dressing. Skeda fyllningen i de ljumma paprikorna och servera två halvor per person."
+    ],
+    "nutrition": {
+      "kcal": 322.2,
+      "protein_g": 27.3,
+      "fat_g": 10.6,
+      "carbohydrate_g": 25.9,
+      "fiber_g": 10.4,
+      "points": 5.2
+    },
+    "total_points": 20.7
+  },
+  {
+    "slug": "plankstek-vardag-bearnaise",
+    "base_slug": "plankstek-vardag-bearnaise",
+    "name": "Vardagsplankstek med potatismos och bearnaise",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Fyra jämntjocka skivor."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150,
+        "note": "30 g till mos, 120 g till sås."
+      },
+      {
+        "name": "Äggula rå",
+        "amount": 54,
+        "unit": "g",
+        "weight_g": 54,
+        "note": "Tre äggulor."
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "vatten",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Lök gul",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "dragon",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2,
+        "note": "Torkad dragon."
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Använd fyra ugnsfasta portionsformar om du saknar planksteksplankor; vanligt trä får inte användas. Skala potatisen, dela i bitar och koka i vatten med 2 g salt 15–20 minuter tills den är helt mjuk.",
+      "Häll av potatisen och låt ånga av 2 minuter. Pressa eller mosa den fint. Värm mjölken och rör ner med 30 g smör och 1 g salt till ett fast mos. Spritsa eller skeda moset längs formarnas kanter. Halvera tomaterna och lägg dem i formarna.",
+      "Gratinera mos och tomater mitt i ugnen 15–20 minuter, tills mosets toppar är gyllenbruna. Smält samtidigt resterande 120 g smör på låg värme i en liten kastrull. Håll det flytande och ljummet, omkring 50 °C.",
+      "Skala och finhacka löken. Koka lök, vinäger, 40 g vatten, hälften av dragonen och hälften av pepparn utan lock i en liten kastrull 3–5 minuter tills ungefär 30 g vätska återstår. Sila ner vätskan i en värmetålig skål, pressa lätt på löken och kasta det avsilade.",
+      "Rör ner äggulor och resterande 20 g vatten i skålen. Ställ över en kastrull med lätt sjudande vatten utan att skålens botten når vattnet. Vispa hela tiden 3–5 minuter tills blandningen är fluffig och vispen lämnar spår; den får inte koka.",
+      "Lyft bort skålen från värmen. Vispa ner det ljumma smöret först droppvis och sedan i en tunn stråle tills såsen är krämig. Rör ner resten av dragonen och 1 g salt. Blir såsen för tjock, vispa i en tesked ljummet vatten. Håll ljummen bredvid spisen utan direkt värme.",
+      "Torka köttet. Värm oljan i en stekpanna på hög värme, krydda köttet med återstående salt och peppar och stek cirka 2–3 minuter per sida. Mät i mitten: 60 °C ger rosa kärna, stek längre för mer genomstekt kött. Låt vila 5 minuter.",
+      "Lägg köttet i formarna först efter gratineringen. Skeda bearnaisesås bredvid köttet och servera genast. Såsen ska inte följa med in i ugnen."
+    ],
+    "nutrition": {
+      "kcal": 777,
+      "protein_g": 41.5,
+      "fat_g": 46,
+      "carbohydrate_g": 47.1,
+      "fiber_g": 6.3,
+      "points": 24.3
+    },
+    "total_points": 97.1
+  },
+  {
+    "slug": "potatis-ostsoppa",
+    "base_slug": "potatis-ostsoppa",
+    "name": "Potatis- och ostsoppa",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "vatten",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "grönsaksbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Skala potatisen och skär i små tärningar. Smält smöret i en stor kastrull på medelvärme och fräs löken 4 minuter tills den mjuknat.",
+      "Tillsätt potatis, vatten och buljong och koka upp. Sänk värmen och sjud under lock 15–20 minuter tills potatisen lätt går att mosa med en gaffel.",
+      "Ta kastrullen från värmen och mixa försiktigt med stavmixer med mixerhuvudet under ytan. Rör ner mjölken och värm på låg värme tills soppan är het.",
+      "Riv osten. Ta kastrullen från värmen igen och rör ner osten lite i taget tills den smält. Tillsätt salt och peppar och fördela i fyra skålar. Låt inte soppan koka efter att osten tillsatts."
+    ],
+    "nutrition": {
+      "kcal": 425.1,
+      "protein_g": 18.4,
+      "fat_g": 18.5,
+      "carbohydrate_g": 43.3,
+      "fiber_g": 5.2,
+      "points": 12.3
+    },
+    "total_points": 49
+  },
+  {
+    "slug": "potatisomelett-ost",
+    "base_slug": "potatisomelett-ost",
+    "name": "Potatisomelett med ost",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och skär i 5 mm tjocka skivor. Koka i vatten med 2 g salt 7–9 minuter tills de precis mjuknat och häll av. Skala och skiva löken tunt och riv osten.",
+      "Värm oljan i en stor nonstickpanna på medelvärme och stek löken 5 minuter. Lägg i potatisen och vänd försiktigt runt 2 minuter.",
+      "Vispa ihop ägg, mjölk, riven ost, resten av saltet och pepparn. Häll över potatisen och sänk till låg värme. Lägg på lock och tillaga 12–15 minuter tills äggblandningen är helt fast även i mitten. Flytta pannan på plattan ett par gånger så att värmen fördelas jämnt.",
+      "Skölj och skiva tomaterna. Lossa omelettens kanter med en stekspade, dela i fyra tårtbitar direkt i pannan och servera med tomaterna."
+    ],
+    "nutrition": {
+      "kcal": 475.7,
+      "protein_g": 24.9,
+      "fat_g": 24.9,
+      "carbohydrate_g": 36.3,
+      "fiber_g": 5.3,
+      "points": 11.5
+    },
+    "total_points": 46
+  },
+  {
+    "slug": "potatispurjogratang-skinka",
+    "base_slug": "potatispurjogratang-skinka",
+    "name": "Potatis- och purjolöksgratäng med skinka",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1100,
+        "unit": "g",
+        "weight_g": 1100
+      },
+      {
+        "name": "Purjolök",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Skala potatisen och skiva tunt, cirka 3 mm. Dela purjolöken längs med, skölj noga mellan lagren och skiva tunt. Strimla skinkan och riv osten.",
+      "Lägg potatis, purjolök, mjölk, grädde, salt och peppar i en stor kastrull. Koka upp försiktigt och sjud på låg värme 8 minuter under tät omrörning så att mjölken inte bränner fast.",
+      "Varva potatisblandning och skinka i en ugnsform. Häll över all vätska från kastrullen och strö osten ovanpå.",
+      "Grädda mitt i ugnen 35–45 minuter tills potatisen är helt mjuk vid prov med sticka och ytan är gyllene. Täck löst med folie om osten mörknar för fort. Låt vila 10 minuter innan gratängen delas i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 650.3,
+      "protein_g": 35.2,
+      "fat_g": 30.5,
+      "carbohydrate_g": 54.7,
+      "fiber_g": 7.8,
+      "points": 18.4
+    },
+    "total_points": 73.4
+  },
+  {
+    "slug": "potatispurjogratang-skinka-lattare",
+    "base_slug": "potatispurjogratang-skinka",
+    "name": "Potatis- och purjolöksgratäng med skinka",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1100,
+        "unit": "g",
+        "weight_g": 1100
+      },
+      {
+        "name": "Purjolök",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Skala potatisen och skiva tunt, cirka 3 mm. Dela purjolöken längs med, skölj noga mellan lagren och skiva tunt. Strimla skinkan och riv osten.",
+      "Lägg potatis, purjolök, mjölk, mini fraiche, salt och peppar i en stor kastrull. Koka upp försiktigt och sjud på låg värme 8 minuter under tät omrörning så att mjölken inte bränner fast.",
+      "Varva potatisblandning och skinka i en ugnsform. Häll över all vätska från kastrullen och strö osten ovanpå.",
+      "Grädda mitt i ugnen 35–45 minuter tills potatisen är helt mjuk vid prov med sticka och ytan är gyllene. Täck löst med folie om osten mörknar för fort. Låt vila 10 minuter innan gratängen delas i fyra portioner."
+    ],
+    "summary": "Lättmjölk och mini fraiche används i gratängen, tillsammans med mindre ost med lägre fetthalt. Potatis, purjolök och skinka behålls.",
+    "nutrition": {
+      "kcal": 481.2,
+      "protein_g": 34.6,
+      "fat_g": 11.2,
+      "carbohydrate_g": 55.4,
+      "fiber_g": 7.8,
+      "points": 12.4
+    },
+    "total_points": 49.6
+  },
+  {
+    "slug": "pozole-majs",
+    "base_slug": "pozole-majs",
+    "name": "Pozole-inspirerad fläsksoppa med majs",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 95,
+    "ingredients": [
+      {
+        "name": "Gris fläskkarré rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vitkål",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rädisa",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skär karrén i 2 cm stora tärningar. Hacka lök, vitlök och chili. Stöt spiskummin i mortel.",
+      "Bryn köttet i oljan i två omgångar på hög värme i 4 minuter per omgång. Lägg tillbaka allt och fräs med lök, vitlök, chili och spiskummin på medelvärme i 4 minuter.",
+      "Tillsätt tomater, vatten och salt. Koka upp och sjud under lock i 70–85 minuter tills köttet går att dela med gaffel.",
+      "Strimla kålen fint och skiva rädisorna. Häll av majsen och sjud den i soppan i 5 minuter. Rör ner limejuice och toppa med kål och rädisor."
+    ],
+    "nutrition": {
+      "kcal": 441.4,
+      "protein_g": 31.4,
+      "fat_g": 22.7,
+      "carbohydrate_g": 25,
+      "fiber_g": 6.8,
+      "points": 7.4
+    },
+    "total_points": 29.6
+  },
+  {
+    "slug": "prinskorvspytt",
+    "base_slug": "prinskorvspytt",
+    "name": "Prinskorvspytt med ägg",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Korv prinskorv kött 61%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och skär i cirka 1 cm stora tärningar. Lägg i kokande vatten med 2 g salt och sjud 5 minuter. Häll av och låt ånga av 2 minuter. Skala och hacka löken och skär korven i 2 cm långa bitar.",
+      "Hetta upp oljan i en stor panna på medelhög värme. Stek potatisen 10–12 minuter under omrörning tills den är gyllene och mjuk rakt igenom.",
+      "Tillsätt lök och korv och stek 6–8 minuter till tills löken mjuknat och korven fått färg. Krydda med resten av saltet och pepparn.",
+      "Smält smöret i en annan panna på medelvärme. Knäck i fyra ägg och stek 3–4 minuter tills vitan stelnat och gulan har önskad fasthet. Fördela pytten i fyra portioner och lägg ett ägg på varje."
+    ],
+    "nutrition": {
+      "kcal": 720.4,
+      "protein_g": 24,
+      "fat_g": 46.3,
+      "carbohydrate_g": 49.4,
+      "fiber_g": 6.2,
+      "points": 19.6
+    },
+    "total_points": 78.5
+  },
+  {
+    "slug": "puttanesca",
+    "base_slug": "puttanesca",
+    "name": "Spaghetti alla puttanesca med gröna oliver",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 340,
+        "unit": "g",
+        "weight_g": 340,
+        "note": "spaghetti"
+      },
+      {
+        "name": "Sardeller konserv.",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 155,
+        "unit": "g",
+        "weight_g": 155
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      }
+    ],
+    "steps": [
+      "Hacka vitlök, chili och avrunna sardeller fint. Skiva oliverna.",
+      "Värm oljan i en stor panna på medelvärme. Fräs vitlök, chili och sardeller i 2 minuter. Mosa sardellerna med en träsked tills de faller sönder.",
+      "Rör ner tomat och oliver. Sjud utan lock i 15 minuter tills såsen blivit fyllig.",
+      "Koka under tiden upp 3 liter vatten med saltet. Lägg i spaghettin och rör om. Koka enligt förpackningen, vanligen 8–10 minuter, tills den är mjuk med lite motstånd kvar. Häll av.",
+      "Vänd spaghettin i såsen på låg värme i 1 minut. Hacka persiljan och strö över."
+    ],
+    "nutrition": {
+      "kcal": 470.9,
+      "protein_g": 14.2,
+      "fat_g": 14,
+      "carbohydrate_g": 68.4,
+      "fiber_g": 6.6,
+      "points": 12.1
+    },
+    "total_points": 48.2
+  },
+  {
+    "slug": "quesadilla-spenat",
+    "base_slug": "quesadilla-spenat",
+    "name": "Quesadillas med spenat, majs och ost",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "fyra stora bröd"
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Tina spenaten i en vid panna under lock på medelvärme i 5 minuter. Ta av locket och rör om tills vätskan ångat bort.",
+      "Hacka chili och vitlök. Fräs med spenaten och avrunnen majs i halva oljan i 3 minuter. Lägg över i en skål och torka ur pannan.",
+      "Riv osten. Fördela hälften över ena halvan av varje bröd. Lägg på spenatblandningen, strö över resterande ost och vik ihop till halvmånar.",
+      "Pensla utsidan med resterande olja. Stek två åt gången på medelvärme i 2–3 minuter per sida tills bröden är frasiga och osten smält. Skär i trekanter."
+    ],
+    "nutrition": {
+      "kcal": 521.9,
+      "protein_g": 23.1,
+      "fat_g": 22.5,
+      "carbohydrate_g": 54.1,
+      "fiber_g": 4.9,
+      "points": 14.3
+    },
+    "total_points": 57
+  },
+  {
+    "slug": "quesadilla-spenat-lattare",
+    "base_slug": "quesadilla-spenat",
+    "name": "Quesadillas med spenat, majs och ost",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "fyra stora bröd"
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Tina spenaten i en vid panna under lock på medelvärme i 5 minuter. Ta av locket och rör om tills vätskan ångat bort.",
+      "Hacka chili och vitlök. Fräs med spenaten och avrunnen majs i halva oljan i 3 minuter. Lägg över i en skål och torka ur pannan.",
+      "Riv osten. Fördela hälften över ena halvan av varje bröd. Lägg på spenatblandningen, strö över resterande ost och vik ihop till halvmånar.",
+      "Pensla utsidan med resterande olja. Stek två åt gången på medelvärme i 2–3 minuter per sida tills bröden är frasiga och osten smält. Skär i trekanter."
+    ],
+    "summary": "Magrare ost och mindre stekolja ger ett lättare frasigt bröd med samma grönsaksfyllning.",
+    "nutrition": {
+      "kcal": 435.1,
+      "protein_g": 21.4,
+      "fat_g": 13.9,
+      "carbohydrate_g": 53.2,
+      "fiber_g": 4.9,
+      "points": 10.8
+    },
+    "total_points": 43
+  },
+  {
+    "slug": "quinoa-frukost",
+    "base_slug": "quinoa-frukost",
+    "name": "Quinoagröt med blåbär och hasselnötter",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Mjölmålla quinoa okokt",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vatten",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Banan",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Blåbär",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skölj quinoan noggrant i en finmaskig sil. Koka upp med vatten och salt och sjud på svag värme under lock i 12 minuter.",
+      "Häll i mjölken och sjud utan lock i 8–10 minuter tills kornen är mjuka och gröten krämig. Rör längs botten ofta.",
+      "Rosta nötterna i torr panna på medelvärme i 3 minuter tills de doftar. Låt svalna och hacka grovt.",
+      "Skala och skiva bananerna. Fördela gröten i fyra skålar och toppa med banan, blåbär och nötter."
+    ],
+    "nutrition": {
+      "kcal": 455.5,
+      "protein_g": 14.4,
+      "fat_g": 17.8,
+      "carbohydrate_g": 59.1,
+      "fiber_g": 9.8,
+      "points": 11.6
+    },
+    "total_points": 46.2
+  },
+  {
+    "slug": "quinoa-mango",
+    "base_slug": "quinoa-mango",
+    "name": "Quinoaskål med mango och edamame",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Mjölmålla quinoa okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Sojabönor färska förvällda u. skal",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mango",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Pumpafrö",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skölj quinoan i en finmaskig sil. Koka upp med 480 g vatten och sjud under lock på svag värme i 15 minuter tills kornen är mjuka och de vita groddarna syns. Låt vila under lock i 5 minuter.",
+      "Koka de skalade sojabönorna enligt förpackningen, vanligen 3–5 minuter i kokande vatten tills genomheta. Häll av och kyl i kallt vatten.",
+      "Skala mangon och skär loss fruktköttet från kärnan. Tärna mango, gurka och urgröpt avokado. Vispa ihop lime, soja och olja.",
+      "Rosta pumpafröna i torr panna på medelvärme i 2–3 minuter tills de börjar knäppa. Häll upp på ett fat.",
+      "Fördela quinoa i skålar och lägg bönor, mango, avokado och gurka i grupper ovanpå. Skeda över dressingen och avsluta med fröna."
+    ],
+    "nutrition": {
+      "kcal": 602.5,
+      "protein_g": 24.7,
+      "fat_g": 29.7,
+      "carbohydrate_g": 57.2,
+      "fiber_g": 16,
+      "points": 15.2
+    },
+    "total_points": 60.9
+  },
+  {
+    "slug": "rakor-agg-potatissallad",
+    "base_slug": "rakor-agg-potatissallad",
+    "name": "Räksallad med ägg och potatis",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450,
+        "note": "Skalad, kokt vikt."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "Fyra ägg utan skal."
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Lägg de fyra äggen med skal i en kastrull och täck med kallt vatten. Koka upp, sänk värmen och sjud 9 minuter. Spola i kallt vatten tills de är hanterbara, skala och dela i klyftor.",
+      "Skär potatisen i bitar och låt svalna utspridd på ett fat 15 minuter. Skölj sallat och gurka, riv sallaten i bitar och tärna gurkan. Låt räkorna rinna av ordentligt.",
+      "Hacka dillen och blanda med yoghurt, majonnäs, citronjuice, resterande salt och peppar till en dressing.",
+      "Fördela sallat, gurka och potatis på fyra tallrikar. Toppa med räkor och äggklyftor och skeda över dressingen. Servera genast eller förvara kallt tills det är dags att äta."
+    ],
+    "nutrition": {
+      "kcal": 403.4,
+      "protein_g": 32.1,
+      "fat_g": 14,
+      "carbohydrate_g": 35.4,
+      "fiber_g": 4,
+      "points": 9
+    },
+    "total_points": 35.8
+  },
+  {
+    "slug": "rakpaj-dill",
+    "base_slug": "rakpaj-dill",
+    "name": "Räkpaj med dill",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 55,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Purjolök",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      }
+    ],
+    "steps": [
+      "Skär det kalla smöret i tärningar och nyp ihop med mjölet och 1 g salt till smulor. Tillsätt 50 g kallt vatten och arbeta snabbt ihop till en deg. Tryck ut i botten och upp på kanterna i en pajform, cirka 26 cm i diameter, och kyl 30 minuter.",
+      "Sätt ugnen på 200 °C över- och undervärme. Nagga botten med en gaffel och förgrädda mitt i ugnen 10 minuter tills ytan ser torr ut.",
+      "Låt de kokta räkorna rinna av väl. Dela purjolöken på längden, skölj noga och skiva tunt. Lägg purjolöken i kokande vatten 2 minuter, häll av och pressa bort vätskan i en sil. Riv osten. Hacka dillen och blanda med räkor och purjolök.",
+      "Vispa ihop ägg, mjölk, resterande salt och peppar i en skål. Fördela fyllningen i pajskalet, häll över äggblandningen och strö över den rivna osten.",
+      "Grädda mitt i ugnen 30–35 minuter tills fyllningen är fast även i mitten och ytan är gyllene. Vila 10 minuter och skär i fyra bitar."
+    ],
+    "nutrition": {
+      "kcal": 666.9,
+      "protein_g": 38.8,
+      "fat_g": 35.2,
+      "carbohydrate_g": 46.9,
+      "fiber_g": 4,
+      "points": 18.4
+    },
+    "total_points": 73.7
+  },
+  {
+    "slug": "rakpasta-sallad-dill",
+    "base_slug": "rakpasta-sallad-dill",
+    "name": "Räkpastasallad med dill",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skölj pastan kort i kallt vatten och låt rinna av väl. Koka ärtorna i vatten 2–3 minuter, häll av och kyl med kallt vatten. Låt de kokta räkorna rinna av.",
+      "Skölj och tärna gurkan. Hacka dillen och rör ihop med yoghurt, majonnäs, citronjuice, resterande salt och peppar i en stor skål.",
+      "Vänd ner pasta, räkor, ärtor och gurka i dressingen. Fördela i fyra portioner och servera kall."
+    ],
+    "nutrition": {
+      "kcal": 476.5,
+      "protein_g": 34.1,
+      "fat_g": 9,
+      "carbohydrate_g": 61.7,
+      "fiber_g": 5.9,
+      "points": 11.2
+    },
+    "total_points": 44.8
+  },
+  {
+    "slug": "rakwrap-curry",
+    "base_slug": "rakwrap-curry",
+    "name": "Räkwrap med curry",
+    "category": "vardag",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 2,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "curry",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt de kokta räkorna rinna av ordentligt i en sil. Skölj och strimla sallaten och skär gurkan i tunna stavar.",
+      "Rör ihop yoghurt, majonnäs, curry, citronjuice, salt och peppar i en skål. Vänd ner räkorna i såsen.",
+      "Värm de fyra tunnbröden ett i taget i en torr panna på medelvärme cirka 15 sekunder per sida så att de blir böjliga.",
+      "Lägg sallat och gurka mitt på varje bröd och fördela räkröran ovanpå. Vik in nederkanten och rulla ihop från sidan. Servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 365.3,
+      "protein_g": 27.2,
+      "fat_g": 11.2,
+      "carbohydrate_g": 38,
+      "fiber_g": 2.6,
+      "points": 9.1
+    },
+    "total_points": 36.3
+  },
+  {
+    "slug": "ratatouille-bonor",
+    "base_slug": "ratatouille-bonor",
+    "name": "Ratatouille med vita bönor och basilika",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Squash",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär aubergine och zucchini i 2 cm stora bitar. Kärna ur och tärna paprikan. Skala och hacka lök och vitlök.",
+      "Bryn auberginen i halva oljan i en vid gryta på medelhög värme i 6–8 minuter. Lyft upp när den fått färg.",
+      "Fräs lök och paprika i resten av oljan på medelvärme i 5 minuter. Lägg i zucchini och vitlök och stek i 3 minuter till.",
+      "Lägg tillbaka auberginen och tillsätt tomater, salt och peppar. Låt puttra utan lock i 15 minuter tills grönsakerna är mjuka men håller formen.",
+      "Vänd ner bönorna, sjud i 4 minuter tills de är varma och riv över basilikabladen."
+    ],
+    "nutrition": {
+      "kcal": 345.2,
+      "protein_g": 14.9,
+      "fat_g": 11.6,
+      "carbohydrate_g": 37.5,
+      "fiber_g": 17.8,
+      "points": 5.5
+    },
+    "total_points": 21.9
+  },
+  {
+    "slug": "ricotta-tomater",
+    "base_slug": "ricotta-tomater",
+    "name": "Vispad ricotta med rostade tomater",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ricotta",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Tomat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "körsbärstomater"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 220 °C. Lägg tomaterna i en liten ugnsform med skivad vitlök, 20 g olja och 2 g salt.",
+      "Rosta mitt i ugnen i 18–20 minuter tills skalen spricker och det bildas en sky i formen. Låt svalna något.",
+      "Mixa ricotta, citronsaft, resterande olja och salt med stavmixer i 1 minut till en luftig kräm. Bred ut på fyra små tallrikar med baksidan av en sked.",
+      "Skiva brödet och rosta i torr panna på medelvärme i 2 minuter per sida tills gyllene. Fördela tomater och sky över krämen, peppra och riv över basilika. Servera med brödet."
+    ],
+    "nutrition": {
+      "kcal": 400,
+      "protein_g": 16.7,
+      "fat_g": 21.7,
+      "carbohydrate_g": 34.3,
+      "fiber_g": 4.4,
+      "points": 14.7
+    },
+    "total_points": 58.7
+  },
+  {
+    "slug": "risgrynsmellanmal-hallon",
+    "base_slug": "risgrynsmellanmal-hallon",
+    "name": "Risgrynsmellanmål med hallon",
+    "category": "mellanmal",
+    "meal_type": "snack",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Ris grötris rundkornigt okokt",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Socker",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Hallon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg ris, vatten och salt i en kastrull och koka upp. Sänk värmen, lägg på lock och sjud 10 minuter tills det mesta av vattnet sugits upp.",
+      "Häll i mjölken, rör om och värm försiktigt till sjudning. Låt sjuda på lägsta värme under lock 30–35 minuter och rör om var femte minut så att gröten inte bränner fast. Risgrynen ska vara helt mjuka.",
+      "Rör ner socker och vaniljsocker. Bred ut gröten i en grund skål, ställ skålen i kallt vattenbad och rör då och då cirka 20 minuter tills gröten är sval. Rör ner yoghurten.",
+      "Använd färska hallon eller koka frysta hallon 1 minut och låt kallna. Fördela risblandningen i fyra skålar och toppa med hallon. Förvara i kyl om den inte serveras direkt."
+    ],
+    "nutrition": {
+      "kcal": 263.8,
+      "protein_g": 9,
+      "fat_g": 6.1,
+      "carbohydrate_g": 43.6,
+      "fiber_g": 4.3,
+      "points": 7.6
+    },
+    "total_points": 30.5
+  },
+  {
+    "slug": "rislada-skinka-artor",
+    "base_slug": "rislada-skinka-artor",
+    "name": "Rislåda med skinka och ärtor",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Strimla skinkan och riv osten. Blanda det kokta riset med skinka och frysta ärtor i en ugnsform.",
+      "Vispa ihop ägg, mjölk, resterande salt och peppar i en skål och häll jämnt över risblandningen. Strö osten ovanpå.",
+      "Grädda mitt i ugnen 25–30 minuter tills äggblandningen stelnat även i mitten, ärtorna är genomvarma och ytan är gyllene. Låt vila 5 minuter och fördela i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 638,
+      "protein_g": 44.5,
+      "fat_g": 20.1,
+      "carbohydrate_g": 66.8,
+      "fiber_g": 4.2,
+      "points": 17.4
+    },
+    "total_points": 69.5
+  },
+  {
+    "slug": "rodbetscarpaccio",
+    "base_slug": "rodbetscarpaccio",
+    "name": "Rödbetscarpaccio med fetaost och valnötter",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 4,
+    "ingredients": [
+      {
+        "name": "Rödbeta kokt u. salt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500,
+        "note": "valfria färdigkokta rödbetor"
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Valnötter",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Honung",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Rosta nötterna i torr panna på medelvärme i 3–4 minuter. Skaka pannan ofta och ta av när nötterna doftar. Låt svalna och grovhacka.",
+      "Torka av de kalla skalade rödbetorna. Skär dem i millimetertunna skivor med en vass kniv.",
+      "Lägg skivorna omlott i cirklar på fyra tallrikar. Rör ut honungen i citronsaften och vispa ner oljan.",
+      "Ringla dressingen över betorna. Smula över osten, lägg på rucola och avsluta med nötter och svartpeppar."
+    ],
+    "nutrition": {
+      "kcal": 312,
+      "protein_g": 9.3,
+      "fat_g": 22.8,
+      "carbohydrate_g": 17.4,
+      "fiber_g": 4.5,
+      "points": 7.7
+    },
+    "total_points": 30.9
+  },
+  {
+    "slug": "rodspatta-citron-potatis",
+    "base_slug": "rodspatta-citron-potatis",
+    "name": "Rödspätta med citronsmör och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Rödspätta rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Känn över fiskfiléerna och ta bort eventuella ben med en ren pincett. Torka fisken med hushållspapper och krydda med 2 g salt och pepparn.",
+      "Hetta upp oljan och 20 g smör i en stor panna på medelhög värme. Stek filéerna i två omgångar cirka 2 minuter per sida tills de är lätt gyllene och har 56 °C i tjockaste delen. Vänd varsamt med en bred stekspade.",
+      "Koka ärtorna i vatten 2–3 minuter, häll av och krydda med resterande salt. Smält resten av smöret på låg värme i en liten kastrull och rör ner citronjuicen.",
+      "Servera rödspättan med potatis och ärtor. Skeda det varma citronsmöret över fisken precis före servering."
+    ],
+    "nutrition": {
+      "kcal": 431.3,
+      "protein_g": 28,
+      "fat_g": 13.7,
+      "carbohydrate_g": 44.1,
+      "fiber_g": 8,
+      "points": 10.7
+    },
+    "total_points": 42.9
+  },
+  {
+    "slug": "rodspatta-rakfyllning",
+    "base_slug": "rodspatta-rakfyllning",
+    "name": "Rödspätta med räkfyllning och ris",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Rödspätta rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Låt de kokta räkorna rinna av och hacka dem grovt. Hacka dillen. Blanda räkor, hälften av crème fraichen, hälften av dillen, 10 g citronjuice och 1 g salt i en skål.",
+      "Kontrollera att fiskfiléerna är benfria. Lägg dem med skinnsidan uppåt på en skärbräda, fördela räkfyllningen vid den breda änden och rulla ihop mot spetsen. Lägg tätt med skarven neråt i en ugnsform så att de håller formen.",
+      "Vispa ihop resten av crème fraichen med mjölken, resterande citronjuice, dill, salt och peppar. Häll runt rullarna och baka mitt i ugnen 20–25 minuter tills mitten av fiskrullarna har 56 °C och fisken lätt delar sig. Servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 576.2,
+      "protein_g": 40.1,
+      "fat_g": 20.2,
+      "carbohydrate_g": 57.5,
+      "fiber_g": 0.4,
+      "points": 15.4
+    },
+    "total_points": 61.5
+  },
+  {
+    "slug": "ropa-vieja",
+    "base_slug": "ropa-vieja",
+    "name": "Ropa vieja med långkokt högrev",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 160,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vatten",
+        "amount": 850,
+        "unit": "g",
+        "weight_g": 850
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Dela köttet i fyra stora bitar. Bryn runt om i oljan i en het gryta i 6 minuter. Skala och skiva lök och vitlök och stöt spiskummin i mortel.",
+      "Fräs lök, vitlök och spiskummin med köttet på medelvärme i 4 minuter. Tillsätt tomater, salt och 400 g vatten.",
+      "Koka upp och sjud under lock i 2–2,5 timmar tills köttet lätt kan dras isär med gafflar. Vänd då och då och späd med vatten om grytan kokar torr.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Lyft upp köttet och dra isär längs fibrerna med två gafflar. Kärna ur och strimla paprikan. Sjud den i såsen utan lock i 10 minuter tills mjuk.",
+      "Vänd tillbaka köttet i såsen och värm i 3 minuter. Servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 606.7,
+      "protein_g": 44.4,
+      "fat_g": 19.7,
+      "carbohydrate_g": 60.7,
+      "fiber_g": 5,
+      "points": 14.8
+    },
+    "total_points": 59.3
+  },
+  {
+    "slug": "rostbiff-kramig-potatissallad",
+    "base_slug": "rostbiff-kramig-potatissallad",
+    "name": "Rostbiff med krämig potatissallad",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 40,
+    "cook_time_min": 90,
+    "ingredients": [
+      {
+        "name": "Nöt rostbiff rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Gurka inlagd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 125 °C över- och undervärme. Torka rostbiffen och gnid in den med 2 g salt och hälften av pepparn. Bryn runt om i oljan i het stekpanna, cirka 5 minuter totalt.",
+      "Lägg köttet i en ugnsform och stick en termometer i den tjockaste delen. Stek mitt i ugnen cirka 60–90 minuter till 60 °C i mitten för rosa kött, eller längre för mer genomstekt. Låt vila 20 minuter innan det skivas.",
+      "Koka potatisen medan köttet är i ugnen. Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Låt potatisen svalna utspridd på ett fat cirka 20 minuter. Skär i bitar. Skala och finhacka rödlöken och tärna den inlagda gurkan.",
+      "Rör ihop crème fraiche, majonnäs, senap, resterande salt och peppar. Vänd varsamt ner potatis, lök och gurka. Skär köttet tunt tvärs över fibrerna och servera med potatissalladen."
+    ],
+    "nutrition": {
+      "kcal": 653.7,
+      "protein_g": 50.8,
+      "fat_g": 28.8,
+      "carbohydrate_g": 44.2,
+      "fiber_g": 5.5,
+      "points": 19.9
+    },
+    "total_points": 79.6
+  },
+  {
+    "slug": "rostbiff-varm-smorgas",
+    "base_slug": "rostbiff-varm-smorgas",
+    "name": "Varm rostbiffsmörgås med lök",
+    "category": "vardag",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt rostbiff tillagad ugnsrostad u. salt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Lök gul",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Använd färdiglagad rostbiff och skär i tunna skivor. Skala löken och skiva tunt. Riv osten och skiva tomaterna.",
+      "Smält smöret i en panna på medelvärme och stek löken 12–15 minuter under omrörning tills den är mjuk och gyllene. Tillsätt salt och peppar.",
+      "Lägg åtta skivor rågbröd på en bakpappersklädd plåt och bred senap på dem. Fördela rostbiff och lök ovanpå och strö över osten.",
+      "Gratinera mitt i ugnen 6–8 minuter tills osten har smält och fått färg och köttet är varmt. Servera två mackor per person med skivad tomat."
+    ],
+    "nutrition": {
+      "kcal": 531.1,
+      "protein_g": 46,
+      "fat_g": 18.6,
+      "carbohydrate_g": 41.8,
+      "fiber_g": 7.5,
+      "points": 12
+    },
+    "total_points": 48
+  },
+  {
+    "slug": "ryggbiff-loksky-potatis",
+    "base_slug": "ryggbiff-loksky-potatis",
+    "name": "Ryggbiff med löksky och kokt potatis",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala löken och skär i tunna skivor. Smält 15 g smör i en panna på medelvärme och stek löken 12–15 minuter under omrörning tills den är mjuk och gyllene.",
+      "Pudra mjölet över löken och rör om. Häll i vattnet lite i taget, tillsätt buljong och soja och sjud 5 minuter tills skyn tjocknat lätt. Håll varm på låg värme.",
+      "Torka fyra skivor ryggbiff och krydda med resterande salt och peppar. Hetta upp oljan och resten av smöret i en annan stekpanna.",
+      "Stek biffarna på hög värme cirka 2–3 minuter per sida, till 60 °C i mitten för rosa kärna, eller längre för mer genomstekt. Låt vila 5 minuter och servera med potatis och löksky."
+    ],
+    "nutrition": {
+      "kcal": 491.8,
+      "protein_g": 38.3,
+      "fat_g": 14,
+      "carbohydrate_g": 48.5,
+      "fiber_g": 6.8,
+      "points": 13.9
+    },
+    "total_points": 55.6
+  },
+  {
+    "slug": "ryggbiff-pepparsas",
+    "base_slug": "ryggbiff-pepparsas",
+    "name": "Ryggbiff med pepparsås och potatis",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Lök gul",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala och finhacka löken. Smält hälften av smöret i en liten kastrull på medelvärme och fräs löken 4 minuter. Krossa svartpepparn grovt i en mortel och låt fräsa med 30 sekunder.",
+      "Tillsätt vatten, grädde, buljong och soja. Sjud utan lock på låg värme 8–10 minuter under omrörning tills såsen är krämig.",
+      "Torka fyra skivor ryggbiff och krydda med resterande salt. Hetta upp olja och resten av smöret i en stekpanna på hög värme. Stek cirka 2–3 minuter per sida till 60 °C i mitten för rosa kärna, eller längre för mer genomstekt.",
+      "Låt biffarna vila 5 minuter och servera med potatis och den varma pepparsåsen."
+    ],
+    "nutrition": {
+      "kcal": 654.4,
+      "protein_g": 41.2,
+      "fat_g": 33.3,
+      "carbohydrate_g": 44.2,
+      "fiber_g": 5.6,
+      "points": 19.8
+    },
+    "total_points": 79.3
+  },
+  {
+    "slug": "saganaki-feta",
+    "base_slug": "saganaki-feta",
+    "name": "Panerad fetaost med honung och sesam",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 8,
+    "ingredients": [
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "fyra tjocka skivor"
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Honung",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Torka av fetaosten försiktigt med hushållspapper. Häll mjöl och ströbröd på var sitt fat och vispa upp ägget i en djup tallrik.",
+      "Vänd ostskivorna i mjöl, sedan ägg och sist ströbröd. Tryck försiktigt så att även kanterna täcks.",
+      "Rosta sesamfröna i en torr panna på medelvärme i 2 minuter tills de fått lite färg. Häll över i en kopp.",
+      "Värm oljan i pannan på medelhög värme. Stek osten i 2–3 minuter per sida tills gyllenbrun och varm i mitten. Vänd med en bred stekspade.",
+      "Lägg direkt på tallrikar, ringla över honung och strö över sesamfröna."
+    ],
+    "nutrition": {
+      "kcal": 516.3,
+      "protein_g": 21.7,
+      "fat_g": 36.6,
+      "carbohydrate_g": 24.5,
+      "fiber_g": 2.2,
+      "points": 15.7
+    },
+    "total_points": 62.9
+  },
+  {
+    "slug": "salladsbatar-rakor",
+    "base_slug": "salladsbatar-rakor",
+    "name": "Salladsbåtar med räkor och jordnötsdipp",
+    "category": "fisk",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Isbergssallat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450,
+        "note": "skalade"
+      },
+      {
+        "name": "Avokado",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Morot",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mynta",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vatten",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      }
+    ],
+    "steps": [
+      "Lossa sexton hela skålformade sallatsblad. Skölj och låt dem torka upp och ner på en ren kökshandduk.",
+      "Vispa ihop jordnötssmör, soja och halva limejuicen. Rör ner ljummet vatten lite i taget tills dippen är slät och lätt att skeda.",
+      "Skala och strimla morötterna. Dela avokadon, ta bort kärnan och tärna fruktköttet. Vänd med återstående limejuice.",
+      "Fördela morot, avokado och avrunna räkor i sallatsbladen. Toppa med myntablad och servera med dippen i små skålar."
+    ],
+    "nutrition": {
+      "kcal": 402.6,
+      "protein_g": 28.6,
+      "fat_g": 24.9,
+      "carbohydrate_g": 19.3,
+      "fiber_g": 8.6,
+      "points": 9.4
+    },
+    "total_points": 37.7
+  },
+  {
+    "slug": "saltimbocca-kalv",
+    "base_slug": "saltimbocca-kalv",
+    "name": "Saltimbocca på kalv med gröna bönor",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Kalv innanlår rå",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520,
+        "note": "åtta tunna skivor"
+      },
+      {
+        "name": "Gris skinka lufttorkad italiensk",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "åtta skivor"
+      },
+      {
+        "name": "Salvia",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6,
+        "note": "färska blad"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Haricots verts",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg kalvskivorna mellan två bakplåtspapper och banka försiktigt med en kastrullbotten till cirka 5 mm tjocklek. Peppra och fäst en skinkskiva och ett salviablad på varje med tandpetare.",
+      "Ansa bönorna och koka i rikligt med vatten i 8–10 minuter tills mjuka men fortfarande gröna. Häll av.",
+      "Hetta upp 20 g smör i en panna på medelhög värme. Stek köttet i två omgångar med skinkan nedåt i 2 minuter. Vänd och stek cirka 2 minuter till tills köttet är genomstekt. Lägg på ett fat.",
+      "Häll vinet i pannan och skrapa loss de brynta resterna. Koka i 3–4 minuter tills hälften återstår. Dra från värmen och vispa ner resten av smöret i små bitar.",
+      "Ta bort tandpetarna. Lägg upp två skivor per person med bönor och skeda över vinsmörskyn."
+    ],
+    "nutrition": {
+      "kcal": 327.4,
+      "protein_g": 38,
+      "fat_g": 14.4,
+      "carbohydrate_g": 3.4,
+      "fiber_g": 4.3,
+      "points": 10.7
+    },
+    "total_points": 42.7
+  },
+  {
+    "slug": "scones-naturella",
+    "base_slug": "scones-naturella",
+    "name": "Naturella scones",
+    "category": "bakat",
+    "meal_type": "breakfast",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 8,
+    "yield_unit": "bitar",
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "bakpulver",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme och lägg bakplåtspapper på en plåt. Blanda mjöl, bakpulver och salt i en bunke.",
+      "Skär det kylskåpskalla smöret i små tärningar och nyp ihop med mjölblandningen till fina smulor. Häll i mjölken och rör snabbt ihop med en slev till en kladdig deg. Sluta röra så snart inget torrt mjöl syns.",
+      "Dela degen i två delar och lägg på plåten. Platta med mjölade händer till två runda kakor cirka 2 cm tjocka. Skär ett kryss genom nästan hela varje kaka så att åtta bitar markeras, och nagga lätt med en gaffel.",
+      "Grädda mitt i ugnen 12–15 minuter tills ytan är gyllene och kakornas undersidor känns fasta. Låt svalna på galler 10 minuter och bryt i åtta bitar. Serveras som de är; eventuella pålägg ingår inte i beräkningen."
+    ],
+    "nutrition": {
+      "kcal": 204.5,
+      "protein_g": 4.1,
+      "fat_g": 7.9,
+      "carbohydrate_g": 28.3,
+      "fiber_g": 1.4,
+      "points": 6.2
+    },
+    "total_points": 49.3
+  },
+  {
+    "slug": "sej-osttacke",
+    "base_slug": "sej-osttacke",
+    "name": "Sej med osttäcke och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Kontrollera att fisken är benfri och dela i fyra bitar. Lägg i en ugnsform och krydda med 2 g salt och pepparn.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Riv osten. Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut och vispa ner mjölken lite i taget. Sjud 4 minuter under omrörning till en slät sås.",
+      "Ta såsen från värmen och rör ner hälften av osten och resten av saltet. Häll över fisken och strö återstående ost ovanpå. Gratinera mitt i ugnen 15–20 minuter tills osten är gyllene och fisken har 56 °C i mitten och lätt delar sig i skivor."
+    ],
+    "nutrition": {
+      "kcal": 568,
+      "protein_g": 47.3,
+      "fat_g": 17.7,
+      "carbohydrate_g": 51,
+      "fiber_g": 5.5,
+      "points": 13.8
+    },
+    "total_points": 55.3
+  },
+  {
+    "slug": "sej-osttacke-lattare",
+    "base_slug": "sej-osttacke",
+    "name": "Sej med osttäcke och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Kontrollera att fisken är benfri och dela i fyra bitar. Lägg i en ugnsform och krydda med 2 g salt och pepparn.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Riv osten. Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut och vispa ner mjölken lite i taget. Sjud 4 minuter under omrörning till en slät sås.",
+      "Ta såsen från värmen och rör ner hälften av osten och resten av saltet. Häll över fisken och strö återstående ost ovanpå. Gratinera mitt i ugnen 15–20 minuter tills osten är gyllene och fisken har 56 °C i mitten och lätt delar sig i skivor."
+    ],
+    "summary": "Lättmjölk, mindre smör och en mindre mängd ost med lägre fetthalt ger ett lättare osttäcke. Samma mängd fisk och potatis behålls.",
+    "nutrition": {
+      "kcal": 470.7,
+      "protein_g": 44.8,
+      "fat_g": 8,
+      "carbohydrate_g": 50.6,
+      "fiber_g": 5.5,
+      "points": 10.1
+    },
+    "total_points": 40.4
+  },
+  {
+    "slug": "sej-senapsgraddsas-ris",
+    "base_slug": "sej-senapsgraddsas-ris",
+    "name": "Sej i senapsgräddsås med ris",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750,
+        "note": "600 g till ris, 150 g till sås."
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Smält smöret i en vid gryta på medelvärme och fräs löken 4 minuter utan att den får färg. Rör ner mjölet och fräs 30 sekunder.",
+      "Vispa ner resterande 150 g vatten lite i taget, följt av grädde och senap. Tillsätt 3 g salt och pepparn och sjud såsen 3 minuter under omrörning tills den tjocknat lätt.",
+      "Kontrollera att fisken är benfri och skär i fyra till åtta stora bitar. Lägg i såsen och ös lite sås över. Sänk värmen, lägg på lock och sjud försiktigt 6–10 minuter tills fisken har 56 °C i mitten och köttet delar sig i skivor.",
+      "Rör försiktigt ner citronjuicen och resterande salt utan att mosa fisken. Fördela ris och fisk med sås på fyra tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 639.5,
+      "protein_g": 39.6,
+      "fat_g": 25.4,
+      "carbohydrate_g": 62,
+      "fiber_g": 1,
+      "points": 15.9
+    },
+    "total_points": 63.5
+  },
+  {
+    "slug": "sej-senapsgraddsas-ris-lattare",
+    "base_slug": "sej-senapsgraddsas-ris",
+    "name": "Sej i senapsgräddsås med ris",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750,
+        "note": "600 g till ris, 150 g till sås."
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Smält smöret i en vid gryta på medelvärme och fräs löken 4 minuter utan att den får färg. Rör ner mjölet och fräs 30 sekunder.",
+      "Vispa ner resterande 150 g vatten lite i taget, följt av mini fraiche och senap. Tillsätt 3 g salt och pepparn och sjud såsen 3 minuter under omrörning tills den tjocknat lätt.",
+      "Kontrollera att fisken är benfri och skär i fyra till åtta stora bitar. Lägg i såsen och ös lite sås över. Sänk värmen, lägg på lock och sjud försiktigt 6–10 minuter tills fisken har 56 °C i mitten och köttet delar sig i skivor.",
+      "Rör försiktigt ner citronjuicen och resterande salt utan att mosa fisken. Fördela ris och fisk med sås på fyra tallrikar."
+    ],
+    "summary": "Mini fraiche ersätter grädden och mängden smör minskas. Samma mängd fisk och ris ger fortfarande fyra portioner.",
+    "nutrition": {
+      "kcal": 484.9,
+      "protein_g": 40.4,
+      "fat_g": 7,
+      "carbohydrate_g": 63.3,
+      "fiber_g": 1,
+      "points": 10.8
+    },
+    "total_points": 43.1
+  },
+  {
+    "slug": "sej-tomat-purjogryta",
+    "base_slug": "sej-tomat-purjogryta",
+    "name": "Sejgryta med tomat och purjolök",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Purjolök",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Dela purjolöken längs med och skölj noga mellan lagren så att eventuell jord försvinner. Skiva tunt och skala och finhacka vitlöken. Värm oljan i en vid gryta på medelvärme och fräs purjolök och vitlök 5 minuter.",
+      "Häll i krossad tomat och vatten och tillsätt resten av saltet och peppar. Koka upp och sjud utan lock 10 minuter under omrörning.",
+      "Kontrollera att sejen är benfri och skär i stora bitar. Lägg i tomatsåsen, sänk värmen och sjud under lock 7–10 minuter tills fisken har 56 °C i mitten och lätt delar sig i skivor. Servera med potatisen."
+    ],
+    "nutrition": {
+      "kcal": 445.2,
+      "protein_g": 38.2,
+      "fat_g": 6.6,
+      "carbohydrate_g": 52.3,
+      "fiber_g": 9.7,
+      "points": 7.5
+    },
+    "total_points": 29.8
+  },
+  {
+    "slug": "sesamnudlar",
+    "base_slug": "sesamnudlar",
+    "name": "Kalla sesamnudlar med jordnötter och gurka",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Nudlar äggnudlar okokta",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Honung",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Vatten",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Gurka",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Rosta sesamfröna i en torr panna på medelvärme i 2 minuter tills de doftar. Stöt hälften i mortel.",
+      "Rör ihop jordnötssmör, stötta frön, soja, lime, honung och pressad vitlök. Vispa i det ljumma vattnet lite i taget till en krämig sås.",
+      "Koka upp rikligt med vatten. Koka nudlarna enligt förpackningen, vanligen 3–5 minuter, tills de är mjuka med lite spänst. Häll av och skölj i kallt vatten. Låt rinna av.",
+      "Skär gurkan i tunna stavar och grovhacka jordnötterna. Vänd nudlarna i såsen och toppa med gurka, jordnötter och resten av sesamfröna."
+    ],
+    "nutrition": {
+      "kcal": 627.1,
+      "protein_g": 23.1,
+      "fat_g": 27.9,
+      "carbohydrate_g": 68.5,
+      "fiber_g": 7.2,
+      "points": 17.2
+    },
+    "total_points": 68.9
+  },
+  {
+    "slug": "shawarma-kyckling",
+    "base_slug": "shawarma-kyckling",
+    "name": "Kycklingshawarma med vitlöksyoghurt",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Vitlök",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      }
+    ],
+    "steps": [
+      "Stöt spiskummin i mortel. Blanda med kanel, gurkmeja, olja, halva citronsaften, halva mängden pressad vitlök och 4 g salt.",
+      "Skär kycklingen i centimeterbreda strimlor. Blanda med kryddoljan och låt dra i kyl i 25 minuter.",
+      "Rör ihop yoghurt med resten av vitlöken, citronen och saltet. Skiva tomater och skalad rödlök tunt.",
+      "Hetta upp en vid panna. Stek kycklingen i två omgångar på medelhög värme i 6–7 minuter per omgång tills den har brynta kanter och når 72 °C i mitten.",
+      "Värm bröden 15 sekunder per sida i torr panna. Fördela yoghurt, tomat, rödlök och kyckling på bröden och vik ihop."
+    ],
+    "nutrition": {
+      "kcal": 541.8,
+      "protein_g": 47.1,
+      "fat_g": 17.3,
+      "carbohydrate_g": 48.3,
+      "fiber_g": 4.8,
+      "points": 14.5
+    },
+    "total_points": 58
+  },
+  {
+    "slug": "sill-graddfil-knackebrod",
+    "base_slug": "sill-graddfil-knackebrod",
+    "name": "Sill med gräddfil, potatis och knäckebröd",
+    "category": "husman",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Sill inlagd u. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Gräddfil fett 12%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "gräslök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Hårt bröd fullkorn råg fibrer ca 16% typ sport",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Låt sillen rinna av i en sil. Vik ut stora bitar och skär dem i munsbitar. Lägg på ett serveringsfat.",
+      "Skala och skiva rödlöken tunt. Skölj och finhacka gräslöken och rör ner hälften i gräddfilen.",
+      "Fördela den nykokta potatisen, sill och gräddfil i fyra portioner. Lägg rödlöken ovanpå sillen och strö återstående gräslök över gräddfilen. Servera med knäckebrödet."
+    ],
+    "nutrition": {
+      "kcal": 571.2,
+      "protein_g": 17.6,
+      "fat_g": 18.5,
+      "carbohydrate_g": 78.1,
+      "fiber_g": 9.2,
+      "points": 15
+    },
+    "total_points": 59.8
+  },
+  {
+    "slug": "sill-loksas-potatis",
+    "base_slug": "sill-loksas-potatis",
+    "name": "Stekt sill med löksås och potatis",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Sill rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650,
+        "note": "Benfria färska sillfiléer, inte saltsill."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala och skiva löken tunt. Smält 20 g smör i en kastrull på medelvärme och stek löken 10 minuter under omrörning tills den är mjuk och svagt gyllene.",
+      "Rör ner mjölet och häll i mjölken lite i taget under omrörning. Sjud på låg värme 5 minuter tills såsen tjocknat. Tillsätt 1 g salt och hälften av pepparn och håll varmt.",
+      "Torka sillfiléerna med hushållspapper och krydda med resterande salt och peppar. Hetta upp olja och resten av smöret i en stekpanna på medelhög värme. Stek filéerna i två omgångar cirka 2–3 minuter per sida tills de är brynta och har 63 °C i tjockaste delen. Servera med potatis och löksås."
+    ],
+    "nutrition": {
+      "kcal": 670.9,
+      "protein_g": 37,
+      "fat_g": 30.8,
+      "carbohydrate_g": 57.1,
+      "fiber_g": 6.9,
+      "points": 17
+    },
+    "total_points": 68
+  },
+  {
+    "slug": "skaldjurspasta-chili",
+    "base_slug": "skaldjurspasta-chili",
+    "name": "Spaghetti med kräftor, räkor och chili",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350,
+        "note": "spaghetti"
+      },
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "skalade"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Vitlök",
+        "amount": 18,
+        "unit": "g",
+        "weight_g": 18
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Låt kräftstjärtar och räkor rinna av. Skala och skiva vitlöken tunt. Finhacka chili och persilja var för sig.",
+      "Koka upp 3 liter vatten med saltet. Rör ner spaghettin och koka enligt paketet, cirka 9 minuter tills den har lätt tuggmotstånd. Spara 2 dl kokvatten och häll av pastan.",
+      "Värm oljan i en stor panna på medellåg värme. Fräs chili och vitlök i 2 minuter tills det doftar utan att vitlöken mörknar.",
+      "Vänd ner pasta och 1 dl kokvatten. Rör kraftigt i 1 minut så att olja och vatten bildar en blank sås. Späd med mer kokvatten vid behov.",
+      "Tillsätt skaldjur, citron och persilja och värm på låg värme i 1–2 minuter tills skaldjuren är varma."
+    ],
+    "nutrition": {
+      "kcal": 544.8,
+      "protein_g": 32,
+      "fat_g": 15.7,
+      "carbohydrate_g": 66.1,
+      "fiber_g": 4.1,
+      "points": 13.7
+    },
+    "total_points": 54.9
+  },
+  {
+    "slug": "skaldjursrisotto",
+    "base_slug": "skaldjursrisotto",
+    "name": "Saffransrisotto med räkor och musslor",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Saffran",
+        "amount": 0.5,
+        "unit": "g",
+        "weight_g": 0.5
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "skalade"
+      },
+      {
+        "name": "Blåmussla kokt m. vin avrunnen",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "utan skal"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vin vitt vol. % 12",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vatten",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Koka upp vattnet med salt och saffran. Sänk värmen och håll vätskan het. Låt de kokta skaldjuren rinna av.",
+      "Finhacka löken och fräs i hälften av smöret i en vid gryta på medelvärme i 4 minuter. Rör ner riset och stek i 2 minuter tills kornen är glansiga.",
+      "Häll på vinet och rör tills det kokat in. Tillsätt saffransvattnet cirka 1 dl i taget. Rör ofta och låt vätskan nästan absorberas innan du fyller på.",
+      "Smaka efter 18–20 minuter. När riset är krämigt med lätt tuggmotstånd, vänd ner räkor och musslor och värm i 2 minuter på låg värme tills skaldjuren är varma.",
+      "Dra från värmen och rör ner resten av smöret, citronjuice och hackad persilja. Servera direkt."
+    ],
+    "nutrition": {
+      "kcal": 544.6,
+      "protein_g": 30.9,
+      "fat_g": 13.3,
+      "carbohydrate_g": 67.4,
+      "fiber_g": 1.7,
+      "points": 14.2
+    },
+    "total_points": 56.8
+  },
+  {
+    "slug": "skink-broccolipaj",
+    "base_slug": "skink-broccolipaj",
+    "name": "Skink- och broccolipaj",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 55,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Broccoli",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär det kalla smöret i tärningar och nyp ihop med mjölet och 1 g salt till smulor. Tillsätt 50 g kallt vatten och arbeta snabbt ihop till en deg. Tryck ut i botten och upp på kanterna i en pajform, cirka 26 cm i diameter, och kyl 30 minuter.",
+      "Sätt ugnen på 200 °C över- och undervärme. Nagga botten med en gaffel och förgrädda mitt i ugnen 10 minuter tills ytan ser torr ut.",
+      "Skär skinkan i små tärningar. Dela broccolin i små buketter och skär den skalade stammen tunt. Koka i vatten 3 minuter och häll av väl. Riv osten och blanda skinka och broccoli.",
+      "Vispa ihop ägg, mjölk, resterande salt och peppar i en skål. Fördela fyllningen i pajskalet, häll över äggblandningen och strö över den rivna osten.",
+      "Grädda mitt i ugnen 30–35 minuter tills fyllningen är fast även i mitten och ytan är gyllene. Vila 10 minuter och skär i fyra bitar."
+    ],
+    "nutrition": {
+      "kcal": 738.6,
+      "protein_g": 43.5,
+      "fat_g": 41.4,
+      "carbohydrate_g": 49.1,
+      "fiber_g": 3.9,
+      "points": 21.7
+    },
+    "total_points": 86.9
+  },
+  {
+    "slug": "skinksallad-pasta",
+    "base_slug": "skinksallad-pasta",
+    "name": "Pastasallad med skinka",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skölj pastan kort i kallt vatten efter avhällningen och låt rinna av väl. Strimla skinkan och låt majsen rinna av. Skölj gurka och tomat och skär i små bitar.",
+      "Rör ihop yoghurt, majonnäs, citronjuice, resterande salt och peppar till en dressing i en stor skål.",
+      "Vänd ner pasta, skinka, majs, gurka och tomat i dressingen. Fördela i fyra portioner och servera, eller förvara kallt tills det är dags att äta."
+    ],
+    "nutrition": {
+      "kcal": 547.9,
+      "protein_g": 34,
+      "fat_g": 15.2,
+      "carbohydrate_g": 67.1,
+      "fiber_g": 5.8,
+      "points": 13.2
+    },
+    "total_points": 52.7
+  },
+  {
+    "slug": "skinkschnitzel-artor-potatis",
+    "base_slug": "skinkschnitzel-artor-potatis",
+    "name": "Skinkschnitzel med ärtor och potatis",
+    "category": "husman",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris skinka innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Fyra skivor."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110,
+        "note": "Två ägg utan skal."
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Lägg köttskivorna mellan två ark bakplåtspapper och banka med en kastrullbotten till cirka 5 mm tjocklek. Krydda med 2 g salt och pepparn.",
+      "Lägg mjöl, uppvispade ägg och ströbröd på tre separata tallrikar. Vänd köttet först i mjöl, sedan ägg och sist ströbröd. Tryck försiktigt så att paneringen fäster.",
+      "Värm smör och olja i en stor panna på medelhög värme. Stek schnitzlarna i två omgångar cirka 3 minuter per sida tills de är gyllenbruna och har minst 70 °C i mitten. Sänk värmen om paneringen mörknar för fort.",
+      "Koka ärtorna i vatten 2–3 minuter och häll av. Krydda med resterande salt. Fördela schnitzel, potatis och ärtor på fyra tallrikar och droppa citronjuicen över köttet."
+    ],
+    "nutrition": {
+      "kcal": 676.3,
+      "protein_g": 46,
+      "fat_g": 21,
+      "carbohydrate_g": 69.5,
+      "fiber_g": 10.8,
+      "points": 20
+    },
+    "total_points": 79.8
+  },
+  {
+    "slug": "skinktoast-senap",
+    "base_slug": "skinktoast-senap",
+    "name": "Skinktoast med senap",
+    "category": "vardag",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Lägg fram åtta brödskivor. Bred senap på fyra av dem. Fördela skinka och ost ovanpå och lägg återstående bröd som lock.",
+      "Bred smöret tunt på smörgåsarnas utsidor. Hetta upp en stor nonstickpanna på medelvärme.",
+      "Stek två smörgåsar åt gången 2–3 minuter per sida tills brödet är gyllenbrunt. Lägg på lock sista minuten så att osten smälter och skinkan blir varm. Sänk värmen om brödet mörknar för fort.",
+      "Skölj och skär tomaterna i klyftor. Dela toasten diagonalt och servera med tomaterna i fyra portioner."
+    ],
+    "nutrition": {
+      "kcal": 417,
+      "protein_g": 26.8,
+      "fat_g": 17.7,
+      "carbohydrate_g": 36.5,
+      "fiber_g": 4.3,
+      "points": 12.1
+    },
+    "total_points": 48.3
+  },
+  {
+    "slug": "snabb-korvpasta-tomat",
+    "base_slug": "snabb-korvpasta-tomat",
+    "name": "Snabb korvpasta med tomatsås",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Korv varmkorv kött 51-54%",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken medan pastavattnet kokar upp. Skär korven i centimetertjocka skivor. Värm oljan i en stor stekpanna på medelhög värme.",
+      "Fräs lök och korv 4–5 minuter under omrörning tills löken mjuknat och korven fått lite färg. Rör ner tomatpurén och fräs 30 sekunder.",
+      "Häll i krossad tomat, oregano, resterande salt och peppar. Sänk värmen och låt puttra 6–8 minuter tills såsen tjocknat något och korven är genomvarm.",
+      "Vänd ner den avrunna pastan i korvsåsen och värm tillsammans 1 minut. Fördela i fyra djupa tallrikar."
+    ],
+    "nutrition": {
+      "kcal": 675.8,
+      "protein_g": 24.9,
+      "fat_g": 29.3,
+      "carbohydrate_g": 75,
+      "fiber_g": 5.8,
+      "points": 17.4
+    },
+    "total_points": 69.5
+  },
+  {
+    "slug": "som-tam-morot",
+    "base_slug": "som-tam-morot",
+    "name": "Som tam på morot med jordnötter",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Morot",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Haricots verts",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "gröna bönor"
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "små tomater"
+      },
+      {
+        "name": "Jordnötter rostade",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Fisksås",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Honung",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Koka bönorna i vatten i 8–10 minuter tills de är mjuka. Häll av, kyl i kallt vatten och skär i korta bitar.",
+      "Skala morötterna och skär i tunna strimlor eller riv grovt. Halvera tomaterna och grovhacka nötterna.",
+      "Stöt skalad vitlök och chili till en pasta i mortel. Rör ner lime, fisksås och honung tills honungen lösts upp.",
+      "Blanda morötter, bönor och tomater med dressingen. Tryck lätt med en träsked så att tomaterna släpper lite saft. Toppa med jordnötter."
+    ],
+    "nutrition": {
+      "kcal": 273,
+      "protein_g": 9.9,
+      "fat_g": 13.6,
+      "carbohydrate_g": 27.9,
+      "fiber_g": 10.3,
+      "points": 6
+    },
+    "total_points": 23.8
+  },
+  {
+    "slug": "sotpotatis-tahini",
+    "base_slug": "sotpotatis-tahini",
+    "name": "Bakad sötpotatis med kikärter och tahini",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 55,
+    "ingredients": [
+      {
+        "name": "Sötpotatis rå",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200,
+        "note": "fyra jämnstora"
+      },
+      {
+        "name": "Kikärtor konserv. u. lag",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Tahini",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vatten",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Skrubba sötpotatisarna, stick några hål med en gaffel och baka på plåt mitt i ugnen i 45–55 minuter tills en kniv glider lätt genom mitten.",
+      "Skölj kikärterna och torka dem väl. Stöt spiskummin och blanda med olja, kikärter och halva saltet. Sprid ut bredvid potatisarna de sista 20 minuterna. Vänd efter 10 minuter.",
+      "Vispa tahini med citronsaft, pressad vitlök och resten av saltet. Vispa i det kalla vattnet lite i taget tills såsen är ljus och rinnig.",
+      "Skär ett längsgående snitt i varje potatis. Tryck försiktigt ihop ändarna så att potatisen öppnar sig. Fyll med rostade kikärter, ringla över såsen och toppa med hackad persilja."
+    ],
+    "nutrition": {
+      "kcal": 565.7,
+      "protein_g": 19.1,
+      "fat_g": 22.3,
+      "carbohydrate_g": 60.5,
+      "fiber_g": 23.7,
+      "points": 14.7
+    },
+    "total_points": 58.9
+  },
+  {
+    "slug": "souvlaki-lamm",
+    "base_slug": "souvlaki-lamm",
+    "name": "Lammsouvlaki med tzatziki och tunnbröd",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Lamm stek rå",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Skär lammsteken i jämna kuber på 2–3 cm. Blanda olja, citron, hälften av den pressade vitlöken, 3 g salt och peppar. Vänd ner köttet och marinera i kylen i 25 minuter.",
+      "Riv gurkan grovt, blanda med resten av saltet och låt rinna av i sil i 10 minuter. Pressa ur vätskan och rör ihop gurkan med yoghurt och resterande pressad vitlök.",
+      "Trä köttet på åtta korta metallspett. Hetta upp en grillpanna på medelhög värme. Grilla spetten i 8–12 minuter och vrid ett kvarts varv var tredje minut tills köttet har grillyta och når 65 °C i mitten.",
+      "Låt vila i 4 minuter. Skär tomater i skivor och tunnbröd i trekanter. Lägg upp två spett per person med tzatziki, bröd och tomat."
+    ],
+    "nutrition": {
+      "kcal": 525.1,
+      "protein_g": 42.6,
+      "fat_g": 20,
+      "carbohydrate_g": 43.8,
+      "fiber_g": 3.9,
+      "points": 19.5
+    },
+    "total_points": 78.1
+  },
+  {
+    "slug": "souvlaki-lamm-lattare",
+    "base_slug": "souvlaki-lamm",
+    "name": "Lammsouvlaki med tzatziki och tunnbröd",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Lamm stek rå",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Skär lammsteken i jämna kuber på 2–3 cm. Blanda olja, citron, hälften av den pressade vitlöken, 3 g salt och peppar. Vänd ner köttet och marinera i kylen i 25 minuter.",
+      "Riv gurkan grovt, blanda med resten av saltet och låt rinna av i sil i 10 minuter. Pressa ur vätskan och rör ihop gurkan med yoghurt och resterande pressad vitlök.",
+      "Trä köttet på åtta korta metallspett. Hetta upp en grillpanna på medelhög värme. Grilla spetten i 8–12 minuter och vrid ett kvarts varv var tredje minut tills köttet har grillyta och når 65 °C i mitten.",
+      "Låt vila i 4 minuter. Skär tomater i skivor och tunnbröd i trekanter. Lägg upp två spett per person med tzatziki, bröd och tomat."
+    ],
+    "summary": "Marinaden innehåller mindre olja och tzatzikin görs på yoghurt med 3 % fett.",
+    "nutrition": {
+      "kcal": 452.2,
+      "protein_g": 42.5,
+      "fat_g": 12.1,
+      "carbohydrate_g": 43.3,
+      "fiber_g": 3.9,
+      "points": 13.7
+    },
+    "total_points": 54.7
+  },
+  {
+    "slug": "spaghetti-kottfarssas-klassisk",
+    "base_slug": "spaghetti-kottfarssas-klassisk",
+    "name": "Spaghetti med vanlig köttfärssås",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "Välj spaghetti, torr vikt."
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10,
+        "note": "Tärning eller pulver."
+      },
+      {
+        "name": "Socker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finhacka löken. Hetta upp oljan på medelvärme i en stor stekpanna med höga kanter. Fräs löken 5 minuter under omrörning tills den är mjuk och genomskinlig.",
+      "Höj värmen något, lägg i färsen och dela den i små smulor med en stekspade. Stek 6–8 minuter tills ingen rå färs syns och vätskan har kokat bort.",
+      "Rör ner tomatpurén och stek 1 minut. Tillsätt krossad tomat, buljong, vatten, socker, 2 g salt och peppar. Låt puttra utan lock 20 minuter och rör om då och då; såsen ska bli sammanhängande och ganska tjock.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Fördela spaghettin på fyra tallrikar och skeda köttfärssåsen över. Såsen innehåller lök och tomat men inga extra grönsaker."
+    ],
+    "nutrition": {
+      "kcal": 619.1,
+      "protein_g": 37.1,
+      "fat_g": 19.4,
+      "carbohydrate_g": 69.9,
+      "fiber_g": 6.8,
+      "points": 13.7
+    },
+    "total_points": 54.7
+  },
+  {
+    "slug": "spanakorizo",
+    "base_slug": "spanakorizo",
+    "name": "Spanakorizo med citron och fetaost",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 28,
+    "ingredients": [
+      {
+        "name": "Ris avorio okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vatten",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finhacka löken. Fräs den i oljan på medelvärme i en gryta i 4 minuter tills den blir genomskinlig.",
+      "Lägg i spenaten och rör om i 5–7 minuter tills den tinat och blivit het. Rör ner riset och saltet.",
+      "Tillsätt vattnet, koka upp och sänk värmen. Låt puttra under lock i 18–20 minuter. Rör då och då så att inget fastnar och späd med lite vatten om riset blir torrt innan det mjuknat.",
+      "När kornen är mjuka med lite tuggmotstånd, dra av från värmen. Rör ner citronsaft, peppar och finhackad dill. Smula fetaosten över."
+    ],
+    "nutrition": {
+      "kcal": 482.2,
+      "protein_g": 15.5,
+      "fat_g": 19.1,
+      "carbohydrate_g": 59.7,
+      "fiber_g": 4.1,
+      "points": 13.3
+    },
+    "total_points": 53.1
+  },
+  {
+    "slug": "surkal-apple",
+    "base_slug": "surkal-apple",
+    "name": "Ljummen surkål med äpple och vita bönor",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Surkål konserv. m. lag",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Vita bönor torkade kokta u. salt",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550,
+        "note": "kokta och avrunna"
+      },
+      {
+        "name": "Valnötter",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      }
+    ],
+    "steps": [
+      "Grovhacka valnötterna och rosta i torr panna på medelvärme i 3 minuter tills de doftar. Lägg åt sidan.",
+      "Skala och skiva löken. Kärna ur äpplena och skär i tunna klyftor. Fräs löken i oljan i 4 minuter på medelvärme tills mjuk.",
+      "Vänd ner äpple, bönor och surkål med lag. Låt sjuda utan lock i 5 minuter tills allt är varmt men äpplena har lite motstånd kvar.",
+      "Rör ner senapen och strö över nötterna och finhackad persilja. Servera ljummen."
+    ],
+    "nutrition": {
+      "kcal": 423.1,
+      "protein_g": 15.7,
+      "fat_g": 20.8,
+      "carbohydrate_g": 38.1,
+      "fiber_g": 15.7,
+      "points": 9.8
+    },
+    "total_points": 39
+  },
+  {
+    "slug": "surkal-potatis",
+    "base_slug": "surkal-potatis",
+    "name": "Potatisplättar med surkål och dill",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Surkål konserv. m. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt surkålen rinna av i en sil och pressa ur vätskan. Hacka kålen grovt. Skala och grovriv potatisen och krama ur den i en ren kökshandduk.",
+      "Vispa ihop ägg och mjöl i en bunke. Rör ner kål, potatis och peppar. Dela smeten i åtta högar.",
+      "Värm halva oljan i en stor panna på medelvärme. Lägg i fyra högar och platta till knappt 1 cm tjocklek. Stek 4–5 minuter per sida tills gyllene och potatisen mjuk i mitten.",
+      "Stek resten på samma sätt med återstående olja. Hacka dillen och rör ner i yoghurten. Servera två plättar var med dillkrämen."
+    ],
+    "nutrition": {
+      "kcal": 417.6,
+      "protein_g": 10.7,
+      "fat_g": 19.8,
+      "carbohydrate_g": 46.1,
+      "fiber_g": 5.6,
+      "points": 14.1
+    },
+    "total_points": 56.4
+  },
+  {
+    "slug": "svampbourguignon",
+    "base_slug": "svampbourguignon",
+    "name": "Svamp bourguignon med potatispuré",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "små champinjoner"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250,
+        "note": "små lökar"
+      },
+      {
+        "name": "Morot",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Vin rött vol. % 14",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Borsta svampen och dela stora exemplar. Skala smålökarna och låt dem vara hela. Skär morötterna i tjocka slantar och hacka vitlöken.",
+      "Stek svampen i två omgångar i totalt 25 g smör på medelhög värme i 6 minuter per omgång tills vätskan försvunnit och svampen brynts. Lägg åt sidan.",
+      "Fräs lök och morötter i samma gryta i 5 minuter. Rör ner vitlök, tomatpuré och mjöl. Fräs i 1 minut. Häll i vinet lite i taget under omrörning.",
+      "Tillsätt vatten, soja, peppar och svamp. Sjud med locket på glänt i 25 minuter tills löken är mjuk och såsen fyllig.",
+      "Skala och dela under tiden potatisen i mindre bitar. Koka i vatten i 15–20 minuter tills mjuk. Häll av och pressa genom potatispress.",
+      "Värm mjölken med resten av smöret tills det smält. Rör ner i potatisen med saltet och servera till svampgrytan."
+    ],
+    "nutrition": {
+      "kcal": 525.2,
+      "protein_g": 13.4,
+      "fat_g": 14.2,
+      "carbohydrate_g": 64.2,
+      "fiber_g": 13.6,
+      "points": 12.3
+    },
+    "total_points": 49.3
+  },
+  {
+    "slug": "svartbonmousse",
+    "base_slug": "svartbonmousse",
+    "name": "Chokladmousse på svarta bönor med hallon",
+    "category": "mellanmal",
+    "meal_type": "snack",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 45,
+    "cook_time_min": 3,
+    "ingredients": [
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "avrunna"
+      },
+      {
+        "name": "Dadlar torkade",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100,
+        "note": "urkärnade"
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Banan",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Hallon",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120,
+        "note": "färska"
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Grovhacka dadlarna. Koka upp vattnet, häll över dadlarna i en värmetålig skål och låt mjukna i 10 minuter.",
+      "Skölj bönorna i en sil tills vattnet är klart. Låt rinna av och mixa sedan med dadlarna och blötläggningsvattnet i en matberedare i 2 minuter.",
+      "Skala och bryt bananen i bitar. Tillsätt banan och kakao och mixa ytterligare 2 minuter. Skrapa ner från kanterna och fortsätt tills krämen är helt slät.",
+      "Fördela i fyra små skålar och kyl i minst 30 minuter. Rosta under tiden kokos i torr panna på medelvärme i 1–2 minuter under omrörning tills den är ljust gyllene.",
+      "Låt kokosen svalna. Lägg på färska hallon och strö över kokosen precis före servering."
+    ],
+    "nutrition": {
+      "kcal": 297.1,
+      "protein_g": 10,
+      "fat_g": 7.3,
+      "carbohydrate_g": 44,
+      "fiber_g": 13.6,
+      "points": 5.5
+    },
+    "total_points": 22.1
+  },
+  {
+    "slug": "svartbonsburgare",
+    "base_slug": "svartbonsburgare",
+    "name": "Svartbönsburgare med avokado",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Svarta bönor konserv. u. lag",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "fyra bröd"
+      },
+      {
+        "name": "Avokado",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Skölj bönorna och torka dem väl. Skala och riv löken. Pressa ur överflödig vätska och stöt spiskummin i mortel.",
+      "Mosa bönorna grovt med en potatisstöt. Arbeta ihop med havregryn, ägg, lök, spiskummin och salt. Låt svälla i 15 minuter.",
+      "Forma fyra fasta biffar med fuktiga händer. Stek i oljan på medelvärme i 5–6 minuter per sida tills de har en fast stekyta och är genomvarma i mitten.",
+      "Skiva tomater och avokadokött. Droppa lime över avokadon. Dela bröden och rosta snittytorna i torr stekpanna i 1 minut.",
+      "Lägg sallat och tomat på brödbottnarna. Lyft på biffarna, lägg avokadon ovanpå och avsluta med brödlocken."
+    ],
+    "nutrition": {
+      "kcal": 673.5,
+      "protein_g": 23.8,
+      "fat_g": 25.6,
+      "carbohydrate_g": 82.3,
+      "fiber_g": 19.8,
+      "points": 16.4
+    },
+    "total_points": 65.5
+  },
+  {
+    "slug": "syltkakor-hallon",
+    "base_slug": "syltkakor-hallon",
+    "name": "Hallonsyltkakor",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 24,
+    "yield_unit": "bitar",
+    "prep_time_min": 65,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Socker",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Hallonsylt",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Låt smöret mjukna i rumstemperatur cirka 20 minuter. Rör ihop smör, socker och vaniljsocker i en bunke. Arbeta ner mjölet snabbt med händerna tills degen precis håller ihop.",
+      "Lägg degen i kylskåp 20 minuter. Sätt ugnen på 175 °C över- och undervärme och klä en plåt med bakplåtspapper.",
+      "Dela degen i tjugofyra delar och rulla till små bollar. Lägg med ett par centimeters mellanrum på plåten. Tryck en grop mitt i varje boll med ett finger och fördela sylten i groparna.",
+      "Grädda mitt i ugnen 12–15 minuter tills kakornas kanter blivit svagt gyllene. Låt svalna på plåten 15 minuter så att kakorna och sylten hinner sätta sig."
+    ],
+    "nutrition": {
+      "kcal": 99.6,
+      "protein_g": 0.8,
+      "fat_g": 5.6,
+      "carbohydrate_g": 11.4,
+      "fiber_g": 0.4,
+      "points": 3.7
+    },
+    "total_points": 89.5
+  },
+  {
+    "slug": "tabbouleh",
+    "base_slug": "tabbouleh",
+    "name": "Tabbouleh med mynta och mycket persilja",
+    "category": "sallad",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Bulgur",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "finkornig"
+      },
+      {
+        "name": "Vatten",
+        "amount": 260,
+        "unit": "g",
+        "weight_g": 260
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Mynta",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Tomat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök röd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Olivolja",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      }
+    ],
+    "steps": [
+      "Koka upp vattnet och häll över bulgurn. Täck och låt svälla i 15 minuter tills mjuk. Häll av överflödig vätska och bred ut på ett fat för att svalna.",
+      "Skölj örterna och torka dem väl i en ren kökshandduk. Ta bort grova stjälkar och finhacka bladen med vass kniv.",
+      "Tärna tomaterna smått och finhacka den skalade löken. Rör ihop i en skål med citron, olja och salt.",
+      "Luckra upp bulgurn med gaffel och vänd ner i tomaterna. Blanda sist i örterna och låt stå i 5 minuter före servering."
+    ],
+    "nutrition": {
+      "kcal": 324.3,
+      "protein_g": 8.9,
+      "fat_g": 13.8,
+      "carbohydrate_g": 39.5,
+      "fiber_g": 6.7,
+      "points": 8.3
+    },
+    "total_points": 33
+  },
+  {
+    "slug": "tagine-lamm",
+    "base_slug": "tagine-lamm",
+    "name": "Lammtagine med dadlar och mandel",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 105,
+    "ingredients": [
+      {
+        "name": "Lamm stek rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Dadlar torkade",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Kanel",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Vatten",
+        "amount": 930,
+        "unit": "g",
+        "weight_g": 930
+      },
+      {
+        "name": "Bulgur",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Tärna lammköttet i 3 cm stora bitar. Skala och hacka löken, riv ingefäran och stöt spiskummin.",
+      "Bryn lammet i oljan i en het gryta i två omgångar i 4 minuter vardera. Lägg tillbaka allt och sänk till medelvärme. Fräs med lök, ingefära och kryddor i 4 minuter.",
+      "Tillsätt 450 g vatten och 4 g salt. Sjud under lock i 75 minuter. Kärna ur och halvera dadlarna. Lägg i grytan och sjud 15–20 minuter till tills köttet är mört och såsen simmig.",
+      "Koka upp resterande vatten med resten av saltet. Rör i bulgur och sjud under lock på låg värme i 12–15 minuter tills mjuk. Häll av eventuell vätska.",
+      "Rosta mandeln i torr panna i 3 minuter på medelvärme tills den doftar. Servera grytan på bulgurn med mandel över."
+    ],
+    "nutrition": {
+      "kcal": 707.1,
+      "protein_g": 49.4,
+      "fat_g": 21.4,
+      "carbohydrate_g": 72.4,
+      "fiber_g": 12.3,
+      "points": 17.4
+    },
+    "total_points": 69.6
+  },
+  {
+    "slug": "tempeh-broccoli",
+    "base_slug": "tempeh-broccoli",
+    "name": "Sesamglaserad tempeh med broccoli",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Broccoli",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Honung",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Skär tempehn i 2 cm stora tärningar. Dela broccolin i små buketter och skär morötterna i tunna sneda skivor. Rör ihop soja, honung och pressad vitlök.",
+      "Bryn tempehn i oljan på medelhög värme i en stor panna i 8 minuter. Vänd ofta så att flera sidor blir gyllene. Lägg åt sidan.",
+      "Stek broccoli och morötter i pannan med en skvätt vatten under lock i 4 minuter tills de mjuknat men har spänst kvar.",
+      "Lägg tillbaka tempehn och häll på såsen. Koka under omrörning i 2 minuter tills allt är hett och glansigt. Strö över sesamfrön och servera med ris."
+    ],
+    "nutrition": {
+      "kcal": 661.7,
+      "protein_g": 34.1,
+      "fat_g": 24.1,
+      "carbohydrate_g": 78.5,
+      "fiber_g": 7.2,
+      "points": 20.3
+    },
+    "total_points": 81.1
+  },
+  {
+    "slug": "tempeh-jordnot",
+    "base_slug": "tempeh-jordnot",
+    "name": "Tempeh med jordnötssås och quinoa",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Mjölmålla quinoa okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 560,
+        "unit": "g",
+        "weight_g": 560
+      },
+      {
+        "name": "Rödkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Jordnötssmör",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skölj quinoan i en finmaskig sil. Koka upp med 480 g vatten och sjud under lock på svag värme i 15 minuter tills kornen är mjuka och de vita groddarna syns. Låt vila under lock i 5 minuter.",
+      "Strimla rödkålen fint och krama med halva limejuicen i en skål i 1 minut tills den mjuknar.",
+      "Riv ingefäran och vispa ihop med jordnötssmör, soja och resten av limejuicen. Späd med resterande 80 g varmt vatten till en slät sås.",
+      "Skär tempehn i 1 cm tjocka skivor. Stek i olja på medelvärme i 4–5 minuter per sida tills gyllenbrun och genomvarm. Följ förpackningen om längre tillagning behövs.",
+      "Fördela quinoa, kål och tempeh i skålar. Ringla över den ljumma såsen."
+    ],
+    "nutrition": {
+      "kcal": 671.1,
+      "protein_g": 36.6,
+      "fat_g": 32.6,
+      "carbohydrate_g": 53.1,
+      "fiber_g": 9.9,
+      "points": 20.7
+    },
+    "total_points": 82.8
+  },
+  {
+    "slug": "tempeh-tacos",
+    "base_slug": "tempeh-tacos",
+    "name": "Tempehtacos med majs och avokado",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Tempeh",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360,
+        "note": "tolv små"
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Avokado",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      }
+    ],
+    "steps": [
+      "Tärna tomaterna. Dela avokadon, gröp ur köttet och skär i skivor. Vänd varsamt med halva limejuicen.",
+      "Smula tempehn i ärtstora bitar. Stöt spiskummin i mortel och hacka chilin. Låt majsen rinna av.",
+      "Stek tempeh och majs i oljan på medelhög värme i 8–10 minuter under omrörning tills smulorna är genomvarma och frasiga. Tillsätt spiskummin, chili och soja och stek i 1 minut till.",
+      "Värm bröden i torr panna i 15 sekunder per sida. Fördela tempeh, tomat och avokado på bröden. Droppa över resten av limejuicen."
+    ],
+    "nutrition": {
+      "kcal": 766.3,
+      "protein_g": 33.1,
+      "fat_g": 35.3,
+      "carbohydrate_g": 79.8,
+      "fiber_g": 11.8,
+      "points": 22.9
+    },
+    "total_points": 91.5
+  },
+  {
+    "slug": "toast-skagen-avokado",
+    "base_slug": "toast-skagen-avokado",
+    "name": "Toast Skagen med avokado och rom",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "fyra skivor"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "skalade"
+      },
+      {
+        "name": "Avokado",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Låt räkorna rinna av och torka med hushållspapper. Grovhacka hälften. Spara fyra dillkvistar och finhacka resten.",
+      "Rör ihop majonnäs, crème fraiche, dill och hälften av citronsaften. Vänd ner alla räkor och ställ kallt.",
+      "Dela avokadon, gröp ur köttet och skiva tunt. Droppa resterande citronsaft över skivorna.",
+      "Smält smöret i en panna på medelvärme. Stek brödet 2 minuter per sida tills gyllene. Lägg på avokado, räkröra, rom och dill."
+    ],
+    "nutrition": {
+      "kcal": 475.2,
+      "protein_g": 21.2,
+      "fat_g": 31.2,
+      "carbohydrate_g": 29.2,
+      "fiber_g": 6.6,
+      "points": 13.4
+    },
+    "total_points": 53.6
+  },
+  {
+    "slug": "toast-skagen-avokado-lattare",
+    "base_slug": "toast-skagen-avokado",
+    "name": "Toast Skagen med avokado och rom",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200,
+        "note": "fyra skivor"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "skalade"
+      },
+      {
+        "name": "Avokado",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Stenbitsrom",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Låt räkorna rinna av och torka med hushållspapper. Grovhacka hälften. Spara fyra dillkvistar och finhacka resten.",
+      "Rör ihop majonnäs, mini fraiche, dill och hälften av citronsaften. Vänd ner alla räkor och ställ kallt.",
+      "Dela avokadon, gröp ur köttet och skiva tunt. Droppa resterande citronsaft över skivorna.",
+      "Smält smöret i en panna på medelvärme. Stek brödet 2 minuter per sida tills gyllene. Lägg på avokado, räkröra, rom och dill."
+    ],
+    "summary": "Lättmajonnäs och lättare fraiche ersätter den fetare basen. Brödet steks i mindre smör.",
+    "nutrition": {
+      "kcal": 373.4,
+      "protein_g": 21.4,
+      "fat_g": 19.1,
+      "carbohydrate_g": 30.4,
+      "fiber_g": 6.6,
+      "points": 9.8
+    },
+    "total_points": 39.2
+  },
+  {
+    "slug": "tofu-donburi",
+    "base_slug": "tofu-donburi",
+    "name": "Donburi med glaserad tofu och broccoli",
+    "category": "vegetariskt",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Tofu naturell",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "fast"
+      },
+      {
+        "name": "Broccoli",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 260,
+        "unit": "g",
+        "weight_g": 260
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Honung",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skölj riset i kallt vatten i en sil. Koka upp med det uppmätta vattnet. Sjud på lägsta värme under lock i 12–15 minuter tills vattnet sugits upp. Ta av från värmen och låt vila i 5 minuter.",
+      "Torka tofun med hushållspapper och skär i 2 cm stora kuber. Dela broccolin i små buketter och skiva den skalade stammen.",
+      "Koka broccolin i vatten i 3 minuter tills den är klargrön med lite tuggmotstånd. Låt rinna av i durkslag.",
+      "Stek tofun i oljan på medelhög värme i en stor panna i 8–10 minuter. Vänd när undersidan är gyllene så att flera sidor blir frasiga.",
+      "Rör ihop pressad vitlök, soja och honung. Häll över tofun, vänd ner broccolin och låt bubbla 1–2 minuter tills såsen fäster. Lägg ovanpå riset i skålar och strö över sesam."
+    ],
+    "nutrition": {
+      "kcal": 596.6,
+      "protein_g": 33.5,
+      "fat_g": 22,
+      "carbohydrate_g": 66.1,
+      "fiber_g": null,
+      "points": 15.2
+    },
+    "total_points": 60.8
+  },
+  {
+    "slug": "tofurora",
+    "base_slug": "tofurora",
+    "name": "Tofuröra med spenat på rågtoast",
+    "category": "frukost",
+    "meal_type": "breakfast",
+    "serving_role": "frukost_mellanmal",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Tofu naturell",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gurkmeja",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240,
+        "note": "fyra skivor"
+      }
+    ],
+    "steps": [
+      "Torka tofun och smula med händerna till små ojämna bitar. Tärna tomaterna och lägg undan några till servering.",
+      "Tina spenaten i en vid stekpanna på medelvärme i 5 minuter under lock. Ta av locket och låt vätskan koka bort.",
+      "Tillsätt olja, tofu, gurkmeja, salt och peppar. Stek under omrörning i 4 minuter tills tofun är varm och jämnt gul. Vänd ner tomaterna och värm i 2 minuter.",
+      "Rosta brödet i brödrost tills det är frasigt. Skeda över tofuröran och strö på de sparade tomaterna."
+    ],
+    "nutrition": {
+      "kcal": 375.8,
+      "protein_g": 26.4,
+      "fat_g": 16.7,
+      "carbohydrate_g": 27,
+      "fiber_g": null,
+      "points": 8.6
+    },
+    "total_points": 34.4
+  },
+  {
+    "slug": "tom-kha",
+    "base_slug": "tom-kha",
+    "name": "Tom kha-inspirerad kokossoppa med kyckling",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vatten",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Fisksås",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Skala ingefäran och skär den i tunna skivor. Skiva chili och champinjoner. Skär kycklingen i tunna strimlor på en separat skärbräda.",
+      "Koka upp kokosmjölk, vatten och ingefära i en gryta. Sänk värmen och sjud i 6 minuter. Lyft upp ingefäran med hålslev.",
+      "Tillsätt svamp och kyckling. Rör om så att strimlorna separeras. Sjud i 7–10 minuter tills kycklingen når 72 °C i tjockaste biten.",
+      "Rör ner fisksås, honung och chili. Dra grytan från värmen och tillsätt limejuice så att syran håller sig frisk."
+    ],
+    "nutrition": {
+      "kcal": 536.3,
+      "protein_g": 35.3,
+      "fat_g": 37.8,
+      "carbohydrate_g": 12.3,
+      "fiber_g": 4.7,
+      "points": 15.6
+    },
+    "total_points": 62.3
+  },
+  {
+    "slug": "tom-kha-lattare",
+    "base_slug": "tom-kha",
+    "name": "Tom kha-inspirerad kokossoppa med kyckling",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Kokosmjölk fett ca 6%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vatten",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Fisksås",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Honung",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Skala ingefäran och skär den i tunna skivor. Skiva chili och champinjoner. Skär kycklingen i tunna strimlor på en separat skärbräda.",
+      "Koka upp kokosmjölk, vatten och ingefära i en gryta. Sänk värmen och sjud i 6 minuter. Lyft upp ingefäran med hålslev.",
+      "Tillsätt svamp och kyckling. Rör om så att strimlorna separeras. Sjud i 7–10 minuter tills kycklingen når 72 °C i tjockaste biten.",
+      "Rör ner fisksås, honung och chili. Dra grytan från värmen och tillsätt limejuice så att syran håller sig frisk."
+    ],
+    "summary": "Lätt kokosmjölk ger en tunnare soppa med samma mängd kyckling och svamp.",
+    "nutrition": {
+      "kcal": 297.8,
+      "protein_g": 32.7,
+      "fat_g": 12.4,
+      "carbohydrate_g": 11.6,
+      "fiber_g": 4.4,
+      "points": 6.8
+    },
+    "total_points": 27
+  },
+  {
+    "slug": "tomatsoppa-makaroner",
+    "base_slug": "tomatsoppa-makaroner",
+    "name": "Tomatsoppa med makaroner och ostsmörgås",
+    "category": "soppa",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "Små makaroner, torr vikt."
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "grönsaksbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Värm oljan i en stor kastrull på medelvärme och fräs löken 5 minuter tills den är mjuk. Rör ner tomatpurén och fräs 1 minut.",
+      "Häll i krossad tomat och vatten och smula ner buljongen. Koka upp och sjud utan lock 10 minuter. Mixa försiktigt med stavmixer i kastrullen om du vill ha en slät soppa; håll mixerhuvudet under ytan.",
+      "Lägg makaronerna i soppan och sjud enligt förpackningens tid, cirka 7–10 minuter. Rör om ofta så att pastan inte fastnar i botten. Den är klar när en provbit är mjuk rakt igenom.",
+      "Rör ner mjölk, salt och peppar och värm 1 minut. Lägg ostskivor på rågbrödet och servera smörgåsarna till fyra skålar soppa."
+    ],
+    "nutrition": {
+      "kcal": 466.9,
+      "protein_g": 19.2,
+      "fat_g": 12.9,
+      "carbohydrate_g": 63.7,
+      "fiber_g": 8.9,
+      "points": 11.1
+    },
+    "total_points": 44.2
+  },
+  {
+    "slug": "tonfiskmacka-rora",
+    "base_slug": "tonfiskmacka-rora",
+    "name": "Tonfisksmörgås med gurka",
+    "category": "vardag",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt tonfisken rinna av ordentligt i en sil och dela i mindre bitar med en gaffel. Skala och finhacka rödlöken.",
+      "Rör ihop yoghurt, majonnäs, citronjuice, salt och peppar i en skål. Vänd ner tonfisk och lök så att allt binds ihop till en röra.",
+      "Skölj och skiva gurkan. Lägg åtta skivor rågbröd på fyra tallrikar och fördela gurkskivorna på bröden.",
+      "Fördela tonfiskröran ovanpå och servera två smörgåsar per person. Förvara röran kall om den görs i förväg."
+    ],
+    "nutrition": {
+      "kcal": 399.5,
+      "protein_g": 34,
+      "fat_g": 11.5,
+      "carbohydrate_g": 37.6,
+      "fiber_g": 5.8,
+      "points": 9.1
+    },
+    "total_points": 36.2
+  },
+  {
+    "slug": "torsk-bacon-artor",
+    "base_slug": "torsk-bacon-artor",
+    "name": "Torsk med bacon, ärtor och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Kontrollera att torsken är benfri och dela i fyra bitar. Lägg i en ugnsform, krydda med 2 g salt och pepparn och fördela smöret ovanpå.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Baka fisken mitt i ugnen 15–20 minuter tills den har 56 °C i mitten och lätt delar sig i skivor. Skär under tiden baconet i strimlor och lägg i en kall panna. Värm till medelhög värme och stek 5–7 minuter tills det är brynt.",
+      "Koka ärtorna i vatten 2–3 minuter och häll av. Fördela fisk, potatis och ärtor på fyra tallrikar, strö baconet över fisken och droppa över citronjuicen."
+    ],
+    "nutrition": {
+      "kcal": 553.7,
+      "protein_g": 43.5,
+      "fat_g": 18,
+      "carbohydrate_g": 49.2,
+      "fiber_g": 9.1,
+      "points": 11.7
+    },
+    "total_points": 46.6
+  },
+  {
+    "slug": "torsk-curry-apple",
+    "base_slug": "torsk-curry-apple",
+    "name": "Torsk i curry med äpple och ris",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "curry",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och hacka löken. Kärna ur äpplena och skär i tunna klyftor. Smält smöret i en vid gryta på medelvärme och fräs lök och curry 4 minuter tills löken är mjuk.",
+      "Lägg i äppelklyftorna, häll i grädde och resterande 150 g vatten och tillsätt resten av saltet och pepparn. Sjud försiktigt 4 minuter.",
+      "Kontrollera att torsken är benfri och skär i fyra till åtta bitar. Lägg i såsen och ös lite sås över. Sjud under lock på låg värme 6–10 minuter tills fisken har 56 °C i mitten och lätt delar sig i skivor. Servera med riset."
+    ],
+    "nutrition": {
+      "kcal": 651.1,
+      "protein_g": 37.5,
+      "fat_g": 25.9,
+      "carbohydrate_g": 65.3,
+      "fiber_g": 2.6,
+      "points": 16.4
+    },
+    "total_points": 65.6
+  },
+  {
+    "slug": "torsk-kaviargraddsas",
+    "base_slug": "torsk-kaviargraddsas",
+    "name": "Torsk med kaviargräddsås och potatis",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Påläggskaviar original",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "dill",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Hacka dillen. Häll grädde och mjölk i en vid gryta och rör ner kaviaren och pepparn. Värm på medelvärme tills såsen börjar sjuda och rör om så att kaviaren fördelas jämnt.",
+      "Kontrollera att torsken är benfri och dela i fyra bitar. Lägg i såsen, ös lite sås över och sänk värmen. Sjud under lock 6–10 minuter utan att stormkoka tills fisken har 56 °C i mitten och lätt delar sig i skivor.",
+      "Strö dillen över fisken och servera med den kokta potatisen. Kaviar ger redan sälta åt såsen; saltet i ingredienslistan används till potatisvattnet."
+    ],
+    "nutrition": {
+      "kcal": 606.2,
+      "protein_g": 37.8,
+      "fat_g": 28.5,
+      "carbohydrate_g": 46.9,
+      "fiber_g": 5.3,
+      "points": 13.5
+    },
+    "total_points": 53.8
+  },
+  {
+    "slug": "torsk-tomat-ostgratang",
+    "base_slug": "torsk-tomat-ostgratang",
+    "name": "Torskgratäng med tomat och ost",
+    "category": "fisk",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Kontrollera att torsken är benfri och dela i fyra bitar. Lägg i en ugnsform och krydda med 2 g salt och pepparn. Skiva tomaterna och lägg ovanpå fisken.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Riv osten. Smält smöret på medelvärme i en kastrull. Vispa ner mjölet, fräs 1 minut utan att det bryns och tillsätt mjölken lite i taget under vispning så att inga klumpar bildas.",
+      "Sjud såsen på låg värme 4 minuter under omrörning. Ta av värmen och rör ner hälften av osten, oreganon och resterande salt. Häll såsen över fisken och strö resten av osten ovanpå.",
+      "Gratinera mitt i ugnen 18–23 minuter tills ytan är gyllenbrun och fisken har 56 °C i tjockaste delen och lätt delar sig i skivor. Servera med potatisen."
+    ],
+    "nutrition": {
+      "kcal": 559.4,
+      "protein_g": 45.3,
+      "fat_g": 16.5,
+      "carbohydrate_g": 54.3,
+      "fiber_g": 6.5,
+      "points": 13.2
+    },
+    "total_points": 52.7
+  },
+  {
+    "slug": "tortilla-espanola",
+    "base_slug": "tortilla-espanola",
+    "name": "Tortilla española med grönsallad",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Lök gul",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Olivolja",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "åtta ägg"
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Skala potatis och lök. Skiva potatisen 3 mm tunt och skär löken i tunna halvmånar.",
+      "Värm 50 g olja i en släppbelagd panna på cirka 24 cm. Lägg i potatis och lök. Stek under lock på medellåg värme i 18–22 minuter tills skivorna är mjuka. Vänd varsamt flera gånger.",
+      "Vispa ihop ägg och salt i en stor skål. Vänd ner potatis och lök med hålslev. Häll tillbaka blandningen i den oljiga pannan och jämna till ytan.",
+      "Stek på låg värme i 7–9 minuter tills kanterna är fasta. Lägg en stor platt tallrik över pannan, håll fast med grytlappar och vänd försiktigt upp omeletten.",
+      "Låt omeletten glida tillbaka med den ostekta sidan nedåt. Stek 4–6 minuter tills mitten stelnat. Skär i tårtbitar. Riv sallaten och vänd med resten av oljan och vinägern."
+    ],
+    "nutrition": {
+      "kcal": 466.8,
+      "protein_g": 17.4,
+      "fat_g": 27.3,
+      "carbohydrate_g": 35.5,
+      "fiber_g": 4.8,
+      "points": 11.3
+    },
+    "total_points": 45.2
+  },
+  {
+    "slug": "tostadas-tonfisk",
+    "base_slug": "tostadas-tonfisk",
+    "name": "Tostadas med tonfisk och avokado",
+    "category": "fisk",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Bröd vitt vetetortilla",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "åtta små"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Avokado",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök röd",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C. Pensla bröden med olja på båda sidor och lägg glest på plåtar. Rosta en plåt i taget i 5–7 minuter tills bröden är gyllene och hårda.",
+      "Skala och skiva rödlöken. Finhacka chilin och blanda med lök, halva limejuicen och saltet. Tärna tomaterna.",
+      "Gröp ur avokadon och mosa lätt med resterande limejuice. Låt tonfisken rinna av och dela i flagor med gaffel.",
+      "Bred avokado på de svala bröden. Toppa med tonfisk, tomat och chililök. Servera direkt medan bröden är spröda."
+    ],
+    "nutrition": {
+      "kcal": 517.4,
+      "protein_g": 32.7,
+      "fat_g": 20.8,
+      "carbohydrate_g": 52.4,
+      "fiber_g": 8.2,
+      "points": 12.2
+    },
+    "total_points": 48.9
+  },
+  {
+    "slug": "ugnsapple-havre",
+    "base_slug": "ugnsapple-havre",
+    "name": "Ugnsäpplen med havresmul",
+    "category": "bakat",
+    "meal_type": "snack",
+    "serving_role": "bakverk",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Äpple m. skal",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Socker",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Kärna ur äpplena och skär i tjocka klyftor med skalet kvar. Lägg äppelklyftorna i en ugnsform, cirka 20 × 25 cm.",
+      "Blanda havregryn, mjöl, socker och kanel i en bunke. Skär det kalla smöret i små tärningar och nyp ihop med det torra till grova smulor.",
+      "Fördela smulorna jämnt över fyllningen utan att packa dem. Grädda mitt i ugnen 25–30 minuter tills toppen är gyllene och fyllningen bubblar vid kanterna.",
+      "Kontrollera med en sticka att fruktbitarna är mjuka. Låt svalna 10 minuter och fördela i fyra portioner. Eventuell vaniljsås eller glass ingår inte i beräkningen."
+    ],
+    "nutrition": {
+      "kcal": 482.6,
+      "protein_g": 4,
+      "fat_g": 21.5,
+      "carbohydrate_g": 64.7,
+      "fiber_g": 6.5,
+      "points": 16
+    },
+    "total_points": 64.1
+  },
+  {
+    "slug": "varma-mackor-svamp",
+    "base_slug": "varma-mackor-svamp",
+    "name": "Varma mackor med svampstuvning",
+    "category": "vardag",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "Åtta skivor."
+      },
+      {
+        "name": "Champinjon",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Borsta svampen ren och skär i tunna skivor. Lägg brödskivorna på en plåt med bakplåtspapper och riv osten.",
+      "Värm en stor stekpanna på medelhög värme och stek svampen utan fett 5–7 minuter under omrörning tills vätskan kokat bort. Tillsätt smöret och stek 2 minuter till.",
+      "Pudra över mjölet, rör om och häll i mjölken lite i taget. Sjud på låg värme 4 minuter under omrörning tills stuvningen är tjock nog att stanna kvar på en sked. Tillsätt salt och peppar.",
+      "Fördela stuvningen på bröden och strö över osten. Gratinera mitt i ugnen 8–10 minuter tills osten är gyllene och brödkanterna är krispiga. Servera två mackor per person."
+    ],
+    "nutrition": {
+      "kcal": 444.6,
+      "protein_g": 21.2,
+      "fat_g": 18.7,
+      "carbohydrate_g": 44.3,
+      "fiber_g": 7.2,
+      "points": 12.2
+    },
+    "total_points": 48.8
+  },
+  {
+    "slug": "varma-mackor-svamp-lattare",
+    "base_slug": "varma-mackor-svamp",
+    "name": "Varma mackor med svampstuvning",
+    "category": "vardag",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "Åtta skivor."
+      },
+      {
+        "name": "Champinjon",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Borsta svampen ren och skär i tunna skivor. Lägg brödskivorna på en plåt med bakplåtspapper och riv osten.",
+      "Värm en stor stekpanna på medelhög värme och stek svampen utan fett 5–7 minuter under omrörning tills vätskan kokat bort. Tillsätt smöret och stek 2 minuter till.",
+      "Pudra över mjölet, rör om och häll i mjölken lite i taget. Sjud på låg värme 4 minuter under omrörning tills stuvningen är tjock nog att stanna kvar på en sked. Tillsätt salt och peppar.",
+      "Fördela stuvningen på bröden och strö över osten. Gratinera mitt i ugnen 8–10 minuter tills osten är gyllene och brödkanterna är krispiga. Servera två mackor per person."
+    ],
+    "summary": "Mindre mängd ost med lägre fetthalt och en stuvning med lättmjölk och mindre smör används. Bröd och svamp behålls.",
+    "nutrition": {
+      "kcal": 357.1,
+      "protein_g": 19.4,
+      "fat_g": 9.7,
+      "carbohydrate_g": 43.9,
+      "fiber_g": 7.2,
+      "points": 8.8
+    },
+    "total_points": 35.2
+  },
+  {
+    "slug": "vitello-tonnato",
+    "base_slug": "vitello-tonnato",
+    "name": "Vitello tonnato med gröna oliver",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 75,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kalv innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "hel bit"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40,
+        "note": "finhackade"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 150 °C. Torka kalvköttet, salta och peppra. Bryn runt om i het olja i en ugnstålig panna i 4 minuter.",
+      "Stek mitt i ugnen i 30–45 minuter tills en termometer visar 63 °C i mitten. Låt vila 10 minuter. Skär i tunna skivor och kyl på ett övertäckt fat i 1 timme.",
+      "Låt tonfisken rinna av. Mixa med majonnäs, citronsaft och hälften av de hackade oliverna till en slät sås. Späd med en sked kallt vatten om såsen är för tjock för att ringla.",
+      "Lägg de kalla skivorna omlott på tallrikar. Skeda såsen över mitten och strö på resterande oliver och hackad persilja."
+    ],
+    "nutrition": {
+      "kcal": 417.2,
+      "protein_g": 41.1,
+      "fat_g": 27.3,
+      "carbohydrate_g": 2.1,
+      "fiber_g": 0.4,
+      "points": 13.7
+    },
+    "total_points": 54.9
+  },
+  {
+    "slug": "vitello-tonnato-lattare",
+    "base_slug": "vitello-tonnato",
+    "name": "Vitello tonnato med gröna oliver",
+    "category": "buffe",
+    "meal_type": "any",
+    "serving_role": "tillbehor",
+    "variant_kind": "lighter",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 75,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kalv innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "hel bit"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Majonnäs lätt fett 30%",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40,
+        "note": "finhackade"
+      },
+      {
+        "name": "Persilja blad",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 150 °C. Torka kalvköttet, salta och peppra. Bryn runt om i het olja i en ugnstålig panna i 4 minuter.",
+      "Stek mitt i ugnen i 30–45 minuter tills en termometer visar 63 °C i mitten. Låt vila 10 minuter. Skär i tunna skivor och kyl på ett övertäckt fat i 1 timme.",
+      "Låt tonfisken rinna av. Mixa med majonnäs, citronsaft och hälften av de hackade oliverna till en slät sås. Späd med en sked kallt vatten om såsen är för tjock för att ringla.",
+      "Lägg de kalla skivorna omlott på tallrikar. Skeda såsen över mitten och strö på resterande oliver och hackad persilja."
+    ],
+    "summary": "Lättmajonnäs ersätter den vanliga majonnäsen i den kalla tonfisksåsen.",
+    "nutrition": {
+      "kcal": 323.4,
+      "protein_g": 41.1,
+      "fat_g": 16.2,
+      "carbohydrate_g": 3.3,
+      "fiber_g": 0.4,
+      "points": 10.7
+    },
+    "total_points": 42.6
+  },
+  {
+    "slug": "yakitori",
+    "base_slug": "yakitori",
+    "name": "Yakitori med purjolök och sojaglaze",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Purjolök",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Honung",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Rör ihop soja, honung och finriven ingefära i en kastrull. Sjud i 4 minuter tills såsen börjar tjockna. Häll hälften i en separat ren kopp till servering.",
+      "Skölj purjolöken mellan bladen och skär i 2 cm långa bitar. Tärna kycklingen lika stort och varva med purjolöken på tolv korta metallspett.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Lägg spetten på en plåt med bakplåtspapper och pensla med såsen från kastrullen. Stek mitt i ugnen i 15–18 minuter. Vänd efter 8 minuter och kontrollera att kycklingen når 72 °C.",
+      "Pensla de färdiga spetten med den sparade såsen och servera tre per person med ris."
+    ],
+    "nutrition": {
+      "kcal": 437.8,
+      "protein_g": 42.6,
+      "fat_g": 2.5,
+      "carbohydrate_g": 58.8,
+      "fiber_g": 2.1,
+      "points": 9.7
+    },
+    "total_points": 38.9
+  },
+  {
+    "slug": "yassa-kyckling",
+    "base_slug": "yassa-kyckling",
+    "name": "Yassakyckling med citronlök och oliver",
+    "category": "vardag",
+    "meal_type": "dinner",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 40,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "ätlig del"
+      },
+      {
+        "name": "Lök gul",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Oliver gröna m. paprikafyllning avrunna",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vatten",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      }
+    ],
+    "steps": [
+      "Skiva löken tunt och blanda med citron, senap, pressad vitlök, salt och peppar. Vänd ner cirka 1,2 kg kycklingben med ben och marinera i kylen i 30 minuter.",
+      "Lyft upp kycklingen och skrapa av löken. Bryn benen runt om i oljan i en gryta på medelhög värme i 8 minuter. Lägg åt sidan.",
+      "Stek löken med marinaden i grytan i 12–15 minuter tills vätskan kokat in och löken blivit gyllene. Rör ofta.",
+      "Lägg tillbaka kycklingen med 250 g vatten och oliver. Koka upp och sjud under lock i 30–35 minuter tills köttet når minst 75 °C intill benet.",
+      "Skölj riset i sil. Koka upp med 450 g vatten. Sänk till lägsta värme och sjud under lock i 12–15 minuter tills vattnet sugits upp. Ta av värmen och låt stå under lock i 5 minuter.",
+      "Fördela riset på tallrikar. Lägg på kycklingen och skeda över rikligt med lök, oliver och sky."
+    ],
+    "nutrition": {
+      "kcal": 808.5,
+      "protein_g": 47,
+      "fat_g": 39.9,
+      "carbohydrate_g": 63.1,
+      "fiber_g": 4.2,
+      "points": 19.8
+    },
+    "total_points": 79.3
+  },
+  {
+    "slug": "zucchini-pesto",
+    "base_slug": "zucchini-pesto",
+    "name": "Zucchinispaghetti med pesto och mozzarella",
+    "category": "vegetariskt",
+    "meal_type": "lunch",
+    "serving_role": "huvudratt",
+    "variant_kind": "classic",
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Squash",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200
+      },
+      {
+        "name": "Pesto hemlagad",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140,
+        "note": "färdig grön pesto"
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "avrunnen"
+      },
+      {
+        "name": "Tomat",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400,
+        "note": "små tomater"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär bort ändarna på zucchinin. Gör långa trådar med grönsakssvarv eller hyvla breda band med potatisskalare och skär banden i tunna remsor. Lämna den mjuka kärnan.",
+      "Halvera tomaterna och riv mozzarellan i mindre bitar. Låt osten rinna av på hushållspapper.",
+      "Värm oljan i en vid stekpanna på hög värme. Fräs zucchinitrådarna i två omgångar i 1–2 minuter vardera tills de är böjliga men fortfarande spänstiga.",
+      "Låt trådarna rinna av en kort stund i durkslag. Vänd ihop med peston och tomaterna i en stor skål. Toppa med mozzarella och peppar."
+    ],
+    "nutrition": {
+      "kcal": 444.4,
+      "protein_g": 16.3,
+      "fat_g": 36,
+      "carbohydrate_g": 12.7,
+      "fiber_g": 8,
+      "points": 13.1
+    },
+    "total_points": 52.3
+  }
+]$data$::jsonb) LOOP
   IF EXISTS(SELECT 1 FROM public.recipes WHERE slug=d->>'slug') THEN
    IF NOT EXISTS(SELECT 1 FROM public.recipes WHERE slug=d->>'slug' AND source_id=source_uuid
      AND created_by IS NULL AND id=md5('viktio:recipe:'||(d->>'slug'))::uuid) THEN
@@ -1386,8 +32069,8 @@ BEGIN
    'https://supabase.viktio.vibogruppen.se/storage/v1/object/public/media/recipes/'||(d->>'base_slug')||'.webp',source_uuid,'Viktio','Viktio',
    (SELECT string_agg(step,E'\n' ORDER BY ord) FROM jsonb_array_elements_text(d->'steps') WITH ORDINALITY AS s(step,ord)),
    ARRAY[d->>'category',d->>'serving_role',d->>'yield_unit'],d->>'meal_type','verified','public',
-   (d->>'total_points')::numeric,(d->'nutrition'->>'kcal')::numeric,(d->'nutrition'->>'protein_g')::numeric,
-   (d->'nutrition'->>'carbohydrate_g')::numeric,(d->'nutrition'->>'fat_g')::numeric,(d->'nutrition'->>'fiber_g')::numeric,
+   COALESCE((d->>'total_points')::numeric,0),COALESCE((d->'nutrition'->>'kcal')::numeric,0),COALESCE((d->'nutrition'->>'protein_g')::numeric,0),
+   COALESCE((d->'nutrition'->>'carbohydrate_g')::numeric,0),COALESCE((d->'nutrition'->>'fat_g')::numeric,0),COALESCE((d->'nutrition'->>'fiber_g')::numeric,0),
    jsonb_array_length(d->'ingredients'),engine_uuid)
   RETURNING id INTO rid;
   FOR ing,ordinal IN SELECT value,ordinality FROM jsonb_array_elements(d->'ingredients') WITH ORDINALITY LOOP

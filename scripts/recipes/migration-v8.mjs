@@ -96,8 +96,8 @@ BEGIN
    'https://supabase.viktio.vibogruppen.se/storage/v1/object/public/media/recipes/'||(d->>'base_slug')||'.webp',source_uuid,'Viktio','Viktio',
    (SELECT string_agg(step,E'\\n' ORDER BY ord) FROM jsonb_array_elements_text(d->'steps') WITH ORDINALITY AS s(step,ord)),
    ARRAY[d->>'category',d->>'serving_role',d->>'yield_unit'],d->>'meal_type','verified','public',
-   (d->>'total_points')::numeric,(d->'nutrition'->>'kcal')::numeric,(d->'nutrition'->>'protein_g')::numeric,
-   (d->'nutrition'->>'carbohydrate_g')::numeric,(d->'nutrition'->>'fat_g')::numeric,(d->'nutrition'->>'fiber_g')::numeric,
+   COALESCE((d->>'total_points')::numeric,0),COALESCE((d->'nutrition'->>'kcal')::numeric,0),COALESCE((d->'nutrition'->>'protein_g')::numeric,0),
+   COALESCE((d->'nutrition'->>'carbohydrate_g')::numeric,0),COALESCE((d->'nutrition'->>'fat_g')::numeric,0),COALESCE((d->'nutrition'->>'fiber_g')::numeric,0),
    jsonb_array_length(d->'ingredients'),engine_uuid)
   RETURNING id INTO rid;
   FOR ing,ordinal IN SELECT value,ordinality FROM jsonb_array_elements(d->'ingredients') WITH ORDINALITY LOOP
