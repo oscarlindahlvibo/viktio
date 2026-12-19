@@ -1,7 +1,8 @@
 import type { Alarm } from './contract';
 
 export const MINUTE = 60_000;
-export const RING_GRACE = 15 * MINUTE;
+/** How long after its time an alarm still rings when Viktio is opened. Matches the native mission repeat (up to an hour). */
+export const RING_GRACE = 60 * MINUTE;
 export const CHAIN_LENGTH = 11;
 
 export function nextRingTime(alarm: Alarm, from: Date, after = -Infinity): Date | null {

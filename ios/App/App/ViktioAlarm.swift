@@ -8,7 +8,7 @@ import SwiftUI
 
 /// Real system alarms on iOS 26 and later (AlarmKit). They ring through silent mode and Focus.
 /// The web layer decides what to schedule; this file only mirrors it into AlarmKit.
-/// An alarm with a wake-up mission keeps ringing again a minute after "Stopp" until the mission is done in Viktio.
+/// An alarm with a wake-up mission rings again 30 seconds after "Stopp" until the mission is done in Viktio, for up to an hour.
 @objc(ViktioAlarmPlugin)
 public class ViktioAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
     public let identifier = "ViktioAlarmPlugin"
@@ -189,7 +189,7 @@ enum ViktioAlarmStore {
     }
 
     static func schedule(_ spec: ViktioAlarmSpec, id: UUID, schedule: Alarm.Schedule) async throws {
-        let stop = AlarmButton(text: spec.mission ? "Stopp en minut" : "Stopp", textColor: .white, systemImageName: "stop.circle")
+        let stop = AlarmButton(text: spec.mission ? "Pausa 30 sekunder" : "Stopp", textColor: .white, systemImageName: "stop.circle")
         let open = AlarmButton(text: "Gör uppdraget", textColor: .white, systemImageName: "checkmark.circle")
         let alert = AlarmPresentation.Alert(
             title: LocalizedStringResource(stringLiteral: spec.title),
@@ -238,10 +238,10 @@ enum ViktioAlarmStore {
     static func stopped(_ uuid: String) async {
         guard let spec = spec(for: uuid) else { return }
         let count = UserDefaults.standard.integer(forKey: ViktioAlarmKeys.repeatCount)
-        if spec.mission && count < 14 {
-            // Rings again in a minute until the mission is done in Viktio, for about a quarter of an hour, like Viktio's ring window.
+        if spec.mission && count < 120 {
+            // Rings again after 30 seconds until the mission is done in Viktio, for up to an hour (RING_GRACE in the web layer).
             UserDefaults.standard.set(count + 1, forKey: ViktioAlarmKeys.repeatCount)
-            try? await scheduleRepeat(spec, at: Date().addingTimeInterval(60))
+            try? await scheduleRepeat(spec, at: Date().addingTimeInterval(30))
         } else {
             var list = UserDefaults.standard.array(forKey: ViktioAlarmKeys.stopped) ?? []
             list.append(["alarmId": spec.alarmId, "at": Date().timeIntervalSince1970 * 1000])
