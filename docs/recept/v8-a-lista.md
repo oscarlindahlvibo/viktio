@@ -6,11 +6,11 @@ Egna formuleringar och uppskattade mängder, ingen provlagning. Råvikter avser 
 
 ## Kontroll och beräkning
 
-Katalog läst 2026-12-19T09:28:56.963Z, match_food kontrollerat 2026-12-19T10:08:33.304Z. Endast publika läsningar mot https://supabase.viktio.vibogruppen.se; apply_ingredient_match fångas lokalt och skickas aldrig till servern. 377 unika ingrediensrader, 114 valda katalogvaror. 393 publika befintliga recept lästes för namnkontroll. 150/150 rätter med 0 omatchade ingredienser i samtliga varianter.
+Katalog läst 2026-12-19T10:12:52.653Z, match_food kontrollerat 2026-12-19T10:12:52.653Z. Endast publika läsningar mot https://supabase.viktio.vibogruppen.se; apply_ingredient_match fångas lokalt och skickas aldrig till servern. 377 unika ingrediensrader, 114 valda katalogvaror. 393 publika befintliga recept lästes för namnkontroll. 150/150 rätter med 0 omatchade ingredienser i samtliga varianter.
 
 Poäng beräknas med oförändrad produktionskod, v2, per ingrediensrad före portionsdelning. Näring är uppskattad från råvarorna; kryddor, vatten och buljong som parsern avsiktligt ignorerar räknas inte in. Bland annat buljongens salt underskattas därför. Fett och panering räknas fullt ut. Kalorier och poäng är beräkningar, inte provmätta värden.
 
-Korpus SHA-256: `d54d1da01521b3534607f48629f32fb9161118793026a5ccf2a5729b1c90f07f`. Reproducerbar kontroll: `node scripts/recipes/v8-a-check.mjs --live`. Lokal revisionsbild sparas i `/tmp/v8-a-audit.json`; den innehåller inga nycklar och kan användas med `--snapshot /tmp/v8-a-audit.json` så länge korpusen inte ändras. Exakta råvarumatchningar finns även i tabellen nedan. Likvärdiga katalogträffar kan ge ett annat UUID vid senare ommatchning, trots samma namn.
+Korpus SHA-256: `06993154507338a19f6954eb950066310b67c5c00443796e01a3670516f6b03a`. Reproducerbar kontroll: `node scripts/recipes/v8-a-check.mjs --live`. Lokal revisionsbild sparas i `/tmp/v8-a-audit.json`; den innehåller inga nycklar och kan användas med `--snapshot /tmp/v8-a-audit.json` så länge korpusen inte ändras. Exakta råvarumatchningar finns även i tabellen nedan. Likvärdiga katalogträffar kan ge ett annat UUID vid senare ommatchning, trots samma namn.
 
 | Slug | Namn | Kategori | Måltid | Satsens utbyte | Poäng/portion eller bit klassisk / lättare | kcal/portion eller bit klassisk / lättare | Omatchade | Bildstatus teknisk |
 |---|---|---|---|---|---:|---:|---:|---|
@@ -837,29 +837,47 @@ Samtliga nedanstående bilder är genererade med det inbyggda bildverktyget, dä
 | kottfarssoppa-potatis | Godkänd | Use case: photorealistic-natural. Square 1024x1024 photorealistic editorial food photograph. A normal single serving. Camera straight overhead, matte dark charcoal ceramic plate on a pale natural oak table, soft natural daylight and gentle shadows, true-to-life colors and textures, whole plate framed with a narrow margin. No text, logos, hands, people, utensils or props. Subject: One matte dark charcoal ceramic bowl of Swedish minced beef soup, finely crumbled beef, small potato cubes, carrot pieces and onion in red tomato broth. No other vegetables. |
 | hel-kyckling-citron-oregano | Godkänd | Use case: photorealistic-natural. Square 1024x1024 photorealistic editorial food photograph. A normal single serving. Camera straight overhead, matte dark charcoal ceramic plate on a pale natural oak table, soft natural daylight and gentle shadows, true-to-life colors and textures, whole plate framed with a narrow margin. No text, logos, hands, people, utensils or props. Subject: One serving of carved whole roast chicken with golden oregano-flecked skin, one leg and slices of breast, beside roasted potato and carrot chunks and a small dollop of PURE WHITE garlic lemon yoghurt. No lemon slices or other vegetables. |
 
-## Slutkontroll och överlämning, 2026-12-19
+## Slutkontroll efter fortsättningsgranskning, 2026-12-19
 
-- 150 nya JSON-filer och 21 lättare varianter. Inga recept återstår inom denna leverans.
-- 150/150 rätter har 0 omatchade ingredienser i samtliga varianter. Alla har kända beräknade poäng. 377 unika råtexter har gått genom oförändrad produktionsmatchning. Valda livsmedelsnamn stämmer med ingrediensnamnen, bortsett från avsiktligt ignorerade rader.
-- 150 slutliga bilder har granskats visuellt och kontrollerats som 1024 × 1024 WebP. Storlekarna är 89 776–199 692 byte; totalt 24 781 924 byte. Bilderna gäller klassisk variant och delas med eventuell lättare variant. Inbyggt bildverktyg användes; slutliga prompter står i tabellen ovan.
-- `npm run typecheck`: godkänd.
-- `npm test` via `node scripts/verify-data.mjs test`: 1 393 godkända, 47 överhoppade, inga underkända. Verktyget lägger konfiguration och cache i tempkatalog för att inte skriva i den delade node_modules-länken. Befintliga databas-/PGlitekontroller som är överhoppade är inte verifierade här.
-- `npx vite build --config /tmp/v8-a-final-vite.config.mjs`: godkänd. Tempkonfigurationen speglar projektets React-plugin och @-alias och använder cache i /tmp. Vite varnar för stora paket över 500 kB.
-- `node scripts/recipes/v8-a-check.mjs --snapshot /tmp/v8-a-audit.json`: godkänd utan undantag för saknade bilder. Den senaste live-kontrollen gjorde endast publika läsningar. Ingen produktionsdatabas eller server har skrivits till.
-- Git-gren `v8-k1`: 303 nya, ocommittade filer och inga ändrade spårade filer. Inget har committats eller pushats.
+Arbetskopian innehöll redan målets 150 grundrecept och 21 lättare varianter när denna fortsättning började. Inga ytterligare rätter har lagts till. Samtliga 150 grundrecept och tillhörande varianter har kontrollerats på nytt och stegen lästs igenom.
 
-### Ändrade filer
+### Rättningar i denna fortsättning
 
-- `data/recipes/v8/<slug>.json`: 150 recept, med fullständig sluglista i huvudtabellen.
-- `media/recipes/<slug>.webp`: motsvarande 150 bilder.
-- `scripts/recipes/v8-a-check.mjs`: schema-, dubblett-, katalog-, poäng- och bildkontroll, enbart läsande nätverksadapter samt rapportgenerering.
-- `scripts/recipes/v8-a-check.test.mjs`: Vitest för receptformat, portionsregler, skrivspärr i matchningsadaptern och bildformat/storlek.
-- `docs/recept/v8-a-lista.md`: lista, poäng, råvarumatchningar, bildprompter och överlämning.
+- Äppel- och chokladmuffins: tydligare uppräkning av de torra ingredienserna. Felaktig hänvisning till nästa steg i chokladmuffinsen borttagen.
+- Kycklingsallad med currydressing: anger att de återstående 2 g salt används i dressingen efter att 3 g använts i pastavattnet.
+- Laxpaj med spenat: fyllningen läggs i pajskalet en gång; den upprepade instruktionen är borttagen.
+- Hel kyckling med äpple och gräddsås samt rostbiff med potatissallad: förklarar när potatisen ska kokas medan köttet är i ugnen.
+- Pasta med bacon och champinjoner, krämig färspasta och pasta med krämig tomatsås: såsen förbereds före pastakokningen och hålls varm så att färdig pasta kan blandas direkt vid servering. Saltmängderna för sås och kokvatten anges separat. Ändringarna gäller även respektive lättare variant där sådan finns.
 
-### Claude/v8-c vid driftsättning
+Endast tillagningssteg har ändrats i receptfilerna. Ingredienser, mängder, portioner och övriga metadata är oförändrade jämfört med git HEAD vid denna körning. Inga nya bilder behövdes.
 
-Ingen ny migration ingår i v8-a. Importera de 150 grundrecepten och 21 lättare varianterna via v8-c:s granskade flöde, som behöver hantera underkatalogen och avsaknaden av nr. Bevara servings, yield_unit och serving_role så att värden för en kakbit eller brödskiva inte tolkas som en hel måltid. Granska och validera eventuell importmigration separat med PGlite, ladda upp de 150 bilderna och verifiera produktionsmatchning, poäng och receptvisning före publicering. Inga nya kategorier behövs.
+### Verifierat i denna körning
+
+- `node scripts/recipes/v8-a-check.mjs --live`: godkänd. Katalog hämtad 2026-12-19T10:12:52.653Z, matchning påbörjad 2026-12-19T10:12:52.653Z. 150/150 rätter har 0 omatchade ingredienser i samtliga varianter, inga oväntade valda livsmedelsnamn och inga saknade bilder. Alla varianter har beräknade poäng. 377 unika ingrediensrader har kontrollerats med oförändrad produktionsmatchning. Endast publika läsningar har gjorts; matchningsskrivningen fångas lokalt.
+- Schema och dubblettkontroll mot lokala befintliga recept, andra v8-filer i denna checkout och 393 publika recept: godkänd. Det andra kontots ännu ej integrerade worktree ingår inte i denna kontroll.
+- Alla 150 WebP-filer har avkodats med Pillow, kontrollerats som 1024 × 1024 och under 200 000 byte samt granskats visuellt igen på sex kontaktblad. Storlekar: 89,776–199,692 byte, totalt 24,781,924 byte. Bilderna föreställer rätt maträtt; ingen text, logga eller hand upptäcktes. Små dekorativa örter förekommer på vissa bilder. Befintliga bilder och prompter har behållits.
+- `npm run typecheck`: godkänd efter rättningarna.
+- `npm test` via `node scripts/verify-data.mjs test`: 1 393 godkända, 47 överhoppade, inga underkända. Alla tester kördes utan filtrering; de befintliga v8-a-testerna ingår. Ingen programlogik ändrades, så inga nya tester lades till för dessa textändringar. Databastesterna som hoppas över utan PGlite är inte verifierade här.
+- Vite-bygge via `node scripts/verify-data.mjs build` (kör `npm exec -- vite build`): godkänt efter rättningarna. Projektets befintliga kontrollskript speglar React-plugin och @-alias och lägger konfiguration/cache i tempkatalog för att inte skriva genom node_modules-symlänken. Vite varnar fortsatt för paket över 500 kB.
+- Ingen databas eller server har skrivits till. Inga paket har installerats, ingen migration har skapats och inget har committats eller pushats.
+
+### Ändrade filer i denna fortsättning
+
+- `data/recipes/v8/appelmuffins-kanel.json`
+- `data/recipes/v8/chokladmuffins-vardag.json`
+- `data/recipes/v8/hel-kyckling-apple-graddsas.json`
+- `data/recipes/v8/kycklingsallad-currydressing.json`
+- `data/recipes/v8/laxpaj-spenat.json`
+- `data/recipes/v8/pasta-bacon-champinjon.json`
+- `data/recipes/v8/pasta-kottfars-creme-fraiche.json`
+- `data/recipes/v8/pasta-tomat-gradde.json`
+- `data/recipes/v8/rostbiff-kramig-potatissallad.json`
+- `docs/recept/v8-a-lista.md`: uppdaterad katalogkontroll, beräkning och denna överlämning.
+
+### Claude/v8-c vid driftsättning och kvarvarande verifiering
+
+Ingen ny migration ingår i v8-a. Importera de 150 grundrecepten och 21 lättare varianterna via v8-c:s granskade flöde, som behöver hantera underkatalogen och avsaknaden av nr. Använd de rättade receptfilerna och bevara servings, yield_unit och serving_role så att värden för en kakbit eller brödskiva inte tolkas som en hel måltid. Granska och validera eventuell importmigration separat med PGlite, ladda upp de 150 bilderna och verifiera produktionsmatchning, poäng och receptvisning före publicering. Inga nya kategorier behövs.
 
 Provlagning, verkligt svinn, smak och exakta tillagningstider har inte verifierats. Appimport, mobilvisning, serveruppladdning, produktionsmatchning efter import och publicering är inte genomförda. Näringsvärden och poäng är uppskattningar från angivna mängder och valda katalogvaror.
 
-Öppna frågor: inga nya produkt- eller kategorifrågor. Import och publicering återstår hos v8-c/Claude.
+Öppna frågor: inga nya produkt- eller kategorifrågor. Samordnad dubblettkontroll mot v8-b:s slutleverans samt import och publicering återstår hos v8-c/Claude.
