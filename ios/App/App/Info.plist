@@ -26,6 +26,8 @@
 	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSAlarmKitUsageDescription</key>
+	<string>Viktio använder iPhones larmfunktion så att väckarklockan ringer även i tyst läge och med låst skärm.</string>
 	<key>NSCameraUsageDescription</key>
 	<string>Viktio använder kameran för att skanna streckkoder på livsmedel, fotografera förpackningar och för väckningsuppdrag. Bilderna i väckningsuppdragen stannar på telefonen.</string>
 	<key>NSHealthShareUsageDescription</key>

@@ -15,7 +15,8 @@ const native = vi.hoisted(() => ({
 }));
 
 vi.mock('@capacitor/core', () => ({
-  Capacitor: { isNativePlatform: () => true, getPlatform: () => native.platform },
+  Capacitor: { isNativePlatform: () => true, getPlatform: () => native.platform, isPluginAvailable: () => false },
+  registerPlugin: () => ({}),
 }));
 vi.mock('@capacitor/local-notifications', () => ({
   LocalNotifications: {

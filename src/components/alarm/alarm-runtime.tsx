@@ -4,11 +4,13 @@ import { Capacitor, type PluginListenerHandle } from '@capacitor/core';
 import { App } from '@capacitor/app';
 import { LocalNotifications } from '@capacitor/local-notifications';
 import {
-  alarmSnapshot, checkAlarmClock, openAlarmNotice, refreshAlarmNotifications, reloadAlarms, subscribeToAlarms,
+  acknowledgeStopped, alarmSnapshot, checkAlarmClock, openAlarmNotice, refreshAlarmNotifications, reloadAlarms, subscribeToAlarms,
 } from '@/lib/alarm/ring';
 import { readAlarmNotice } from '@/lib/alarm/notification-plan';
 import { unlockAlarmAudio } from '@/lib/alarm/playback';
 import { ALARM_STORAGE_KEY } from '@/lib/alarm/storage';
+import { armAlarmRepeat, finishNativeAlarm, takeStoppedAlarms } from '@/lib/alarm/alarmkit';
+import { MINUTE } from '@/lib/alarm/schedule';
 
 export default function AlarmRuntime() {
   const state = useSyncExternalStore(subscribeToAlarms, alarmSnapshot);
@@ -21,6 +23,25 @@ export default function AlarmRuntime() {
     if (pathname + search !== url) navigate(url, { replace: true });
   }, [state?.active, pathname, search, navigate]);
 
+  // Viktio's ring screen owns the sound. A mission alarm keeps a system alarm armed two minutes ahead,
+  // so leaving the app before the mission is done makes it ring again. Ending the ring silences everything.
+  const active = state?.active;
+  const activeKey = active ? `${active.id}:${active.version}:${active.at}` : '';
+  useEffect(() => {
+    if (!active || !Capacitor.isNativePlatform()) return;
+    if (active.alarm.mission.kind === 'none') {
+      void finishNativeAlarm();
+      return;
+    }
+    const arm = () => { void armAlarmRepeat(active.alarm, Date.now() + 2 * MINUTE); };
+    arm();
+    const timer = window.setInterval(arm, MINUTE);
+    return () => {
+      window.clearInterval(timer);
+      void finishNativeAlarm();
+    };
+  }, [activeKey]); // eslint-disable-line react-hooks/exhaustive-deps -- re-arm per occurrence, not per state reload
+
   useEffect(() => {
     let disposed = false;
     const handles: PluginListenerHandle[] = [];
@@ -30,8 +51,13 @@ export default function AlarmRuntime() {
     };
     const check = () => { void checkAlarmClock().catch(() => undefined); };
     const resume = () => {
-      check();
-      void refreshAlarmNotifications();
+      // Stops pressed on the lock screen count as handled, before the clock check could ring again.
+      void takeStoppedAlarms()
+        .then((stopped) => Promise.all(stopped.map(({ alarmId, at }) => acknowledgeStopped(alarmId, at))))
+        .then(() => checkAlarmClock())
+        .then(() => { if (!alarmSnapshot()?.active) void finishNativeAlarm(); })
+        .catch(() => undefined)
+        .finally(() => { void refreshAlarmNotifications(); });
     };
     const onVisibility = () => { if (!document.hidden) resume(); };
     const onStorage = ({ key }: StorageEvent) => {

@@ -5,6 +5,7 @@ import { alarmOutput } from './contract';
 import { noticeKey, planNotifications, readAlarmNotice } from './notification-plan';
 import { sameOccurrence, type AlarmState } from './storage';
 import { RING_GRACE } from './schedule';
+import { alarmKitStatus, requestAlarmKit, syncAlarmKit } from './alarmkit';
 
 export async function alarmPermissions() {
   if (!Capacitor.isNativePlatform()) return { notifications: true, exact: true };
@@ -23,8 +24,18 @@ function noticeFromGroup(group: string | undefined) {
   }
 }
 
+/** iOS 26+: system alarms through AlarmKit ring in silent mode. Returns true when they replace notifications. */
+async function useAlarmKit(state: AlarmState) {
+  let status = await alarmKitStatus();
+  if (status === 'notDetermined' && state.rows.some(({ alarm }) => alarm.enabled)) status = await requestAlarmKit();
+  if (status !== 'authorized') return false;
+  await syncAlarmKit(state);
+  return true;
+}
+
 export async function reconcileAlarmNotifications(state: AlarmState) {
   if (!Capacitor.isNativePlatform()) return;
+  const systemAlarms = await useAlarmKit(state);
   const now = Date.now();
   const { notifications: pending } = await LocalNotifications.getPending();
   const managed = pending.filter((item) => readAlarmNotice(item.extra));
@@ -32,7 +43,7 @@ export async function reconcileAlarmNotifications(state: AlarmState) {
   const android = Capacitor.getPlatform() === 'android';
   const permission = await alarmPermissions();
   const limit = android ? 120 : Math.max(0, Math.min(48, 64 - otherCount));
-  const plan = permission.notifications ? planNotifications(state, now, limit) : [];
+  const plan = permission.notifications && !systemAlarms ? planNotifications(state, now, limit) : [];
   const remaining = new Map(plan.map(({ alarm, notice }) => {
     const timed = android ? { ...notice, exact: permission.exact } : notice;
     return [noticeKey(timed), { alarm, notice: timed }];

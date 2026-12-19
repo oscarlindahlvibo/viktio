@@ -195,3 +195,22 @@ export function finishAlarm(occurrence: RingOccurrence, action: 'complete' | 'sn
     return { snooze };
   });
 }
+
+/** A system alarm without a mission was stopped from the lock screen: that occurrence is done. */
+export function acknowledgeStopped(id: string, stoppedAt: number) {
+  return inOrder(async () => {
+    const state = await currentState();
+    const row = state.rows.find(({ alarm }) => alarm.id === id);
+    if (!row) return;
+    const occurrence = nextOccurrence(row, stoppedAt - RING_GRACE);
+    if (!occurrence || occurrence.at > stoppedAt + MINUTE) return;
+    const updated = {
+      ...row,
+      lastAt: Math.max(row.lastAt ?? -Infinity, occurrence.at),
+      snoozeAt: undefined,
+      alarm: row.alarm.days.length ? row.alarm : { ...row.alarm, enabled: false },
+    };
+    const active = state.active?.id === id ? undefined : state.active;
+    await commit({ rows: state.rows.map((entry) => entry === row ? updated : entry), ...(active ? { active } : {}) });
+  });
+}

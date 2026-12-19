@@ -96,17 +96,16 @@ function ScanButton({ onCode, onUnavailable }: { onCode: (code: string) => void;
 }
 
 export function BarcodeRegistration({ onSave }: { onSave: (code: string, label: string) => void }) {
-  const [code, setCode] = useState('');
   const [label, setLabel] = useState('');
+  // Save as soon as a code is read, like the photo mission. A separate save step was easy to miss,
+  // and then "Spara larm" stored the alarm without the mission.
   return <div className={styles.group}>
     <label className={styles.fieldLabel}>
       <span>Namn på varan</span>
       <input className={fieldClass} value={label} maxLength={60} placeholder="Till exempel tandkrämen"
         onChange={(event) => setLabel(event.currentTarget.value)} />
     </label>
-    <ScanButton onCode={setCode} />
-    {code && <p role="status" className={styles.scannedCode}>Skannad kod <strong>{code}</strong></p>}
-    <MissionButton disabled={!code || !label.trim()} onClick={() => onSave(code, label.trim())}>Spara streckkodsuppdrag</MissionButton>
+    <ScanButton onCode={(code) => onSave(code, label.trim() || 'Streckkoden')} />
   </div>;
 }
 
