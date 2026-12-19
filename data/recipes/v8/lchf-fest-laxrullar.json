@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-laxrullar",
+  "name": "Kallrökta laxrullar med kräftfärskost och gurkband",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Lax kallrökt",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Färskost cream cheese fett 27%",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 35,
+    "cook_time_min": 0,
+    "steps": [
+      "Låt kräftstjärtarna rinna av, torka lätt och finhacka dem. Hacka dillen och blanda med kräftor, färskost och citronjuice.",
+      "Lägg ut tunna laxskivor lätt omlott på bakplåtspapper till två rektanglar. Bred på fyllningen men lämna sista centimetern fri.",
+      "Rulla ihop tätt från långsidan med hjälp av papperet. Lägg med skarven ner i kylen i 15 minuter så att rullarna blir lättare att skära.",
+      "Hyvla gurkan i långa band och fördela på fyra tallrikar. Ta bort papperet, skär varje rulle i åtta bitar och lägg fyra bitar på varje tallrik."
+    ]
+  },
+  "lighter": null
+}

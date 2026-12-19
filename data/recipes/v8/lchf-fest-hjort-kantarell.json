@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-hjort-kantarell",
+  "name": "Hjortstek med kantarellgrädde och sparris",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Hjort dovhjort stek rå",
+        "amount": 800,
+        "weight_g": 800,
+        "unit": "g"
+      },
+      {
+        "name": "Kantarell",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 45,
+        "weight_g": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 70,
+    "steps": [
+      "Om du börjar med färsk sparris, skär bort den träiga nederdelen. Koka stjälkarna i lättsaltat vatten i 2–4 minuter tills en kniv går igenom med lite motstånd. Häll av och väg upp den kokta sparrisen.",
+      "Värm ugnen till 150 °C. Torka av hjortsteken och gnid in den med salt. Bryn runt om i 20 g smör på medelhög värme i 5 minuter.",
+      "Lägg i en ugnsform med termometern i den tjockaste delen. Stek 40–60 minuter till 60 °C för rosa kött. Låt vila 15 minuter.",
+      "Borsta kantarellerna rena och dela stora exemplar. Stek i torr panna på medelvärme tills vätskan kokat bort. Tillsätt 15 g smör och bryn 3 minuter.",
+      "Slå på grädden och sjud i 6–8 minuter tills såsen tjocknat. Värm den kokta sparrisen i resterande smör i en annan panna i 3 minuter på medelvärme.",
+      "Skär steken i tunna skivor tvärs över fibrerna. Fördela med sås och sparris på fyra tallrikar."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-sparris-prosciutto",
+  "name": "Prosciuttolindad sparris med parmesanflarn och rucola",
+  "category": "buffe",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Gris skinka lufttorkad italiensk",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 120,
+        "weight_g": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 150,
+        "weight_g": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "steps": [
+      "Om du börjar med färsk sparris, skär bort den träiga nederdelen. Koka stjälkarna i lättsaltat vatten i 2–4 minuter tills en kniv går igenom med lite motstånd. Häll av och väg upp den kokta sparrisen.",
+      "Värm ugnen till 225 °C. Torka av den kokta sparrisen och dela den i åtta lika stora buntar.",
+      "Linda tunna skivor skinka tätt runt mitten av varje bunt. Lägg med skarven ner på en plåt med bakplåtspapper och pensla med halva oljan.",
+      "Rosta mitt i ugnen 7–10 minuter tills skinkans kanter är spröda och sparrisen är varm.",
+      "Skölj och torka rucolan. Vänd med resten av oljan och fördela på fyra tallrikar. Lägg två buntar på varje och hyvla över parmesan med en potatisskalare."
+    ]
+  },
+  "lighter": null
+}

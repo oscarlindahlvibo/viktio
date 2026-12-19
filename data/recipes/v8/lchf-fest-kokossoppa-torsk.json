@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-kokossoppa-torsk",
+  "name": "Thailändsk kokossoppa med torsk, svamp och lime",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 18,
+        "weight_g": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 16,
+        "weight_g": 16,
+        "unit": "g"
+      },
+      {
+        "name": "vatten",
+        "amount": 350,
+        "weight_g": 350,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 18,
+    "steps": [
+      "Skiva svampen och chilin tunt. Skala ingefäran och riv fint. Skär torsken i stora kuber.",
+      "Koka upp vatten, kokosmjölk, ingefära, chili och salt i en kastrull under omrörning.",
+      "Tillsätt svampen och låt sjuda 6 minuter. Sänk värmen och lägg försiktigt ner fiskbitarna.",
+      "Sjud 5–7 minuter tills torsken är ogenomskinlig och delar sig lätt. Dra från värmen och blanda ner limejuice. Fördela i fyra djupa skålar."
+    ]
+  },
+  "lighter": null
+}

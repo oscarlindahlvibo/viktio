@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-pilgrim-bacon",
+  "name": "Pilgrimsmusslor på gräddspenat med baconkrisp",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Pilgrimsmussla",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g",
+        "note": "rensat musselkött"
+      },
+      {
+        "name": "Spenat",
+        "amount": 500,
+        "weight_g": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Bacon",
+        "amount": 140,
+        "weight_g": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "steps": [
+      "Skär baconet i små bitar. Stek i torr panna på medelvärme 6–8 minuter tills bitarna är knapriga. Lyft upp på hushållspapper.",
+      "Skölj spenaten och låt rinna av. Vänd ner lite i taget i baconfettet på medelvärme tills alla blad sjunkit ihop, cirka 3 minuter.",
+      "Slå på grädden och låt bubbla försiktigt 5–7 minuter tills den täcker bladen. Dela upp spenaten på fyra varma tallrikar.",
+      "Dra bort den lilla sega sidomuskeln från varje mussla och torka ytan noga. Hetta upp smöret i en ren panna på medelhög värme.",
+      "Stek glest i 1–2 minuter per sida till gyllene yta och ogenomskinlig, fast kärna. Lägg på spenaten och strö bacon över."
+    ]
+  },
+  "lighter": null
+}

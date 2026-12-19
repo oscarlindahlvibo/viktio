@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-anka-vitlok",
+  "name": "Anka med vitlökschampinjoner och spenat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Anka bröst rå",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 360,
+        "weight_g": 360,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 35,
+    "steps": [
+      "Värm ugnen till 175 °C. Skär ett grunt rutmönster i ankans skinn, salta och lägg med skinnet ner i en kall stekpanna.",
+      "Sätt pannan på medelvärme. Stek 8–10 minuter så att fettet smälter ut och skinnet blir frasigt. Bryn andra sidan 2 minuter.",
+      "Lägg i form med skinnet upp och stek 12–22 minuter i ugnen till 74 °C i kärnan. Låt vila 5 minuter.",
+      "Halvera svampen och bryn i smöret i en ren panna på medelhög värme 7–9 minuter. Rör ner skivad vitlök och sköljd spenat. Fräs 2 minuter tills bladen mjuknat. Skiva ankan och fördela över svamp och spenat på fyra tallrikar."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-adelostsas",
+  "name": "Ädelostsås med vitlök",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 6,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Skala och riv vitlöken fint. Fräs i smöret på låg värme i en minut utan att den får färg.",
+      "Häll grädden i pannan och höj värmen tills små bubblor syns längs kanten.",
+      "Sänk värmen och sjud utan lock i 8–12 minuter. Rör ofta tills såsen täcker baksidan av en sked i ett tunt lager.",
+      "Ta från värmen och smula ner ädelosten. Rör tills den nästan smält men några bitar är kvar. Dela såsen i fyra portioner och servera varm."
+    ]
+  },
+  "lighter": null
+}

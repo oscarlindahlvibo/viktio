@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-halloumi-paprika",
+  "name": "Halloumisallad med paprika och gurka",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 8,
+    "ingredients": [
+      {
+        "name": "Ost halloumi rå fett 22%",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Romansallat",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Olivolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Skär halloumin i centimetertjocka skivor. Stek dem i torr panna på medelhög värme i 2–3 minuter på varje sida tills de har en gyllene skorpa.",
+      "Skölj romansallaten blad för blad. Torka och riv i munsbitar. Lägg på fyra tallrikar.",
+      "Skär ur paprikans kärnhus. Tärna paprika och gurka, fördela över sallaten och lägg den varma osten överst.",
+      "Vispa ihop citronsaft, peppar och olivolja. Ringla över de fyra portionerna precis före servering."
+    ]
+  },
+  "lighter": null
+}

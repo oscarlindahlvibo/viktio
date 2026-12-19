@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-kycklingcurry-blomkal",
+  "name": "Indisk gräddcurry med kyckling och smörstekt blomkålsris",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Curry",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "weight_g": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 15,
+        "weight_g": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "steps": [
+      "Riv blomkålen grovt så att bitarna blir som riskorn. Skala och finriv ingefäran. Skär kycklingen i tärningar med 3 cm sida.",
+      "Hetta upp hälften av smöret i en traktörpanna på medelhög värme. Bryn kycklingen runt om i två omgångar i 3 minuter vardera.",
+      "Samla kycklingen i pannan. Sänk värmen och rör ner ingefära och curry. Fräs under omrörning 30 sekunder tills kryddorna doftar.",
+      "Häll på grädden och två tredjedelar av saltet. Sjud utan lock 8–12 minuter tills såsen är krämig och kycklingen är minst 72 °C i mitten.",
+      "Stek blomkålsriset i resten av smöret på medelhög värme i 4–5 minuter. Rör ofta och salta med återstående salt när kornen mjuknat lite. Dela ris och curry i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

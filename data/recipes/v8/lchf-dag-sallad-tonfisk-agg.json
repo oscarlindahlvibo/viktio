@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-tonfisk-agg",
+  "name": "Romansallad med tonfisk, ägg och citron",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "Cirka 4 ägg utan skal."
+      },
+      {
+        "name": "Gurka",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Romansallat",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Olivolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Lägg fyra ägg i en kastrull med kallt vatten. Koka upp och sjud i 9 minuter. Kyl i kallt vatten och skala.",
+      "Häll av vattnet från tonfisken i en sil. Väg den avrunna fisken och dela den i flagor med en gaffel.",
+      "Skölj romansallaten blad för blad. Torka och riv i munsbitar. Lägg på fyra tallrikar.",
+      "Skär äggen i klyftor och skiva gurkan. Fördela fisken, gurkan och äggklyftorna ovanpå sallaten.",
+      "Vispa ihop citronsaft, peppar och olivolja. Ringla över de fyra portionerna precis före servering."
+    ]
+  },
+  "lighter": null
+}

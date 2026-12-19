@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-okonomiyaki",
+  "name": "Okonomiyaki med bacon och majonnäs",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Vitkål",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Bacon",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 80,
+        "weight_g": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 42,
+    "steps": [
+      "Finstrimla kålen utan stocken. Vispa åtta ägg med soja och arbeta in kålen så att varje strimla täcks av ägg.",
+      "Skär baconet i korta bitar. Stek en fjärdedel i en liten panna på medelvärme 3 minuter tills fettet börjar smälta ut.",
+      "Bred en fjärdedel av kålsmeten över baconet. Tryck ihop med stekspade och stek under lock 4 minuter tills undersidan är gyllene.",
+      "Vänd med hjälp av en tallrik och stek ytterligare 3 minuter tills ägget stannat och baconet är genomstekt. Upprepa till fyra kakor, gärna i två pannor samtidigt.",
+      "Lägg med baconsidan uppåt och ringla majonnäs i tunna ränder över varje kaka."
+    ]
+  },
+  "lighter": null
+}

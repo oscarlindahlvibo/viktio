@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-pumpafralla",
+  "name": "Mandelfrallor med pumpafrön",
+  "category": "bakat",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Mandelmjöl",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165,
+        "note": "Cirka 3 ägg utan skal."
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Pumpafrö",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C. Smält smöret på låg värme i en kastrull och låt svalna något.",
+      "Rör ihop mandelmjöl, salt och bakpulver så att bakpulvret fördelas jämnt.",
+      "Vispa tre ägg luftiga med elvisp i 3 minuter. Vänd ner mjölblandningen och smöret med en slickepott.",
+      "Fördela smeten i fyra vida muffinsformar av silikon och strö pumpafrön på toppen. Grädda mitt i ugnen i cirka 22 minuter tills ytan är gyllene och en sticka i mitten kommer upp torr.",
+      "Låt vila i formarna i 10 minuter innan du lossar bröden. En fralla är en portion."
+    ]
+  },
+  "lighter": null
+}

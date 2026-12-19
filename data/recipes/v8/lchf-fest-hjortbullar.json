@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-hjortbullar",
+  "name": "Hjortköttbullar med champinjonsås och kålpasta",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Hjort dovhjort färs rå",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "weight_g": 55,
+        "unit": "g"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Vitkål",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "weight_g": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "steps": [
+      "Rör ihop hjortfärs, ägg och salt och rulla tjugo jämna bollar. Skiva svampen och skär vitkålen i långa, smala band.",
+      "Bryn köttbullarna runt om i 20 g smör på medelhög värme i 6 minuter. Lyft upp och bryn svampen i ytterligare 20 g smör i 5 minuter.",
+      "Häll på grädden, skrapa loss stekskyn och lägg tillbaka köttbullarna. Sjud 8–12 minuter tills mitten nått 72 °C och såsen är krämig.",
+      "Vänd runt kålen i återstående smör i en annan panna på medelvärme 6–8 minuter tills banden blivit mjuka. Fördela kålen på fyra tallrikar och toppa med fem köttbullar var och sås."
+    ]
+  },
+  "lighter": null
+}

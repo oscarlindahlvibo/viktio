@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-soppa-zucchini-rakor",
+  "name": "Zucchinisoppa med citrondoftande räkor",
+  "category": "soppa",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Zucchini",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Vatten",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt de skalade kokta räkorna rinna av i en sil. Badda räkorna torra med hushållspapper och vänd dem i citronsaften. Ställ kallt medan soppan kokar.",
+      "Dela zucchinin på längden och skär i tunna halvmånar. Skala och hacka vitlöken.",
+      "Smält smöret i en stor kastrull på medelvärme. Fräs vitlöken i 30 sekunder och tillsätt zucchinin. Rör om i en minut.",
+      "Häll på vatten, salt och peppar. Koka upp och sjud under lock i 8–10 minuter tills allt är mjukt.",
+      "Ta från värmen. Håll stavmixerns huvud under ytan och mixa slätt. Häll i grädden och värm under omrörning i 3 minuter tills soppan ångar.",
+      "Fördela i fyra skålar. Lägg räkorna i mitten av varje skål."
+    ]
+  },
+  "lighter": null
+}

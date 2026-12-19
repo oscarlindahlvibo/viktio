@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-grasloksagg",
+  "name": "Fyllda ägg med gräslök",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "Cirka 4 ägg utan skal."
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Gräslök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg fyra ägg i en kastrull och täck med kallt vatten. Koka upp och sjud i 9 minuter tills gulan är fast.",
+      "Kyl i kallt vatten, skala och dela på längden. Lyft försiktigt ur gulorna med en tesked och lägg dem i en skål.",
+      "Mosa gulorna med majonnäs, citronsaft och peppar till en slät kräm.",
+      "Klicka tillbaka fyllningen i de åtta äggvitorna. Klipp gräslök över. Servera två halvor per person."
+    ]
+  },
+  "lighter": null
+}

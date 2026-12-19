@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-mandeltorsk",
+  "name": "Mandelstekt torsk på spenatbädd",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 80,
+        "weight_g": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 85,
+        "weight_g": 85,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 18,
+    "steps": [
+      "Hacka mandeln i tunna flisor. Rosta i torr panna på medelvärme 3 minuter tills den börjar dofta. Lägg åt sidan.",
+      "Skölj spenaten och stek i 25 g smör i omgångar på medelvärme i 3 minuter tills bladen mjuknat. Lägg upp på fyra tallrikar.",
+      "Torka av fyra bitar torsk och salta dem. Stek i resten av smöret på medelvärme 3–5 minuter per sida tills fisken delar sig lätt och är 56 °C i mitten.",
+      "Lyft fisken till spenaten och vänd mandeln i det varma steksmöret i 30 sekunder. Skeda över torsken."
+    ]
+  },
+  "lighter": null
+}

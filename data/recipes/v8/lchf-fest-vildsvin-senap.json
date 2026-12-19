@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-vildsvin-senap",
+  "name": "Vildsvinsfilé med brynt vitkål och senapsgrädde",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Vildsvin filé rå",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Vitkål",
+        "amount": 380,
+        "weight_g": 380,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Senap fransk",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 55,
+        "weight_g": 55,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "steps": [
+      "Använd trikinkontrollerad vildsvinsfilé. Putsa bort hinnor, skär i 2 cm tjocka skivor och salta med två tredjedelar av saltet.",
+      "Strimla kålen tunt och bryn i halva smöret på medelhög värme i 8–10 minuter. Vänd ofta och tillsätt resten av saltet. Håll varmt.",
+      "Bryn köttet i resten av smöret i en annan panna 2 minuter per sida. Vispa ihop senap och grädde och häll över.",
+      "Sjud på låg värme i 7–12 minuter tills såsen tjocknat och köttet nått minst 72 °C i mitten. Fördela medaljonger, sås och kål på fyra tallrikar."
+    ]
+  },
+  "lighter": null
+}

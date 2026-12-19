@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-biff-mynta",
+  "name": "Thailändsk biffsallad med mynta och chili",
+  "category": "sallad",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 380,
+        "weight_g": 380,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 260,
+        "weight_g": 260,
+        "unit": "g"
+      },
+      {
+        "name": "Mynta",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 16,
+    "steps": [
+      "Finhacka chilin och vispa ihop med soja, limejuice och halva oljan. Plocka myntabladen och skiva gurkan tunt.",
+      "Pensla fyra biffar med återstående olja. Bryn på medelhög värme i 2 minuter per sida och efterstek på lägre värme 3–6 minuter till 58 °C i mitten.",
+      "Låt köttet vila i 5 minuter. Riv under tiden salladen grovt, blanda med gurka och mynta och dela mellan fyra tallrikar.",
+      "Skiva köttet tunt tvärs över fibrerna och vänd i dressingen. Lägg på salladen och skeda över vätskan från skålen."
+    ]
+  },
+  "lighter": null
+}

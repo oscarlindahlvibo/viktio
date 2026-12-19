@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-aggfrukost-rakor-dillmajonnas",
+  "name": "Äggfrukost med räkor och dillmajonnäs",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 13,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "Cirka 4 ägg utan skal."
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Dill",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gurka",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      }
+    ],
+    "steps": [
+      "Lägg fyra ägg i en kastrull och täck med kallt vatten. Koka upp och sänk värmen så att vattnet sjuder i 9 minuter.",
+      "Spola äggen kalla, knacka hål på skalen och skala. Dela varje ägg på längden.",
+      "Hacka dillen fint och blanda med majonnäs. Låt räkorna rinna av ordentligt och skölj gurkan.",
+      "Lägg två ägghalvor på varje tallrik. Finhacka gurkan och vänd ner i dillmajonnäsen. Toppa äggen med röran och räkorna."
+    ]
+  },
+  "lighter": null
+}

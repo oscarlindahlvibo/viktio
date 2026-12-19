@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-hummersoppa-dill",
+  "name": "Len hummersoppa med tomat och dill",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Hummer kokt",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g",
+        "note": "plockat kött utan skal"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "vatten",
+        "amount": 450,
+        "weight_g": 450,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "steps": [
+      "Skär det skalade hummerköttet i munsbitar. Lägg undan hälften till servering. Hacka tomaterna och dillen var för sig.",
+      "Fräs tomaterna i smör på medelvärme i 6 minuter tills de faller sönder. Tillsätt vatten och salt och koka under lock 8 minuter.",
+      "Rör ner grädden och hälften av hummern. Sjud i 3 minuter. Ta från värmen och mixa helt slätt med stavmixer med huvudet under ytan.",
+      "Vänd ner resterande hummer och värm på låg värme i 2 minuter utan att koka. Häll upp i fyra djupa tallrikar och strö över dill."
+    ]
+  },
+  "lighter": null
+}

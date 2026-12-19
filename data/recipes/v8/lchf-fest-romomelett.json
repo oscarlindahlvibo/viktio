@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-romomelett",
+  "name": "Öppen räkomelett med löjrom och gräddfil",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 500,
+        "weight_g": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 360,
+        "weight_g": 360,
+        "unit": "g"
+      },
+      {
+        "name": "Löjrom saltad",
+        "amount": 80,
+        "weight_g": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Gräddfil fett 12%",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "steps": [
+      "Låt räkor och löjrom rinna av var för sig. Hacka dillen och vispa ihop tio ägg i en kanna tills gula och vita blandats.",
+      "Värm en fjärdedel av smöret i en liten stekpanna på medelvärme. Häll i en fjärdedel av äggen när smöret skummar.",
+      "Dra smeten från kanten mot mitten och luta pannan så att lös smet rinner ut. Stek 3–4 minuter tills ytan stannat. Låt omeletten glida ut på en tallrik.",
+      "Gör ytterligare tre omeletter på samma sätt. Fördela räkor, gräddfil, löjrom och dill över dem precis före servering."
+    ]
+  },
+  "lighter": null
+}

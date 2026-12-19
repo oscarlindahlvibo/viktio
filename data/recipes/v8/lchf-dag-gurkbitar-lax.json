@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-gurkbitar-lax",
+  "name": "Gurkbitar med lax och citronfärskost",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Gurka",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Färskost fett 33%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Lax kallrökt",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      }
+    ],
+    "steps": [
+      "Skär gurkan i sexton lika tjocka skivor och torka snittytorna med hushållspapper.",
+      "Rör färskosten mjuk med citronsaften. Lägg i en liten plastpåse och klipp av ett hörn.",
+      "Spritsa en klick på varje gurkskiva. Skär laxen i sexton korta remsor och vik ihop varje remsa löst.",
+      "Tryck försiktigt ner laxen i osten. Servera fyra bitar per person medan gurkan är krispig."
+    ]
+  },
+  "lighter": null
+}

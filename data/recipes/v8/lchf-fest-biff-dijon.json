@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-biff-dijon",
+  "name": "Fransk senapsbiff med smörvänd broccoli",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Senap fransk",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "weight_g": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 22,
+    "steps": [
+      "Dela broccolin i små buketter och skär stammen i skivor. Koka 4 minuter i vatten tills bitarna mjuknat något. Häll av, rör ner 20 g smör och lägg på lock.",
+      "Salta fyra jämntjocka biffar. Bryn i resten av smöret på medelhög värme 2 minuter per sida.",
+      "Efterstek på lägre värme 3–6 minuter till 58 °C i mitten. Lägg på ett fat och låt vila medan du gör såsen.",
+      "Vispa ihop senap och grädde i stekpannan. Skrapa loss den bruna stekskyn och sjud 4–5 minuter tills såsen täcker baksidan av en sked. Häll över biffarna och servera med broccolin."
+    ]
+  },
+  "lighter": null
+}

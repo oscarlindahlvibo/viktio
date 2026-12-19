@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-palak-tofu",
+  "name": "Palak tofu med ingefära och grädde",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Tofu naturell",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 500,
+        "weight_g": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 18,
+        "weight_g": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Curry",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "steps": [
+      "Pressa tofun försiktigt mellan rena kökshanddukar och skär i 2 cm stora tärningar. Riv ingefära och vitlök fint.",
+      "Hetta upp oljan på medelhög värme i en stor panna. Stek tofun 7–9 minuter, vänd då och då tills flera sidor är gyllene och lyft upp på ett fat.",
+      "Sänk till medelvärme. Fräs ingefära, vitlök och curry i pannan i 30 sekunder. Tillsätt sköljd spenat i nävar och rör tills bladen sjunkit ihop.",
+      "Häll på grädden och salta. Sjud 3 minuter och mixa sedan försiktigt i en hög kastrull med stavmixer tills såsen är slät.",
+      "Vänd ner tofun och värm på låg värme i 2 minuter. Skeda upp sås och tofu i fyra djupa tallrikar."
+    ]
+  },
+  "lighter": null
+}

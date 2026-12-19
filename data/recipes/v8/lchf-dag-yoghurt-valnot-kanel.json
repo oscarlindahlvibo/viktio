@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-yoghurt-valnot-kanel",
+  "name": "Grekisk yoghurt med valnötter och kanel",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 7,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Grekisk Yoghurt 10%",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Valnöt",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Kanel",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Bryt valnötterna i mindre bitar. Rosta på medelvärme i torr panna i 3 minuter. Skaka pannan ofta och ta av när nötterna doftar.",
+      "Häll genast upp på ett kallt fat och låt svalna i 3 minuter så att rostningen avstannar.",
+      "Rör yoghurten mjuk med sked och fördela i fyra skålar.",
+      "Rör in hälften av kanelen i yoghurten. Toppa med valnötterna och pudra över resten av kanelen."
+    ]
+  },
+  "lighter": null
+}

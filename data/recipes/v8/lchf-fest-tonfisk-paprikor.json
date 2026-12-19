@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-tonfisk-paprikor",
+  "name": "Bakade paprikahalvor med tonfiskkräm och oliver",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Paprika röd",
+        "amount": 370,
+        "weight_g": 370,
+        "unit": "g"
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 120,
+        "weight_g": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Oliver svarta m. olja avrunna",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "steps": [
+      "Sätt ugnen på 220 °C. Halvera fyra små paprikor genom skaftet och ta bort frön och vita hinnor.",
+      "Baka halvorna med snittsidan ner på bakplåtspapper i 15–20 minuter tills de mjuknat men håller formen. Vänd och låt svalna något.",
+      "Låt tonfisken rinna av i sil. Dela den med en gaffel och rör ihop med majonnäs och citronsaft till en grov kräm.",
+      "Skiva oliverna, vänd ner hälften i krämen och fyll paprikorna. Toppa med resten av oliverna och servera två halvor per person."
+    ]
+  },
+  "lighter": null
+}

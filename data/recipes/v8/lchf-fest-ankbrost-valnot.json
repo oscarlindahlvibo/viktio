@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-ankbrost-valnot",
+  "name": "Ankbröst med smörslungad rödkål och valnötter",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Anka bröst rå",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Rödkål",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Valnöt",
+        "amount": 65,
+        "weight_g": 65,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "steps": [
+      "Sätt ugnen på 175 °C. Strimla rödkålen tunt utan den hårda stocken. Grovhacka nötterna och rosta i torr panna på medelvärme 3 minuter tills de doftar. Häll upp på ett fat.",
+      "Skär grunda snitt i ankans skinn utan att skära i köttet. Gnid in med två tredjedelar av saltet och lägg med skinnet nedåt i kall panna.",
+      "Höj till medelvärme och stek 8–10 minuter tills skinnet är gyllene. Vänd och bryn andra sidan 2 minuter. Flytta till en ugnsform med skinnet uppåt.",
+      "Stek i ugnen 12–22 minuter tills den tjockaste delen nått 74 °C. Låt vila i 5 minuter.",
+      "Fräs under tiden kålen i smöret på medelvärme 7–9 minuter tills den mjuknat men har lite tuggmotstånd. Blanda med citronsaft, resterande salt och nötter. Servera med skivad anka i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

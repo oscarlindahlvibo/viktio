@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-torsk-hasselnot",
+  "name": "Torsk med brynt hasselnötssmör och broccoli",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 70,
+        "weight_g": 70,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 90,
+        "weight_g": 90,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "steps": [
+      "Värm ugnen till 175 °C. Lägg torsken i fyra jämnstora bitar i en ugnsform och strö över saltet.",
+      "Baka 12–18 minuter tills fisken delar sig i skivor vid lätt tryck och är 56 °C i mitten.",
+      "Dela broccolin i små buketter och skiva den skalade stammen. Koka i vatten 3–4 minuter tills den är klart grön med lite motstånd. Häll av.",
+      "Grovhacka nötterna. Smält smöret i en ljus kastrull på medelvärme. Vispa i 3–5 minuter tills bottensatsen är gyllenbrun och doftar kola.",
+      "Ta genast från värmen och rör ner nötterna. Skeda nötsmöret över fisken och servera med broccolin."
+    ]
+  },
+  "lighter": null
+}

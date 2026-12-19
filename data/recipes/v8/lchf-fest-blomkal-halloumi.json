@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-blomkal-halloumi",
+  "name": "Rostad blomkål med halloumi och citronyoghurt",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Blomkål",
+        "amount": 330,
+        "weight_g": 330,
+        "unit": "g"
+      },
+      {
+        "name": "Ost halloumi rå fett 22%",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 26,
+    "steps": [
+      "Värm ugnen till 225 °C. Skär blomkålen genom stocken i tunna skivor. Lägg även lösa buketter på en plåt.",
+      "Mortla spiskummin, rör ihop med oljan och pensla kålen. Rosta 20–25 minuter tills kanterna är bruna och stocken mjuk.",
+      "Vispa under tiden ner citronsaften i yoghurten. Skär halloumin i centimetertjocka skivor.",
+      "Stek osten i het grillpanna i 2 minuter per sida tills den fått ränder. Fördela ost och rostad kål på fyra tallrikar med yoghurten."
+    ]
+  },
+  "lighter": null
+}

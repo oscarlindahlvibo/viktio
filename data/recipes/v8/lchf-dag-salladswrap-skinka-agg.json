@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-salladswrap-skinka-agg",
+  "name": "Salladswraps med skinka, äggsallad och gräslök",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 16,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Romansallat",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330,
+        "note": "Cirka 6 ägg utan skal."
+      },
+      {
+        "name": "Gräslök",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Lägg sex ägg i en kastrull med kallt vatten. Koka upp och sjud i 9 minuter. Kyl i kallt vatten och skala.",
+      "Lossa åtta stora blad romansallat, skölj och torka dem. Skär bort den nedersta hårda delen utan att dela bladen.",
+      "Tärna ägg och skinka smått. Klipp gräslöken fint och blanda med majonnäs, ägg och skinka.",
+      "Fördela fyllningen längs mitten av bladen. Droppa över citron och mal över peppar. Vik in långsidorna och servera två fyllda blad per person."
+    ]
+  },
+  "lighter": null
+}

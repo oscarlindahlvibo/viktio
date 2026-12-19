@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-parmesankorg",
+  "name": "Parmesankorgar med räkor och avokado",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Avokado",
+        "amount": 210,
+        "weight_g": 210,
+        "unit": "g"
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "steps": [
+      "Värm ugnen till 200 °C. Finriv parmesanen och bred ut i åtta tunna cirklar på två plåtar med bakplåtspapper.",
+      "Grädda en plåt i taget i 5–7 minuter tills osten bubblar och kanterna är gyllene. Låt svalna en halv minut.",
+      "Lyft försiktigt varje varm rundel med stekspade och lägg över botten på ett uppochnervänt glas. Låt stelna 5 minuter innan korgen lyfts av.",
+      "Tärna avokadoköttet och blanda med citronsaft, olja, hackad dill och avrunna skalade räkor. Fyll korgarna precis vid servering. Räkna två per person."
+    ]
+  },
+  "lighter": null
+}

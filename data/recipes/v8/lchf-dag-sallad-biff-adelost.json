@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-biff-adelost",
+  "name": "Biffsallad med ädelost och valnötter",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 560,
+        "unit": "g",
+        "weight_g": 560
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Valnöt",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Spenat",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Olivolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Torka av cirka 2 cm tjocka biffar och salta. Smält smöret på medelhög värme. Stek köttet i två omgångar cirka 3 minuter per sida tills innertemperaturen är 63 °C.",
+      "Låt vila i 5 minuter och skär i tunna skivor tvärs över köttfibrerna.",
+      "Skölj spenaten, nyp bort grova stjälkar och torka bladen. Dela mellan fyra skålar.",
+      "Lägg köttet på spenaten, smula över ädelosten och strö på grovt brutna valnötter.",
+      "Vispa ihop citronsaft, peppar och olivolja. Ringla över de fyra portionerna precis före servering."
+    ]
+  },
+  "lighter": null
+}

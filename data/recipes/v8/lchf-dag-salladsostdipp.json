@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-salladsostdipp",
+  "name": "Salladsostdipp med rädisor och gurka",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      },
+      {
+        "name": "Rädisa",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Gurka",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      }
+    ],
+    "steps": [
+      "Smula salladsosten i en hög kanna. Tillsätt citronsaften och hälften av crème fraichen.",
+      "Mixa kort med stavmixer tills osten är finfördelad. Rör ner resten av crème fraichen för hand så att dippen håller sig tjock.",
+      "Skölj rädisorna och skär bort rot och blast. Dela större rädisor. Skär gurkan i fingerlånga stavar.",
+      "Fördela dippen i fyra skålar och lägg upp en fjärdedel av grönsakerna till varje."
+    ]
+  },
+  "lighter": null
+}

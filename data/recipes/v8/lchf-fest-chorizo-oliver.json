@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-chorizo-oliver",
+  "name": "Chorizotapas med rostad paprika och oliver",
+  "category": "buffe",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Korv chorizo mager fett 9%",
+        "amount": 380,
+        "weight_g": 380,
+        "unit": "g"
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 175,
+        "weight_g": 175,
+        "unit": "g"
+      },
+      {
+        "name": "Oliver svarta m. olja avrunna",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "steps": [
+      "Dela och kärna ur paprikan. Skär i breda strimlor och skiva chorizon i centimetertjocka slantar.",
+      "Hetta upp oljan på medelhög värme. Stek paprikan 6–8 minuter tills den fått mörka fläckar och börjat mjukna.",
+      "Lägg i korven och stek 5–7 minuter. Vänd slantarna så att båda sidor blir brynta och kontrollera att de är genomvarma, minst 72 °C i mitten.",
+      "Vänd ner avrunna oliver och värm 1 minut. Fördela i fyra små djupa tallrikar och skeda över paprikaoljan från pannan."
+    ]
+  },
+  "lighter": null
+}

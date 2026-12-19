@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-rakor-saganaki",
+  "name": "Räkor saganaki med tomat och smulad salladsost",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 520,
+        "weight_g": 520,
+        "unit": "g"
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "weight_g": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Persilja",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 16,
+    "steps": [
+      "Värm ugnens grill till 240 °C. Skär tomaterna smått, hacka vitlöken och låt skalade räkor rinna av.",
+      "Fräs vitlöken i oljan 30 sekunder i en ugnstålig panna på medelvärme. Tillsätt tomaterna och låt puttra 8–10 minuter till en tjock sås.",
+      "Ta av pannan från värmen, vänd ner räkorna och smula salladsosten jämnt över.",
+      "Gratinera högt upp i ugnen 3–5 minuter tills osten fått gyllene kanter. Hacka persiljan och strö över. Dela i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

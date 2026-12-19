@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-fajitaskal",
+  "name": "Fajitaskål med kyckling, avokado och gräddfil",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Avokado",
+        "amount": 140,
+        "weight_g": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Gräddfil fett 12%",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 16,
+    "steps": [
+      "Kärna ur paprikan och skär i strimlor. Dela avokadon, ta bort kärnan och skär fruktköttet i skivor.",
+      "Mortla spiskummin och blanda med paprikapulver, salt och hälften av oljan. Skär kycklingen i smala strimlor och vänd i kryddoljan.",
+      "Stek paprikan i resten av oljan 4 minuter på medelhög värme tills den börjar mjukna. Lägg åt sidan.",
+      "Stek kycklingen i två omgångar 5–6 minuter vardera tills strimlorna är gyllene och minst 72 °C i mitten. Vänd ner paprikan och fördela i fyra skålar med avokado och gräddfil."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-blomkalspizza",
+  "name": "Blomkålspizza med champinjoner och mozzarella",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 28,
+    "ingredients": [
+      {
+        "name": "Blomkål frysvara",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110,
+        "note": "Cirka 2 ägg utan skal."
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Champinjon",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Tomatpuré",
+        "amount": 48,
+        "unit": "g",
+        "weight_g": 48
+      },
+      {
+        "name": "Vatten",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Koka fryst blomkål i 5 minuter tills mjuk. Häll av, mosa och låt svalna. Pressa ut så mycket vätska som möjligt genom en ren kökshandduk.",
+      "Blanda moset med två ägg och finriven parmesan. Forma två tunna runda bottnar på en bakpappersklädd plåt, cirka 19 cm i diameter.",
+      "Förgrädda mitt i ugnen i 12–17 minuter tills kanterna är bruna och mitten fast. Rör ut tomatpuré med vatten och bred på.",
+      "Skiva svampen och stek i torr panna på medelhög värme tills vätskan försvunnit, cirka 5 minuter. Riv mozzarellan i små bitar och låt rinna av. Fördela svamp och mozzarella på bottnarna.",
+      "Grädda ytterligare 8–10 minuter tills osten smält och fått färg. Låt stå i 5 minuter. Skär varje pizza i fyra delar och servera två bitar per person."
+    ]
+  },
+  "lighter": null
+}

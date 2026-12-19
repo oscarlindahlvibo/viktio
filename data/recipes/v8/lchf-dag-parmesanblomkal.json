@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-parmesanblomkal",
+  "name": "Parmesanrostad blomkål",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Blomkål",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 220 °C. Dela blomkålen i jämnstora små buketter och skiva stocken tunt.",
+      "Blanda med olja och peppar på en plåt. Sprid ut i ett lager och rosta mitt i ugnen i 15 minuter.",
+      "Riv parmesanen fint. Vänd buketterna, strö på osten och rosta ytterligare 8–10 minuter tills ytan är gyllene och stjälkarna mjuka.",
+      "Lossa även den frasiga osten från plåten med stekspade. Fördela allt på fyra tallrikar."
+    ]
+  },
+  "lighter": null
+}

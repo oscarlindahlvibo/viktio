@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-gronkal-mandel",
+  "name": "Smörstekt grönkål med mandel",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Grönkål",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Repa grönkålen från de grova stjälkarna. Väg bladen, skölj och torka dem noga. Riv i mindre bitar.",
+      "Grovhacka mandeln och rosta i torr panna på medelvärme i 3 minuter tills gyllene. Lägg åt sidan.",
+      "Smält smöret i pannan på medelhög värme. Lägg i kålen i omgångar och stek under omrörning i 5–7 minuter tills mjuk med frasiga kanter.",
+      "Salta och strö över mandeln. Fördela i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

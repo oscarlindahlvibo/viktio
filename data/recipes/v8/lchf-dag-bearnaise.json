@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-bearnaise",
+  "name": "Bearnaise med dragon",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 13,
+    "ingredients": [
+      {
+        "name": "Äggula rå",
+        "amount": 72,
+        "unit": "g",
+        "weight_g": 72
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Vatten",
+        "amount": 48,
+        "unit": "g",
+        "weight_g": 48
+      },
+      {
+        "name": "dragon",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Sjud vinäger, vatten och hälften av den torkade dragonen i en liten kastrull i 3–5 minuter tills ungefär 3 matskedar vätska återstår. Sila och låt svalna.",
+      "Smält smöret på låg värme. Ta från plattan och låt svalna tills det är ljummet men fortfarande flytande.",
+      "Vispa fyra äggulor och den syrliga vätskan i en värmetålig skål. Ställ över en kastrull med lätt sjudande vatten utan att skålen nuddar vattnet.",
+      "Vispa hela tiden i 2–4 minuter tills skummet tjocknar och vispen lämnar spår. Lyft genast av skålen så att äggen inte stelnar.",
+      "Tillsätt det ljumma smöret droppvis under kraftig vispning och sedan i en tunn stråle när såsen tjocknat. Vispa ner saltet. Rör ner resten av dragonen. Servera genast i fyra små portioner."
+    ]
+  },
+  "lighter": null
+}

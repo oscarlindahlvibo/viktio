@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-tacopaprika",
+  "name": "Tacopaprikor med nötfärs och cheddar",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Paprika röd",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Cheddar Lagrad 32%",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 15,
+        "weight_g": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 30,
+    "steps": [
+      "Sätt ugnen på 210 °C. Dela fyra små paprikor längs med och ta bort frön och vita hinnor. Förbaka med öppningen uppåt i 10 minuter.",
+      "Mortla spiskummin och finhacka chilin. Bryn färsen på medelhög värme i 7–9 minuter medan du delar den med en slev.",
+      "Rör ner kryddor och salt och stek tills färsen är 72 °C. Fördela i paprikorna och riv cheddarn över.",
+      "Gratinera mitt i ugnen 12–16 minuter tills osten fått färg och paprikorna är mjuka. Servera två halvor per person."
+    ]
+  },
+  "lighter": null
+}

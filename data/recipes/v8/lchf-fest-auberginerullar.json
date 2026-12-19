@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-auberginerullar",
+  "name": "Auberginerullar med spenatkräm och mozzarella",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "amount": 560,
+        "weight_g": 560,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Färskost cream cheese fett 27%",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 140,
+        "weight_g": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 3,
+        "weight_g": 3,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 35,
+    "steps": [
+      "Värm ugnen till 220 °C. Skär auberginen på längden i tolv tunna skivor. Pensla med olja och baka på plåt 12–15 minuter tills skivorna går att rulla.",
+      "Fräs spenaten i torr panna på medelvärme 3 minuter. Pressa ur vätskan och hacka bladen. Blanda med färskosten och saltet.",
+      "Bred krämen över aubergineskivorna och rulla ihop från kortsidan. Lägg tätt med skarven ner i en ugnsform.",
+      "Finhacka tomaten och riv avrunnen mozzarella i små bitar. Fördela över rullarna och gratinera 15–18 minuter till gyllene yta. Servera tre rullar var."
+    ]
+  },
+  "lighter": null
+}

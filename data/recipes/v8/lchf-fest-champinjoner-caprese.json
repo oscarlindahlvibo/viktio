@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-champinjoner-caprese",
+  "name": "Stora champinjoner med capresefyllning och rucola",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g",
+        "note": "åtta stora, cirka 80 g styck"
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 360,
+        "weight_g": 360,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Ruccolasallat",
+        "amount": 120,
+        "weight_g": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "weight_g": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 3,
+        "weight_g": 3,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "steps": [
+      "Sätt ugnen på 225 °C. Vrid ur foten på åtta stora champinjoner och finhacka fötterna. Pensla hattarna med halva oljan och salta lätt med halva saltet.",
+      "Lägg hattarna med öppningen nedåt på en plåt med bakplåtspapper. Förbaka 10 minuter så att en del av vätskan rinner ut.",
+      "Stek svamphacket i resterande olja på medelhög värme 4–5 minuter tills vätskan kokat bort. Tärna tomater och avrunnen mozzarella. Blanda tomaterna med svamphacket och resten av saltet.",
+      "Vänd hattarna. Fördela tomatfyllningen i dem och lägg osten ovanpå. Gratinera 10–12 minuter tills osten bubblar och börjar få färg.",
+      "Fördela rucolan på fyra tallrikar. Lägg två fyllda hattar på varje bädd och riv över basilikabladen."
+    ]
+  },
+  "lighter": null
+}

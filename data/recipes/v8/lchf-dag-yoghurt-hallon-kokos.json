@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-yoghurt-hallon-kokos",
+  "name": "Grekisk yoghurt med hallon och rostad kokos",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 7,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Grekisk Yoghurt 10%",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Hallon",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      }
+    ],
+    "steps": [
+      "Strö ut kokosflingorna i en torr panna. Värm på medelvärme under ständig omrörning i 1–2 minuter tills de börjar bli gyllene.",
+      "Häll genast upp på ett kallt fat och låt svalna i 3 minuter så att rostningen avstannar.",
+      "Rör yoghurten mjuk med sked och fördela i fyra skålar.",
+      "Mosa hälften av de färska hallonen med en gaffel och dra genom yoghurten. Toppa med hela hallon och kokos."
+    ]
+  },
+  "lighter": null
+}

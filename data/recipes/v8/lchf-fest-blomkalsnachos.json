@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-blomkalsnachos",
+  "name": "Blomkålsnachos med cheddar, chili och gräddfil",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Blomkål",
+        "amount": 310,
+        "weight_g": 310,
+        "unit": "g"
+      },
+      {
+        "name": "Cheddar Lagrad 32%",
+        "amount": 260,
+        "weight_g": 260,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 18,
+        "weight_g": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Gräddfil fett 12%",
+        "amount": 90,
+        "weight_g": 90,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "steps": [
+      "Värm ugnen till 225 °C. Skär blomkålen i platta små buketter och vänd runt med oljan på en plåt med bakplåtspapper.",
+      "Rosta mitt i ugnen 15–18 minuter tills kanterna är bruna och kålen nästan mjuk. Riv osten grovt under tiden.",
+      "Samla kålen i fyra högar och strö cheddar över varje. Gratinera 5–7 minuter tills osten bubblar och får färg.",
+      "Tärna tomaten och skiva chilin tunt. Lyft över högarna med stekspade till fyra tallrikar och toppa med tomat, chili och gräddfil."
+    ]
+  },
+  "lighter": null
+}

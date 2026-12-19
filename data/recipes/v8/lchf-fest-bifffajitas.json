@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-bifffajitas",
+  "name": "Fajitas med biff i salladsblad med röd paprika och gräddfil",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 260,
+        "weight_g": 260,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 260,
+        "weight_g": 260,
+        "unit": "g"
+      },
+      {
+        "name": "Gräddfil fett 12%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "steps": [
+      "Lossa tolv hela salladsblad, skölj och torka dem. Kärna ur paprikan och skär i smala strimlor.",
+      "Skär ryggbiffen i halvcentimetertjocka strimlor tvärs över fibrerna. Mortla spiskummin och blanda med köttet, saltet och hälften av oljan.",
+      "Hetta upp resten av oljan på medelhög värme. Stek paprikan i 4–5 minuter tills den fått mörka fläckar men har spänst kvar. Lägg på ett fat.",
+      "Stek biffstrimlorna i het panna i två omgångar i 2–3 minuter vardera tills de är brynta runt om. Lägg tillbaka paprikan och allt kött och värm 1 minut.",
+      "Skeda upp i salladsbladen och toppa med gräddfil. Servera tre fyllda blad per person."
+    ]
+  },
+  "lighter": null
+}

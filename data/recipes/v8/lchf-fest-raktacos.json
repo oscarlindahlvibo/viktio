@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-raktacos",
+  "name": "Räktacos med avokadokräm och tomatsalsa",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Avokado",
+        "amount": 145,
+        "weight_g": 145,
+        "unit": "g"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 80,
+        "weight_g": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 16,
+        "weight_g": 16,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "steps": [
+      "Lossa tolv salladsblad, skölj och låt dem torka. Låt de skalade räkorna rinna av i sil.",
+      "Finhacka tomater och urkärnad chili. Rör ihop med halva limejuicen och låt salsan stå i 5 minuter.",
+      "Dela avokadon och ta bort kärnan. Mosa fruktköttet med majonnäs och resterande limejuice tills krämen är jämn.",
+      "Bred krämen i bladen och fyll med räkor. Skeda salsan över utan den lösa vätskan. Lägg tre fyllda blad på varje tallrik."
+    ]
+  },
+  "lighter": null
+}

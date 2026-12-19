@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-kyckling-radisa",
+  "name": "Spenatsallad med kyckling, avokado och rädisor",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Avokado",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Rädisa",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Spenat",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Olivolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C. Lägg kycklingfiléerna i en form, salta på båda sidor och stek mitt i ugnen i 20–25 minuter tills temperaturen i tjockaste delen är 72 °C. Använd ren skärbräda till den färdiga kycklingen.",
+      "Dela avokadon och ta bort kärnan. Gröp ur fruktköttet och skär det i tärningar.",
+      "Skölj spenaten, nyp bort grova stjälkar och torka bladen. Dela mellan fyra skålar.",
+      "Skär rädisorna i tunna skivor. Toppa spenaten med skivad kyckling, avokado och rädisor.",
+      "Vispa ihop citronsaft, peppar och olivolja. Ringla över de fyra portionerna precis före servering."
+    ]
+  },
+  "lighter": null
+}

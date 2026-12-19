@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-avokado-kraftor",
+  "name": "Kräftfylld avokado med dill och citron",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Avokado",
+        "amount": 190,
+        "weight_g": 190,
+        "unit": "g"
+      },
+      {
+        "name": "Kräfta kräftstjärtar konserv. u. lag",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 120,
+        "weight_g": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 120,
+        "weight_g": 120,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "steps": [
+      "Låt kräftstjärtarna rinna av och spara några hela till toppen. Grovhacka resten och finhacka dillen.",
+      "Blanda majonnäs med citronsaft och dill. Vänd ner de hackade kräftstjärtarna utan att mosa dem.",
+      "Dela två små avokador och ta bort kärnorna. Lossa fruktköttet i ett stycke med en sked och placera en halva på varje bädd av sköljda salladsblad.",
+      "Fyll håligheterna med kräftröran och fördela resten runt om. Lägg hela kräftstjärtar överst och servera direkt."
+    ]
+  },
+  "lighter": null
+}

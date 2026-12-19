@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-pinchos",
+  "name": "Paprikakryddade fläskfiléspett med citronaioli",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Fläskfilé",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 140,
+        "weight_g": 140,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 18,
+    "steps": [
+      "Värm ugnen till 225 °C. Riv vitlöken och rör ner hälften i majonnäsen med citronsaften. Ställ kallt.",
+      "Putsa bort silverhinnan på filén med en vass kniv. Skär köttet i 3 cm stora bitar och vänd i olja, paprikapulver, resterande vitlök och salt.",
+      "Trä upp på åtta metallspett. Lägg över en ugnsform och stek i övre delen av ugnen i 14–18 minuter. Vänd efter halva tiden och kontrollera att största biten är 70 °C i mitten.",
+      "Riv salladen i stora blad och dela mellan fyra tallrikar. Lägg två spett och en klick citronaioli på varje."
+    ]
+  },
+  "lighter": null
+}

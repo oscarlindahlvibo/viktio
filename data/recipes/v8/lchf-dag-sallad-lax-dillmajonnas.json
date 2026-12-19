@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-lax-dillmajonnas",
+  "name": "Laxsallad med gurka och dillmajonnäs",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Gurka",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Dill",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Romansallat",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C. Lägg benfri lax utan skinn i en form och salta lätt. Baka mitt i ugnen i 15–20 minuter tills fisken delar sig i skivor och är 63 °C i mitten. Dela i grova bitar.",
+      "Skölj romansallaten blad för blad. Torka och riv i munsbitar. Lägg på fyra tallrikar.",
+      "Skiva gurkan tunt och fördela över sallaten med laxen. Hacka dillen och blanda med majonnäsen.",
+      "Blanda ner citronsaft och peppar i dillmajonnäsen och klicka på laxen."
+    ]
+  },
+  "lighter": null
+}

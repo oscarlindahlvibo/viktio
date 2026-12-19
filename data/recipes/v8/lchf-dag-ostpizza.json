@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-ostpizza",
+  "name": "Pizza på ostbotten med skinka och paprika",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 28,
+    "ingredients": [
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165,
+        "note": "Cirka 3 ägg utan skal."
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Ost mozzarella fett 18%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Tomatpuré",
+        "amount": 48,
+        "unit": "g",
+        "weight_g": 48
+      },
+      {
+        "name": "Vatten",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 210 °C. Riv hårdosten grovt och vispa sönder tre ägg i en skål.",
+      "Blanda hårdost och ägg till en jämn smet. Forma två tunna runda bottnar på en bakpappersklädd plåt, cirka 19 cm i diameter.",
+      "Förgrädda mitt i ugnen i 12–17 minuter tills kanterna är bruna och mitten fast. Rör ut tomatpuré med vatten och bred på.",
+      "Kärna ur paprikan och strimla den och skinkan. Låt mozzarellan rinna av och riv i bitar. Fördela allt över bottnarna.",
+      "Grädda ytterligare 8–10 minuter tills osten smält och fått färg. Låt stå i 5 minuter. Skär varje pizza i fyra delar och servera två bitar per person."
+    ]
+  },
+  "lighter": null
+}

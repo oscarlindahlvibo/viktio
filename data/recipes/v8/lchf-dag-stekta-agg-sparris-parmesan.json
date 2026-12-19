@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-stekta-agg-sparris-parmesan",
+  "name": "Stekta ägg med sparris och parmesan",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 24,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "Cirka 8 ägg utan skal."
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Bryt bort träiga ändar på grön sparris. Koka stjälkarna i lättsaltat vatten i 3–5 minuter tills de är mjuka med lätt tuggmotstånd. Låt rinna av och väg upp den kokta mängden.",
+      "Fördela tillbehören på fyra tallrikar. Smält hälften av smöret i en stor panna på medelvärme.",
+      "Knäck fyra ägg ett i taget i en kopp och låt dem glida ner i pannan med lite mellanrum. Stek i 3–4 minuter tills vitan är helt fast. Krydda med peppar.",
+      "Lyft upp äggen med en stekspade och stek resten likadant i återstående smör. Räkna två per person. Lägg äggen intill sparrisen och hyvla parmesan över."
+    ]
+  },
+  "lighter": null
+}

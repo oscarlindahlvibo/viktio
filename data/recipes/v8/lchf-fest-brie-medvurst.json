@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-brie-medvurst",
+  "name": "Middagsbricka med brie, medvurst och valnötter",
+  "category": "buffe",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Vitmögelost brie fett 30%",
+        "amount": 280,
+        "weight_g": 280,
+        "unit": "g"
+      },
+      {
+        "name": "Påläggskorv medvurst rökt fett 35%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Oliver svarta m. olja avrunna",
+        "amount": 120,
+        "weight_g": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 160,
+        "weight_g": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Valnöt",
+        "amount": 32,
+        "weight_g": 32,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 25,
+    "cook_time_min": 0,
+    "steps": [
+      "Ta ut brieosten ur kylen 20 minuter före servering så att mitten hinner mjukna. Skär den i åtta klyftor.",
+      "Skölj gurkan, dela den tvärs över i tre delar och skär varje del i smala stavar.",
+      "Låt oliverna rinna av. Bryt valnötterna i halvor och skär medvursten i tunna skivor.",
+      "Lägg två ostklyftor på varje tallrik. Vik medvurstskivorna löst och fördela dem, gurkstavarna, nötterna och oliverna jämnt runt osten."
+    ]
+  },
+  "lighter": null
+}

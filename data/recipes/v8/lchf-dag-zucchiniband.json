@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-zucchiniband",
+  "name": "Zucchiniband med citron och parmesan",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Zucchini",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skölj zucchinin och skär bort ändarna. Hyvla långa remsor med en potatisskalare. Skär den sista kärnan i tunna strimlor.",
+      "Hyvla parmesanen i flagor och ställ åt sidan.",
+      "Hetta upp oljan på medelhög värme. Stek zucchinin i två omgångar i 1–2 minuter per omgång tills banden böjer sig men fortfarande har spänst.",
+      "Salta, droppa över citron och toppa med ost. Fördela i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

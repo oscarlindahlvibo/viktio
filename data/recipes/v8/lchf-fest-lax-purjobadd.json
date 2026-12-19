@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-lax-purjobadd",
+  "name": "Stekt lax på dillstuvad purjolök med citron",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Purjolök",
+        "amount": 260,
+        "weight_g": 260,
+        "unit": "g"
+      },
+      {
+        "name": "Dill färsk",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "steps": [
+      "Dela purjolöken längs med och skölj mellan bladen. Skär i tunna halvmånar och hacka dillen.",
+      "Mjuka upp purjon i halva smöret på medellåg värme 6 minuter utan att den tar färg. Slå på grädden och sjud i 6–8 minuter tills den binder ihop löken.",
+      "Dela laxen i fyra bitar och salta. Stek i resten av smöret i en annan panna på medelvärme 3–5 minuter per sida till 56 °C i mitten.",
+      "Rör ner dillen i purjolöken och fördela på tallrikar. Lägg laxen ovanpå och droppa över citronjuicen."
+    ]
+  },
+  "lighter": null
+}

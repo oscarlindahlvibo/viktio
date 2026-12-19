@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-svamp-chorizo",
+  "name": "Vitlökssvamp med chorizo och stekta ägg",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 500,
+        "weight_g": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Korv chorizo mager fett 9%",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "steps": [
+      "Kvarta svampen, skiva chorizon och finhacka vitlöken. Stek svampen i torr panna på hög värme 5 minuter tills vätskan kokat bort.",
+      "Sänk till medelhög värme, tillsätt halva oljan och chorizon. Stek 6–8 minuter tills korven fått färg och är 72 °C i mitten.",
+      "Rör ner vitlöken sista minuten och fördela blandningen på fyra tallrikar.",
+      "Stek äggen i resten av oljan på medelvärme i två omgångar, 3–4 minuter tills vitan stelnat. Lägg två ägg på varje portion."
+    ]
+  },
+  "lighter": null
+}

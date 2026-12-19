@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-aggmuffins-broccoli-bacon",
+  "name": "Äggmuffins med broccoli och bacon",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 28,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550,
+        "note": "Cirka 10 ägg utan skal."
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Broccoli",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 190 °C över- och undervärme. Smörj tolv muffinsformar av metall med mjukt smör, även längs sidorna.",
+      "Strimla baconet och lägg i kall panna. Stek på medelvärme i 6–8 minuter under omrörning tills bitarna är krispiga. Låt rinna av på papper. Skär broccolin i centimeterstora buketter och koka i vatten i 2 minuter. Häll av och låt ånga torrt.",
+      "Fördela fyllningen i formarna. Vispa ihop tio ägg, peppar och grädde och häll över fyllningen. Lämna en centimeter till kanten.",
+      "Grädda mitt i ugnen i 16–21 minuter tills mitten är fast och en provsticka kommer upp utan rå smet.",
+      "Låt stå i 5 minuter. Lossa runt kanterna med en tunn spade och servera tre muffins per person."
+    ]
+  },
+  "lighter": null
+}

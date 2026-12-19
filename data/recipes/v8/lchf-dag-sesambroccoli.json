@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sesambroccoli",
+  "name": "Sesamrostad broccoli",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 26,
+    "ingredients": [
+      {
+        "name": "Broccoli frysvara",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Sesamfrö m. skal",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 225 °C med en plåt mitt i ugnen. Bryt isär frysta broccolibuketter.",
+      "Vänd buketterna i olja och salt. Sprid på den heta plåten och rosta i 18 minuter.",
+      "Ta ut plåten, vänd broccolin och strö över sesamfrön. Rosta ytterligare 6–8 minuter tills kanterna är bruna och mitten mjuk.",
+      "Skrapa upp de rostade fröna och fördela dem och broccolin i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

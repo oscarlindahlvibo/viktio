@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-mandellimpa",
+  "name": "Liten mandellimpa med smör",
+  "category": "bakat",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 40,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Mandelmjöl",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165,
+        "note": "Cirka 3 ägg utan skal."
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Bakpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C. Smält smöret på låg värme i en kastrull och låt svalna något.",
+      "Rör ihop mandelmjöl, salt och bakpulver så att bakpulvret fördelas jämnt.",
+      "Vispa tre ägg luftiga med elvisp i 3 minuter. Vänd ner mjölblandningen och smöret med en slickepott.",
+      "Häll smeten i en liten brödform på cirka 7 dl klädd med bakplåtspapper. Grädda mitt i ugnen i cirka 35 minuter tills ytan är gyllene och en sticka i mitten kommer upp torr.",
+      "Låt svalna på galler i 30 minuter. Skär åtta skivor och servera två per portion."
+    ]
+  },
+  "lighter": null
+}

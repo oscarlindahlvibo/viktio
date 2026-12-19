@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-lax-rod-curry",
+  "name": "Röd thaicurry med lax och zucchini",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Squash",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Kokosmjölk fett ca 24%",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Curry",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "steps": [
+      "Halvera zucchinin på längden och skär i tunna halvmånar. Skär skinnfri lax i 3 cm stora kuber och känn efter att alla ben är borta.",
+      "Dela chilin och ta bort fröna. Mixa chilin med riven ingefära, paprikapulver, curry och en fjärdedel av kokosmjölken till en röd kryddbas.",
+      "Låt kryddbasen bubbla i en vid gryta på medelvärme i 2 minuter under omrörning. Häll i resten av kokosmjölken och tillsätt zucchini och salt.",
+      "Sjud i 4 minuter tills zucchinin börjar mjukna. Lägg i laxen och låt sjuda försiktigt 5–7 minuter tills bitarna delar sig lätt och är 56 °C i mitten.",
+      "Ta grytan från värmen och rör försiktigt ner limejuicen. Fördela lax, zucchini och sås i fyra skålar."
+    ]
+  },
+  "lighter": null
+}

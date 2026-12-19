@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-oxfile-hummer",
+  "name": "Oxfilé med hummer, persiljesmör och sparris",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Hummer kokt",
+        "amount": 320,
+        "weight_g": 320,
+        "unit": "g",
+        "note": "plockat kött utan skal"
+      },
+      {
+        "name": "Persilja",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 90,
+        "weight_g": 90,
+        "unit": "g"
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "steps": [
+      "Om du börjar med färsk sparris, skär bort den träiga nederdelen. Koka stjälkarna i lättsaltat vatten i 2–4 minuter tills en kniv går igenom med lite motstånd. Häll av och väg upp den kokta sparrisen.",
+      "Hacka persiljan och mosa in i 50 g mjukt smör. Dela det kokta hummerköttet i stora bitar och kontrollera att inga skalrester finns kvar.",
+      "Skär filén i fyra biffar och salta. Bryn i 20 g smör på medelhög värme i 2 minuter per sida. Sänk värmen och stek vidare 3–6 minuter till 58 °C i mitten.",
+      "Låt biffarna vila i 5 minuter. Värm under tiden kokt sparris i resten av det naturella smöret på medelvärme i 3 minuter. Lägg upp med biffarna.",
+      "Sänk till låg värme, smält persiljesmöret och vänd hummern i det i 1–2 minuter tills ljummen. Skeda hummer och smör över varje biff."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-valnotsbollar",
+  "name": "Färskostbollar med valnötter och persilja",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 35,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Färskost fett 33%",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Valnöt",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Persilja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Finriv parmesanen och arbeta ihop med kylskåpskall färskost. Ställ i kylen i 20 minuter för att stelna.",
+      "Finhacka valnötter och sköljd, väl torkad persilja. Blanda på ett flackt fat.",
+      "Dela ostmassan i tolv delar med två teskedar. Rulla försiktigt till bollar med lätt fuktade händer.",
+      "Vänd i nöthacket och tryck lätt så att det fäster. Lägg tre bollar på varje assiett och håll kallt till servering."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-aubergine-parmesan",
+  "name": "Parmesangratinerad aubergine med basilikafärs",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 560,
+        "weight_g": 560,
+        "unit": "g"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 120,
+        "weight_g": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 38,
+    "steps": [
+      "Värm ugnen till 210 °C. Halvera fyra små auberginer på längden. Skär ett rutmönster i snittytorna utan att gå igenom skalet.",
+      "Pensla med halva oljan och baka med snittsidan upp i 22 minuter tills köttet mjuknat. Gröp ur med sked men lämna en centimeter längs skalet. Hacka inkråmet.",
+      "Bryn färsen i resten av oljan på medelhög värme 7–9 minuter. Finfördela under tiden och stek till 72 °C. Rör ner hackad vitlök, salt och inkråm och fräs 2 minuter.",
+      "Ta från värmen och blanda i strimlad basilika. Fyll skalen med färsen, riv över parmesan och gratinera 10–14 minuter till gyllene yta. Servera två halvor var."
+    ]
+  },
+  "lighter": null
+}

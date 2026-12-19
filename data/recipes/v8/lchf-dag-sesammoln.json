@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sesammoln",
+  "name": "Sesambröd med parmesan på vispad äggvita",
+  "category": "bakat",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 26,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "Cirka 4 ägg utan skal."
+      },
+      {
+        "name": "Färskost fett 33%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Sesamfrö m. skal",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 150 °C över- och undervärme. Klä en plåt med bakplåtspapper. Knäck fyra ägg, ett i taget över en kopp. Låt vitan rinna ner i koppen medan du flyttar gulan mellan skalhalvorna. Lägg gulorna i en skål och häll varje vita i en ren, torr bunke utan spår av gula.",
+      "Rör gulorna släta med färskost och salt. Vispa vitorna med elvisp tills topparna står kvar när vispen lyfts.",
+      "Vänd ner en tredjedel av skummet i ostsmeten. Vik sedan försiktigt ner resten med slickepott så att luften bevaras.",
+      "Klicka ut åtta rundlar med mellanrum på plåten. Riv parmesanen fint och strö den och sesamfröna över rundlarna. Grädda mitt i ugnen i 22–28 minuter tills bröden känns fasta och är gyllene.",
+      "Låt svalna i 10 minuter innan du lossar dem från papperet. Två bröd är en portion."
+    ]
+  },
+  "lighter": null
+}

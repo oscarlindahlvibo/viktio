@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-halloumispett",
+  "name": "Halloumispett med paprika, zucchini och vitlöksdipp",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ost halloumi rå fett 22%",
+        "amount": 440,
+        "weight_g": 440,
+        "unit": "g"
+      },
+      {
+        "name": "Squash",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 120,
+        "weight_g": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 90,
+        "weight_g": 90,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 16,
+    "steps": [
+      "Riv vitlöken fint och blanda med majonnäsen. Låt dippen stå i kylen medan du förbereder spetten.",
+      "Skär halloumin i stora kuber. Skiva zucchinin i tjocka halvmånar och skär urkärnad paprika i ungefär lika stora bitar.",
+      "Varva ost, paprika och zucchini på åtta tunna metallspett. Pensla runt om med olja.",
+      "Grilla i grillpanna på medelhög värme 10–14 minuter. Vänd ett kvarts varv i taget tills osten är gyllene och grönsakerna mjuka. Servera två spett var med dippen."
+    ]
+  },
+  "lighter": null
+}

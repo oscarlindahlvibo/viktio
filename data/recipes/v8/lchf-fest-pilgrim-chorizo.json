@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-pilgrim-chorizo",
+  "name": "Pilgrimsmusslor med chorizosmul och sparris",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Pilgrimsmussla",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g",
+        "note": "rensat musselkött"
+      },
+      {
+        "name": "Korv chorizo mager fett 9%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 520,
+        "weight_g": 520,
+        "unit": "g"
+      },
+      {
+        "name": "Persilja",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "weight_g": 50,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 23,
+    "steps": [
+      "Om du börjar med färsk sparris, skär bort den träiga nederdelen. Koka stjälkarna i lättsaltat vatten i 2–4 minuter tills en kniv går igenom med lite motstånd. Häll av och väg upp den kokta sparrisen.",
+      "Hacka chorizon smått och stek på medelhög värme 5–7 minuter tills den är brynt och genomstekt. Finhacka persiljan.",
+      "Vänd ner den kokta sparrisen i korvpannan och värm i 2 minuter. Fördela sparris och korv på fyra tallrikar.",
+      "Ta bort den sega muskeln på sidan av varje mussla och torka ytan ordentligt. Hetta upp smöret på medelhög värme i en ren panna.",
+      "Stek musslorna glest 1–2 minuter per sida tills de är gyllene och ogenomskinliga i mitten. Lägg på sparrisen och strö över persilja."
+    ]
+  },
+  "lighter": null
+}

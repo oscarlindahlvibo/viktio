@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-halloumispett",
+  "name": "Halloumispett med gurka och körsbärstomat",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Ost halloumi rå fett 22%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Tomat körsbärstomat röd",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Skölj tolv små tomater. Skär gurkan i tolv tjocka halvmånar och halloumin i tolv kuber.",
+      "Värm en torr stekpanna på medelhög värme. Lägg i osten med lite avstånd.",
+      "Stek i 4–6 minuter och vänd med tång så att flera sidor blir gyllene. Låt svalna en minut.",
+      "Trä en gurkbit, en tomat och en ostkub på varje kort spett. Servera tre spett per person."
+    ]
+  },
+  "lighter": null
+}

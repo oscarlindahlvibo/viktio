@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-blomkalsmos",
+  "name": "Blomkålsmos med smör",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Blomkål frysvara",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Lägg den frysta blomkålen i en kastrull med kokande vatten. Sjud i 7–10 minuter tills en gaffel går igenom utan motstånd.",
+      "Häll av i durkslag och låt ånga torrt i 2 minuter. Lägg tillbaka i den varma kastrullen.",
+      "Tillsätt grädde och salt. Spara en liten klick smör till varje portion och mixa ner resten med stavmixer tills moset är slätt.",
+      "Värm försiktigt på låg värme i en minut under omrörning. Fördela moset i fyra skålar och lägg på den sparade toppingen."
+    ]
+  },
+  "lighter": null
+}

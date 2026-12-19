@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-ren-blomkal",
+  "name": "Gräddig renskav med blomkålsmos och lingon",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ren skav rå frysvara",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Lingon",
+        "amount": 45,
+        "weight_g": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "weight_g": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "steps": [
+      "Dela blomkålen i små bitar. Koka under lock i vatten som täcker i 10–12 minuter tills bitarna går att mosa med gaffel.",
+      "Häll av och låt ånga av 2 minuter. Mixa med halva smörmängden och en fjärdedel av saltet. Håll varmt under lock.",
+      "Bryn halvtinad renskav i resten av smöret på medelhög värme i två omgångar. Lossa skivorna med stekspade och stek 4–5 minuter per omgång.",
+      "Lägg all skav i pannan med grädden och resten av saltet. Sjud 6–8 minuter tills köttet är genomstekt och såsen krämig. Servera på moset och strö färska lingon över fyra portioner."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-rakpesto",
+  "name": "Zucchininudlar med räkor och hemgjord pinjenötspesto",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Squash",
+        "amount": 760,
+        "weight_g": 760,
+        "unit": "g"
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 560,
+        "weight_g": 560,
+        "unit": "g"
+      },
+      {
+        "name": "Basilika färsk",
+        "amount": 50,
+        "weight_g": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Pinjefrö",
+        "amount": 50,
+        "weight_g": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Ost hårdost parmesan fett 30% typ Parmiggiano Reggiano",
+        "amount": 80,
+        "weight_g": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 70,
+        "weight_g": 70,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 8,
+    "steps": [
+      "Skär zucchinin till nudlar med grönsakssvarv eller hyvla breda remsor med potatisskalare och strimla dem på längden.",
+      "Rosta pinjenötterna i torr panna på medelvärme i 3 minuter tills de fått färg. Låt svalna och finriv parmesanen.",
+      "Mixa nötter, vitlök, basilika och ost i korta pulser. Tillsätt all olja utom en matsked i en tunn stråle tills peston går att skeda upp.",
+      "Hetta upp den sparade oljan och fräs nudlarna 2 minuter på hög värme så att de mjuknar men har spänst kvar. Häll bort eventuell vätska.",
+      "Lyft av pannan och vänd ner peston och de skalade, avrunna räkorna. Dela genast mellan fyra tallrikar."
+    ]
+  },
+  "lighter": null
+}

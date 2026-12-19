@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-soppa-kyckling-svamp",
+  "name": "Kycklingsoppa med broccoli och svamp",
+  "category": "soppa",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 23,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520
+      },
+      {
+        "name": "Broccoli frysvara",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Champinjon",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vatten",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skiva svampen och stek i torr panna på medelhög värme i 6–8 minuter tills vätskan kokat bort och skivorna fått färg.",
+      "Ta fram små frysta broccolibuketter. Hacka vitlöken. Skär kycklingen på separat bräda i 2 cm stora bitar.",
+      "Fräs vitlöken i smöret i en gryta på medelvärme i 30 sekunder. Häll i vatten, grädde, salt och peppar. Koka upp.",
+      "Lägg i kycklingen och sjud i 6 minuter. Tillsätt broccoli och svamp och låt sjuda ytterligare 5 minuter tills broccolin är mjuk och kycklingen är 72 °C i mitten.",
+      "Rör om från botten och fördela både bitar och buljong jämnt i fyra djupa skålar."
+    ]
+  },
+  "lighter": null
+}

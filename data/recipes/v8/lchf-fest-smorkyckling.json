@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-smorkyckling",
+  "name": "Smörkyckling med broccoli och tomatgrädde",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g",
+        "note": "benfria lårfiléer"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 65,
+        "weight_g": 65,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Tomat",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Broccoli",
+        "amount": 220,
+        "weight_g": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Curry",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Ingefära färsk",
+        "amount": 12,
+        "weight_g": 12,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 26,
+    "steps": [
+      "Tärna de benfria kycklinglåren i 3 cm stora bitar. Riv ingefära och vitlök och finhacka tomaterna.",
+      "Bryn kycklingen i 30 g smör på medelhög värme i 5 minuter. Salta och lyft upp på ett fat.",
+      "Fräs curry, ingefära och vitlök i pannan 30 sekunder. Rör ner tomat och sjud 5 minuter. Tillsätt grädde och mixa i hög kanna till en slät sås.",
+      "Häll tillbaka såsen, lägg ner kycklingen och sjud 10–12 minuter tills den nått 74 °C. Ta från värmen och rör ner resten av smöret i klickar.",
+      "Dela broccolin smått och koka i vatten 3–4 minuter tills den mjuknat något. Häll av och servera till fyra portioner smörkyckling."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-souvlaki-kyckling",
+  "name": "Kycklingsouvlaki på salladsbädd med tzatziki",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 190,
+        "weight_g": 190,
+        "unit": "g"
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 220,
+        "weight_g": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "steps": [
+      "Riv gurkan grovt, blanda med en nypa salt och låt stå i en sil i 10 minuter. Krama ur vätskan och rör ihop gurkan med yoghurt och hälften av den finrivna vitlöken.",
+      "Värm ugnen till 225 °C. Blanda resten av vitlöken och saltet med olja och citronsaft i en skål.",
+      "Skär kycklingen i 3 cm stora bitar och vänd runt i marinaden. Trä upp på åtta metallspett med lite mellanrum och lägg över en ugnsform.",
+      "Stek i övre delen av ugnen i 15–20 minuter. Vänd efter halva tiden och kontrollera att den största biten är minst 72 °C i mitten.",
+      "Skölj salladen och riv i stora bitar. Servera två spett per person på salladen med kall tzatziki."
+    ]
+  },
+  "lighter": null
+}

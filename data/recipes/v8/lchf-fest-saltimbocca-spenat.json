@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-saltimbocca-spenat",
+  "name": "Saltimbocca på lövbiff med smörfräst spenat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g",
+        "note": "åtta tunna skivor lövbiff"
+      },
+      {
+        "name": "Gris skinka lufttorkad italiensk",
+        "amount": 120,
+        "weight_g": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Salvia",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 70,
+        "weight_g": 70,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 18,
+    "steps": [
+      "Dela tunt skivat innanlår i åtta bitar. Lägg salviablad på varje bit och tryck fast en skiva skinka ovanpå. Fäst genom båda lagren med tandpetare.",
+      "Skölj spenaten och skiva vitlöken. Värm 30 g smör på medelvärme och fräs vitlöken en halv minut utan att den får färg.",
+      "Vänd ner spenaten i omgångar och stek 3–4 minuter tills den fallit ihop. Fördela på fyra tallrikar.",
+      "Bryn köttet i resten av smöret på medelhög värme i två omgångar, först med skinkan ner i 2 minuter och sedan 1 minut på köttsidan tills den är brynt. Ta bort tandpetarna och servera två skivor var."
+    ]
+  },
+  "lighter": null
+}

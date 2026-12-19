@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sesammandlar",
+  "name": "Sesamrostade mandlar med soja",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 8,
+    "ingredients": [
+      {
+        "name": "Sötmandel",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Sesamfrö m. skal",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Rosta mandeln i torr panna på medelvärme i 4–5 minuter. Skaka ofta tills den doftar rostat.",
+      "Sänk värmen och strö ner sesamfröna. Rör i en minut tills fröna börjar bli gyllene.",
+      "Dra pannan från värmen och häll försiktigt i sojan. Rör snabbt så att fröna fastnar när vätskan ångar bort.",
+      "Bred ut på bakplåtspapper och låt svalna helt. Bryt isär mandlar som sitter ihop och dela i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

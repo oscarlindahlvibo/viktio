@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-renstek-vitlok",
+  "name": "Renstek med vitlökssmör och ugnsrostad blomkål",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Ren stek rå",
+        "amount": 760,
+        "weight_g": 760,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 540,
+        "weight_g": 540,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 25,
+        "weight_g": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 85,
+    "steps": [
+      "Sätt ugnen på 150 °C. Riv vitlöken och mosa ihop med 80 g mjukt smör och en nypa salt. Forma fyra klickar och ställ kallt.",
+      "Gnid in rensteken med resten av saltet och bryn runt om i kvarvarande smör på medelhög värme i 5 minuter. Lägg i ugnsform.",
+      "Sätt en termometer mitt i steken och tillaga mitt i ugnen 40–60 minuter till 60 °C för rosa kött. Låt vila löst täckt medan kålen rostas.",
+      "Höj temperaturen till 230 °C. Dela blomkålen i små buketter och blanda med olja på en plåt. Rosta 16–20 minuter tills mjuk med bruna kanter.",
+      "Skär steken tunt tvärs över fibrerna och fördela på fyra tallrikar. Lägg vitlökssmöret på köttet och blomkålen bredvid."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-limekokosbollar",
+  "name": "Kokosbollar med färskost och lime",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 55,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Färskost fett 33%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Mandelmjöl",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      }
+    ],
+    "steps": [
+      "Mät upp 20 g kokosflingor på ett litet fat för att rulla bollarna i.",
+      "Blanda resten av kokosen med mandelmjöl och kylskåpskall färskost. Rör ner limejuicen en sked i taget.",
+      "Täck skålen och kyl i 45 minuter tills smeten är fast nog att rulla. Dela i åtta jämna bitar.",
+      "Forma runda bollar och rulla i den sparade kokosen. Servera två per person direkt från kylen."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-algbiff-kantareller",
+  "name": "Älgryggbiff med kantareller och blomkålspuré",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Älg ryggbiff rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Kantarell",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Blomkål",
+        "amount": 480,
+        "weight_g": 480,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 90,
+        "weight_g": 90,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 80,
+        "weight_g": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "steps": [
+      "Dela blomkålen i små buketter och skiva stammen tunt. Koka i vatten som täcker i 10–12 minuter tills en gaffel går igenom utan motstånd.",
+      "Häll av och låt ånga av i 2 minuter. Mixa slätt med grädden, 40 g smör och en tredjedel av saltet. Håll varmt under lock.",
+      "Borsta kantarellerna rena och dela stora svampar. Stek på medelhög värme tills vätskan kokat bort, cirka 6 minuter. Bryn i 25 g smör i 3 minuter och lägg åt sidan.",
+      "Skär älgköttet i fyra biffar, salta med resten av saltet och bryn i återstående smör 2 minuter per sida på medelhög värme.",
+      "Sänk värmen och efterstek 3–6 minuter till 60 °C i mitten. Låt vila 5 minuter innan du skivar köttet och serverar med puré och kantareller."
+    ]
+  },
+  "lighter": null
+}

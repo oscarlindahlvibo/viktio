@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-brynt-vitkal",
+  "name": "Vitkål med brynt smör och persilja",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Vitkål",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 65,
+        "unit": "g",
+        "weight_g": 65
+      },
+      {
+        "name": "Persilja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skär bort stocken och strimla kålen tunt. Skölj och hacka persiljan.",
+      "Smält smöret på medelvärme i en ljus panna. Rör tills skummet lagt sig och bruna prickar syns efter 2–4 minuter. Häll över i en skål.",
+      "Stek kålen i två matskedar av smöret i 7–9 minuter på medelvärme tills mjuk. Vänd ofta.",
+      "Salta, vänd ner persilja och ringla över resten av smöret. Fördela i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

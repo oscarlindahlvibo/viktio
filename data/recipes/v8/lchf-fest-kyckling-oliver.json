@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-kyckling-oliver",
+  "name": "Vitlöksrostade kycklingben med oliver och zucchini",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "weight_g": 800,
+        "unit": "g",
+        "note": "ätlig vikt utan ben"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 16,
+        "weight_g": 16,
+        "unit": "g"
+      },
+      {
+        "name": "Squash",
+        "amount": 640,
+        "weight_g": 640,
+        "unit": "g"
+      },
+      {
+        "name": "Oliver svarta m. olja avrunna",
+        "amount": 150,
+        "weight_g": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 40,
+    "steps": [
+      "Värm ugnen till 210 °C. Riv vitlöken och blanda med olja och salt. Dela blandningen i två skålar innan du hanterar kycklingen.",
+      "Gnid in kycklingbenen med ena delen och lägg dem i en långpanna. Rosta i 20 minuter.",
+      "Skär zucchinin i tjocka halvmånar och blanda med resterande vitlöksolja och oliverna. Fördela runt benen.",
+      "Stek ytterligare 15–20 minuter tills skinnet är gyllene och innertemperaturen är 82 °C intill benet. Fördela kyckling och grönsaker på fyra tallrikar."
+    ]
+  },
+  "lighter": null
+}

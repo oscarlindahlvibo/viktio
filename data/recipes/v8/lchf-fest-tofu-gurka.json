@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-tofu-gurka",
+  "name": "Frasig tofu på gurka med koreansk chilidressing",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Tofu naturell",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Chilipeppar färsk",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamfrö u. skal",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      },
+      {
+        "name": "Sesamolja",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 45,
+        "weight_g": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "steps": [
+      "Torka tofun och pressa den mellan handdukar i 10 minuter. Skär i centimetertjocka skivor.",
+      "Finhacka chili och vitlök. Rör ihop med soja, sesamfrön och halva oljan. Hyvla gurkan i tunna skivor och bred ut på fyra tallrikar.",
+      "Hetta upp återstående olja i en stor stekpanna på medelhög värme. Stek tofun i två omgångar 3–4 minuter per sida tills den fått en frasig yta.",
+      "Lägg de heta skivorna på gurkan och skeda över dressingen precis före servering så att ytan behåller sin spänst."
+    ]
+  },
+  "lighter": null
+}

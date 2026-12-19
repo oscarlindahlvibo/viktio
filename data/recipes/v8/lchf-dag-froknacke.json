@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-froknacke",
+  "name": "Fröknäcke med pumpa, solros och sesam",
+  "category": "bakat",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 22,
+    "cook_time_min": 65,
+    "ingredients": [
+      {
+        "name": "Pumpafrö",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Solrosfrö",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Sesamfrö m. skal",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Chiafrö",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Vatten",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 150 °C. Blanda alla frön och salt i en skål.",
+      "Häll på kokande vatten, rör om och låt stå i 15 minuter tills chiafröna bundit vätskan.",
+      "Kavla massan mellan två bakplåtspapper till en tunn rektangel, cirka 30 × 40 cm. Dra av det övre papperet och flytta resten till en plåt.",
+      "Grädda mitt i ugnen i 20 minuter. Ta ut och markera tolv rutor med en kniv. Grädda ytterligare 35–45 minuter tills skivan känns helt torr.",
+      "Låt svalna på galler och bryt längs markeringarna. Tre bitar är en portion."
+    ]
+  },
+  "lighter": null
+}

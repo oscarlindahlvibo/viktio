@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-zucchini-pinje",
+  "name": "Zucchinibåtar med spenat, pinjenötter och salladsost",
+  "category": "vegetariskt",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Squash",
+        "amount": 560,
+        "weight_g": 560,
+        "unit": "g"
+      },
+      {
+        "name": "Spenat",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 280,
+        "weight_g": 280,
+        "unit": "g"
+      },
+      {
+        "name": "Pinjefrö",
+        "amount": 60,
+        "weight_g": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 35,
+        "weight_g": 35,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 28,
+    "steps": [
+      "Värm ugnen till 210 °C. Halvera fyra små zucchini på längden. Gröp ur mitten med en tesked och hacka inkråmet.",
+      "Pensla skalen med halva oljan och förbaka på plåt 10 minuter med öppningen uppåt.",
+      "Fräs hacket i resten av oljan på medelhög värme 4 minuter. Vänd ner spenaten och stek tills vätskan försvunnit. Blanda med smulad salladsost.",
+      "Fyll båtarna och strö över pinjenötter. Gratinera 12–16 minuter tills nötterna är gyllene och skalen möra. Servera två per person."
+    ]
+  },
+  "lighter": null
+}

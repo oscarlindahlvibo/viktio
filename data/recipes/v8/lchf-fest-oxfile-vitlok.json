@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-oxfile-vitlok",
+  "name": "Oxfilé med persiljesmör, sparris och gyllene champinjoner",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Oxfilé",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Persilja",
+        "amount": 15,
+        "weight_g": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "weight_g": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Sparris grön kokt m. salt",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "steps": [
+      "Om du börjar med färsk sparris, skär bort den träiga nederdelen. Koka stjälkarna i lättsaltat vatten i 2–4 minuter tills en kniv går igenom med lite motstånd. Häll av och väg upp den kokta sparrisen.",
+      "Hacka persiljan och riv vitlöken fint. Mosa ihop med 60 g mjukt smör och en nypa av saltet. Forma fyra små puckar och kyl dem.",
+      "Torka av svampen och halvera den. Stek i torr panna på medelhög värme i 5 minuter tills vätskan kokat bort. Tillsätt 20 g smör och bryn i 3 minuter.",
+      "Lägg i den kokta sparrisen och vänd runt i 2 minuter tills den är varm. Flytta grönsakerna till ett fat och täck över.",
+      "Skär filén i fyra jämna biffar och salta med resten av saltet. Bryn i återstående smör på medelhög värme i 2 minuter per sida.",
+      "Sänk till medelvärme och vänd ofta i 3–6 minuter till 58 °C i mitten för rosa kött. Låt vila 5 minuter och servera en biff per person med kryddsmör, svamp och sparris."
+    ]
+  },
+  "lighter": null
+}

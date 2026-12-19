@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-blabar-kanel",
+  "name": "Blåbär med kanelgrädde och valnötter",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 3,
+    "ingredients": [
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Blåbär",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Valnöt",
+        "amount": 36,
+        "unit": "g",
+        "weight_g": 36
+      }
+    ],
+    "steps": [
+      "Skölj färska blåbär och låt dem torka på hushållspapper.",
+      "Bryt valnötterna i mindre bitar. Rosta i torr panna på medelvärme i 3 minuter tills de doftar och låt dem svalna på ett fat.",
+      "Vispa kall grädde med elvisp på medelhastighet. Sluta när vispen lämnar mjuka toppar som böjer sig lätt.",
+      "Fördela grädden i fyra skålar. Pudra över kanel och toppa med blåbär och nötter."
+    ]
+  },
+  "lighter": null
+}

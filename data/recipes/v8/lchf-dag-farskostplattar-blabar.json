@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-farskostplattar-blabar",
+  "name": "Färskostplättar med blåbär och mandel",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 16,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "Cirka 4 ägg utan skal."
+      },
+      {
+        "name": "Färskost fett 33%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Blåbär",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      }
+    ],
+    "steps": [
+      "Mal hälften av mandeln fint i matberedare. Grovhacka resten och rosta i torr panna på medelvärme i 2–3 minuter tills den doftar nötigt.",
+      "Mixa den malda mandeln med fyra ägg och färskost till en slät smet. Låt vila i 5 minuter.",
+      "Smält lite smör i en panna på medelvärme. Klicka ut cirka två matskedar smet per plätt med gott om plats mellan.",
+      "Stek cirka 2 minuter tills kanterna är fasta. Vänd med en tunn spade och stek ytterligare en minut tills gyllene. Använd resten av smöret till följande omgångar.",
+      "Fördela plättarna i fyra staplar och toppa med sköljda blåbär och den rostade mandeln."
+    ]
+  },
+  "lighter": null
+}

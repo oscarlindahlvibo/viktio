@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-file-zoodles",
+  "name": "Fläskfilé med svampgrädde och zucchiniband",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Fläskfilé",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "weight_g": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "weight_g": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Squash",
+        "amount": 520,
+        "weight_g": 520,
+        "unit": "g"
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 40,
+        "weight_g": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 4,
+        "weight_g": 4,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 22,
+    "steps": [
+      "Hyvla zucchinin på längden till breda band med osthyvel. Skiva svampen och skär den putsade filén i 2 cm tjocka medaljonger.",
+      "Bryn det saltade köttet i halva smörmängden på medelhög värme 2 minuter per sida. Lyft upp på ett fat.",
+      "Stek svampen i samma panna i 5–7 minuter tills den börjar få färg. Häll på grädden och skrapa upp stekskyn från botten.",
+      "Lägg tillbaka köttet och sjud 5–8 minuter tills såsen täcker en sked och köttet är 70 °C i mitten.",
+      "Fräs banden i resten av smöret i en annan panna på hög värme 2 minuter tills de är böjliga. Fördela på fyra tallrikar och lägg på kött och svampsås."
+    ]
+  },
+  "lighter": null
+}

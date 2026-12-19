@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-shawarma-aubergine",
+  "name": "Kycklingshawarma med aubergine och vitlöksyoghurt",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 720,
+        "weight_g": 720,
+        "unit": "g",
+        "note": "benfria lårfiléer"
+      },
+      {
+        "name": "Aubergine",
+        "amount": 600,
+        "weight_g": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Yoghurt naturell fett 10%",
+        "amount": 240,
+        "weight_g": 240,
+        "unit": "g"
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "weight_g": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Spiskummin frö torkad",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Paprikapulver",
+        "amount": 8,
+        "weight_g": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 45,
+        "weight_g": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 5,
+        "weight_g": 5,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 20,
+    "cook_time_min": 28,
+    "steps": [
+      "Värm ugnen till 225 °C. Tärna auberginen och vänd med halva oljan och halva saltet. Bred ut på en plåt.",
+      "Mortla spiskummin och blanda med paprikapulver, resterande salt och olja. Vänd benfria lårfiléer i kryddoljan och lägg bredvid auberginen.",
+      "Rosta 22–28 minuter tills auberginen är mjuk och kycklingen har mörka kanter och håller 74 °C i mitten. Vänd efter halva tiden.",
+      "Riv vitlöken och blanda med yoghurten. Skär köttet i strimlor och fördela över auberginen på fyra tallrikar med såsen."
+    ]
+  },
+  "lighter": null
+}

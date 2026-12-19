@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-kokostryffel",
+  "name": "Chokladtryfflar med kokos",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 130,
+    "cook_time_min": 4,
+    "ingredients": [
+      {
+        "name": "Mörk choklad kakao 85%",
+        "amount": 84,
+        "unit": "g",
+        "weight_g": 84
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 48,
+        "unit": "g",
+        "weight_g": 48
+      },
+      {
+        "name": "Kokosflingor",
+        "amount": 28,
+        "unit": "g",
+        "weight_g": 28
+      }
+    ],
+    "steps": [
+      "Finhacka chokladen och lägg i en liten skål. Värm grädden i en kastrull tills den precis börjar bubbla.",
+      "Häll grädden över chokladen och låt stå en minut. Rör långsamt tills all choklad smält och krämen är blank.",
+      "Täck och kyl i 2 timmar tills smeten går att forma. Dela i tolv små klickar med en tesked.",
+      "Rulla snabbt till kulor och vänd i kokosflingor. Servera tre små tryfflar per person."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-fest-ryggbiff-oliver",
+  "name": "Ryggbiff med gurka, svarta oliver och smulad salladsost",
+  "category": "sallad",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 680,
+        "weight_g": 680,
+        "unit": "g"
+      },
+      {
+        "name": "Gurka",
+        "amount": 400,
+        "weight_g": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Oliver svarta m. olja avrunna",
+        "amount": 100,
+        "weight_g": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 180,
+        "weight_g": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Olivolja",
+        "amount": 30,
+        "weight_g": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "weight_g": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Salt",
+        "amount": 3,
+        "weight_g": 3,
+        "unit": "g"
+      }
+    ],
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "steps": [
+      "Dela gurkan på längden och skär i grova tärningar. Kärna ur oliverna om det behövs och låt dem rinna av.",
+      "Vispa ihop citronsaft och två tredjedelar av oljan. Vänd ner gurka och oliver och smula över osten.",
+      "Torka fyra jämntjocka biffar, salta och pensla med resten av oljan. Hetta upp en stekpanna på medelhög värme.",
+      "Bryn biffarna 2 minuter per sida. Sänk värmen och stek ytterligare 2–5 minuter till 58 °C i mitten för rosa kött.",
+      "Låt vila i 5 minuter. Skär tvärs över köttfibrerna i tunna skivor och lägg intill salladen på fyra tallrikar."
+    ]
+  },
+  "lighter": null
+}
