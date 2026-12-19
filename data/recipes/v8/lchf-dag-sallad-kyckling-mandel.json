@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-kyckling-mandel",
+  "name": "Kålsallad med kyckling och rostad mandel",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 28,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Vitkål",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Olivolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C. Lägg kycklingfiléerna i en form, salta på båda sidor och stek mitt i ugnen i 20–25 minuter tills temperaturen i tjockaste delen är 72 °C. Använd ren skärbräda till den färdiga kycklingen.",
+      "Grovhacka mandeln och rosta i torr panna på medelvärme i 3 minuter under omrörning tills den får färg.",
+      "Skär bort stocken och hyvla vitkålen fint. Krama strimlorna med händerna en minut tills de mjuknar. Fördela i fyra skålar.",
+      "Kärna ur och strimla paprikan. Dra isär kycklingen med två gafflar och fördela över kålen med paprika och mandel.",
+      "Vispa ihop citronsaft, peppar och olivolja. Ringla över de fyra portionerna precis före servering."
+    ]
+  },
+  "lighter": null
+}

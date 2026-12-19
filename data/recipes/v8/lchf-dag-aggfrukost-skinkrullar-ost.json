@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-aggfrukost-skinkrullar-ost",
+  "name": "Äggfrukost med skinkrullar, ost och gurka",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 13,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "Cirka 4 ägg utan skal."
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Gurka",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      }
+    ],
+    "steps": [
+      "Lägg äggen i en kastrull och täck med kallt vatten. Koka upp och sänk värmen så att vattnet sjuder i 9 minuter.",
+      "Spola äggen kalla, knacka hål på skalen och skala. Dela varje ägg på längden.",
+      "Skiva gurkan på snedden. Hyvla osten i breda skivor och rulla ihop skinkan till små rullar.",
+      "Lägg två ägghalvor på varje tallrik. Fördela skinkrullar och ost intill äggen och lägg gurkan i en solfjäder."
+    ]
+  },
+  "lighter": null
+}

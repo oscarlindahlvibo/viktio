@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-parmesanknacke",
+  "name": "Parmesanknäcke med solrosfrön",
+  "category": "bakat",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Solrosfrö",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 190 °C. Riv parmesanen fint och blanda med solrosfröna.",
+      "Fördela i fyra tunna kvadrater på en plåt med bakplåtspapper. Lämna minst 4 cm mellan dem.",
+      "Grädda mitt i ugnen i 7–10 minuter tills osten bubblar och är gyllene även i mitten.",
+      "Skär genast varje kvadrat diagonalt. Låt kallna på plåten tills knäcket är sprött. Servera två trianglar per person."
+    ]
+  },
+  "lighter": null
+}

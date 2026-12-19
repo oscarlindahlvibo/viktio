@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-salladswrap-kyckling-bacon",
+  "name": "Salladswraps med kyckling och bacon",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 16,
+    "cook_time_min": 34,
+    "ingredients": [
+      {
+        "name": "Romansallat",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C. Lägg kycklingfiléerna i en form, salta på båda sidor och stek mitt i ugnen i 20–25 minuter tills temperaturen i tjockaste delen är 72 °C. Använd ren skärbräda till den färdiga kycklingen.",
+      "Skär baconet i remsor. Stek från kall panna på medelvärme i 6–8 minuter tills krispigt. Låt rinna av på papper.",
+      "Lossa åtta stora blad romansallat, skölj och torka dem. Skär bort den nedersta hårda delen utan att dela bladen.",
+      "Tärna kycklingen och låt svalna något. Rör ihop med majonnäs och smula ner baconet.",
+      "Fördela fyllningen längs mitten av bladen. Droppa över citron och mal över peppar. Vik in långsidorna och servera två fyllda blad per person."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-rostad-notmix",
+  "name": "Rostad nötmix med pumpafrön",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Sötmandel",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Pumpafrö",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Vatten",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 160 °C. Rör ut saltet i varmt vatten tills kornen lösts upp.",
+      "Blanda mandel och hasselnötter med saltvattnet. Sprid på en plåt med bakplåtspapper och rosta mitt i ugnen i 8 minuter.",
+      "Vänd runt nötterna och tillsätt pumpafröna. Rosta i 5–7 minuter till, tills fröna börjar knäppa och nötterna doftar.",
+      "Häll ut på ett kallt fat och låt svalna i 10 minuter. Dela i fyra lika stora portioner."
+    ]
+  },
+  "lighter": null
+}

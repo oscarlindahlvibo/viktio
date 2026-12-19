@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-aggcrepes-hallon",
+  "name": "Äggcrêpes med hallongrädde",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330,
+        "note": "Cirka 6 ägg utan skal."
+      },
+      {
+        "name": "Färskost fett 33%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Hallon",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      }
+    ],
+    "steps": [
+      "Mixa ägg och färskost med stavmixer i en hög kanna tills smeten är slät. Låt vila 5 minuter.",
+      "Vispa grädden kall tills mjuka toppar bildas. Mosa hälften av de färska hallonen och vänd ner i grädden.",
+      "Smält lite av smöret i en liten panna på medelvärme. Häll i en åttondel av smeten och vicka pannan så att botten täcks.",
+      "Stek i 1–2 minuter tills ytan stannat. Lossa försiktigt med bred stekspade, vänd och stek i 30 sekunder. Upprepa till åtta crêpes.",
+      "Vik två crêpes per person i fjärdedelar och servera med hallongrädden och resterande bär."
+    ]
+  },
+  "lighter": null
+}

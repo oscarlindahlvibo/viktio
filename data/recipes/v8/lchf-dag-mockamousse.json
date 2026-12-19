@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-mockamousse",
+  "name": "Mörk chokladmousse med kaffe och hasselnötter",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 135,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Mörk choklad kakao 85%",
+        "amount": 76,
+        "unit": "g",
+        "weight_g": 76
+      },
+      {
+        "name": "Kaffe bryggt",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 28,
+        "unit": "g",
+        "weight_g": 28
+      }
+    ],
+    "steps": [
+      "Hacka chokladen fint och lägg i en bunke. Värm kaffet och 60 g av grädden i en kastrull tills blandningen ångar.",
+      "Häll över chokladen och vänta en minut. Rör från mitten tills krämen är blank och låt svalna till rumstemperatur.",
+      "Vispa resten av grädden till mjuka toppar. Rör ner en tredjedel i chokladen och vänd försiktigt ner resten med slickepott.",
+      "Fördela i fyra skålar och kyl minst 2 timmar tills moussen håller formen. Hacka hasselnötterna och strö över före servering."
+    ]
+  },
+  "lighter": null
+}

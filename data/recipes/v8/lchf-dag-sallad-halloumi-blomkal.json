@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-halloumi-blomkal",
+  "name": "Rostad blomkålssallad med halloumi och mandel",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Ost halloumi rå fett 22%",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Persilja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Blomkål",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Olivolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C. Dela blomkålen i små buketter, blanda med halva oljan och sprid ut på en plåt. Rosta i 20–25 minuter tills mjuk med bruna kanter. Fördela på fyra tallrikar.",
+      "Skär halloumin i centimetertjocka skivor. Stek dem i torr panna på medelhög värme i 2–3 minuter på varje sida tills de har en gyllene skorpa.",
+      "Grovhacka mandel och persilja. Lägg osten på blomkålen och strö över mandeln och persiljan.",
+      "Vispa ihop citronsaft, peppar och resten av oljan. Ringla över de fyra portionerna precis före servering."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-salladswrap-tonfisk-radisa",
+  "name": "Salladswraps med tonfiskröra och rädisor",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 16,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Romansallat",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Rädisa",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      }
+    ],
+    "steps": [
+      "Häll av vattnet från tonfisken i en sil. Väg den avrunna fisken och dela den i flagor med en gaffel.",
+      "Lossa åtta stora blad romansallat, skölj och torka dem. Skär bort den nedersta hårda delen utan att dela bladen.",
+      "Skär rädisorna i tunna skivor. Vänd ihop fisken med majonnäs och rädisor.",
+      "Fördela fyllningen längs mitten av bladen. Droppa över citron och mal över peppar. Vik in långsidorna och servera två fyllda blad per person."
+    ]
+  },
+  "lighter": null
+}

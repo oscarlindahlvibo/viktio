@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-soppa-spenat-skinka",
+  "name": "Spenatsoppa med skinkstrimlor och parmesan",
+  "category": "soppa",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Spenat",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Vatten",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Strimla skinkan och stek i torr panna på medelhög värme i 4–5 minuter tills kanterna är krispiga. Hyvla osten.",
+      "Skölj spenaten och skär bort grova stjälkar. Skala och hacka vitlöken.",
+      "Smält smöret i en stor kastrull på medelvärme. Fräs vitlöken i 30 sekunder och tillsätt spenaten. Rör om i en minut.",
+      "Häll på vatten, salt och peppar. Koka upp och sjud under lock i 3–4 minuter tills allt är mjukt.",
+      "Ta från värmen. Håll stavmixerns huvud under ytan och mixa slätt. Häll i grädden och värm under omrörning i 3 minuter tills soppan ångar.",
+      "Fördela i fyra skålar. Fördela skinkstrimlor och parmesan över soppan."
+    ]
+  },
+  "lighter": null
+}

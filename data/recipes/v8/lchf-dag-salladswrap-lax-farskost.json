@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-salladswrap-lax-farskost",
+  "name": "Salladswraps med kallrökt lax och färskost",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 16,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Romansallat",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Lax kallrökt",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Färskost fett 33%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Gurka",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      }
+    ],
+    "steps": [
+      "Lossa laxskivorna från varandra och skär dem i breda remsor.",
+      "Lossa åtta stora blad romansallat, skölj och torka dem. Skär bort den nedersta hårda delen utan att dela bladen.",
+      "Skär gurkan i korta stavar. Bred färskost på bladen och lägg på lax och gurka.",
+      "Droppa över citron och mal över peppar. Vik in långsidorna och servera två fyllda blad per person."
+    ]
+  },
+  "lighter": null
+}

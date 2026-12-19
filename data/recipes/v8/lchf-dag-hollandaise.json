@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-hollandaise",
+  "name": "Hollandaise med citron",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 13,
+    "ingredients": [
+      {
+        "name": "Äggula rå",
+        "amount": 72,
+        "unit": "g",
+        "weight_g": 72
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Vatten",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Blanda citronsaft och vatten i en värmetålig skål.",
+      "Smält smöret på låg värme. Ta från plattan och låt svalna tills det är ljummet men fortfarande flytande.",
+      "Vispa fyra äggulor och den syrliga vätskan i en värmetålig skål. Ställ över en kastrull med lätt sjudande vatten utan att skålen nuddar vattnet.",
+      "Vispa hela tiden i 2–4 minuter tills skummet tjocknar och vispen lämnar spår. Lyft genast av skålen så att äggen inte stelnar.",
+      "Tillsätt det ljumma smöret droppvis under kraftig vispning och sedan i en tunn stråle när såsen tjocknat. Vispa ner saltet. Vispa såsen blank och slät. Servera genast i fyra små portioner."
+    ]
+  },
+  "lighter": null
+}

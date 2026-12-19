@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-soppa-broccoli-adelost",
+  "name": "Broccolisoppa med ädelost",
+  "category": "soppa",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Broccoli frysvara",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Vatten",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Smula ädelosten och spara en tredjedel till servering.",
+      "Väg upp frysta broccolibuketter och bryt isär dem vid behov. Skala och hacka vitlöken.",
+      "Smält smöret i en stor kastrull på medelvärme. Fräs vitlöken i 30 sekunder och tillsätt broccolin. Rör om i en minut.",
+      "Häll på vatten, salt och peppar. Koka upp och sjud under lock i 7–9 minuter tills allt är mjukt.",
+      "Ta från värmen. Håll stavmixerns huvud under ytan och mixa slätt. Häll i grädden och värm under omrörning i 3 minuter tills soppan ångar.",
+      "Smält ner två tredjedelar av osten. Fördela i fyra skålar och strö över resten."
+    ]
+  },
+  "lighter": null
+}

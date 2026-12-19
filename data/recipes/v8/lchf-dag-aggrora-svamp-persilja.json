@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-aggrora-svamp-persilja",
+  "name": "Äggröra med brynta champinjoner och persilja",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 660,
+        "unit": "g",
+        "weight_g": 660,
+        "note": "Cirka 12 ägg utan skal."
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Champinjon",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Persilja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skiva svampen och hacka persiljan. Stek svampen i torr panna på hög värme i 6–8 minuter tills den släppt vätska och blivit brun i kanterna.",
+      "Vispa sönder äggen med grädde och peppar i en bunke tills färgen är jämn.",
+      "Smält smöret i en vid kastrull på låg värme. Häll i äggen och dra en slickepott längs botten och kanterna i långsamma svep i 5–8 minuter.",
+      "Ta kastrullen från värmen när äggen bildar mjuka veck och ingen lös smet återstår. Fördela på fyra tallrikar. Skeda över svampen och avsluta med persilja."
+    ]
+  },
+  "lighter": null
+}

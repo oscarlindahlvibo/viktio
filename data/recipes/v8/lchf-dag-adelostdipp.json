@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-adelostdipp",
+  "name": "Ädelostdipp med gurkstavar",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Ädelost blågrön mögelost fett 30%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Gurka",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Lägg ädelosten i en skål och mosa med en gaffel. Lämna några mindre bitar för konsistens.",
+      "Rör ner crème fraiche en sked i taget. Krydda med peppar och ställ kallt i 10 minuter.",
+      "Skölj gurkan och skär den i decimeterlånga bitar. Dela på längden och skär i stavar.",
+      "Rör om dippen och dela mellan fyra skålar. Fördela gurkstavarna runt skålarna."
+    ]
+  },
+  "lighter": null
+}

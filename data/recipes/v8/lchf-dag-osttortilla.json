@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-osttortilla",
+  "name": "Osttortillas med avokado och tomat",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Avokado",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Tomat",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      }
+    ],
+    "steps": [
+      "Tärna tomaten och låt rinna av. Dela och kärna ur avokadon, gröp ur köttet och tärna det. Blanda med tomat och citron.",
+      "Sätt ugnen på 200 °C. Riv hårdosten och dela i åtta högar. Fördela fyra på en plåt med bakplåtspapper och platta till tunna rundlar, cirka 13 cm breda.",
+      "Grädda mitt i ugnen i 6–8 minuter tills osten bubblar och kanterna har fått färg.",
+      "Låt svalna i en minut tills de går att lyfta men fortfarande är böjliga. Lägg på fyllningen och vik dubbelt.",
+      "Gör likadant med resten av osten och fyllningen. Servera två per person."
+    ]
+  },
+  "lighter": null
+}

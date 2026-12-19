@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-kaffepannacotta",
+  "name": "Kaffepannacotta med kakao",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 260,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 360,
+        "unit": "g",
+        "weight_g": 360
+      },
+      {
+        "name": "Gelatinblad el. gelatinpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "Kaffe bryggt",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Lägg gelatinblad i rikligt med kallt vatten i 5 minuter tills de är mjuka. Vikten gäller torra blad.",
+      "Värm grädden på medelvärme tills den ångar och små bubblor syns längs kanten. Lyft av från plattan.",
+      "Krama ur gelatinbladen och rör ner dem ett i taget tills de lösts upp helt. Rör ner starkt nybryggt kaffe.",
+      "Häll upp i fyra små portionsformar och kyl i minst 4 timmar. Krämen ska dallra lätt utan att rinna när formen lutas. Doppa formarnas utsida i varmt vatten i några sekunder och stjälp upp på varsin assiett.",
+      "Sikta kakaon tunt över ytan."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-rakavokado",
+  "name": "Avokado med räkor och dill",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Avokado",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Dill",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Låt de kokta skalade räkorna rinna av i en sil. Hacka dillen och vänd ihop med räkor och crème fraiche.",
+      "Dela två avokador på längden och ta ut kärnorna. Vikten avser fruktkött utan skal och kärnor.",
+      "Gröp ur en tesked ur varje halva för att ge plats åt fyllningen. Mosa det urgröpta med citron och rör ner i fyllningen.",
+      "Ställ halvorna med snittytan uppåt och skeda i röran. Servera en fylld halva per person."
+    ]
+  },
+  "lighter": null
+}

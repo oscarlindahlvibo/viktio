@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-soppa-lax-dill",
+  "name": "Gräddig laxsoppa med spenat och dill",
+  "category": "soppa",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 16,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 560,
+        "unit": "g",
+        "weight_g": 560
+      },
+      {
+        "name": "Spenat",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Dill",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skölj spenaten och hacka dillen. Skala och finhacka vitlöken. Skär benfri lax utan skinn i kuber på 3 cm.",
+      "Fräs vitlöken i smör på låg värme i en minut utan att den får färg. Häll i vatten, grädde, salt och peppar. Koka upp och sjud i 5 minuter.",
+      "Lägg ner laxen och låt sjuda försiktigt i 5–7 minuter. Vänd ner spenaten sista minuten. Fisken ska vara 63 °C i mitten och lätt falla isär.",
+      "Ta kastrullen från plattan och rör ner dillen. Fördela laxen i fyra skålar och häll över soppan."
+    ]
+  },
+  "lighter": null
+}

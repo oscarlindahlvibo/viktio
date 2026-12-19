@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-broccoli-lax",
+  "name": "Ljummen broccolisallad med lax och salladsost",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 560,
+        "unit": "g",
+        "weight_g": 560
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Broccoli frysvara",
+        "amount": 560,
+        "unit": "g",
+        "weight_g": 560
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Olivolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C. Lägg benfri lax utan skinn i en form och salta lätt. Baka mitt i ugnen i 15–20 minuter tills fisken delar sig i skivor och är 63 °C i mitten. Behåll laxen i fyra portionsbitar.",
+      "Lägg frysta broccolibuketter i kokande vatten. Koka i 3–5 minuter tills precis mjuk. Häll av och fördela på fyra tallrikar.",
+      "Lägg en laxbit på varje portion ljummen broccoli. Bryt osten i små bitar över fisken.",
+      "Vispa ihop citronsaft, peppar och olivolja. Ringla över de fyra portionerna precis före servering."
+    ]
+  },
+  "lighter": null
+}

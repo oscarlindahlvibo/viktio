@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-yoghurt-kakao-hasselnot",
+  "name": "Grekisk yoghurt med kakao och hasselnötter",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 7,
+    "cook_time_min": 5,
+    "ingredients": [
+      {
+        "name": "Grekisk Yoghurt 10%",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      },
+      {
+        "name": "Hasselnöt",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Kakaopulver fett 20-22%",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      }
+    ],
+    "steps": [
+      "Rosta hasselnötterna i torr panna på medelvärme i 4–5 minuter tills skalen spricker. Rör om ofta.",
+      "Häll genast upp på ett kallt fat och låt svalna i 3 minuter så att rostningen avstannar.",
+      "Rör yoghurten mjuk med sked och fördela i fyra skålar.",
+      "Gnid nötterna i en handduk för att få bort löst skal. Hacka grovt, strö över yoghurten och sikta över kakaon."
+    ]
+  },
+  "lighter": null
+}

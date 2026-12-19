@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-ostgratinerad-zucchini",
+  "name": "Zucchini gratinerad med salladsost",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 24,
+    "ingredients": [
+      {
+        "name": "Zucchini",
+        "amount": 720,
+        "unit": "g",
+        "weight_g": 720
+      },
+      {
+        "name": "Salladsost fett 22%",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Olivolja",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "Vitlök",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 210 °C. Dela två jämnstora zucchini på längden och skär ett grunt rutmönster i snittytorna.",
+      "Riv skalad vitlök och blanda med olja. Pensla snittytorna och lägg halvorna med skalet nedåt i en form.",
+      "Baka mitt i ugnen i 15 minuter. Smula över osten och gratinera i 8–10 minuter tills osten fått färg och en kniv lätt går genom fruktköttet.",
+      "Låt vila i 3 minuter och skeda över oljan från formen. Servera en halva per person."
+    ]
+  },
+  "lighter": null
+}

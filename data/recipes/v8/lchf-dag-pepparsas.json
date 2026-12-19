@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-pepparsas",
+  "name": "Gräddsås med krossad svartpeppar",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 6,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      }
+    ],
+    "steps": [
+      "Krossa pepparn grovt i mortel. Fräs den i smöret på medelvärme i 30 sekunder tills den doftar.",
+      "Häll grädden i pannan och höj värmen tills små bubblor syns längs kanten.",
+      "Sänk värmen och sjud utan lock i 8–12 minuter. Rör ofta tills såsen täcker baksidan av en sked i ett tunt lager.",
+      "Rör ner sojan och sjud i ytterligare en minut. Dela såsen i fyra portioner och servera varm."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-chokladbrack",
+  "name": "Chokladbräck med mandel och pumpafrön",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 45,
+    "cook_time_min": 9,
+    "ingredients": [
+      {
+        "name": "Mörk choklad kakao 85%",
+        "amount": 88,
+        "unit": "g",
+        "weight_g": 88
+      },
+      {
+        "name": "Sötmandel",
+        "amount": 36,
+        "unit": "g",
+        "weight_g": 36
+      },
+      {
+        "name": "Pumpafrö",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      }
+    ],
+    "steps": [
+      "Hacka mandeln grovt. Rosta med pumpafröna i torr panna på medelvärme i 3 minuter under omrörning. Låt svalna.",
+      "Hacka chokladen och lägg i en torr värmetålig skål. Sätt skålen över en kastrull med lätt sjudande vatten utan att botten rör vattnet.",
+      "Rör tills chokladen precis smält. Lyft av skålen, torka undersidan och bred ut chokladen tunt på bakplåtspapper.",
+      "Strö över mandel och frön och tryck fast dem lätt. Kyl i 30 minuter tills chokladen är hård. Bryt i åtta jämnstora bitar och servera två per person."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-kyckling-bacon",
+  "name": "Kycklingsallad med bacon och hyvlad parmesan",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Romansallat",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Olivolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Värm ugnen till 200 °C. Lägg kycklingfiléerna i en form, salta på båda sidor och stek mitt i ugnen i 20–25 minuter tills temperaturen i tjockaste delen är 72 °C. Använd ren skärbräda till den färdiga kycklingen.",
+      "Skär baconet i remsor. Stek från kall panna på medelvärme i 6–8 minuter tills krispigt. Låt rinna av på papper.",
+      "Skölj romansallaten blad för blad. Torka och riv i munsbitar. Lägg på fyra tallrikar.",
+      "Skiva kycklingen och fördela över sallaten. Bryt baconet i mindre bitar och hyvla osten över.",
+      "Vispa ihop citronsaft, peppar och olivolja. Ringla över de fyra portionerna precis före servering."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-salladswrap-biff-avokado",
+  "name": "Salladswraps med biff, paprika och avokado",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 16,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Romansallat",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 560,
+        "unit": "g",
+        "weight_g": 560
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Avokado",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      }
+    ],
+    "steps": [
+      "Torka av cirka 2 cm tjocka biffar och salta. Smält smöret på medelhög värme. Stek köttet i två omgångar cirka 3 minuter per sida tills innertemperaturen är 63 °C.",
+      "Låt vila i 5 minuter och skär i tunna skivor tvärs över köttfibrerna.",
+      "Dela avokadon och ta bort kärnan. Gröp ur fruktköttet och skär det i tärningar.",
+      "Lossa åtta stora blad romansallat, skölj och torka dem. Skär bort den nedersta hårda delen utan att dela bladen.",
+      "Kärna ur paprikan, strimla den fint och blanda med avokado och biffstrimlor.",
+      "Fördela fyllningen längs mitten av bladen. Droppa över citron och mal över peppar. Vik in långsidorna och servera två fyllda blad per person."
+    ]
+  },
+  "lighter": null
+}

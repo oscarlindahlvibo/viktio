@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-vitlokschampinjoner",
+  "name": "Hela champinjoner i persilje- och vitlökssmör",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 640,
+        "unit": "g",
+        "weight_g": 640
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Persilja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Borsta av små champinjoner och skär bort torra fotändar. Skala och finhacka vitlöken. Hacka persiljan.",
+      "Hetta upp en vid panna på medelhög värme. Stek svampen utan fett i 6–8 minuter tills vätskan avdunstat.",
+      "Tillsätt smöret och stek i 4 minuter tills svampen är gyllenbrun. Sänk värmen och rör ner vitlöken i sista minuten.",
+      "Salta och vänd ner persiljan. Fördela i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

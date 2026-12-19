@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-soppa-champinjon-persilja",
+  "name": "Champinjonsoppa med parmesan och persilja",
+  "category": "soppa",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Champinjon",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Persilja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vitlök",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Vatten",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Skiva svampen och stek i torr panna på medelhög värme i 6–8 minuter tills vätskan kokat bort och skivorna fått färg.",
+      "Lägg undan en fjärdedel av svampen. Hacka persiljan. Skala och hacka vitlöken.",
+      "Smält smöret i en stor kastrull på medelvärme. Fräs vitlöken i 30 sekunder och tillsätt resten av svampen. Rör om i en minut.",
+      "Häll på vatten, salt och peppar. Koka upp och sjud under lock i 6–8 minuter tills allt är mjukt.",
+      "Ta från värmen. Håll stavmixerns huvud under ytan och mixa slätt. Häll i grädden och värm under omrörning i 3 minuter tills soppan ångar.",
+      "Finriv parmesanen. Ta kastrullen från plattan och rör ner osten lite i taget tills den smält. Fördela i fyra skålar och toppa med de sparade svampskivorna och persiljan."
+    ]
+  },
+  "lighter": null
+}

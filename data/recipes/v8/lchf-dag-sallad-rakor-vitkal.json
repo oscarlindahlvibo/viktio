@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-rakor-vitkal",
+  "name": "Dilldoftande räksallad med vitkål",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 520,
+        "unit": "g",
+        "weight_g": 520
+      },
+      {
+        "name": "Gurka",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Dill",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitkål",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Olivolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Låt de skalade kokta räkorna rinna av i en sil. Torka dem lätt med hushållspapper så att dressingen fäster.",
+      "Skär bort stocken och hyvla vitkålen fint. Krama strimlorna med händerna en minut tills de mjuknar. Fördela i fyra skålar.",
+      "Dela gurkan på längden och skär i halvmånar. Hacka dillen och vänd ihop med gurka, räkor och kål.",
+      "Vispa ihop citronsaft, peppar och olivolja. Ringla över de fyra portionerna precis före servering."
+    ]
+  },
+  "lighter": null
+}

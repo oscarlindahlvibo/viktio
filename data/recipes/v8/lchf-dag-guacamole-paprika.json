@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-guacamole-paprika",
+  "name": "Guacamole med paprikastavar",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Avokado",
+        "amount": 196,
+        "unit": "g",
+        "weight_g": 196
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Limejuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitlök",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Skölj och dela paprikan, skär bort fröna och skär i breda stavar.",
+      "Dela avokadon och ta bort kärnan. Skopa ner fruktköttet i en skål och mosa grovt med gaffel.",
+      "Skala och finriv vitlöken. Vänd ner den med limejuice och salt så att små bitar av avokado finns kvar.",
+      "Skeda upp i fyra små skålar och lägg paprikastavarna intill för att doppa."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-tonfiskavokado",
+  "name": "Avokado med tonfisk och gräslök",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Avokado",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Gräslök",
+        "amount": 16,
+        "unit": "g",
+        "weight_g": 16
+      }
+    ],
+    "steps": [
+      "Häll av vattnet från tonfisken och väg upp fisken. Mosa lätt med majonnäs och klipp ner gräslöken.",
+      "Dela två avokador på längden och ta ut kärnorna. Vikten avser fruktkött utan skal och kärnor.",
+      "Gröp ur en tesked ur varje halva för att ge plats åt fyllningen. Mosa det urgröpta med citron och rör ner i fyllningen.",
+      "Ställ halvorna med snittytan uppåt och skeda i röran. Servera en fylld halva per person."
+    ]
+  },
+  "lighter": null
+}

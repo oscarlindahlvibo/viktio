@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-broccolimos",
+  "name": "Broccolimos med parmesan",
+  "category": "buffe",
+  "meal_type": "any",
+  "serving_role": "tillbehor",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Broccoli frysvara",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Lägg den frysta broccolin i en kastrull med kokande vatten. Sjud i 7–10 minuter tills en gaffel går igenom utan motstånd.",
+      "Häll av i durkslag och låt ånga torrt i 2 minuter. Lägg tillbaka i den varma kastrullen.",
+      "Tillsätt grädde och salt. Riv parmesanen. Mosa med potatisstöt och blanda ner smöret och det mesta av osten. Spara lite ost till toppen.",
+      "Värm försiktigt på låg värme i en minut under omrörning. Fördela moset i fyra skålar och lägg på den sparade toppingen."
+    ]
+  },
+  "lighter": null
+}

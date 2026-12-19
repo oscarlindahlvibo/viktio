@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-omelett-zucchini-parmesan",
+  "name": "Omelett med zucchini och parmesan",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 28,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "Cirka 8 ägg utan skal."
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Zucchini",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Skär zucchinin i tunna skivor. Bryn dem i 10 g av smöret på medelhög värme i 4 minuter. Vänd efter halva tiden. Hyvla osten tunt.",
+      "Vispa ihop ägg, grädde och peppar så att inga strängar av vita syns. Dela fyllningen i fyra högar.",
+      "Smält 10 g smör i en liten stekpanna på medelvärme. Häll i en fjärdedel av smeten och dra med en stekspade från kanten inåt. Luta pannan så att lös smet fyller luckorna.",
+      "Lägg en portion zucchini och parmesan på ena halvan när botten håller ihop efter cirka 2 minuter. Sänk värmen och lägg på lock i 1–2 minuter tills ytan stannat.",
+      "Vik den tomma halvan över fyllningen och låt omeletten glida ner på en tallrik. Stek ytterligare tre på samma sätt."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-sallad-biff-svamp",
+  "name": "Biffsallad med champinjoner och parmesan",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 18,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Champinjon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost parmesan fett 29% typ Grana Padano",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Romansallat",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 32,
+        "unit": "g",
+        "weight_g": 32
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Olivolja",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Skiva svampen och stek i torr panna på medelhög värme i 6–8 minuter tills vätskan kokat bort och skivorna fått färg.",
+      "Torka av cirka 2 cm tjocka biffar och salta. Smält smöret på medelhög värme. Stek köttet i två omgångar cirka 3 minuter per sida tills innertemperaturen är 63 °C.",
+      "Låt vila i 5 minuter och skär i tunna skivor tvärs över köttfibrerna.",
+      "Skölj romansallaten blad för blad. Torka och riv i munsbitar. Lägg på fyra tallrikar.",
+      "Fördela den varma svampen och biffskivorna över sallaten. Hyvla över tunna flagor parmesan.",
+      "Vispa ihop citronsaft, peppar och olivolja. Ringla över de fyra portionerna precis före servering."
+    ]
+  },
+  "lighter": null
+}

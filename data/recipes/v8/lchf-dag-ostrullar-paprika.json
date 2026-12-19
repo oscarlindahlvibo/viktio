@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-ostrullar-paprika",
+  "name": "Ostrullar med gurka och paprika",
+  "category": "mellanmal",
+  "meal_type": "snack",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 12,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 140,
+        "unit": "g",
+        "weight_g": 140
+      },
+      {
+        "name": "Gurka",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Färskost fett 33%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Skölj gurkan och paprikan. Skär bort kärnhuset ur paprikan och gröp ur gurkans vattniga mitt.",
+      "Skär grönsakerna i smala stavar, ungefär lika långa som ostskivorna är breda.",
+      "Lägg tolv breda skivor hårdost på en bräda. Stryk lite färskost längs ena kanten på varje skiva.",
+      "Lägg stavarna vid motsatt kant och rulla mot färskosten så att den fäster ihop rullen. Servera tre per person."
+    ]
+  },
+  "lighter": null
+}

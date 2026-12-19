@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "lchf-dag-stekta-agg-vitkal-bacon",
+  "name": "Stekta ägg med baconfräst vitkål",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 24,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "Cirka 8 ägg utan skal."
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 24,
+        "unit": "g",
+        "weight_g": 24
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Vitkål",
+        "amount": 480,
+        "unit": "g",
+        "weight_g": 480
+      }
+    ],
+    "steps": [
+      "Strimla baconet och lägg i kall panna. Stek på medelvärme i 6–8 minuter under omrörning tills bitarna är krispiga. Låt rinna av på papper.",
+      "Strimla kålen tunt och stek i baconfettet på medelvärme i 7–9 minuter. Rör ofta tills kålen mjuknat och fått bruna kanter. Vänd ner baconet.",
+      "Fördela tillbehören på fyra tallrikar. Smält hälften av smöret i en stor panna på medelvärme.",
+      "Knäck fyra ägg ett i taget i en kopp och låt dem glida ner i pannan med lite mellanrum. Stek i 3–4 minuter tills vitan är helt fast. Krydda med peppar.",
+      "Lyft upp äggen med en stekspade och stek resten likadant i återstående smör. Räkna två per person. Lägg äggen på den varma baconkålen."
+    ]
+  },
+  "lighter": null
+}
