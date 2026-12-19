@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "potatisomelett-ost",
+  "name": "Potatisomelett med ost",
+  "category": "vegetariskt",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och skär i 5 mm tjocka skivor. Koka i vatten med 2 g salt 7–9 minuter tills de precis mjuknat och häll av. Skala och skiva löken tunt och riv osten.",
+      "Värm oljan i en stor nonstickpanna på medelvärme och stek löken 5 minuter. Lägg i potatisen och vänd försiktigt runt 2 minuter.",
+      "Vispa ihop ägg, mjölk, riven ost, resten av saltet och pepparn. Häll över potatisen och sänk till låg värme. Lägg på lock och tillaga 12–15 minuter tills äggblandningen är helt fast även i mitten. Flytta pannan på plattan ett par gånger så att värmen fördelas jämnt.",
+      "Skölj och skiva tomaterna. Lossa omelettens kanter med en stekspade, dela i fyra tårtbitar direkt i pannan och servera med tomaterna."
+    ]
+  },
+  "lighter": null
+}

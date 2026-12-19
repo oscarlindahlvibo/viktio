@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "ryggbiff-loksky-potatis",
+  "name": "Ryggbiff med löksky och kokt potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "vatten",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala löken och skär i tunna skivor. Smält 15 g smör i en panna på medelvärme och stek löken 12–15 minuter under omrörning tills den är mjuk och gyllene.",
+      "Pudra mjölet över löken och rör om. Häll i vattnet lite i taget, tillsätt buljong och soja och sjud 5 minuter tills skyn tjocknat lätt. Håll varm på låg värme.",
+      "Torka fyra skivor ryggbiff och krydda med resterande salt och peppar. Hetta upp oljan och resten av smöret i en annan stekpanna.",
+      "Stek biffarna på hög värme cirka 2–3 minuter per sida, till 60 °C i mitten för rosa kärna, eller längre för mer genomstekt. Låt vila 5 minuter och servera med potatis och löksky."
+    ]
+  },
+  "lighter": null
+}

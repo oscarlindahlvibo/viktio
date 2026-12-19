@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "ryggbiff-pepparsas",
+  "name": "Ryggbiff med pepparsås och potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt ryggbiff rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Lök gul",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala och finhacka löken. Smält hälften av smöret i en liten kastrull på medelvärme och fräs löken 4 minuter. Krossa svartpepparn grovt i en mortel och låt fräsa med 30 sekunder.",
+      "Tillsätt vatten, grädde, buljong och soja. Sjud utan lock på låg värme 8–10 minuter under omrörning tills såsen är krämig.",
+      "Torka fyra skivor ryggbiff och krydda med resterande salt. Hetta upp olja och resten av smöret i en stekpanna på hög värme. Stek cirka 2–3 minuter per sida till 60 °C i mitten för rosa kärna, eller längre för mer genomstekt.",
+      "Låt biffarna vila 5 minuter och servera med potatis och den varma pepparsåsen."
+    ]
+  },
+  "lighter": null
+}

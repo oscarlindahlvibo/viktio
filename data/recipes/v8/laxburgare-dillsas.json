@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "slug": "laxburgare-dillsas",
+  "name": "Laxburgare med dillsås",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Utan skinn och ben."
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Gurka",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Kontrollera laxen med fingertopparna och ta bort eventuella ben. Hacka fisken fint med en vass kniv eller pulsa kort i matberedare till en grov färs. Blanda med ägg, ströbröd, 10 g citronjuice, 3 g salt och peppar. Låt stå 5 minuter.",
+      "Hacka dillen och blanda med yoghurt, majonnäs, resten av citronjuicen och saltet. Skölj sallat och gurka och skiva gurkan tunt.",
+      "Forma fyra jämnstora biffar cirka 1,5 cm tjocka med fuktiga händer. Hetta upp oljan i en panna på medelvärme. Stek 4–5 minuter per sida tills de är gyllene och har minst 70 °C i mitten.",
+      "Rosta brödens snittytor i en torr panna på medelvärme cirka 1 minut. Lägg sallat på underdelarna, följt av laxbiff, gurka och dillsås. Lägg på brödens överdelar och servera."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "slug": "kassler-broccoligratang-ris",
+  "name": "Kassler- och broccoligratäng med ris",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Broccoli",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Dela broccolin i små buketter och skär den skalade stammen i tunna skivor. Koka broccolin i vatten 3 minuter och häll av ordentligt.",
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skär kasslern i centimetertjocka stavar och lägg i en ugnsform med broccolin. Riv osten. Smält smöret på medelvärme i en kastrull och vispa ner mjölet.",
+      "Fräs mjölblandningen 1 minut under vispning utan att den får färg. Vispa ner mjölken lite i taget till en slät sås. Sjud på låg värme 4 minuter under omrörning tills såsen tjocknat. Ta av värmen, rör ner hälften av osten, resterande salt och peppar.",
+      "Häll såsen över kassler och broccoli. Strö över resten av osten och gratinera mitt i ugnen 15–20 minuter tills ytan är gyllene och såsen bubblar även i mitten. Servera med riset."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Broccoli",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 75,
+        "unit": "g",
+        "weight_g": 75
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Dela broccolin i små buketter och skär den skalade stammen i tunna skivor. Koka broccolin i vatten 3 minuter och häll av ordentligt.",
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skär kasslern i centimetertjocka stavar och lägg i en ugnsform med broccolin. Riv osten. Smält smöret på medelvärme i en kastrull och vispa ner mjölet.",
+      "Fräs mjölblandningen 1 minut under vispning utan att den får färg. Vispa ner mjölken lite i taget till en slät sås. Sjud på låg värme 4 minuter under omrörning tills såsen tjocknat. Ta av värmen, rör ner hälften av osten, resterande salt och peppar.",
+      "Häll såsen över kassler och broccoli. Strö över resten av osten och gratinera mitt i ugnen 15–20 minuter tills ytan är gyllene och såsen bubblar även i mitten. Servera med riset."
+    ],
+    "summary": "Lättmjölk och en mindre mängd ost med lägre fetthalt används i såsen. Kassler, broccoli och ris behålls."
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "slug": "kycklingrisgratang-broccoli",
+  "name": "Kyckling- och risgratäng med broccoli",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Broccoli",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Dela broccolin i små buketter och skär den skalade stammen i tunna skivor. Koka i vatten 3 minuter och häll av. Skär kycklingen i 3 cm stora bitar på en separat bräda och tvätta sedan händer och redskap som rört den.",
+      "Hetta upp oljan i en panna på medelhög värme och bryn kycklingen i två omgångar cirka 3 minuter per omgång. Lägg ris, broccoli och kyckling i en ugnsform.",
+      "Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut och vispa sedan ner mjölken lite i taget. Sjud 4 minuter under omrörning tills såsen tjocknat. Ta av värmen och rör ner hälften av den rivna osten, resten av saltet och peppar.",
+      "Häll såsen över formen och strö resten av osten ovanpå. Gratinera mitt i ugnen 20–25 minuter tills mitten är genomvarm, osten är gyllene och den tjockaste kycklingbiten har minst 72 °C."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Broccoli",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Dela broccolin i små buketter och skär den skalade stammen i tunna skivor. Koka i vatten 3 minuter och häll av. Skär kycklingen i 3 cm stora bitar på en separat bräda och tvätta sedan händer och redskap som rört den.",
+      "Hetta upp oljan i en panna på medelhög värme och bryn kycklingen i två omgångar cirka 3 minuter per omgång. Lägg ris, broccoli och kyckling i en ugnsform.",
+      "Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut och vispa sedan ner mjölken lite i taget. Sjud 4 minuter under omrörning tills såsen tjocknat. Ta av värmen och rör ner hälften av den rivna osten, resten av saltet och peppar.",
+      "Häll såsen över formen och strö resten av osten ovanpå. Gratinera mitt i ugnen 20–25 minuter tills mitten är genomvarm, osten är gyllene och den tjockaste kycklingbiten har minst 72 °C."
+    ],
+    "summary": "Lättmjölk, mindre smör och en mindre mängd ost med lägre fetthalt används i såsen. Kyckling, broccoli och ris behålls."
+  }
+}

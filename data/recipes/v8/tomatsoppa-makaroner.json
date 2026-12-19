@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "slug": "tomatsoppa-makaroner",
+  "name": "Tomatsoppa med makaroner och ostsmörgås",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160,
+        "note": "Små makaroner, torr vikt."
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "vatten",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "grönsaksbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Värm oljan i en stor kastrull på medelvärme och fräs löken 5 minuter tills den är mjuk. Rör ner tomatpurén och fräs 1 minut.",
+      "Häll i krossad tomat och vatten och smula ner buljongen. Koka upp och sjud utan lock 10 minuter. Mixa försiktigt med stavmixer i kastrullen om du vill ha en slät soppa; håll mixerhuvudet under ytan.",
+      "Lägg makaronerna i soppan och sjud enligt förpackningens tid, cirka 7–10 minuter. Rör om ofta så att pastan inte fastnar i botten. Den är klar när en provbit är mjuk rakt igenom.",
+      "Rör ner mjölk, salt och peppar och värm 1 minut. Lägg ostskivor på rågbrödet och servera smörgåsarna till fyra skålar soppa."
+    ]
+  },
+  "lighter": null
+}

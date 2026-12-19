@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "slug": "kycklingfile-bacon-purjo",
+  "name": "Kycklingfilé med bacon och purjolök",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Purjolök",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Dela purjolöken längs med och skölj noga mellan lagren så att eventuell jord försvinner. Skiva den tunt. Skär baconet i strimlor och kycklingen i 3 cm stora bitar på en separat skärbräda. Tvätta händer och redskap efter kycklingen.",
+      "Lägg baconet i en kall stor stekpanna och värm till medelhög värme. Stek 4–5 minuter tills det börjar få färg. Tillsätt kycklingen och stek 5 minuter under omrörning tills bitarnas ytor blivit ljusa.",
+      "Lägg i purjolöken och fräs 3 minuter. Rör ner crème fraiche, resterande 150 g vatten, återstående salt och peppar. Sänk värmen och låt småputtra 8–10 minuter.",
+      "Mät i mitten av den tjockaste kycklingbiten; den ska vara minst 72 °C. Fördela med riset i fyra portioner."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Gris bacon rå mager",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Purjolök",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Dela purjolöken längs med och skölj noga mellan lagren så att eventuell jord försvinner. Skiva den tunt. Skär baconet i strimlor och kycklingen i 3 cm stora bitar på en separat skärbräda. Tvätta händer och redskap efter kycklingen.",
+      "Lägg baconet i en kall stor stekpanna och värm till medelhög värme. Stek 4–5 minuter tills det börjar få färg. Tillsätt kycklingen och stek 5 minuter under omrörning tills bitarnas ytor blivit ljusa.",
+      "Lägg i purjolöken och fräs 3 minuter. Rör ner mini fraiche, resterande 150 g vatten, återstående salt och peppar. Sänk värmen och låt småputtra 8–10 minuter.",
+      "Mät i mitten av den tjockaste kycklingbiten; den ska vara minst 72 °C. Fördela med riset i fyra portioner."
+    ],
+    "summary": "Magert bacon i mindre mängd och mini fraiche ger en lättare sås. Kycklingen, purjolöken och riset är oförändrade."
+  }
+}

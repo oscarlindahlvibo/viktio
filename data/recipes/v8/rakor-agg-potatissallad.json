@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "slug": "rakor-agg-potatissallad",
+  "name": "Räksallad med ägg och potatis",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450,
+        "note": "Skalad, kokt vikt."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220,
+        "note": "Fyra ägg utan skal."
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Lägg de fyra äggen med skal i en kastrull och täck med kallt vatten. Koka upp, sänk värmen och sjud 9 minuter. Spola i kallt vatten tills de är hanterbara, skala och dela i klyftor.",
+      "Skär potatisen i bitar och låt svalna utspridd på ett fat 15 minuter. Skölj sallat och gurka, riv sallaten i bitar och tärna gurkan. Låt räkorna rinna av ordentligt.",
+      "Hacka dillen och blanda med yoghurt, majonnäs, citronjuice, resterande salt och peppar till en dressing.",
+      "Fördela sallat, gurka och potatis på fyra tallrikar. Toppa med räkor och äggklyftor och skeda över dressingen. Servera genast eller förvara kallt tills det är dags att äta."
+    ]
+  },
+  "lighter": null
+}

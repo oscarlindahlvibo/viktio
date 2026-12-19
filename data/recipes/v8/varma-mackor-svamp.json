@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "slug": "varma-mackor-svamp",
+  "name": "Varma mackor med svampstuvning",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "Åtta skivor."
+      },
+      {
+        "name": "Champinjon",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Borsta svampen ren och skär i tunna skivor. Lägg brödskivorna på en plåt med bakplåtspapper och riv osten.",
+      "Värm en stor stekpanna på medelhög värme och stek svampen utan fett 5–7 minuter under omrörning tills vätskan kokat bort. Tillsätt smöret och stek 2 minuter till.",
+      "Pudra över mjölet, rör om och häll i mjölken lite i taget. Sjud på låg värme 4 minuter under omrörning tills stuvningen är tjock nog att stanna kvar på en sked. Tillsätt salt och peppar.",
+      "Fördela stuvningen på bröden och strö över osten. Gratinera mitt i ugnen 8–10 minuter tills osten är gyllene och brödkanterna är krispiga. Servera två mackor per person."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "Åtta skivor."
+      },
+      {
+        "name": "Champinjon",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lättmjölk fett 0,5% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ost hårdost fett 17%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Borsta svampen ren och skär i tunna skivor. Lägg brödskivorna på en plåt med bakplåtspapper och riv osten.",
+      "Värm en stor stekpanna på medelhög värme och stek svampen utan fett 5–7 minuter under omrörning tills vätskan kokat bort. Tillsätt smöret och stek 2 minuter till.",
+      "Pudra över mjölet, rör om och häll i mjölken lite i taget. Sjud på låg värme 4 minuter under omrörning tills stuvningen är tjock nog att stanna kvar på en sked. Tillsätt salt och peppar.",
+      "Fördela stuvningen på bröden och strö över osten. Gratinera mitt i ugnen 8–10 minuter tills osten är gyllene och brödkanterna är krispiga. Servera två mackor per person."
+    ],
+    "summary": "Mindre mängd ost med lägre fetthalt och en stuvning med lättmjölk och mindre smör används. Bröd och svamp behålls."
+  }
+}

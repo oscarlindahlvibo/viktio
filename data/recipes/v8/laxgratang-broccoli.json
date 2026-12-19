@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "laxgratang-broccoli",
+  "name": "Laxgratäng med broccoli och potatis",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Broccoli",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Skala potatisen och skär i 5 mm tjocka skivor. Koka i vatten med 2 g salt 8 minuter. Dela broccolin i små buketter och lägg i potatisvattnet sista 2 minuterna. Häll av väl.",
+      "Kontrollera att laxen är benfri och skär den i 3 cm stora bitar. Lägg potatis, broccoli och lax i en ugnsform. Riv osten.",
+      "Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut utan att det bryns. Vispa ner mjölken lite i taget till en slät sås. Sjud 4 minuter under omrörning och ta sedan från värmen.",
+      "Rör ner hälften av osten, resten av saltet och pepparn i såsen. Häll över formen och strö resten av osten ovanpå. Gratinera mitt i ugnen 20–25 minuter tills potatisen är mjuk och laxen har 56 °C i den tjockaste biten."
+    ]
+  },
+  "lighter": null
+}

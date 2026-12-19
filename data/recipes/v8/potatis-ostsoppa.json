@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "potatis-ostsoppa",
+  "name": "Potatis- och ostsoppa",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "vatten",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "grönsaksbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Skala potatisen och skär i små tärningar. Smält smöret i en stor kastrull på medelvärme och fräs löken 4 minuter tills den mjuknat.",
+      "Tillsätt potatis, vatten och buljong och koka upp. Sänk värmen och sjud under lock 15–20 minuter tills potatisen lätt går att mosa med en gaffel.",
+      "Ta kastrullen från värmen och mixa försiktigt med stavmixer med mixerhuvudet under ytan. Rör ner mjölken och värm på låg värme tills soppan är het.",
+      "Riv osten. Ta kastrullen från värmen igen och rör ner osten lite i taget tills den smält. Tillsätt salt och peppar och fördela i fyra skålar. Låt inte soppan koka efter att osten tillsatts."
+    ]
+  },
+  "lighter": null
+}

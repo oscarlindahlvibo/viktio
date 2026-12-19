@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "slug": "chokladmousse-gradde",
+  "name": "Chokladmousse med mörk choklad",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 200,
+    "cook_time_min": 3,
+    "ingredients": [
+      {
+        "name": "Bakchoklad mörk",
+        "amount": 160,
+        "unit": "g",
+        "weight_g": 160
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      }
+    ],
+    "steps": [
+      "Hacka chokladen fint och lägg i en värmetålig skål. Värm mjölken i en liten kastrull på medelvärme tills den ryker men inte kokar.",
+      "Häll den heta mjölken över chokladen och låt stå 1 minut. Rör från mitten och utåt tills blandningen är slät och blank. Låt svalna cirka 15 minuter tills den känns ljummen, omkring 30 °C.",
+      "Vispa den kylskåpskalla grädden i en bunke med elvisp på medelhastighet till mjuka toppar, cirka 2 minuter. Grädden ska hålla formen lätt men fortfarande vara mjuk när vispen lyfts.",
+      "Rör ner en tredjedel av grädden i chokladen så att blandningen blir lösare. Vänd sedan försiktigt ner resten med en slickepott tills färgen är jämn. Fördela i fyra glas, täck och kyl minst 3 timmar tills moussen är fast men luftig."
+    ]
+  },
+  "lighter": null
+}

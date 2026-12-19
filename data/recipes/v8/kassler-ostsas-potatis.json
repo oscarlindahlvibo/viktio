@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "kassler-ostsas-potatis",
+  "name": "Kassler med ostsås och potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Riv osten. Smält smöret på medelvärme i en kastrull och vispa ner mjölet. Fräs 1 minut utan att mjölet får färg. Vispa ner mjölken lite i taget till en slät sås.",
+      "Sjud såsen på låg värme 4 minuter under omrörning tills den täcker baksidan av en sked. Ta från värmen och rör ner ost, resten av saltet och peppar tills osten smält.",
+      "Skär kasslern i åtta cirka 1 cm tjocka skivor. Hetta upp en nonstickpanna på medelvärme och värm skivorna utan extra fett cirka 2 minuter per sida tills de är genomvarma. Fördela med potatis och ostsås i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

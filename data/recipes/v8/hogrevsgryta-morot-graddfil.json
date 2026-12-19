@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "slug": "hogrevsgryta-morot-graddfil",
+  "name": "Högrevsgryta med morot och gräddfil",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 180,
+    "ingredients": [
+      {
+        "name": "Nöt högrev rå fett bortskuret",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Morot",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "vatten",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Gräddfil fett 12%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär högreven i 3 cm stora tärningar och torka ytan. Skala lök och morötter. Hacka löken och skär morötterna i tjocka slantar.",
+      "Hetta upp oljan i en gryta på medelhög värme och bryn köttet i tre omgångar 3–4 minuter per omgång. Flytta till ett fat. Fräs löken i samma gryta 4 minuter och rör ner tomatpuré och paprikapulver.",
+      "Lägg tillbaka köttet, häll på vatten och tillsätt buljong, 3 g salt och peppar. Koka upp, sänk värmen och sjud under lock 1,5 timme. Rör om då och då och fyll på lite vatten om grytan börjar koka torrt.",
+      "Lägg i morötterna och sjud ytterligare 30–60 minuter tills köttet lätt går att dela med en gaffel och morötterna är mjuka. Ta från värmen och rör ner gräddfilen; låt sedan inte grytan koka.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Fördela grytan och potatisen i fyra portioner och servera varmt."
+    ]
+  },
+  "lighter": null
+}

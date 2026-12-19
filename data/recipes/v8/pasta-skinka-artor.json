@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "pasta-skinka-artor",
+  "name": "Snabb pasta med skinka och ärtor",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Strimla skinkan och riv osten medan pastan kokar. Smält smöret i en stor kastrull på medelvärme. Vispa ner mjölet och fräs 30 sekunder utan att det bryns.",
+      "Vispa ner mjölken lite i taget tills såsen är slät. Häll i ärtorna och sjud 4 minuter under omrörning tills de är mjuka och såsen har tjocknat.",
+      "Tillsätt skinkan och värm 1 minut. Ta kastrullen från värmen och rör ner osten, resterande salt och pepparn. Vänd ner den avrunna pastan och servera i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

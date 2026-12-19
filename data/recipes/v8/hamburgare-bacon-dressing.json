@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "slug": "hamburgare-bacon-dressing",
+  "name": "Baconburgare med ost och dressing",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Tomat",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      }
+    ],
+    "steps": [
+      "Skär baconet i halvor och lägg i en kall stekpanna. Värm till medelhög värme och stek 5–7 minuter tills det är brynt och krispigt. Lägg på hushållspapper. Rör ihop majonnäs, yoghurt och senap till dressing. Skiva tomater och ost.",
+      "Skölj och torka sallaten. Dela bröden och rosta snittytorna i en torr panna på medelvärme cirka 1 minut. Dela färsen i fyra lika delar och forma till 1,5 cm tjocka biffar, något bredare än bröden.",
+      "Krydda biffarna med salt och peppar. Hetta upp oljan i en panna på medelhög värme och stek biffarna cirka 4 minuter per sida tills mitten har minst 70 °C. Lägg ostskivorna på biffarna sista minuten och lägg på lock så att osten smälter.",
+      "Lägg sallat och färsbiffar på underdelarna av bröden. Fördela dressing, tomat och bacon över biffarna. Lägg på brödens överdelar och servera direkt."
+    ]
+  },
+  "lighter": null
+}

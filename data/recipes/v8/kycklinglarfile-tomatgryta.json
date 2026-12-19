@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "kycklinglarfile-tomatgryta",
+  "name": "Kycklinglårfilé i tomatgryta med potatis",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "oregano",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Skala och hacka lök och vitlök. Skär kycklinglårfiléerna i cirka 3 cm stora bitar på en separat skärbräda. Tvätta sedan händer, kniv och skärbräda som rört rå kyckling.",
+      "Hetta upp oljan i en gryta på medelhög värme. Bryn kycklingen i två omgångar 3 minuter per omgång och lägg åt sidan. Fräs lök och vitlök i samma gryta på medelvärme 4 minuter.",
+      "Lägg tillbaka kycklingen med saften från fatet. Häll i krossad tomat och vatten och tillsätt oregano, resterande salt och peppar. Koka upp och sjud under lock på låg värme 18–22 minuter.",
+      "Kontrollera med termometer att kycklingen har minst 72 °C i den tjockaste biten. Koka utan lock sista 5 minuterna om såsen är tunn. Servera med potatisen."
+    ]
+  },
+  "lighter": null
+}

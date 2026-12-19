@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "kyckling-nudelsoppa-vardag",
+  "name": "Kycklingnudelsoppa med morot",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 550,
+        "unit": "g",
+        "weight_g": 550
+      },
+      {
+        "name": "Nudlar äggnudlar okokta",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Purjolök",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 1500,
+        "unit": "g",
+        "weight_g": 1500
+      },
+      {
+        "name": "kycklingbuljong",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala morötterna och skär i tunna slantar. Dela purjolöken längs med, skölj noga och skiva tunt. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap.",
+      "Värm oljan i en stor kastrull på medelvärme och fräs morot och purjolök 4 minuter. Tillsätt vatten och buljong och koka upp.",
+      "Lägg i kycklingen och sjud på låg värme 8 minuter. Bryt nudlarna i kortare längder, lägg ner i soppan och sjud enligt förpackningens tid, vanligen 4–5 minuter.",
+      "Kontrollera att kycklingen har minst 72 °C i mitten och att nudlarna är mjuka. Rör ner salt och peppar och servera i fyra djupa tallrikar."
+    ]
+  },
+  "lighter": null
+}

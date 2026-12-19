@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "omelett-skinka-ost",
+  "name": "Omelett med skinka och ost",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 440,
+        "unit": "g",
+        "weight_g": 440,
+        "note": "Åtta ägg utan skal."
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Knäck äggen i en bunke och vispa lätt med mjölk, salt och peppar tills gulan och vitan blandats. Strimla skinkan, riv osten och skiva tomaterna.",
+      "Smält hälften av smöret i en nonstickpanna på medelvärme. Häll i hälften av äggsmeten. Dra långsamt en stekspade från kanten mot mitten några gånger så att lös smet rinner ner mot pannbotten.",
+      "När undersidan har stelnat efter cirka 3 minuter, fördela hälften av skinkan och osten på ena halvan. Sänk värmen och lägg på lock 2–3 minuter tills ovansidan precis stelnat och osten smält.",
+      "Vik över den tomma halvan och låt omeletten glida över på en tallrik. Gör en andra omelett med resten av smör, smet och fyllning. Dela båda på mitten och servera med tomat och rågbröd i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "kassler-pasta-purjo",
+  "name": "Kasslerpasta med purjolök",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 8,
+    "cook_time_min": 18,
+    "ingredients": [
+      {
+        "name": "Gris kassler kotlettrad rökt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Purjolök",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Dela purjolöken på längden och skölj noga mellan lagren. Skiva tunt. Skär kasslern i centimetertjocka stavar.",
+      "Smält smöret i en stor panna på medelvärme. Fräs purjolöken 4 minuter tills den är mjuk. Tillsätt kasslern och fräs 2 minuter till.",
+      "Pudra över mjölet och rör om. Häll ner mjölken lite i taget under omrörning och tillsätt sedan grädden och pepparn. Sjud 4 minuter tills såsen tjocknat och kasslern är genomvarm.",
+      "Vänd ner den avrunna pastan i såsen och servera direkt i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

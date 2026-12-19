@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "slug": "kycklingklubbor-barbecuesas",
+  "name": "Kycklingklubbor med egen barbecuesås",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "ingredients": [
+      {
+        "name": "Kyckling ben rå m. skinn",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800,
+        "note": "Ätlig rå vikt, köp cirka 1,2 kg med ben."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Honung",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Sojasås shoyu",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Vinäger ättiksyra 7%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Vitkål",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Lägg krossad tomat, tomatpuré, honung, soja, vinäger och paprikapulver i en kastrull. Koka upp och sjud utan lock 10 minuter under omrörning tills såsen är tjock nog att breda.",
+      "Lägg kycklingbenen i en ugnsform och krydda med 2 g salt och peppar. Skölj potatisen, skär i klyftor och lägg på en separat plåt med oljan och 2 g salt. Stek kycklingen mitt i ugnen och potatisen på nivån under i 25 minuter.",
+      "Ta undan hälften av barbecuesåsen i en ren skål till servering. Pensla kycklingen med resten utan att doppa penseln i serveringssåsen. Vänd potatisen. Stek ytterligare 15–20 minuter tills kycklingens tjockaste del har minst 72 °C utan att mäta mot ben och potatisen är mjuk.",
+      "Strimla vitkålen tunt, massera med resterande salt 1 minut så att den mjuknar och blanda med yoghurt. Servera kycklingen med klyftpotatis, kålsallad och den undanlagda rena såsen."
+    ]
+  },
+  "lighter": null
+}

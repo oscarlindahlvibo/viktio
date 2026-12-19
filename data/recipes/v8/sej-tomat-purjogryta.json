@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "sej-tomat-purjogryta",
+  "name": "Sejgryta med tomat och purjolök",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Purjolök",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Vitlök",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "vatten",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Dela purjolöken längs med och skölj noga mellan lagren så att eventuell jord försvinner. Skiva tunt och skala och finhacka vitlöken. Värm oljan i en vid gryta på medelvärme och fräs purjolök och vitlök 5 minuter.",
+      "Häll i krossad tomat och vatten och tillsätt resten av saltet och peppar. Koka upp och sjud utan lock 10 minuter under omrörning.",
+      "Kontrollera att sejen är benfri och skär i stora bitar. Lägg i tomatsåsen, sänk värmen och sjud under lock 7–10 minuter tills fisken har 56 °C i mitten och lätt delar sig i skivor. Servera med potatisen."
+    ]
+  },
+  "lighter": null
+}

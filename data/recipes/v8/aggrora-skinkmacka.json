@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "aggrora-skinkmacka",
+  "name": "Äggröra och skinka på rågbröd",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Ägg rått",
+        "amount": 330,
+        "unit": "g",
+        "weight_g": 330
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Vispa ägg, mjölk, salt och peppar lätt i en skål tills gulor och vitor blandats. Skiva tomaterna och lägg skinkan på åtta skivor rågbröd.",
+      "Smält smöret i en nonstickpanna på låg till medelhög värme. Häll i äggblandningen och låt stå 20 sekunder.",
+      "Dra en stekspade långsamt över botten och vik den stelnande äggsmeten i mjuka sjok. Fortsätt 3–5 minuter tills ingen lös äggvätska återstår men röran fortfarande är mjuk.",
+      "Fördela äggröran över skinkmackorna och servera med tomaterna, två smörgåsar per person."
+    ]
+  },
+  "lighter": null
+}

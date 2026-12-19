@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "slug": "pasta-kottfars-creme-fraiche",
+  "name": "Krämig färspasta",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Värm oljan i en stor panna på medelhög värme och fräs löken 4 minuter.",
+      "Tillsätt färsen och stek 6–8 minuter medan du delar den i små smulor med en stekspade, tills ingen rå färs syns och vätskan kokat bort.",
+      "Rör ner krossad tomat, resten av saltet och pepparn och sjud utan lock 8 minuter. Rör ner crème fraiche och värm försiktigt 2 minuter.",
+      "Blanda såsen med den avrunna pastan och servera i fyra portioner."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Värm oljan i en stor panna på medelhög värme och fräs löken 4 minuter.",
+      "Tillsätt färsen och stek 6–8 minuter medan du delar den i små smulor med en stekspade, tills ingen rå färs syns och vätskan kokat bort.",
+      "Rör ner krossad tomat, resten av saltet och pepparn och sjud utan lock 8 minuter. Rör ner mini fraiche och värm försiktigt 2 minuter.",
+      "Blanda såsen med den avrunna pastan och servera i fyra portioner."
+    ],
+    "summary": "Mini fraiche ersätter crème fraiche och lite mindre olja används. Färs, pasta och tomat behålls."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "slug": "kottbullar-stuvade-makaroner",
+  "name": "Köttbullar med stuvade makaroner",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320,
+        "note": "Välj makaroner, torr vikt."
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700,
+        "note": "100 g till färssmet, 600 g till stuvning."
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35,
+        "note": "20 g till stekning, 15 g till stuvning."
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Blanda ströbröd och 100 g mjölk i en bunke och låt svälla 5 minuter. Rör ner färs, ägg, 2 g salt och hälften av pepparn tills smeten precis håller ihop. Forma cirka 24 jämnstora köttbullar med fuktiga händer.",
+      "Koka makaronerna i 3 liter vatten med 3 g salt enligt förpackningens tid, vanligen 7–10 minuter. Smaka på en bit och häll av när den är mjuk med lite tuggmotstånd.",
+      "Smält 20 g smör i en panna på medelhög värme och bryn köttbullarna i två omgångar cirka 5 minuter per omgång. Lägg tillbaka alla köttbullar i pannan, sänk värmen och lägg på lock och efterstek 5 minuter tills mitten av en köttbulle är minst 70 °C.",
+      "Smält resterande 15 g smör i en kastrull på medelvärme och vispa ner mjölet. Fräs 1 minut och vispa ner resterande 600 g mjölk lite i taget. Sjud 4 minuter under omrörning tills såsen tjocknat.",
+      "Rör ner makaronerna, resten av saltet och pepparn i såsen och värm 1 minut. Servera med köttbullarna i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

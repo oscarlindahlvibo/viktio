@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "scones-naturella",
+  "name": "Naturella scones",
+  "category": "bakat",
+  "meal_type": "breakfast",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 8,
+    "yield_unit": "bitar",
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "bakpulver",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme och lägg bakplåtspapper på en plåt. Blanda mjöl, bakpulver och salt i en bunke.",
+      "Skär det kylskåpskalla smöret i små tärningar och nyp ihop med mjölblandningen till fina smulor. Häll i mjölken och rör snabbt ihop med en slev till en kladdig deg. Sluta röra så snart inget torrt mjöl syns.",
+      "Dela degen i två delar och lägg på plåten. Platta med mjölade händer till två runda kakor cirka 2 cm tjocka. Skär ett kryss genom nästan hela varje kaka så att åtta bitar markeras, och nagga lätt med en gaffel.",
+      "Grädda mitt i ugnen 12–15 minuter tills ytan är gyllene och kakornas undersidor känns fasta. Låt svalna på galler 10 minuter och bryt i åtta bitar. Serveras som de är; eventuella pålägg ingår inte i beräkningen."
+    ]
+  },
+  "lighter": null
+}

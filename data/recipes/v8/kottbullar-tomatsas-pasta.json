@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "slug": "kottbullar-tomatsas-pasta",
+  "name": "Köttbullar i tomatsås med pasta",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 55,
+        "unit": "g",
+        "weight_g": 55
+      },
+      {
+        "name": "Ströbröd malt hårt bröd fullkorn vete råg socker fibrer ca 5%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Blanda ströbröd och mjölk i en bunke och låt svälla 5 minuter. Skala och finhacka löken. Rör ner färs, ägg, hälften av löken, 2 g salt och pepparn i bunken och blanda precis tills smeten håller ihop.",
+      "Forma cirka 24 jämnstora köttbullar med fuktiga händer. Hetta upp hälften av oljan i en stor panna på medelhög värme och bryn bullarna i två omgångar cirka 4 minuter per omgång. Lägg på ett fat.",
+      "Sänk till medelvärme. Fräs resten av löken i återstående olja 3 minuter. Tillsätt tomatpuré, krossad tomat, oregano och 1 g salt och låt puttra 5 minuter.",
+      "Lägg köttbullarna i såsen, lägg på lock och sjud 10–12 minuter tills en köttbulle har minst 70 °C i mitten.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Fördela pasta, köttbullar och tomatsås i fyra djupa tallrikar."
+    ]
+  },
+  "lighter": null
+}

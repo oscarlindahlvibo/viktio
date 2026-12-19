@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "slug": "sej-senapsgraddsas-ris",
+  "name": "Sej i senapsgräddsås med ris",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750,
+        "note": "600 g till ris, 150 g till sås."
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Smält smöret i en vid gryta på medelvärme och fräs löken 4 minuter utan att den får färg. Rör ner mjölet och fräs 30 sekunder.",
+      "Vispa ner resterande 150 g vatten lite i taget, följt av grädde och senap. Tillsätt 3 g salt och pepparn och sjud såsen 3 minuter under omrörning tills den tjocknat lätt.",
+      "Kontrollera att fisken är benfri och skär i fyra till åtta stora bitar. Lägg i såsen och ös lite sås över. Sänk värmen, lägg på lock och sjud försiktigt 6–10 minuter tills fisken har 56 °C i mitten och köttet delar sig i skivor.",
+      "Rör försiktigt ner citronjuicen och resterande salt utan att mosa fisken. Fördela ris och fisk med sås på fyra tallrikar."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Sej rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750,
+        "note": "600 g till ris, 150 g till sås."
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och finhacka löken. Smält smöret i en vid gryta på medelvärme och fräs löken 4 minuter utan att den får färg. Rör ner mjölet och fräs 30 sekunder.",
+      "Vispa ner resterande 150 g vatten lite i taget, följt av mini fraiche och senap. Tillsätt 3 g salt och pepparn och sjud såsen 3 minuter under omrörning tills den tjocknat lätt.",
+      "Kontrollera att fisken är benfri och skär i fyra till åtta stora bitar. Lägg i såsen och ös lite sås över. Sänk värmen, lägg på lock och sjud försiktigt 6–10 minuter tills fisken har 56 °C i mitten och köttet delar sig i skivor.",
+      "Rör försiktigt ner citronjuicen och resterande salt utan att mosa fisken. Fördela ris och fisk med sås på fyra tallrikar."
+    ],
+    "summary": "Mini fraiche ersätter grädden och mängden smör minskas. Samma mängd fisk och ris ger fortfarande fyra portioner."
+  }
+}

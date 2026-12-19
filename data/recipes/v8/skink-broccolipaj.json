@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "skink-broccolipaj",
+  "name": "Skink- och broccolipaj",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 55,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Broccoli",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär det kalla smöret i tärningar och nyp ihop med mjölet och 1 g salt till smulor. Tillsätt 50 g kallt vatten och arbeta snabbt ihop till en deg. Tryck ut i botten och upp på kanterna i en pajform, cirka 26 cm i diameter, och kyl 30 minuter.",
+      "Sätt ugnen på 200 °C över- och undervärme. Nagga botten med en gaffel och förgrädda mitt i ugnen 10 minuter tills ytan ser torr ut.",
+      "Skär skinkan i små tärningar. Dela broccolin i små buketter och skär den skalade stammen tunt. Koka i vatten 3 minuter och häll av väl. Riv osten och blanda skinka och broccoli.",
+      "Vispa ihop ägg, mjölk, resterande salt och peppar i en skål. Fördela fyllningen i pajskalet, häll över äggblandningen och strö över den rivna osten.",
+      "Grädda mitt i ugnen 30–35 minuter tills fyllningen är fast även i mitten och ytan är gyllene. Vila 10 minuter och skär i fyra bitar."
+    ]
+  },
+  "lighter": null
+}

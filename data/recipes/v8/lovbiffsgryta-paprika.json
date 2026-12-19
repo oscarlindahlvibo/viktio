@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "slug": "lovbiffsgryta-paprika",
+  "name": "Lövbiffsgryta med paprika och ris",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Nöt innanlår rå",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600,
+        "note": "Lövbiff i tunna skivor."
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 750,
+        "unit": "g",
+        "weight_g": 750
+      },
+      {
+        "name": "Tomatpuré konc. konserv.",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Skala och skiva löken. Kärna ur paprikan och skär i strimlor. Skär lövbiffen tvärs över köttfibrerna i cirka 1 cm breda strimlor.",
+      "Hetta upp hälften av oljan i en stor panna på hög värme. Stek köttet i tre små omgångar 1–2 minuter per omgång tills det fått färg. Lägg på ett fat.",
+      "Sänk till medelvärme och tillsätt resten av oljan, lök och paprika. Fräs 5 minuter. Rör ner tomatpuré och paprikapulver, fräs 30 sekunder och häll i grädde och resterande 150 g vatten.",
+      "Sjud såsen 5 minuter. Lägg tillbaka köttet med eventuell köttsaft och värm på låg värme 2 minuter. Tillsätt resten av saltet och pepparn och servera med riset."
+    ]
+  },
+  "lighter": null
+}

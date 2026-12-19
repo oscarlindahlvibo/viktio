@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "kycklingsallad-currydressing",
+  "name": "Kycklingsallad med currydressing",
+  "category": "sallad",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Äpple m. skal",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "curry",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skölj pastan kort i kallt vatten och låt rinna av. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap som rört kycklingen.",
+      "Värm oljan i en panna på medelhög värme. Stek kycklingen 7–9 minuter under omrörning tills den har minst 72 °C i mitten. Rör ner 2 g curry sista minuten. Lägg på ett rent fat och låt svalna 15 minuter.",
+      "Kärna ur och tärna äpplet, skölj och riv sallaten i bitar och låt majsen rinna av. Blanda yoghurt, majonnäs, resterande curry, salt och peppar till en dressing.",
+      "Blanda pasta, kyckling, äpple och majs med dressingen och fördela ovanpå sallaten i fyra portioner. Servera direkt eller förvara kallt."
+    ]
+  },
+  "lighter": null
+}

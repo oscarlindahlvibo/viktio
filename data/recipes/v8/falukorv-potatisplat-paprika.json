@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "falukorv-potatisplat-paprika",
+  "name": "Falukorv på plåt med potatis och paprika",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "ingredients": [
+      {
+        "name": "Korv falukorv kött 58%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 30,
+        "unit": "g",
+        "weight_g": 30
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Skölj potatisen och skär i cirka 2 cm stora bitar. Blanda på en bakpappersklädd plåt med oljan och hälften av saltet.",
+      "Rosta potatisen mitt i ugnen 20 minuter. Skala under tiden löken och skär i klyftor. Kärna ur paprikan och skär den i stora bitar. Dra av korvskinnet och skiva falukorven i 1 cm tjocka halvmånar.",
+      "Ta ut plåten och vänd potatisen. Blanda ner lök, paprika och korv och krydda med resten av saltet och pepparn. Rosta ytterligare 15–20 minuter.",
+      "Blanda yoghurt och senap i en skål. Kontrollera att potatisen är mjuk rakt igenom med en sticka och att korven fått färg. Fördela plåtens innehåll i fyra portioner och servera med senapsyoghurten."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "syltkakor-hallon",
+  "name": "Hallonsyltkakor",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 24,
+    "yield_unit": "bitar",
+    "prep_time_min": 65,
+    "cook_time_min": 15,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Socker",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Hallonsylt",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vaniljsocker",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      }
+    ],
+    "steps": [
+      "Låt smöret mjukna i rumstemperatur cirka 20 minuter. Rör ihop smör, socker och vaniljsocker i en bunke. Arbeta ner mjölet snabbt med händerna tills degen precis håller ihop.",
+      "Lägg degen i kylskåp 20 minuter. Sätt ugnen på 175 °C över- och undervärme och klä en plåt med bakplåtspapper.",
+      "Dela degen i tjugofyra delar och rulla till små bollar. Lägg med ett par centimeters mellanrum på plåten. Tryck en grop mitt i varje boll med ett finger och fördela sylten i groparna.",
+      "Grädda mitt i ugnen 12–15 minuter tills kakornas kanter blivit svagt gyllene. Låt svalna på plåten 15 minuter så att kakorna och sylten hinner sätta sig."
+    ]
+  },
+  "lighter": null
+}

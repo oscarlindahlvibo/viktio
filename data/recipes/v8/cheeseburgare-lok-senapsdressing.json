@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "slug": "cheeseburgare-lok-senapsdressing",
+  "name": "Cheeseburgare med stekt lök och senapsdressing",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Hamburgerbröd",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280,
+        "note": "Fyra hamburgerbröd."
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Gurka inlagd",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala löken och skiva tunt. Värm hälften av oljan i en stekpanna på medelvärme. Stek löken 12–15 minuter under omrörning tills den är mjuk och gyllene. Lägg åt sidan.",
+      "Rör ihop majonnäs, yoghurt och senap till dressing. Skölj och torka sallaten och skiva gurkan. Dela bröden och rosta snittytorna i en torr panna på medelvärme cirka 1 minut.",
+      "Dela färsen i fyra lika delar och forma till biffar cirka 1,5 cm tjocka, lite bredare än bröden. Krydda båda sidor med salt och peppar strax före stekning.",
+      "Värm resten av oljan på medelhög värme och stek biffarna cirka 4 minuter per sida, tills en termometer i mitten visar minst 70 °C. Lägg ostskivorna på biffarna sista minuten och lägg på lock så att osten smälter.",
+      "Bred dressing på brödens snittytor. Bygg burgarna med sallat, kött, ost, lök och gurka och servera direkt."
+    ]
+  },
+  "lighter": null
+}

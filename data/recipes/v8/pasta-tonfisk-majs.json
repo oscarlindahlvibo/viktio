@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "pasta-tonfisk-majs",
+  "name": "Tonfiskpasta med majs",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 14,
+    "ingredients": [
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Tonfisk i vatten konserv. avrunnen",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Skala och finhacka löken. Låt tonfisk och majs rinna av i en sil. Värm oljan i en stor panna på medelvärme och fräs löken 4 minuter tills den är mjuk.",
+      "Häll i krossad tomat och tillsätt resten av saltet och peppar. Sjud utan lock 6 minuter under omrörning tills såsen tjocknat något.",
+      "Vänd ner tonfisk och majs och värm på låg värme 2 minuter. Blanda med den avrunna pastan och servera i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

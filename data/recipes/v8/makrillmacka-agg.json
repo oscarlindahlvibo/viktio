@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "makrillmacka-agg",
+  "name": "Makrillmacka med ägg",
+  "category": "fisk",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 10,
+    "ingredients": [
+      {
+        "name": "Makrill filé i tomatsås konserv.",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Bröd fullkorn råg fibrer ca 7%",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      }
+    ],
+    "steps": [
+      "Lägg äggen med skal i en kastrull och täck med kallt vatten. Koka upp, sänk värmen och sjud 9 minuter. Spola i kallt vatten, skala och dela i klyftor.",
+      "Skölj och skiva gurkan tunt. Skala och finhacka rödlöken. Öppna makrillkonserven och dela fisken i mindre bitar med en gaffel; tomatsåsen ska vara kvar.",
+      "Lägg åtta skivor rågbröd på fyra tallrikar. Fördela gurka och makrill med tomatsås på bröden.",
+      "Lägg äggklyftorna ovanpå och strö över rödlöken. Servera två smörgåsar per person."
+    ]
+  },
+  "lighter": null
+}

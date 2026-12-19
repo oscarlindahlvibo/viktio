@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "kottfarssoppa-potatis",
+  "name": "Köttfärssoppa med potatis",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "Morot",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "vatten",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatis och morötter och skär i cirka 1 cm stora tärningar. Skala och finhacka löken. Hetta upp oljan i en stor kastrull på medelhög värme.",
+      "Fräs löken 3 minuter och lägg i färsen. Stek 6–8 minuter under omrörning medan färsen delas i smulor, tills ingen rå färs syns.",
+      "Rör ner paprikapulver, potatis och morötter. Häll i krossad tomat och vatten och tillsätt buljong, salt och peppar. Koka upp och sänk värmen.",
+      "Sjud under lock 18–22 minuter tills potatis och morot är helt mjuka vid prov med sticka. Rör om några gånger och fördela sedan i fyra djupa tallrikar."
+    ]
+  },
+  "lighter": null
+}

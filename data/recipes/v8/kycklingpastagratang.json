@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "kycklingpastagratang",
+  "name": "Kycklingpastagratäng med tomat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Koka upp 3 liter vatten med 3 g salt och koka pastan 2 minuter kortare än förpackningens tid. Häll av och lägg i en ugnsform.",
+      "Skala och hacka löken. Skär kycklingen i 2 cm stora bitar på en separat bräda och tvätta sedan händer och redskap. Hetta upp oljan på medelhög värme i en stor panna och bryn kycklingen i två omgångar cirka 3 minuter per omgång.",
+      "Tillsätt löken och fräs 4 minuter. Rör ner krossad tomat, oregano, resten av saltet och pepparn och sjud utan lock 5 minuter. Blanda såsen med pastan i formen.",
+      "Strö över riven ost och gratinera mitt i ugnen 15–20 minuter tills osten är gyllene och kycklingen har minst 72 °C i mitten av den tjockaste biten. Låt vila 5 minuter före servering."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "farslada-pasta-ost",
+  "name": "Färslåda med pasta och ost",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "oregano",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp 3 liter vatten med 3 g salt. Koka pastan 2 minuter kortare än förpackningens tid så att den fortfarande har en fast kärna. Häll av och lägg i en ugnsform.",
+      "Skala och hacka löken. Värm oljan i en stor stekpanna på medelhög värme och fräs löken 4 minuter. Lägg i färsen och stek 6–8 minuter medan den delas i smulor tills ingen rå färs syns.",
+      "Rör ner krossad tomat, oregano, resten av saltet och peppar. Sjud 5 minuter och blanda såsen med pastan i formen. Vispa ihop ägg och mjölk och häll jämnt över.",
+      "Strö över riven ost och grädda mitt i ugnen 25–30 minuter tills äggblandningen stelnat även i mitten och ytan är gyllene. Låt vila 5 minuter innan lådan delas i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

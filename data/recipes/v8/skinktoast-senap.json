@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "skinktoast-senap",
+  "name": "Skinktoast med senap",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 5,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Bröd vitt fibrer ca 5% typ formfranska",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 35,
+        "unit": "g",
+        "weight_g": 35
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Tomat",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      }
+    ],
+    "steps": [
+      "Lägg fram åtta brödskivor. Bred senap på fyra av dem. Fördela skinka och ost ovanpå och lägg återstående bröd som lock.",
+      "Bred smöret tunt på smörgåsarnas utsidor. Hetta upp en stor nonstickpanna på medelvärme.",
+      "Stek två smörgåsar åt gången 2–3 minuter per sida tills brödet är gyllenbrunt. Lägg på lock sista minuten så att osten smälter och skinkan blir varm. Sänk värmen om brödet mörknar för fort.",
+      "Skölj och skär tomaterna i klyftor. Dela toasten diagonalt och servera med tomaterna i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

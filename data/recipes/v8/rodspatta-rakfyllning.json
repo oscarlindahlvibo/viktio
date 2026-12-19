@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "rodspatta-rakfyllning",
+  "name": "Rödspätta med räkfyllning och ris",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Rödspätta rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Räka kokt",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Crème fraiche fett 34%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "dill",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Koka upp riset med 600 g vatten och 1 g av saltet i en kastrull. Sänk till lägsta värme, lägg på lock och sjud cirka 12 minuter, eller enligt förpackningen. Dra från värmen när vattnet sugits upp och låt stå under lock 5 minuter; riskornen ska vara mjuka.",
+      "Låt de kokta räkorna rinna av och hacka dem grovt. Hacka dillen. Blanda räkor, hälften av crème fraichen, hälften av dillen, 10 g citronjuice och 1 g salt i en skål.",
+      "Kontrollera att fiskfiléerna är benfria. Lägg dem med skinnsidan uppåt på en skärbräda, fördela räkfyllningen vid den breda änden och rulla ihop mot spetsen. Lägg tätt med skarven neråt i en ugnsform så att de håller formen.",
+      "Vispa ihop resten av crème fraichen med mjölken, resterande citronjuice, dill, salt och peppar. Häll runt rullarna och baka mitt i ugnen 20–25 minuter tills mitten av fiskrullarna har 56 °C och fisken lätt delar sig. Servera med riset."
+    ]
+  },
+  "lighter": null
+}

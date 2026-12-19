@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "kyckling-vitlok-tunnbrod",
+  "name": "Kyckling i tunnbröd med vitlökssås",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Vitlök",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finriv vitlöken. Rör ihop yoghurt, vitlök, citronjuice och 1 g salt och ställ kallt. Skölj och strimla sallaten och skär gurkan i tunna stavar.",
+      "Skär kycklingen i 1 cm tjocka strimlor på en separat bräda och tvätta sedan händer och redskap. Blanda kycklingen med olja, paprikapulver, resterande salt och peppar.",
+      "Hetta upp en stor panna på medelhög värme och stek kycklingen i två omgångar 5–6 minuter per omgång under omrörning. Mät i den tjockaste biten; kycklingen ska ha minst 72 °C.",
+      "Värm tunnbröden ett i taget i en torr panna på medelvärme cirka 15 sekunder per sida. Fördela sallat, gurka, kyckling och sås på bröden. Vik in nederkanten och rulla ihop från sidan. Servera direkt."
+    ]
+  },
+  "lighter": null
+}

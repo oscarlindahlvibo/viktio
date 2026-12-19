@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "mannagrynspudding-bar",
+  "name": "Mannagrynspudding med bär",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 30,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Mannagryn",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Socker",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Hallon",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Smörj en ugnsform på cirka 1 liter med smöret. Koka upp mjölken i en kastrull på medelvärme och vispa ner mannagryn och salt.",
+      "Sänk värmen och sjud 4 minuter under omrörning tills gröten tjocknat. Ta av värmen och låt svalna 10 minuter. Vispa ihop ägg och socker i en skål och rör ner i gröten.",
+      "Häll smeten i formen och grädda mitt i ugnen 25–30 minuter tills puddingen är fast i mitten och ytan fått gyllene färg.",
+      "Använd färska hallon eller koka frysta hallon 1 minut och låt svalna. Låt puddingen vila 10 minuter och servera med bären i fyra portioner."
+    ]
+  },
+  "lighter": null
+}

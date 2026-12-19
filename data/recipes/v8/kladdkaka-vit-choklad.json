@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "slug": "kladdkaka-vit-choklad",
+  "name": "Kladdkaka med vit choklad",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 75,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Vit choklad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Socker",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Klä botten och kanterna i en springform, cirka 22 cm i diameter, med bakplåtspapper. Hacka den vita chokladen fint.",
+      "Smält smöret på låg värme i en kastrull och ta av värmen. Rör ner chokladen tills den smält och låt svalna 5 minuter.",
+      "Rör ner socker, ägg ett i taget och citronjuice med en slev. Vänd ner mjöl och salt tills smeten är jämn utan att vispa in luft. Häll i formen och jämna till.",
+      "Grädda mitt i ugnen 18–22 minuter tills kanten är fast men mitten dallrar lätt när formen skakas försiktigt. Låt svalna i formen minst 60 minuter och skär i tolv bitar."
+    ]
+  },
+  "lighter": null
+}

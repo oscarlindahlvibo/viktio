@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "bananmuffins-vardag",
+  "name": "Bananmuffins",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 35,
+    "cook_time_min": 22,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Socker",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 110,
+        "unit": "g",
+        "weight_g": 110
+      },
+      {
+        "name": "bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "Banan",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Ställ tolv muffinsformar i en muffinsplåt. Smält smöret på låg värme i en kastrull och låt svalna 5 minuter. Skala bananerna, väg upp 250 g fruktkött och mosa med en gaffel.",
+      "Vispa ägg och socker i en bunke cirka 2 minuter tills blandningen är ljus och skummig. Rör ner mjölken och det smälta smöret.",
+      "Blanda mjöl, bakpulver och salt i en separat skål. Rör ner den mosade bananen och vänd sedan ner mjölblandningen med en slickepott tills inget torrt mjöl syns.",
+      "Fördela smeten jämnt i formarna, ungefär till två tredjedelar. Grädda mitt i ugnen 18–22 minuter tills ytan är fast och en provsticka i mitten kommer upp utan rå smet. Låt svalna på galler 20 minuter."
+    ]
+  },
+  "lighter": null
+}

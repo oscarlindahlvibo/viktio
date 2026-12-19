@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "fiskrisgryta-majs",
+  "name": "Fisk- och risgryta med majs",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Ris basmati okokt",
+        "amount": 280,
+        "unit": "g",
+        "weight_g": 280
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "vatten",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och finhacka löken. Låt majsen rinna av. Värm oljan i en vid gryta på medelvärme och fräs löken 4 minuter tills den mjuknat.",
+      "Rör ner ris och paprikapulver och fräs 30 sekunder. Häll på krossad tomat och vatten och tillsätt salt och peppar. Koka upp, sänk värmen och sjud under lock 12 minuter. Rör om ett par gånger.",
+      "Kontrollera att torsken är benfri och skär i 3 cm stora bitar. Lägg fisk och majs ovanpå riset, tryck ner dem lätt i vätskan och lägg på lock.",
+      "Sjud på låg värme ytterligare 8–10 minuter tills riset är mjukt och fisken har 56 °C i mitten och lätt delar sig i skivor. Om riset är hårt och vätskan slut, tillsätt 50 g vatten och sjud några minuter till."
+    ]
+  },
+  "lighter": null
+}

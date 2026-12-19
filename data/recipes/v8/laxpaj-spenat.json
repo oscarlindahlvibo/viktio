@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "laxpaj-spenat",
+  "name": "Laxpaj med spenat",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 55,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "vatten",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Lax odlad Norge fjordlax rå",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Spenat frysvara",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Ost hårdost fett 28%",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skär det kalla smöret i tärningar och nyp ihop med mjölet och 1 g salt till smulor. Tillsätt 50 g kallt vatten och arbeta snabbt ihop till en deg. Tryck ut i botten och upp på kanterna i en pajform, cirka 26 cm i diameter, och kyl 30 minuter.",
+      "Sätt ugnen på 200 °C över- och undervärme. Nagga botten med en gaffel och förgrädda mitt i ugnen 10 minuter tills ytan ser torr ut.",
+      "Tina spenaten i en kastrull på låg värme med 1 msk vatten och pressa sedan ur vätskan noga i en sil. Kontrollera att laxen är benfri och skär i 2 cm stora tärningar. Riv osten och fördela lax och spenat i pajskalet.",
+      "Vispa ihop ägg, mjölk, resterande salt och peppar i en skål. Fördela fyllningen i pajskalet, häll över äggblandningen och strö över den rivna osten.",
+      "Grädda mitt i ugnen 30–35 minuter tills fyllningen är fast även i mitten och ytan är gyllene. Vila 10 minuter och skär i fyra bitar."
+    ]
+  },
+  "lighter": null
+}

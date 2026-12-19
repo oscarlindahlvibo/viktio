@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "rakwrap-curry",
+  "name": "Räkwrap med curry",
+  "category": "vardag",
+  "meal_type": "lunch",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 2,
+    "ingredients": [
+      {
+        "name": "Räka kokt",
+        "amount": 450,
+        "unit": "g",
+        "weight_g": 450
+      },
+      {
+        "name": "Bröd vitt mjukt m. mjölk fibrer ca 4% typ tunnbröd",
+        "amount": 240,
+        "unit": "g",
+        "weight_g": 240
+      },
+      {
+        "name": "Isbergssallat",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Gurka",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "curry",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Låt de kokta räkorna rinna av ordentligt i en sil. Skölj och strimla sallaten och skär gurkan i tunna stavar.",
+      "Rör ihop yoghurt, majonnäs, curry, citronjuice, salt och peppar i en skål. Vänd ner räkorna i såsen.",
+      "Värm de fyra tunnbröden ett i taget i en torr panna på medelvärme cirka 15 sekunder per sida så att de blir böjliga.",
+      "Lägg sallat och gurka mitt på varje bröd och fördela räkröran ovanpå. Vik in nederkanten och rulla ihop från sidan. Servera direkt."
+    ]
+  },
+  "lighter": null
+}

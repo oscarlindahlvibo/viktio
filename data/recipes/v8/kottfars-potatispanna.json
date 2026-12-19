@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "kottfars-potatispanna",
+  "name": "Köttfärs- och potatispanna",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "ingredients": [
+      {
+        "name": "Nöt färs rå fett 10%",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Lök gul",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Paprika röd",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Tomat krossad konserv. m. lag",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "vatten",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och skär i små tärningar, cirka 1 cm. Skala och hacka löken. Kärna ur paprikan och skär i lika stora bitar.",
+      "Hetta upp hälften av oljan i en stor panna med lock på medelhög värme. Stek färsen 6–8 minuter och dela den i smulor tills ingen rå färs syns. Flytta till en skål.",
+      "Lägg resten av oljan, potatis och lök i pannan och stek 5 minuter under omrörning. Tillsätt paprika, krossad tomat, vatten, paprikapulver, salt och peppar och lägg tillbaka färsen.",
+      "Koka upp, sänk värmen och sjud under lock 18–22 minuter. Rör om var femte minut. Rätten är klar när potatisen är helt mjuk vid prov med sticka. Ta av locket sista 5 minuterna om mycket vätska återstår."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "pannacotta-choklad",
+  "name": "Chokladpannacotta",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 270,
+    "cook_time_min": 6,
+    "ingredients": [
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Bakchoklad mörk",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Socker",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      },
+      {
+        "name": "Gelatinblad el. gelatinpulver",
+        "amount": 6,
+        "unit": "g",
+        "weight_g": 6,
+        "note": "Gelatinpulver."
+      },
+      {
+        "name": "vatten",
+        "amount": 40,
+        "unit": "g",
+        "weight_g": 40
+      }
+    ],
+    "steps": [
+      "Strö gelatinpulvret över 40 g kallt vatten i en skål och låt svälla 5 minuter. Hacka chokladen fint och ställ fram fyra rena portionsglas på minst 2 dl.",
+      "Värm grädde, mjölk och socker i en kastrull på medelvärme tills sockret lösts upp och blandningen ryker utan att koka. Ta från värmen och rör ner chokladen tills den smält.",
+      "Rör ner det svällda gelatinet i den varma blandningen tills inga korn syns. Fördela i glasen och låt svalna cirka 20 minuter.",
+      "Täck glasen och ställ i kyl minst 4 timmar tills pannacottan håller ihop men dallrar lätt. Servera kall utan extra tillbehör."
+    ]
+  },
+  "lighter": null
+}

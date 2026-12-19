@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "slug": "kycklinglarfile-svamp-pasta",
+  "name": "Kycklinglårfilé med svamp och pasta",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Champinjon",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Borsta svampen ren och skiva den. Skär kycklinglårfiléerna i cirka 3 cm stora bitar på en separat skärbräda och tvätta sedan händer och redskap som rört kycklingen.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn kycklingen i två omgångar cirka 3 minuter per omgång, krydda med 2 g salt och pepparn och flytta till ett fat.",
+      "Lägg smör, lök och svamp i samma panna. Stek 7–8 minuter under omrörning tills svampens vätska kokat bort. Häll i grädde och vatten och lägg tillbaka kycklingen med saften från fatet.",
+      "Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten och såsen är krämig.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Blanda den avrunna pastan med kyckling och svampsås och fördela i fyra djupa tallrikar."
+    ]
+  },
+  "lighter": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Kyckling lår rå u. skinn",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Pasta okokt",
+        "amount": 320,
+        "unit": "g",
+        "weight_g": 320
+      },
+      {
+        "name": "Champinjon",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Mini fraiche fett 5%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 5,
+        "unit": "g",
+        "weight_g": 5
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Borsta svampen ren och skiva den. Skär kycklinglårfiléerna i cirka 3 cm stora bitar på en separat skärbräda och tvätta sedan händer och redskap som rört kycklingen.",
+      "Värm oljan i en stor panna på medelhög värme. Bryn kycklingen i två omgångar cirka 3 minuter per omgång, krydda med 2 g salt och pepparn och flytta till ett fat.",
+      "Lägg smör, lök och svamp i samma panna. Stek 7–8 minuter under omrörning tills svampens vätska kokat bort. Häll i mini fraiche och vatten och lägg tillbaka kycklingen med saften från fatet.",
+      "Sjud på låg värme 10–12 minuter tills kycklingen har minst 72 °C i mitten och såsen är krämig.",
+      "Koka upp 3 liter vatten med 3 g av saltet. Lägg i pastan, rör om och koka utan lock enligt förpackningens tid, vanligen 8–12 minuter. Smaka på en bit; när den är mjuk men har lite tuggmotstånd, häll av vattnet.",
+      "Blanda den avrunna pastan med kyckling och svampsås och fördela i fyra djupa tallrikar."
+    ],
+    "summary": "Mini fraiche ersätter grädden och mindre stekfett används. Samma mängd kyckling, svamp och pasta behålls."
+  }
+}

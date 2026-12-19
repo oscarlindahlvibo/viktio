@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "flaskkotlett-senapssas-potatis",
+  "name": "Fläskkotlett i senapssås med potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Gris fläskkotlett rå fettkant 2 mm",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650,
+        "note": "Benfri vikt, fyra kotletter."
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Vispgrädde fett 40%",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "vatten",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "köttbuljong",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Torka kotletterna och krydda med resterande salt och peppar. Hetta upp smör och olja i en stekpanna på medelhög värme. Bryn köttet cirka 2 minuter per sida.",
+      "Sänk till medelvärme. Häll i vatten och rör loss stekresterna med en träsked. Rör ner grädde, senap och buljong.",
+      "Låt kotletterna sjuda försiktigt i såsen 8–12 minuter, vänd en gång och mät tills de har 70 °C i tjockaste delen. Såsen ska småbubbla utan att stormkoka.",
+      "Servera kotletterna med kokt potatis och senapssåsen. Är såsen för tunn, lyft upp köttet och koka såsen utan lock 2–3 minuter under omrörning."
+    ]
+  },
+  "lighter": null
+}

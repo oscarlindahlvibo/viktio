@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "bakpotatis-skinkrora",
+  "name": "Bakad potatis med skinkröra",
+  "category": "vardag",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 80,
+    "ingredients": [
+      {
+        "name": "Potatis rå",
+        "amount": 1400,
+        "unit": "g",
+        "weight_g": 1400,
+        "note": "Fyra stora bakpotatisar."
+      },
+      {
+        "name": "Gris skinka rökt fett 6%",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 250,
+        "unit": "g",
+        "weight_g": 250
+      },
+      {
+        "name": "Majonnäs fett 80%",
+        "amount": 50,
+        "unit": "g",
+        "weight_g": 50
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Lök röd",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 225 °C över- och undervärme. Tvätta potatisarna noga och stick flera hål i skalen med en gaffel. Lägg direkt på ugnsgallret med en plåt under.",
+      "Baka mitt i ugnen 60–80 minuter, beroende på storlek. Potatisen är klar när skalet är krispigt och en sticka utan motstånd når mitten.",
+      "Skala och finhacka rödlöken och strimla skinkan. Låt majsen rinna av. Rör ihop yoghurt, majonnäs, senap, salt och peppar i en skål och vänd ner skinka, majs och lök. Förvara kallt medan potatisen bakas.",
+      "Skär ett kryss genom skalet på varje potatis. Tryck försiktigt på sidorna med en ren handduk runt händerna så att potatisen öppnar sig; akta den heta ångan. Luckra upp inkråmet med en gaffel, fyll med skinkröra och servera."
+    ]
+  },
+  "lighter": null
+}

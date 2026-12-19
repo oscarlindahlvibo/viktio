@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "kyckling-majssoppa",
+  "name": "Kyckling- och majssoppa",
+  "category": "soppa",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Kyckling bröstfilé rå u. skinn",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Majskorn konserv. u. lag",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 500,
+        "unit": "g",
+        "weight_g": 500
+      },
+      {
+        "name": "Lök gul",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 400,
+        "unit": "g",
+        "weight_g": 400
+      },
+      {
+        "name": "vatten",
+        "amount": 800,
+        "unit": "g",
+        "weight_g": 800
+      },
+      {
+        "name": "kycklingbuljong",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "Rapsolja",
+        "amount": 15,
+        "unit": "g",
+        "weight_g": 15
+      },
+      {
+        "name": "paprikapulver",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 3,
+        "unit": "g",
+        "weight_g": 3
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Skala och hacka löken. Skala potatisen och skär i 1 cm stora tärningar. Skär kycklingen i lika stora tärningar på en separat bräda och tvätta händer och redskap som rört den.",
+      "Hetta upp oljan i en kastrull på medelvärme. Fräs löken 4 minuter. Rör ner paprikapulver, potatis och vatten och tillsätt buljongen. Koka upp och sjud under lock 10 minuter.",
+      "Lägg i kycklingbitarna och majsen och sjud försiktigt 8–10 minuter tills potatisen är mjuk och kycklingen har minst 72 °C i mitten.",
+      "Rör ner mjölken, salt och peppar. Värm på låg värme 3 minuter tills soppan är het utan att stormkoka. Fördela i fyra djupa tallrikar."
+    ]
+  },
+  "lighter": null
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "citron-sockerkaka",
+  "name": "Citronkaka",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 12,
+    "yield_unit": "bitar",
+    "prep_time_min": 60,
+    "cook_time_min": 45,
+    "ingredients": [
+      {
+        "name": "Vetemjöl",
+        "amount": 220,
+        "unit": "g",
+        "weight_g": 220
+      },
+      {
+        "name": "Socker",
+        "amount": 180,
+        "unit": "g",
+        "weight_g": 180
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 120,
+        "unit": "g",
+        "weight_g": 120
+      },
+      {
+        "name": "Ägg rått",
+        "amount": 165,
+        "unit": "g",
+        "weight_g": 165
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 45,
+        "unit": "g",
+        "weight_g": 45
+      },
+      {
+        "name": "bakpulver",
+        "amount": 10,
+        "unit": "g",
+        "weight_g": 10
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Klä en avlång brödform på cirka 1,5 liter med bakplåtspapper. Smält smöret på låg värme och låt svalna 5 minuter.",
+      "Vispa ägg och socker cirka 3 minuter tills blandningen är ljus och luftig. Rör ner mjölk, citronjuice och smält smör.",
+      "Blanda mjöl, bakpulver och salt i en separat skål och vänd ner i smeten med en slickepott tills inget torrt mjöl syns. Häll i formen och jämna till ytan.",
+      "Grädda i nedre delen av ugnen 40–45 minuter tills en provsticka i mitten kommer upp utan rå smet. Låt svalna i formen 15 minuter och sedan på galler minst 30 minuter innan kakan skärs i tolv skivor."
+    ]
+  },
+  "lighter": null
+}

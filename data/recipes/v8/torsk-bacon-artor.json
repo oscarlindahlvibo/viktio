@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "torsk-bacon-artor",
+  "name": "Torsk med bacon, ärtor och potatis",
+  "category": "fisk",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "ingredients": [
+      {
+        "name": "Torsk rå",
+        "amount": 650,
+        "unit": "g",
+        "weight_g": 650
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 1000,
+        "unit": "g",
+        "weight_g": 1000
+      },
+      {
+        "name": "Gris bacon rå",
+        "amount": 150,
+        "unit": "g",
+        "weight_g": 150
+      },
+      {
+        "name": "Gröna ärtor frysvara",
+        "amount": 350,
+        "unit": "g",
+        "weight_g": 350
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Citronjuice färskpressad",
+        "amount": 25,
+        "unit": "g",
+        "weight_g": 25
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 4,
+        "unit": "g",
+        "weight_g": 4
+      },
+      {
+        "name": "svartpeppar",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 175 °C över- och undervärme. Kontrollera att torsken är benfri och dela i fyra bitar. Lägg i en ugnsform, krydda med 2 g salt och pepparn och fördela smöret ovanpå.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Baka fisken mitt i ugnen 15–20 minuter tills den har 56 °C i mitten och lätt delar sig i skivor. Skär under tiden baconet i strimlor och lägg i en kall panna. Värm till medelhög värme och stek 5–7 minuter tills det är brynt.",
+      "Koka ärtorna i vatten 2–3 minuter och häll av. Fördela fisk, potatis och ärtor på fyra tallrikar, strö baconet över fisken och droppa över citronjuicen."
+    ]
+  },
+  "lighter": null
+}

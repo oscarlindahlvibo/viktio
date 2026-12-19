@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "hallonsmoothie-banan",
+  "name": "Hallon- och banansmoothie",
+  "category": "frukost",
+  "meal_type": "breakfast",
+  "serving_role": "frukost_mellanmal",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "ingredients": [
+      {
+        "name": "Hallon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "Färska hallon."
+      },
+      {
+        "name": "Banan",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300,
+        "note": "Vikt utan skal."
+      },
+      {
+        "name": "Yoghurt naturell fett 3% berikad",
+        "amount": 600,
+        "unit": "g",
+        "weight_g": 600
+      },
+      {
+        "name": "Mjölk fett 3% berikad",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 80,
+        "unit": "g",
+        "weight_g": 80
+      }
+    ],
+    "steps": [
+      "Skölj de färska hallonen varsamt och låt rinna av. Skala bananerna och väg upp 300 g fruktkött.",
+      "Lägg havregryn och mjölk i en mixer och låt stå 5 minuter så att grynen mjuknar.",
+      "Lägg i hallon, banan och yoghurt. Mixa 30–60 sekunder tills blandningen är jämn och inga stora bitar återstår. Stäng av innan du skrapar ner innehåll från sidorna med en slickepott om det behövs.",
+      "Häll upp i fyra glas och servera direkt. Förvara kallt om smoothien behöver vänta en kort stund och rör om före servering."
+    ]
+  },
+  "lighter": null
+}

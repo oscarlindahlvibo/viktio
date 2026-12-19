@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "slug": "barpaj-havre",
+  "name": "Bärpaj med havre",
+  "category": "bakat",
+  "meal_type": "snack",
+  "serving_role": "bakverk",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 25,
+    "cook_time_min": 30,
+    "ingredients": [
+      {
+        "name": "Hallon",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Blåbär",
+        "amount": 300,
+        "unit": "g",
+        "weight_g": 300
+      },
+      {
+        "name": "Potatismjöl",
+        "amount": 20,
+        "unit": "g",
+        "weight_g": 20
+      },
+      {
+        "name": "Havregryn fullkorn",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "Vetemjöl",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "Smör fett 80%",
+        "amount": 90,
+        "unit": "g",
+        "weight_g": 90
+      },
+      {
+        "name": "Socker",
+        "amount": 70,
+        "unit": "g",
+        "weight_g": 70
+      },
+      {
+        "name": "kanel",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      }
+    ],
+    "steps": [
+      "Sätt ugnen på 200 °C över- och undervärme. Blanda hallon och blåbär med potatismjölet; frysta bär behöver inte tinas. Lägg bären i en ugnsform, cirka 20 × 25 cm.",
+      "Blanda havregryn, mjöl, socker och kanel i en bunke. Skär det kalla smöret i små tärningar och nyp ihop med det torra till grova smulor.",
+      "Fördela smulorna jämnt över fyllningen utan att packa dem. Grädda mitt i ugnen 25–30 minuter tills toppen är gyllene och fyllningen bubblar vid kanterna.",
+      "Låt pajen svalna 15 minuter så att bärfyllningen hinner tjockna. Dela i fyra portioner. Eventuell vaniljsås eller glass ingår inte i beräkningen."
+    ]
+  },
+  "lighter": null
+}

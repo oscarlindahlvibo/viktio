@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "kalvsylta-senap-potatis",
+  "name": "Kalvsylta med senap och potatis",
+  "category": "husman",
+  "meal_type": "dinner",
+  "serving_role": "huvudratt",
+  "classic": {
+    "servings": 4,
+    "yield_unit": "portioner",
+    "prep_time_min": 390,
+    "cook_time_min": 120,
+    "ingredients": [
+      {
+        "name": "Kalv bog rå",
+        "amount": 700,
+        "unit": "g",
+        "weight_g": 700
+      },
+      {
+        "name": "vatten",
+        "amount": 1200,
+        "unit": "g",
+        "weight_g": 1200,
+        "note": "Till kokning och gelatin."
+      },
+      {
+        "name": "Gelatinblad el. gelatinpulver",
+        "amount": 12,
+        "unit": "g",
+        "weight_g": 12,
+        "note": "Gelatinpulver."
+      },
+      {
+        "name": "Lök gul",
+        "amount": 100,
+        "unit": "g",
+        "weight_g": 100
+      },
+      {
+        "name": "lagerblad",
+        "amount": 1,
+        "unit": "g",
+        "weight_g": 1
+      },
+      {
+        "name": "kryddpeppar",
+        "amount": 2,
+        "unit": "g",
+        "weight_g": 2
+      },
+      {
+        "name": "Salt m. jod",
+        "amount": 8,
+        "unit": "g",
+        "weight_g": 8
+      },
+      {
+        "name": "Potatis rå",
+        "amount": 900,
+        "unit": "g",
+        "weight_g": 900
+      },
+      {
+        "name": "Senap svensk",
+        "amount": 60,
+        "unit": "g",
+        "weight_g": 60
+      },
+      {
+        "name": "Rödbeta inlagd u. lag",
+        "amount": 200,
+        "unit": "g",
+        "weight_g": 200
+      }
+    ],
+    "steps": [
+      "Skär kalvköttet i 4 cm stora bitar och lägg i en gryta med 1100 g vatten. Koka upp och skumma bort det grå skummet med en sked. Skala och halvera löken och lägg i med lagerblad, kryddpeppar och 6 g salt.",
+      "Sänk värmen så att vätskan precis sjuder och låt koka under lock 1,5–2 timmar. Köttet ska vara så mjukt att det lätt går att dela med en gaffel. Lyft upp köttet och sila spadet; kasta lök och kryddor.",
+      "Mät upp 600 g silat spad i en kastrull. Koka ner spadet utan lock om det är mer, eller fyll på med vatten om det är mindre. Finhacka det kokta köttet och ta bort eventuella sega senbitar.",
+      "Strö gelatinpulvret över resterande 100 g kallt vatten i en skål och låt svälla 5 minuter. Värm spadet så att det är hett men inte kokar, ta av värmen och rör ner gelatinet tills allt lösts upp.",
+      "Blanda köttet med spadet och häll i en ren avlång form på cirka 1,2 liter. Ställ formen i ett kallt vattenbad och rör försiktigt några gånger under cirka 20 minuter tills blandningen är sval. Täck och ställ i kylskåp minst 6 timmar tills syltan är helt fast.",
+      "Skala potatisen och dela stora potatisar i jämnstora bitar. Täck med vatten i en kastrull, tillsätt 2 g av saltet och koka upp. Sjud 15–20 minuter tills en sticka glider igenom utan motstånd. Häll av vattnet.",
+      "Lossa syltan försiktigt från formens kanter med en tunn kniv och skär i skivor. Fördela med potatis, senap och avrunna inlagda rödbetor på fyra tallrikar. Förvara syltan kall fram till servering."
+    ]
+  },
+  "lighter": null
+}
